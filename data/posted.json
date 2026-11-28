@@ -1376,6 +1376,17 @@
    "summary": "In addition to officially announcing support for in-app travel eSIM purchases, WhatsApp is now reportedly testing two new features on iOS.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions": {
+   "at": "2026-11-28T14:45:26.584423+00:00",
+   "title": "Telegram issues security warning to iPhone users running older iOS versions",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Messaging platform Telegram is sending out alerts to users running outdated versions of iOS, urging them to install the latest available software update.",
+   "title_ar": "Telegram تحذر مستخدمي iPhone الذين يستخدمون إصدارات iOS القديمة بشأن الأمان"
+  },
   "animecorner.me/at-2500-in-akasaka-gets-anime": {
    "at": "2026-11-25T14:45:38.247297+00:00",
    "title": "At 25:00, in Akasaka Gets Anime",
@@ -3519,6 +3530,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Honor's Magic 9 Pro Max looks familiar, doesn't it?",
+   "title_ar": ""
+  },
+  "engadget.com/2325353/ios-27-carplay-google-maps-waze-issues": {
+   "at": "2026-11-28T14:45:26.584423+00:00",
+   "title": "iOS 27 could be messing up your CarPlay experience with Google Maps and Waze",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2325353/ios-27-carplay-google-maps-waze-issues/",
+   "score": 0,
+   "sources": 1,
+   "summary": "iOS 27 has improved CarPlay, but also brought along some navigation problems.",
    "title_ar": ""
   },
   "engadget.com/2325384/samsung-odyssey-g6-g60h-is-the-worlds-first-1100hz-gaming-monitor": {
@@ -10588,7 +10610,7 @@
   "AI": "2026-11-28T13:45:27.770673+00:00",
   "Anime": "2026-11-28T14:30:36.230588+00:00",
   "Games": "2026-11-28T11:00:51.837954+00:00",
-  "Tech": "2026-11-28T14:00:43.201471+00:00"
+  "Tech": "2026-11-28T14:45:26.584423+00:00"
  },
  "digest_day": "2026-11-27",
  "weekly_day": "2026-11-27"
