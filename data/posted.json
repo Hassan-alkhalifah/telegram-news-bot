@@ -1629,17 +1629,6 @@
    "summary": "CIRRA, Ryugujo perform themes for series debuting on December 5",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-11-21/omniscient-reader-viewpoint-webtoon-returns-with-season-2-on-november-24/.244045": {
-   "at": "2026-11-21T13:30:39.161886+00:00",
-   "title": "Omniscient Reader's Viewpoint Webtoon Returns With Season 2 on November 24",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-21/omniscient-reader-viewpoint-webtoon-returns-with-season-2-on-november-24/.244045",
-   "score": 1,
-   "sources": 1,
-   "summary": "REDICE Studio streams promo video to reveal return, series went on hiatus after end of 1st season in June",
-   "title_ar": "عودة الـ Webtoon لـ Omniscient Reader's Viewpoint بموسمها الثاني في 24 نوفمبر"
-  },
   "animenewsnetwork.com/news/2026-11-21/shiboyugi-playing-death-games-to-put-food-on-the-table-anime-gets-sequel/.244070": {
    "at": "2026-11-22T04:30:36.138204+00:00",
    "title": "SHIBOYUGI: Playing Death Games to Put Food on the Table Anime Gets Sequel",
@@ -1650,17 +1639,6 @@
    "sources": 1,
    "summary": "Early teaser visual also revealed",
    "title_ar": "أنمي SHIBOYUGI: Playing Death Games to Put Food on the Table يحصل على جزء ثانٍ"
-  },
-  "animenewsnetwork.com/news/2026-11-21/tamon-b-side-anime-gets-2nd-season/.244056": {
-   "at": "2026-11-21T13:30:39.161886+00:00",
-   "title": "Tamon's B-Side Anime Gets 2nd Season",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-21/tamon-b-side-anime-gets-2nd-season/.244056",
-   "score": 0,
-   "sources": 1,
-   "summary": "Announced at real-life \"F/ACE First Live \"Nautical Star\" concert",
-   "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-11-21/the-detective-is-already-dead-anime-2nd-season-reveals-trailer-visual-for-new-arc/.244074": {
    "at": "2026-11-22T06:00:40.336759+00:00",
@@ -3080,6 +3058,17 @@
    "sources": 1,
    "summary": "Adaptation of spin-off manga debuts in Japan on January 4",
    "title_ar": "أنمي Welcome to Demon School! Iruma-kun: IruMafia Edition يكشف عن مؤدي أغنية شارة البداية"
+  },
+  "crunchyroll.com/news/latest/2026/11/28/noa-senpai-wa-tomodachi-anime-teaser-trailer": {
+   "at": "2026-11-28T13:45:27.770673+00:00",
+   "title": "Noa-senpai wa Tomodachi. Anime Unveils Teaser Trailer",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/11/28/noa-senpai-wa-tomodachi-anime-teaser-trailer",
+   "score": 0,
+   "sources": 1,
+   "summary": "Adaptation based on Enma Akiyama's manga will broadcast in 2027",
+   "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/11/28/overgeared-anime-special-climax-trailer": {
    "at": "2026-11-28T00:15:27.853763+00:00",
@@ -9186,6 +9175,17 @@
    "summary": "Yann LeCun is pushing forward with his alternative to language models through his startup AMI Labs.",
    "title_ar": "ثلاث دراسات من Meta و AMI Labs تدعم رهان Yann LeCun على نماذج العالم JEPA بدلاً من نماذج اللغات الكبيرة"
   },
+  "the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence": {
+   "at": "2026-11-28T13:45:27.770673+00:00",
+   "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The UK Parliament is turning up the pressure on Anthropic.",
+   "title_ar": "البرلمان البريطاني يطالب بتقرير أمان METR غير محجوب بعد أن حَجَبَت Anthropic معظم الأدلة"
+  },
   "the-decoder.com/us-spies-tracked-nvidia-scandal-figures-ties-to-chinese-intelligence-for-over-a-year": {
    "at": "2026-11-23T16:00:44.821504+00:00",
    "title": "US spies tracked Nvidia scandal figure's ties to Chinese intelligence for over a year",
@@ -10574,7 +10574,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-28T11:30:36.208685+00:00",
+  "AI": "2026-11-28T13:45:27.770673+00:00",
   "Anime": "2026-11-28T11:45:27.873038+00:00",
   "Games": "2026-11-28T11:00:51.837954+00:00",
   "Tech": "2026-11-28T13:30:36.333228+00:00"
