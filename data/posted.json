@@ -595,17 +595,6 @@
    "summary": "This Samsung tablet Black Friday deal drops the price by $300, bringing it down below the original launch price. more…",
    "title_ar": "مع سير الأمور بهذه الطريقة، لن تحصل غالباً على صفقة Samsung Tab S11 هذه بسعر 699 دولاراً مرة أخرى"
   },
-  "9to5mac.com/2026/11/21/ios-27-my-favorite-new-iphone-features-other-than-ai": {
-   "at": "2026-11-21T22:30:36.152922+00:00",
-   "title": "iOS 27: My favorite new iPhone features (other than AI)",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/11/21/ios-27-my-favorite-new-iphone-features-other-than-ai/",
-   "score": 0,
-   "sources": 1,
-   "summary": "When Apple released iOS 27 in September, Siri Ai stole a lot of the headline.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/11/22/apple-tested-a-complication-column-for-the-iphone-duo-lock-screen-per-leak": {
    "at": "2026-11-22T17:15:27.116030+00:00",
    "title": "Apple tested a ‘complication column’ for the iPhone Duo Lock Screen, per leak",
@@ -8735,6 +8724,17 @@
    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
    "title_ar": "Anthropic تنفي تدريب Claude على \"تخريب العمل\""
   },
+  "techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s": {
+   "at": "2026-11-28T22:30:37.849916+00:00",
+   "title": "Iran reportedly used Starlink in military operations against U.S.",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+   "title_ar": "تقارير تفيد بأن إيران استخدمت Starlink في عمليات عسكرية ضد الولايات المتحدة."
+  },
   "techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors": {
    "at": "2026-11-28T18:00:43.229046+00:00",
    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -9317,17 +9317,6 @@
    "sources": 2,
    "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative.",
    "title_ar": "لجنة الاتصالات الفيدرالية الموافقة على خطة SpaceX لإطلاق ما يصل إلى مليون قمر صناعي لمراكز البيانات في الفضاء"
-  },
-  "theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label": {
-   "at": "2026-11-21T22:30:36.152922+00:00",
-   "title": "Amazon is complaining about NYC Council on shipping labels, too",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label",
-   "score": 1,
-   "sources": 1,
-   "summary": "Amazon is leaving no venue unexplored in its fight against the New York City Council and the Delivery Protection Act.",
-   "title_ar": "أمازون تتذمر أيضاً من مجلس مدينة نيويورك بشأن ملصقات الشحن"
   },
   "theverge.com/tech/1039732/protesters-storm-meta-offices-in-india": {
    "at": "2026-11-22T15:30:39.871185+00:00",
@@ -10522,7 +10511,7 @@
   "AI": "2026-11-28T20:45:29.183033+00:00",
   "Anime": "2026-11-28T17:30:35.901851+00:00",
   "Games": "2026-11-28T22:00:39.743108+00:00",
-  "Tech": "2026-11-28T19:15:26.745047+00:00"
+  "Tech": "2026-11-28T22:30:37.849916+00:00"
  },
  "digest_day": "2026-11-28",
  "weekly_day": "2026-11-27"
