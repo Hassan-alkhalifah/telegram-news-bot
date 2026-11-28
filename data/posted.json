@@ -606,17 +606,6 @@
    "summary": "This Samsung tablet Black Friday deal drops the price by $300, bringing it down below the original launch price. more…",
    "title_ar": "مع سير الأمور بهذه الطريقة، لن تحصل غالباً على صفقة Samsung Tab S11 هذه بسعر 699 دولاراً مرة أخرى"
   },
-  "9to5mac.com/2026/11/21/indie-app-spotlight-salon-is-an-apple-tv-app-that-turns-your-tv-into-a-picture-frame": {
-   "at": "2026-11-21T20:30:33.901681+00:00",
-   "title": "Indie App Spotlight: ‘Salon’ is an Apple TV app that turns your TV into a picture frame",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/21/indie-app-spotlight-salon-is-an-apple-tv-app-that-turns-your-tv-into-a-picture-frame/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Welcome to Indie App Spotlight .",
-   "title_ar": "تسليط الضوء على التطبيقات المستقلة: Salon هو تطبيق لـ Apple TV يحول تلفازك إلى إطار صور"
-  },
   "9to5mac.com/2026/11/21/ios-27-my-favorite-new-iphone-features-other-than-ai": {
    "at": "2026-11-21T22:30:36.152922+00:00",
    "title": "iOS 27: My favorite new iPhone features (other than AI)",
@@ -3211,17 +3200,6 @@
    "score": 1,
    "sources": 1,
    "summary": "Test your anime knowledge with our latest puzzle collection!",
-   "title_ar": ""
-  },
-  "engadget.com/2318875/why-apple-vision-pro-did-not-take-off-vs-meta-vr": {
-   "at": "2026-11-21T20:30:33.901681+00:00",
-   "title": "Why Apple Vision Pro never took off like Meta's VR headsets",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2318875/why-apple-vision-pro-did-not-take-off-vs-meta-vr/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Apple Vision Pro debuted to massive hype in 2024, but the years since then have not been kind to Apple's megabucks mixed-reality headset.",
    "title_ar": ""
   },
   "engadget.com/2319042/trade-offs-using-apple-airpods-max-headphones": {
@@ -8801,6 +8779,17 @@
    "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": {
+   "at": "2026-11-28T20:45:29.183033+00:00",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+   "title_ar": "Anthropic تنفي تدريب Claude على \"تخريب العمل\""
+  },
   "techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors": {
    "at": "2026-11-28T18:00:43.229046+00:00",
    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -10585,7 +10574,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-28T13:45:27.770673+00:00",
+  "AI": "2026-11-28T20:45:29.183033+00:00",
   "Anime": "2026-11-28T17:30:35.901851+00:00",
   "Games": "2026-11-28T11:00:51.837954+00:00",
   "Tech": "2026-11-28T19:15:26.745047+00:00"
