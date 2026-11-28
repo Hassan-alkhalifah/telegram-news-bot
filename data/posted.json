@@ -2586,17 +2586,6 @@
    "summary": "Huang’s allies enlisted Trump and Vance to pressure Nvidia’s board into taking him back.",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/11/21/a-tale-of-the-secret-saint-anime-new-key-art-sutherland-arc": {
-   "at": "2026-11-21T17:45:28.517954+00:00",
-   "title": "A Tale of the Secret Saint Anime Reveals New Key Art for Sutherland Arc",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/latest/2026/11/21/a-tale-of-the-secret-saint-anime-new-key-art-sutherland-arc",
-   "score": 1,
-   "sources": 1,
-   "summary": "Crunchyroll is currently streaming the anime series as it airs",
-   "title_ar": "أنمي A Tale of the Secret Saint يكشف عن ملصق رئي جديد آرك Sutherland"
-  },
   "crunchyroll.com/news/latest/2026/11/22/aria-the-scarlet-ammo-15th-anniversary-short-anime-reveals-title-release-date-key-visual": {
    "at": "2026-11-22T08:45:26.614068+00:00",
    "title": "Aria the Scarlet Ammo 15th Anniversary Short Anime Reveals Title, Release Date and Key Visual",
@@ -8889,6 +8878,17 @@
    "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors": {
+   "at": "2026-11-28T18:00:43.229046+00:00",
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "score": 0,
+   "sources": 1,
+   "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+   "title_ar": ""
+  },
   "technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument": {
    "at": "2026-11-23T18:15:30.436100+00:00",
    "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
@@ -9460,17 +9460,6 @@
    "sources": 2,
    "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative.",
    "title_ar": "لجنة الاتصالات الفيدرالية الموافقة على خطة SpaceX لإطلاق ما يصل إلى مليون قمر صناعي لمراكز البيانات في الفضاء"
-  },
-  "theverge.com/tech/1039543/fbi-usda-hacked": {
-   "at": "2026-11-21T18:00:41.247540+00:00",
-   "title": "The FBI and USDA were reportedly hacked",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1039543/fbi-usda-hacked",
-   "score": 1,
-   "sources": 1,
-   "summary": "Friday, it was reported that both the US Department of Agriculture (USDA) and the FBI were hacked.",
-   "title_ar": "تقارير تفيد بتعرض مكتب التحقيقات الفيدرالي FBI ووزارة الزراعة الأمريكية USDA للاختراق"
   },
   "theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label": {
    "at": "2026-11-21T22:30:36.152922+00:00",
@@ -10667,6 +10656,6 @@
   "Games": "2026-11-28T11:00:51.837954+00:00",
   "Tech": "2026-11-28T17:15:30.890579+00:00"
  },
- "digest_day": "2026-11-27",
+ "digest_day": "2026-11-28",
  "weekly_day": "2026-11-27"
 }
