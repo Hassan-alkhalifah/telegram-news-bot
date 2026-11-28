@@ -3246,17 +3246,6 @@
    "summary": "If your iPhone's battery can't keep up with what you're doing or you overwhelm its hardware, it might shut down to protect itself.",
    "title_ar": "الأسباب الشائعة وراء إيقاف تشغيل هاتف iPhone الخاص بك عشوائياً بشكل متكرر"
   },
-  "engadget.com/2318404/apple-homeview-cooking-feature": {
-   "at": "2026-11-21T17:15:30.243012+00:00",
-   "title": "One of Apple HomeView's best features will have you cooking like a pro",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2318404/apple-homeview-cooking-feature/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple makes cooking a blast with this new tool on its smart display.",
-   "title_ar": "واحدة من أفضل ميزات Apple HomeView ستجعلك تطبخ مثل المحترفين"
-  },
   "engadget.com/2318610/easy-apple-homeview-setup-with-iphone": {
    "at": "2026-11-21T18:15:26.001596+00:00",
    "title": "Setting up an Apple HomeView is ridiculously easy thanks to your iPhone",
@@ -3685,6 +3674,17 @@
    "sources": 1,
    "summary": "Wondering how to update CarPlay?",
    "title_ar": "لماذا يمكن أن يؤدي تحديث هاتف iPhone الخاص بك إلى تحسين تجربة CarPlay"
+  },
+  "engadget.com/2326001/buy-anker-gadgets-official-store-benefits-not-amazon": {
+   "at": "2026-11-28T17:15:30.890579+00:00",
+   "title": "A perk of buying gadgets from Anker's official store instead of Amazon",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2326001/buy-anker-gadgets-official-store-benefits-not-amazon/",
+   "score": 1,
+   "sources": 1,
+   "summary": "You can get everything you need from Anker on Amazon, but there are good reasons to buy directly from the company as well.",
+   "title_ar": "ميزة لشراء الأجهزة من المتجر الرسم لشركة Anker بدلاً من Amazon"
   },
   "engadget.com/2326238/apple-confirms-ted-lasso-will-return-for-season-5": {
    "at": "2026-11-24T06:15:26.702609+00:00",
@@ -6841,17 +6841,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The expansion is out this December",
-   "title_ar": ""
-  },
-  "kotaku.com/it-doesnt-sound-like-well-get-a-gta-movie-anytime-soon-but-the-rights-to-red-dead-redemption-2-could-reportedly-start-at-100-million-2000759136": {
-   "at": "2026-11-21T17:15:30.243012+00:00",
-   "title": "Don’t Expect A Grand Theft Auto Movie Anytime Soon And Here’s Why",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/it-doesnt-sound-like-well-get-a-gta-movie-anytime-soon-but-the-rights-to-red-dead-redemption-2-could-reportedly-start-at-100-million-2000759136",
-   "score": 0,
-   "sources": 1,
-   "summary": "I could see an HBO TV adaptation of Red Dead Redemption making sense",
    "title_ar": ""
   },
   "kotaku.com/mass-effect-5-universe-3-me3-canon-ending-destroy-control-synthesis-2001000044": {
@@ -10676,7 +10665,7 @@
   "AI": "2026-11-28T13:45:27.770673+00:00",
   "Anime": "2026-11-28T16:00:43.764032+00:00",
   "Games": "2026-11-28T11:00:51.837954+00:00",
-  "Tech": "2026-11-28T17:00:46.518491+00:00"
+  "Tech": "2026-11-28T17:15:30.890579+00:00"
  },
  "digest_day": "2026-11-27",
  "weekly_day": "2026-11-27"
