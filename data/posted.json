@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/21/galaxy-z-fold-8-features-what-you-can-do": {
-   "at": "2026-11-21T18:19:05.393917+00:00",
-   "title": "Galaxy Z Fold 8 features: What you can do on a foldable",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/21/galaxy-z-fold-8-features-what-you-can-do/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Folding phones have come in numerous variations over the years as the concept has evolved.",
-   "title_ar": "ميزات Galaxy Z Fold 8: ما يمكنك القيام به على هاتف قابل للطي"
-  },
   "9to5google.com/2026/11/21/gemini-camera-redesign": {
    "at": "2026-11-21T21:00:44.526236+00:00",
    "title": "Gemini app rolls out very slick camera redesign on Android",
@@ -3246,17 +3235,6 @@
    "summary": "Your laptop may be running two graphics processors without you knowing it.",
    "title_ar": "كيف يمكنك معرفة وحدة معالجة الرسوميات (GPU) الموجودة في جهاز حاسوب ويندوز الخاص بك"
   },
-  "engadget.com/2318247/common-reasons-why-iphone-turning-off": {
-   "at": "2026-11-21T18:30:36.470004+00:00",
-   "title": "Common reasons why your iPhone keeps randomly turning off",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2318247/common-reasons-why-iphone-turning-off/",
-   "score": 1,
-   "sources": 1,
-   "summary": "If your iPhone's battery can't keep up with what you're doing or you overwhelm its hardware, it might shut down to protect itself.",
-   "title_ar": "الأسباب الشائعة وراء إيقاف تشغيل هاتف iPhone الخاص بك عشوائياً بشكل متكرر"
-  },
   "engadget.com/2318875/why-apple-vision-pro-did-not-take-off-vs-meta-vr": {
    "at": "2026-11-21T20:30:33.901681+00:00",
    "title": "Why Apple Vision Pro never took off like Meta's VR headsets",
@@ -3685,6 +3663,17 @@
    "sources": 1,
    "summary": "You can get everything you need from Anker on Amazon, but there are good reasons to buy directly from the company as well.",
    "title_ar": "ميزة لشراء الأجهزة من المتجر الرسم لشركة Anker بدلاً من Amazon"
+  },
+  "engadget.com/2326013/nvidia-first-gpu-reason-iconic": {
+   "at": "2026-11-28T18:30:40.995535+00:00",
+   "title": "The Reason NVIDIA's First GPU Was So Iconic",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+   "score": 1,
+   "sources": 1,
+   "summary": "NVIDIA's first GPU was the start of a major graphics card revolution.",
+   "title_ar": "السبب وراء الأهمية الكبيرة لأول وحدة معالجة رسوميات من NVIDIA"
   },
   "engadget.com/2326238/apple-confirms-ted-lasso-will-return-for-season-5": {
    "at": "2026-11-24T06:15:26.702609+00:00",
@@ -10654,7 +10643,7 @@
   "AI": "2026-11-28T13:45:27.770673+00:00",
   "Anime": "2026-11-28T17:30:35.901851+00:00",
   "Games": "2026-11-28T11:00:51.837954+00:00",
-  "Tech": "2026-11-28T18:15:29.381327+00:00"
+  "Tech": "2026-11-28T18:30:40.995535+00:00"
  },
  "digest_day": "2026-11-28",
  "weekly_day": "2026-11-27"
