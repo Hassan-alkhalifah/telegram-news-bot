@@ -8889,6 +8889,17 @@
    "summary": "Complexity theorist and former OpenAI researcher Scott Aaronson argues that AI's recent math breakthroughs matter far beyond academia.",
    "title_ar": "باحث OpenAI السابق يقول إن إثبات فرضية ريمان أقل أهمية من حقيقة أن نظام الذكاء الاصطناعي يستطيع إنتاجه"
   },
+  "the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs": {
+   "at": "2026-11-28T11:30:36.208685+00:00",
+   "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when…",
+   "title_ar": "اختبار Humanity's First Exam من Google DeepMind يظهر أن أفضل نماذج الذكاء الاصطناعي لا تزال تفشل في المهام اليومية البسيطة عند تكرار تشغيلها"
+  },
   "the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude": {
    "at": "2026-11-22T09:45:28.765955+00:00",
    "title": "GPT-6.2 Astra and Sol get to the point faster but score lower on transparency than Claude",
@@ -8932,17 +8943,6 @@
    "sources": 1,
    "summary": "Hackers breached the US Air Force's flagship cloud platform.",
    "title_ar": "تقرير يفيد بأن قراصنة اخترقوا منصة Cloud One الرائدة التابعة للقوات الجوية الأمريكية"
-  },
-  "the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft": {
-   "at": "2026-11-21T11:30:34.370486+00:00",
-   "title": "Hours after Anthropic claims a Claude proof of the Riemann hypothesis, Stanford releases an all-human competing draft",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Anthropic mathematician Levent Alpöge says he used Claude to prove the Riemann hypothesis, math's most famous open problem for 167 years, with a proof formalized in Lean that spans over 250,000 pages.",
-   "title_ar": ""
   },
   "the-decoder.com/lean-and-mathlib-community-officially-confirms-levent-alpoges-proof-of-the-riemann-hypothesis-is-correct": {
    "at": "2026-11-22T11:15:27.097187+00:00",
@@ -10486,7 +10486,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-28T11:00:51.837954+00:00",
+  "AI": "2026-11-28T11:30:36.208685+00:00",
   "Anime": "2026-11-28T11:15:33.596332+00:00",
   "Games": "2026-11-28T11:00:51.837954+00:00",
   "Tech": "2026-11-28T03:22:51.501278+00:00"
