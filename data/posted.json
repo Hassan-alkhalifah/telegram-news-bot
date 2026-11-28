@@ -2586,17 +2586,6 @@
    "summary": "Two new characters join the popular anime ad",
    "title_ar": "استوديو MAPPA وعلامة العناية بالشعر للرجال MARO17 يتجّهان نحو تعاون رابع في إعلان تجاري"
   },
-  "crunchyroll.com/news/latest/2026/11/21/witch-on-the-holy-night-anime-film-3rd-key-visual-tv-commercial": {
-   "at": "2026-11-21T16:30:46.691937+00:00",
-   "title": "Witch on the Holy Night Anime Film Reveals 3rd Key Visual, TV Commercial",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/latest/2026/11/21/witch-on-the-holy-night-anime-film-3rd-key-visual-tv-commercial",
-   "score": 1,
-   "sources": 1,
-   "summary": "Witch on the Holy Night will release worldwide in January 2027",
-   "title_ar": "الكشف عن الملصق الترويجي الثالث وإعلان تلفزيوني لفيلم الأنمي Witch on the Holy Night"
-  },
   "crunchyroll.com/news/latest/2026/11/22/aria-the-scarlet-ammo-15th-anniversary-short-anime-reveals-title-release-date-key-visual": {
    "at": "2026-11-22T08:45:26.614068+00:00",
    "title": "Aria the Scarlet Ammo 15th Anniversary Short Anime Reveals Title, Release Date and Key Visual",
@@ -3145,6 +3134,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Key art and trailer revealed for ongoing adaptation based on Ran Kuze's manga",
+   "title_ar": ""
+  },
+  "crunchyroll.com/news/latest/2026/11/28/mobile-suit-gundam-seed-freedom-zero-anime-film-main-trailer-visual": {
+   "at": "2026-11-28T16:45:26.896960+00:00",
+   "title": "Mobile Suit Gundam SEED FREEDOM ZERO Anime Film Releases Main Trailer, Visual",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/11/28/mobile-suit-gundam-seed-freedom-zero-anime-film-main-trailer-visual",
+   "score": 0,
+   "sources": 1,
+   "summary": "The latest Gundam Seed movie opens in Japan on January 15, 2027",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/11/28/noa-senpai-wa-tomodachi-anime-teaser-trailer": {
@@ -4036,6 +4036,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Nicalis has removed AI-generated music from The Binding of Isaac : Repentance+ after players discovered it in the game's latest update, prompting a wave of negative reviews on Steam.",
+   "title_ar": ""
+  },
+  "eurogamer.net/call-of-duty-movie-captain-price-peter-berg": {
+   "at": "2026-11-28T16:45:26.896960+00:00",
+   "title": "Call of Duty movie will \"probably\" feature Captain Price",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
+   "score": 0,
+   "sources": 1,
+   "summary": "Captain Price will \"probably\" pop up in the upcoming Call of Duty film.",
    "title_ar": ""
   },
   "eurogamer.net/cd-projekt-red-cdpr-witcher-3-4-gta-5-6": {
@@ -9152,17 +9163,6 @@
    "sources": 1,
    "summary": "Nvidia has told partners such as Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand, and Indonesia.",
    "title_ar": "Nvidia توقف شحنات الخوادم إلى ماليزيا وسنغافورة وتايلاند وإندونيسيا بعد تشديد قيود التصدير الأمريكية"
-  },
-  "the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end": {
-   "at": "2026-11-21T16:30:46.691937+00:00",
-   "title": "Nvidia researchers argue huge AI context windows are a dead end",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Nvidia researchers argue that language models often don't need their full context windows—which are slow, expensive, and prone to errors—and propose an alternative.",
-   "title_ar": "باحثو Nvidia يجادلون بأن نوافذ السياق الضخمة للذكاء الاصطناعي هي طريق مسدود"
   },
   "the-decoder.com/nvidia-tried-life-without-jensen-huang-and-it-lasted-about-two-weeks": {
    "at": "2026-11-23T14:30:36.963245+00:00",
