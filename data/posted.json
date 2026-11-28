@@ -3389,17 +3389,6 @@
    "summary": "Long drives call for every trick you can get.",
    "title_ar": "هذه الميزة المفيدة في Apple Watch تعمل بسلاسة مع Apple CarPlay"
   },
-  "engadget.com/2324179/fbi-and-usda-were-reportedly-targeted-in-back-to-back-cyberattacks": {
-   "at": "2026-11-21T22:00:39.413555+00:00",
-   "title": "FBI and USDA were reportedly targeted in back-to-back cyberattacks",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2324179/fbi-and-usda-were-reportedly-targeted-in-back-to-back-cyberattacks/",
-   "score": 0,
-   "sources": 1,
-   "summary": "It's still unclear who is responsible for the two incidents.",
-   "title_ar": ""
-  },
   "engadget.com/2324629/amazon-resorts-to-package-stickers-in-its-fight-against-nyc-proposed-delivery-law": {
    "at": "2026-11-23T09:45:29.842795+00:00",
    "title": "Amazon resorts to package stickers in its fight against NYC's proposed delivery law",
@@ -6380,6 +6369,17 @@
    "sources": 1,
    "summary": "Mario Kart World just received a new update.",
    "title_ar": ""
+  },
+  "insider-gaming.com/marvel-rivals-ateez-collab-season-11": {
+   "at": "2026-11-28T22:00:39.743108+00:00",
+   "title": "Marvel Rivals Announces ATEEZ K-Pop Collab for ‘Doomsday’ Single",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://insider-gaming.com/marvel-rivals-ateez-collab-season-11/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Marvel Rivals and ATEEZ are releasing a song called Doomsday on December 4, during Season 11, ahead of Avengers: Doomsday on December 18.",
+   "title_ar": "Marvel Rivals تعلن عن تعاون غنائي مع فرقة K-Pop المسمى ATEEZ لأجل أغنية Doomsday المنفردة"
   },
   "insider-gaming.com/playstation-plus-monthly-games-for-december-2026-revealed": {
    "at": "2026-11-25T17:15:30.148843+00:00",
@@ -10532,7 +10532,7 @@
  "topic_last_posted": {
   "AI": "2026-11-28T20:45:29.183033+00:00",
   "Anime": "2026-11-28T17:30:35.901851+00:00",
-  "Games": "2026-11-28T11:00:51.837954+00:00",
+  "Games": "2026-11-28T22:00:39.743108+00:00",
   "Tech": "2026-11-28T19:15:26.745047+00:00"
  },
  "digest_day": "2026-11-28",
