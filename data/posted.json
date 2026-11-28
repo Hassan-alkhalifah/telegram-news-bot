@@ -3191,6 +3191,17 @@
    "summary": "Streaming plans also announced for the feature",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/11/28/the-eminence-in-shadow-phantom-echoes-game-release-date-trailer": {
+   "at": "2026-11-28T16:15:25.967966+00:00",
+   "title": "The Eminence in Shadow: Phantom Echoes Game Release Date Announced",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/11/28/the-eminence-in-shadow-phantom-echoes-game-release-date-trailer",
+   "score": 0,
+   "sources": 1,
+   "summary": "New trailer showcased ahead of May 13, 2027 launch",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/11/28/the-vermilion-mask-anime-new-voice-cast-members": {
    "at": "2026-11-28T01:15:25.969159+00:00",
    "title": "The Vermilion Mask Anime Reveals 5 New Voice Cast Members",
@@ -3476,17 +3487,6 @@
    "sources": 1,
    "summary": "Long drives call for every trick you can get.",
    "title_ar": "هذه الميزة المفيدة في Apple Watch تعمل بسلاسة مع Apple CarPlay"
-  },
-  "engadget.com/2324099/waymo-recalls-robotaxis-after-they-drove-into-closed-freeway-lanes": {
-   "at": "2026-11-21T16:15:25.388450+00:00",
-   "title": "Waymo recalls robotaxis after they drove into closed freeway lanes",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2324099/waymo-recalls-robotaxis-after-they-drove-into-closed-freeway-lanes/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The recalls come after the California DMV banned Waymo from operating on its state freeways.",
-   "title_ar": "Waymo تستدعي سيارات الأجرة الذكية ذاتية القيادة بعد دخولها حارات طرق سريعة مغلقة"
   },
   "engadget.com/2324122/teslas-assisted-driving-system-gets-the-green-light-for-rollout-in-italy": {
    "at": "2026-11-21T18:45:27.322096+00:00",
@@ -9659,6 +9659,17 @@
    "summary": "Independent Android app developers are worried about their privacy after Google announced that from next year many of them will be required to share a phone number and address publicly.",
    "title_ar": "مؤلفو تطبيقات Android سيضطرون قريباً إلى مشاركة عناوينهم علناً"
   },
+  "theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices": {
+   "at": "2026-11-28T16:15:25.967966+00:00",
+   "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+   "score": 1,
+   "sources": 1,
+   "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters.",
+   "title_ar": "الشرطة تطلق خراطيم المياه على المتظاهرين خارج مكاتب Meta في الهند بحسب تقارير"
+  },
   "tomshardware.com/desktops/gaming-pcs/get-an-rtx-5060-gaming-pc-with-ddr5-for-just-usd1-141-intel-core-i5-14400f-build-is-one-of-the-most-solid-budget-options-weve-seen": {
    "at": "2026-11-26T14:30:37.995880+00:00",
    "title": "Get an RTX 5060 gaming PC with DDR5 for just $1,141",
@@ -10665,7 +10676,7 @@
   "AI": "2026-11-28T13:45:27.770673+00:00",
   "Anime": "2026-11-28T16:00:43.764032+00:00",
   "Games": "2026-11-28T11:00:51.837954+00:00",
-  "Tech": "2026-11-28T15:00:40.153110+00:00"
+  "Tech": "2026-11-28T16:15:25.967966+00:00"
  },
  "digest_day": "2026-11-27",
  "weekly_day": "2026-11-27"
