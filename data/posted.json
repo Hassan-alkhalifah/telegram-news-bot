@@ -3224,17 +3224,6 @@
    "summary": "Test your anime knowledge with our latest puzzle collection!",
    "title_ar": ""
   },
-  "engadget.com/2315158/where-find-which-graphics-card-gpu-in-windows-pc": {
-   "at": "2026-11-21T19:00:46.103617+00:00",
-   "title": "Where you can find which GPU you have in your Windows PC",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2315158/where-find-which-graphics-card-gpu-in-windows-pc/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Your laptop may be running two graphics processors without you knowing it.",
-   "title_ar": "كيف يمكنك معرفة وحدة معالجة الرسوميات (GPU) الموجودة في جهاز حاسوب ويندوز الخاص بك"
-  },
   "engadget.com/2318875/why-apple-vision-pro-did-not-take-off-vs-meta-vr": {
    "at": "2026-11-21T20:30:33.901681+00:00",
    "title": "Why Apple Vision Pro never took off like Meta's VR headsets",
@@ -3663,6 +3652,17 @@
    "sources": 1,
    "summary": "NVIDIA's first GPU was the start of a major graphics card revolution.",
    "title_ar": "السبب وراء الأهمية الكبيرة لأول وحدة معالجة رسوميات من NVIDIA"
+  },
+  "engadget.com/2326026/adjust-samsung-phone-display-settings": {
+   "at": "2026-11-28T19:15:26.745047+00:00",
+   "title": "These settings can adjust your Samsung phone's display to your liking",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2326026/adjust-samsung-phone-display-settings/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung makes great displays, but Galaxy phones ship with display settings throttled.",
+   "title_ar": "هذه الإعدادات يمكنها تعديل شاشة هاتف Samsung الخاص بك حسب رغبتك"
   },
   "engadget.com/2326238/apple-confirms-ted-lasso-will-return-for-season-5": {
    "at": "2026-11-24T06:15:26.702609+00:00",
@@ -10632,7 +10632,7 @@
   "AI": "2026-11-28T13:45:27.770673+00:00",
   "Anime": "2026-11-28T17:30:35.901851+00:00",
   "Games": "2026-11-28T11:00:51.837954+00:00",
-  "Tech": "2026-11-28T19:00:42.766583+00:00"
+  "Tech": "2026-11-28T19:15:26.745047+00:00"
  },
  "digest_day": "2026-11-28",
  "weekly_day": "2026-11-27"
