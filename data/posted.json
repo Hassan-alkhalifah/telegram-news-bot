@@ -1519,17 +1519,6 @@
    "summary": "13 manga volumes including Jujutsu Kaisen, The Summer Hikaru Died, The Guy She Was Interested In Wasn't a Guy at All, Dandadan, Phantom Busters, Demon Slayer, One Piece make list",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-11-21/jujutsu-kaisen-ranks-no.4-on-bookscan-september-adult-graphic-novel-list-in-u.s/.244055": {
-   "at": "2026-11-22T16:30:43.411414+00:00",
-   "title": "Jujutsu Kaisen Ranks #4 on Bookscan's September Adult Graphic Novel List in U.S.",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-21/jujutsu-kaisen-ranks-no.4-on-bookscan-september-adult-graphic-novel-list-in-u.s/.244055",
-   "score": 1,
-   "sources": 1,
-   "summary": "16 manga volumes including Spy x Family, The Summer Hikaru Died, Steel Ball Run, Demon Slayer, Gachiakuta, One Piece, Witch Hat Atelier, Kaiju No.",
-   "title_ar": "مانغا Jujutsu Kaisen تحتل المركز الرابع في قائمة Bookscan للروايات المصورة للبالغين لشهر سبتمبر في الولايات المتحدة"
-  },
   "animenewsnetwork.com/news/2026-11-22/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-season-3-new-video-announces-more-cast/.244094": {
    "at": "2026-11-23T01:30:36.371011+00:00",
    "title": "'As a Reincarnated Aristocrat, I'll Use My Appraisal Skill' Season 3's New Video Announces More Cast",
@@ -2452,17 +2441,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Three new cast members were also revealed",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/11/22/firefly-wedding-anime-kotaro-ogawa-character-trailer": {
-   "at": "2026-11-22T16:45:28.476976+00:00",
-   "title": "Firefly Wedding Anime Introduces Kotaro Ogawa in New Character Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/11/22/firefly-wedding-anime-kotaro-ogawa-character-trailer",
-   "score": 0,
-   "sources": 1,
-   "summary": "Crunchyroll currently streams the anime based on Oreco Tachibana's manga",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/11/22/sakamoto-days-manga-ends": {
@@ -4224,6 +4202,17 @@
    "sources": 1,
    "summary": "Footage that appears to show Orca, a cancelled open-world Star Wars game from EA, has surfaced online.",
    "title_ar": ""
+  },
+  "eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing": {
+   "at": "2026-11-29T16:45:29.779727+00:00",
+   "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
+   "score": 3,
+   "sources": 2,
+   "summary": "A new job listing suggests Supermassive Games has another psychological horror adventure in the works.",
+   "title_ar": "Supermassive لم تتخلى عن ألعاب الرعب، حيث يكشف إعلان وظيفة عن لعبة \"مغامرة رعب نفسي\" غير معلنة"
   },
   "eurogamer.net/ubisoft-reportedly-goes-all-in-on-company-wide-generative-ai-use-and-if-developers-dont-want-to-use-it-they-have-to-explain-why-in-detail": {
    "at": "2026-11-26T18:45:25.829826+00:00",
@@ -6324,6 +6313,17 @@
    "score": 0,
    "sources": 1,
    "summary": "One of the wildest looking upcoming games finally has an official release date.",
+   "title_ar": ""
+  },
+  "insider-gaming.com/supermassive-games-unannounced-horror-adventure": {
+   "at": "2026-11-29T16:45:29.779727+00:00",
+   "title": "Supermassive Games Is Working On An Unannounced “Psychological Horror Adventure” Game",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/supermassive-games-unannounced-horror-adventure/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A job listing has recently appeared from Supermassive Games, which is looking for a Design Director to lead the design team for an unannounced psychological horror adventure.",
    "title_ar": ""
   },
   "insider-gaming.com/the-witcher-3-update-5-02-patch-notes-photo-mode-improvements-bug-fixes-and-more": {
@@ -10356,7 +10356,7 @@
  "topic_last_posted": {
   "AI": "2026-11-29T15:45:31.915285+00:00",
   "Anime": "2026-11-29T16:00:40.931842+00:00",
-  "Games": "2026-11-29T05:45:28.153973+00:00",
+  "Games": "2026-11-29T16:45:29.779727+00:00",
   "Tech": "2026-11-29T16:30:36.503705+00:00"
  },
  "digest_day": "2026-11-28",
