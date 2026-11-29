@@ -1574,17 +1574,6 @@
    "summary": "Series debuted in November 2020, with final volume shipping on April 30, 2027",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-11-22/witch-on-the-holy-night-film-expands-981-cuts-for-screenx-release/.244092": {
-   "at": "2026-11-22T16:15:26.557108+00:00",
-   "title": "Witch on the Holy Night Film Expands 981 Cuts for ScreenX Release",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-22/witch-on-the-holy-night-film-expands-981-cuts-for-screenx-release/.244092",
-   "score": 0,
-   "sources": 1,
-   "summary": "New trailer: ufotable updated 67 minutes for premium screenings starting on Friday",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-11-23/akane-banashi-season-2-announces-january-9-debut/.244109": {
    "at": "2026-11-23T17:30:38.574815+00:00",
    "title": "Akane-banashi Season 2 Announces January 9 Debut",
@@ -3080,17 +3069,6 @@
    "sources": 1,
    "summary": "iOS 27 turns on automatic subtitles but you can switch them off in seconds.",
    "title_ar": ""
-  },
-  "engadget.com/2319367/ipad-alternatives-to-ditch-apple": {
-   "at": "2026-11-22T16:00:42.256832+00:00",
-   "title": "4 iPad Pro alternatives for those looking to ditch Apple",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2319367/ipad-alternatives-to-ditch-apple/",
-   "score": 1,
-   "sources": 1,
-   "summary": "There's really nothing quite like the iPad Pro out there, but these alternatives show that you can still get great tablets from companies other than Apple.",
-   "title_ar": "4 بدائل لـ iPad Pro لمن يرغبون في التخلي عن Apple"
   },
   "engadget.com/2319450/what-little-clock-icon-top-samsung-phone-means": {
    "at": "2026-11-22T19:00:41.485952+00:00",
@@ -9185,6 +9163,17 @@
    "sources": 2,
    "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative.",
    "title_ar": "لجنة الاتصالات الفيدرالية الموافقة على خطة SpaceX لإطلاق ما يصل إلى مليون قمر صناعي لمراكز البيانات في الفضاء"
+  },
+  "theverge.com/science/1045688/iran-starlink-war": {
+   "at": "2026-11-29T16:15:27.693013+00:00",
+   "title": "Iran reportedly used Starlink in war with US",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+   "score": 0,
+   "sources": 1,
+   "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US.",
+   "title_ar": ""
   },
   "theverge.com/tech/1039903/motorola-moto-tag-3-tracker-amazon-leak": {
    "at": "2026-11-23T13:15:42.554074+00:00",
