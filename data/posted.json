@@ -8680,6 +8680,17 @@
    "summary": "Anthropic CEO Dario Amodei is pushing back on an Axios report saying some employees believe humanity will hand power to superintelligent systems.",
    "title_ar": ""
   },
+  "the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development": {
+   "at": "2026-11-29T12:45:31.038371+00:00",
+   "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks.",
+   "title_ar": ""
+  },
   "the-decoder.com/anthropic-researcher-stands-by-his-ai-assisted-riemann-proof-but-owns-up-to-stupid-things-in-the-rollout": {
    "at": "2026-11-24T14:30:37.352184+00:00",
    "title": "Anthropic researcher stands by his AI-assisted Riemann proof but owns up to \"stupid things\" in the rollout",
@@ -9516,17 +9527,6 @@
    "summary": "Canadian scalper places 40+ Nvidia RTX 5090s on Facebook Marketplace for over 6,600 USD a piece — purportedly sold every unit quite quickly",
    "title_ar": "محتكر كندي يعرض أكثر من 40 وحدة من بطاقات Nvidia RTX 5090 على Facebook Marketplace بأكثر من 6600 دولار للواحدة"
   },
-  "tomshardware.com/pc-components/gpus/moore-threads-next-lushan-gaming-gpu-could-pack-a-record-64gb-of-vram-doubles-the-rtx-5090s-32gb-lofty-claims-of-15x-gaming-and-50x-ray-tracing-over-mtt-s80": {
-   "at": "2026-11-22T12:45:29.032489+00:00",
-   "title": "Moore Threads' next 'Lushan' gaming GPU could pack a record 64GB of VRAM",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-next-lushan-gaming-gpu-could-pack-a-record-64gb-of-vram-doubles-the-rtx-5090s-32gb-lofty-claims-of-15x-gaming-and-50x-ray-tracing-over-mtt-s80",
-   "score": 1,
-   "sources": 1,
-   "summary": "Moore Threads teased its Lushan gaming GPU ahead of MDC 2026, with a product manager claiming record VRAM for a consumer graphics card.",
-   "title_ar": "وحدة معالجة الرسوميات القادمة Lushan من Moore Threads قد تضم رقماً قياسياً يبلغ 64 جيجابايت من الذاكرة العشوائية للرسوميات"
-  },
   "tomshardware.com/pc-components/gpus/radeon-rx-9060-xt-sets-new-gpu-frequency-world-record-of-4-837-ghz-amd-overclocking-team-pushes-mid-range-rdna-4-gpu-to-the-max-under-liquid-nitrogen": {
    "at": "2026-11-25T11:45:33.651580+00:00",
    "title": "AMD's Radeon RX 9060 XT sets new GPU frequency world record of 4.837 GHz",
@@ -9911,6 +9911,17 @@
    "sources": 1,
    "summary": "Project Leonida, a recompilation project aiming to bring the console version of GTA 6 to the PC, has shut down with its Discord and GitHub servers offline, and its creator is now banned from the…",
    "title_ar": ""
+  },
+  "tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai": {
+   "at": "2026-11-29T12:45:31.038371+00:00",
+   "title": "Flood of AI-coded games cancels this year’s Atari Homebrew Awards",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai",
+   "score": 1,
+   "sources": 1,
+   "summary": "ZeroPage Homebrew has canceled the ninth Atari Homebrew Awards, citing a flood of AI-made games and no fair way to judge AI use.",
+   "title_ar": "تدفق الألعاب المكتوبة بالذكاء الاصطناعي يلغي جوائز Atari Homebrew لهذا العام"
   },
   "videogameschronicle.com/news/75-of-rockstars-workers-have-voted-against-unionizing": {
    "at": "2026-11-26T15:45:36.078344+00:00",
@@ -10346,7 +10357,7 @@
   "AI": "2026-11-29T09:45:29.100289+00:00",
   "Anime": "2026-11-29T12:15:34.785713+00:00",
   "Games": "2026-11-29T05:45:28.153973+00:00",
-  "Tech": "2026-11-29T12:15:34.785713+00:00"
+  "Tech": "2026-11-29T12:45:31.038371+00:00"
  },
  "digest_day": "2026-11-28",
  "weekly_day": "2026-11-27"
