@@ -617,17 +617,6 @@
    "summary": "9to5Mac is brought to you by Tello Mobile.",
    "title_ar": "iOS 17 يتضمن مصلحاً ذكياً لاتصالات Wi-Fi غير المستقرة"
   },
-  "9to5mac.com/2026/11/22/macbook-neo-2-likely-to-launch-around-march-could-feature-new-colors-report": {
-   "at": "2026-11-22T15:45:27.152060+00:00",
-   "title": "MacBook Neo 2 likely to launch around March, could feature new colors: report",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/22/macbook-neo-2-likely-to-launch-around-march-could-feature-new-colors-report/",
-   "score": 1,
-   "sources": 1,
-   "summary": "One of Apple’s most beloved products this year was undoubtedly the MacBook Neo .",
-   "title_ar": "تقرير: احتمال إطلاق MacBook Neo 2 حوالي شهر مارس مع إمكانية توفره بألوان جديدة"
-  },
   "9to5mac.com/2026/11/23/anthropic-launches-new-claude-ship-feature-for-builders": {
    "at": "2026-11-23T20:45:29.714033+00:00",
    "title": "Anthropic launches new Claude Ship feature for builders",
@@ -4214,6 +4203,17 @@
    "summary": "A rumored remake of The Simpsons: Hit & Run (the internet's most-wanted video game revival) may be in trouble.",
    "title_ar": ""
   },
+  "eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag": {
+   "at": "2026-11-29T15:45:31.915285+00:00",
+   "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+   "score": 0,
+   "sources": 1,
+   "summary": "Footage that appears to show Orca, a cancelled open-world Star Wars game from EA, has surfaced online.",
+   "title_ar": ""
+  },
   "eurogamer.net/ubisoft-reportedly-goes-all-in-on-company-wide-generative-ai-use-and-if-developers-dont-want-to-use-it-they-have-to-explain-why-in-detail": {
    "at": "2026-11-26T18:45:25.829826+00:00",
    "title": "Ubisoft reportedly goes all in on company-wide generative-AI use, and if developers don't want to use it, they have to explain why in detail",
@@ -6733,17 +6733,6 @@
    "summary": "It seems like things weren't working properly for some people until a recent patch, though",
    "title_ar": ""
   },
-  "myanimelist.net/news/74968755?_location=rss": {
-   "at": "2026-11-22T15:30:39.871185+00:00",
-   "title": "Manga 'Sakamoto Days' Concludes Serialization",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/74968755?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "Yuuto Suzuki's Sakamoto Days manga has concluded with chapter 284 in the 52nd issue of Weekly Shounen Jump magazine on Monday, after 6-year serialization.",
-   "title_ar": ""
-  },
   "myanimelist.net/news/74972403?_location=rss": {
    "at": "2026-11-23T11:15:28.380472+00:00",
    "title": "'Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made' Announces Additional Cast",
@@ -8603,6 +8592,17 @@
    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": {
+   "at": "2026-11-29T15:45:31.915285+00:00",
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+   "title_ar": "شركة Rocket، المنافس الهندي لـ Lovable و Replit، تغلق أبوابها"
+  },
   "technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument": {
    "at": "2026-11-23T18:15:30.436100+00:00",
    "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
@@ -8635,17 +8635,6 @@
    "sources": 1,
    "summary": "Google Deepmind uses AI agents to run experiments on their own for upcoming Gemini models.",
    "title_ar": "الوكلاء الذكيون يتحكمون الآن في جزء من قوة الحوسبة الخاصة بشركة Deepmind لتجارب Gemini، لكن التحسين الذاتي التكراري لا يزال بعيد المنال"
-  },
-  "the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace": {
-   "at": "2026-11-22T15:30:39.871185+00:00",
-   "title": "AI coding agents ace isolated tests but complete fewer than one in ten tasks in a simulated workplace",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A new real-world test puts AI coding agents in a simulated developer job with colleagues, project boards, and incomplete handoffs, where they have to keep developing software on their own and…",
-   "title_ar": ""
   },
   "the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data": {
    "at": "2026-11-29T09:45:29.100289+00:00",
@@ -9174,17 +9163,6 @@
    "sources": 2,
    "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative.",
    "title_ar": "لجنة الاتصالات الفيدرالية الموافقة على خطة SpaceX لإطلاق ما يصل إلى مليون قمر صناعي لمراكز البيانات في الفضاء"
-  },
-  "theverge.com/tech/1039732/protesters-storm-meta-offices-in-india": {
-   "at": "2026-11-22T15:30:39.871185+00:00",
-   "title": "Protesters storm Meta offices in India",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1039732/protesters-storm-meta-offices-in-india",
-   "score": 1,
-   "sources": 1,
-   "summary": "Members of the opposition Congress party protested outside Meta's offices in Delhi on Friday and appear to have entered the building in a video shared by CNN.",
-   "title_ar": "محتجون يقتحمون مكاتب شركة Meta في الهند"
   },
   "theverge.com/tech/1039903/motorola-moto-tag-3-tracker-amazon-leak": {
    "at": "2026-11-23T13:15:42.554074+00:00",
@@ -10354,7 +10332,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-29T09:45:29.100289+00:00",
+  "AI": "2026-11-29T15:45:31.915285+00:00",
   "Anime": "2026-11-29T15:00:44.590695+00:00",
   "Games": "2026-11-29T05:45:28.153973+00:00",
   "Tech": "2026-11-29T14:30:37.822111+00:00"
