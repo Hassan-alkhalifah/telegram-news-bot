@@ -7041,6 +7041,17 @@
    "summary": "The Free Fire World Series Global Finals 2026 event revealed the main cast and a third promotional video for the television anime Free Fire Daybreak on Saturday.",
    "title_ar": "الكشف عن طاقم التمثيل الرئيسي والعرض الترويجي الثالث لعمل Free Fire Daybreak"
   },
+  "myanimelist.net/news/74996119?_location=rss": {
+   "at": "2026-11-29T09:45:29.100289+00:00",
+   "title": "'Yozakura-san Chi no Daisakusen 2nd Season Part 2' Reveals Supporting Cast Pair, Character Promo",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://myanimelist.net/news/74996119?_location=rss",
+   "score": 1,
+   "sources": 1,
+   "summary": "The official website of the Yozakura-san Chi no Daisakusen (Mission: Yozakura Family) television anime revealed a supporting cast pair, and character promo for the season two part two on Sunday.",
+   "title_ar": "الإعلان عن ثنائي طاقم التمثيل الداعم والعرض الترويجي للشخصيات للموسم الثاني الجزء الثاني من Yozakura-san Chi no Daisakusen 2nd Season Part 2"
+  },
   "nintendolife.com/news/2026/11/ea-sports-fc-27-is-using-ai-to-add-the-voice-of-late-commentator-john-motson": {
    "at": "2026-11-26T11:30:35.220997+00:00",
    "title": "EA Sports FC 27 Is Using AI To Add The Voice Of Late Commentator John Motson",
@@ -8625,6 +8636,17 @@
    "summary": "A new real-world test puts AI coding agents in a simulated developer job with colleagues, project boards, and incomplete handoffs, where they have to keep developing software on their own and…",
    "title_ar": ""
   },
+  "the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data": {
+   "at": "2026-11-29T09:45:29.100289+00:00",
+   "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets.",
+   "title_ar": "فلكيون هواة يستخدمون OpenAI Codex لاكتشاف كواكب خارجية محتملة جديدة في بيانات قديمة لـ NASA"
+  },
   "the-decoder.com/amazon-and-meta-are-in-talks-to-end-the-block-on-metas-ai-shopping-agent-muse-in-amazons-online-store": {
    "at": "2026-11-25T16:45:40.966411+00:00",
    "title": "Amazon and Meta are in talks to end the block on Meta's AI shopping agent Muse in Amazon's online store.",
@@ -8756,17 +8778,6 @@
    "sources": 1,
    "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when…",
    "title_ar": "اختبار Humanity's First Exam من Google DeepMind يظهر أن أفضل نماذج الذكاء الاصطناعي لا تزال تفشل في المهام اليومية البسيطة عند تكرار تشغيلها"
-  },
-  "the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude": {
-   "at": "2026-11-22T09:45:28.765955+00:00",
-   "title": "GPT-6.2 Astra and Sol get to the point faster but score lower on transparency than Claude",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude/",
-   "score": 0,
-   "sources": 1,
-   "summary": "OpenAI's GPT-6.2 Astra and Sol give much shorter, more direct answers than their predecessors, but they are also less willing to admit uncertainty.",
-   "title_ar": ""
   },
   "the-decoder.com/gpt-6-2-astra-solved-a-math-theorem-no-other-ai-could-crack-then-invented-its-own-proof-strategy": {
    "at": "2026-11-23T12:30:38.285314+00:00",
@@ -10343,8 +10354,8 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-28T20:45:29.183033+00:00",
-  "Anime": "2026-11-28T17:30:35.901851+00:00",
+  "AI": "2026-11-29T09:45:29.100289+00:00",
+  "Anime": "2026-11-29T09:45:29.100289+00:00",
   "Games": "2026-11-29T05:45:28.153973+00:00",
   "Tech": "2026-11-29T09:15:26.532050+00:00"
  },
