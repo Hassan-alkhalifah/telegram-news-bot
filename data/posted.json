@@ -2971,17 +2971,6 @@
    "summary": "iOS 27 turns on automatic subtitles but you can switch them off in seconds.",
    "title_ar": ""
   },
-  "engadget.com/2319519/ios-settings-help-control-mobile-data-use": {
-   "at": "2026-11-22T21:00:42.877696+00:00",
-   "title": "These iOS settings will help you control your mobile data use",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2319519/ios-settings-help-control-mobile-data-use/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Keeping your mobile data usage under control is generally a good idea, doubly so if you're on a restrictive plan, and iOS offers a few ways to do so.",
-   "title_ar": "هذه الإعدادات في نظام iOS ستساعدك على التحكم في استهلاك بيانات الهاتف المحمول"
-  },
   "engadget.com/2319544/free-app-connects-android-phone-windows-pc-wirelessly-plainapp": {
    "at": "2026-11-22T22:30:36.635611+00:00",
    "title": "This free app connects your Android phone to your Windows PC wirelessly",
@@ -3432,6 +3421,17 @@
    "sources": 1,
    "summary": "This is part of a forthcoming update that adds new high-visibility options.",
    "title_ar": ""
+  },
+  "engadget.com/2326685/give-old-ipad-new-purpose-home-video-call-station": {
+   "at": "2026-11-29T21:00:44.149162+00:00",
+   "title": "Give your old iPad new purpose as a home video call station",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2326685/give-old-ipad-new-purpose-home-video-call-station/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Put an older iPad back to work by setting it up as a dedicated home video call station or a big-screen Apple TV webcam for family chats.",
+   "title_ar": "اعمل على منح جهاز iPad القديم الخاص بك هدفاً جديداً بمثابة محطة منزلية لمكالمات الفيديو"
   },
   "engadget.com/2326812/tidal-is-banning-ai-generated-music-entirely": {
    "at": "2026-11-24T18:15:40.507881+00:00",
@@ -10324,7 +10324,7 @@
   "AI": "2026-11-29T15:45:31.915285+00:00",
   "Anime": "2026-11-29T16:00:40.931842+00:00",
   "Games": "2026-11-29T20:30:35.105443+00:00",
-  "Tech": "2026-11-29T20:00:41.697464+00:00"
+  "Tech": "2026-11-29T21:00:44.149162+00:00"
  },
  "digest_day": "2026-11-29",
  "weekly_day": "2026-11-27"
