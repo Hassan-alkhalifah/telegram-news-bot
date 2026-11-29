@@ -2971,17 +2971,6 @@
    "summary": "iOS 27 turns on automatic subtitles but you can switch them off in seconds.",
    "title_ar": ""
   },
-  "engadget.com/2319499/you-dont-need-foldable-phone-use-split-screen-android": {
-   "at": "2026-11-22T20:30:34.320876+00:00",
-   "title": "You don't need a foldable phone to use split screen on Android",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2319499/you-dont-need-foldable-phone-use-split-screen-android/",
-   "score": 1,
-   "sources": 1,
-   "summary": "There are a few ways you can multitask on a traditional smartphone.",
-   "title_ar": "لست بحاجة إلى هاتف قابل للطي لاستخدام الشاشة المقسمة في نظام Android"
-  },
   "engadget.com/2319509/what-tiny-key-icon-means-android-device": {
    "at": "2026-11-22T20:45:27.693546+00:00",
    "title": "What the tiny key icon means on your Android device",
@@ -3762,6 +3751,17 @@
    "sources": 1,
    "summary": "As part of The Witcher and Cyberpunk studio CD Projekt Red's recent Q3 earnings report, the developer offered some updates on upcoming game The Witcher 4 .",
    "title_ar": ""
+  },
+  "eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home": {
+   "at": "2026-11-29T20:30:35.105443+00:00",
+   "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
+   "score": 3,
+   "sources": 2,
+   "summary": "A YouTuber being sued by MindsEye developer Build a Rocket Boy (BARB) says he is likely to lose his home, even if he wins the case.",
+   "title_ar": "يوتيوبر تقاضيه شركة Build a Rocket Boy مطورة لعبة MindsEye يقول إنه على الأرجح سيخسر منزله حتى لو فاز"
   },
   "eurogamer.net/diablo-4-season-16-keeping-season-15-diablo-2-anniversary": {
    "at": "2026-11-25T14:00:45.802252+00:00",
@@ -6698,6 +6698,17 @@
    "score": 0,
    "sources": 1,
    "summary": "It seems like things weren't working properly for some people until a recent patch, though",
+   "title_ar": ""
+  },
+  "kotaku.com/youtuber-says-build-a-rocket-boy-lawsuit-will-likely-cost-him-his-home-it-raises-more-questions-than-it-answers-2001001699": {
+   "at": "2026-11-29T20:30:35.105443+00:00",
+   "title": "YouTuber Says Build A Rocket Boy Lawsuit Will Likely Cost Him His Home: ‘It Raises More Questions Than It Answers’",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/youtuber-says-build-a-rocket-boy-lawsuit-will-likely-cost-him-his-home-it-raises-more-questions-than-it-answers-2001001699",
+   "score": 0,
+   "sources": 1,
+   "summary": "Blaming the failure of their open world 2025 game on 'saboteurs,' the studio is seeking to cover its mounting debts through litigious vengeance-seeking",
    "title_ar": ""
   },
   "myanimelist.net/news/74972403?_location=rss": {
@@ -10323,7 +10334,7 @@
  "topic_last_posted": {
   "AI": "2026-11-29T15:45:31.915285+00:00",
   "Anime": "2026-11-29T16:00:40.931842+00:00",
-  "Games": "2026-11-29T20:15:32.669283+00:00",
+  "Games": "2026-11-29T20:30:35.105443+00:00",
   "Tech": "2026-11-29T20:00:41.697464+00:00"
  },
  "digest_day": "2026-11-29",
