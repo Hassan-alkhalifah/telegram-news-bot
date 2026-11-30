@@ -3906,6 +3906,17 @@
    "summary": "AWS' Quick Docs will be available in December, with Quick Sheets and Quick Slides coming a month later.",
    "title_ar": ""
   },
+  "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
+   "at": "2026-11-30T18:00:56.961060+00:00",
+   "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map",
+   "score": 0,
+   "sources": 1,
+   "summary": "Embark Studios' famously PvPvE extraction shooter Arc Raiders is adding a permanent PvE map condition next month, after the vast majority of surveyed players asked for a less aggressive way to play…",
+   "title_ar": ""
+  },
   "eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map": {
    "at": "2026-11-30T13:00:49.994486+00:00",
    "title": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\"",
@@ -7602,17 +7613,6 @@
    "summary": "\"The problem is always that it's not Doom.\"",
    "title_ar": "لعبة Doom 4 الملغاة كانت \"في الواقع لعبة ممتعة\" وفقاً لمطور سابق في id Software، لكنها عانت من مشكلة كبيرة واحدة"
   },
-  "pcgamer.com/games/grand-theft-auto/cyberleek-releases-executable-for-gta-6-xbox-build-leaked-last-week-the-torch-passes-to-the-open-source-recomp-and-emulation-projects": {
-   "at": "2026-11-23T18:00:44.584816+00:00",
-   "title": "Cyberleek releases executable for GTA 6 Xbox build leaked last week: 'The torch passes to the open source recomp and emulation projects'",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/cyberleek-releases-executable-for-gta-6-xbox-build-leaked-last-week-the-torch-passes-to-the-open-source-recomp-and-emulation-projects/",
-   "score": 2,
-   "sources": 1,
-   "summary": "The notorious GTA 6 leaker called it \"an early Christmas gift.\"",
-   "title_ar": "Cyberleek تصدر ملفاً قابلاً للتنفيذ لنسخة Xbox من لعبة GTA 6 التي تسربت الأسبوع الماضي: \"الشموع تنتقل إلى مشاريع إعادة بناء الشيفرة والمحاكاة مفتوحة المصدر\""
-  },
   "pcgamer.com/games/grand-theft-auto/gta-6-endings": {
    "at": "2026-11-24T08:00:41.334061+00:00",
    "title": "Every GTA 6 ending and how to get them",
@@ -8789,6 +8789,17 @@
    "sources": 1,
    "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
    "title_ar": "Nvidia تشدد قيود الرقاقات بتعيينات جديدة ومتطلبات تتبع"
+  },
+  "techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia": {
+   "at": "2026-11-30T18:00:56.961060+00:00",
+   "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+   "title_ar": "غيغابايت التايوانية تقول إن خوادم إنفيديا التي قيل إنها في الصين تم شحنها إلى ماليزيا"
   },
   "technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument": {
    "at": "2026-11-23T18:15:30.436100+00:00",
@@ -10429,17 +10440,6 @@
    "summary": "Nvidia’s place at the center of the US economy may have outweighed concerns about its CEO’s ties to a suspected Chinese intelligence asset, national security and foreign policy experts say.",
    "title_ar": ""
   },
-  "wired.com/story/jensens-back-stocks-up-what-the-hell-sure": {
-   "at": "2026-11-23T18:00:44.584816+00:00",
-   "title": "Jensen Huang Is Back and So Is Nvidia’s Stock",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Jensen Huang comes back, numbers go up.",
-   "title_ar": ""
-  },
   "wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains": {
    "at": "2026-11-26T11:00:46.924969+00:00",
    "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
@@ -10453,11 +10453,11 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-30T17:15:31.064379+00:00",
+  "AI": "2026-11-30T18:00:56.961060+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-11-30T17:30:42.409275+00:00",
   "Tech": "2026-11-30T17:45:30.738806+00:00"
  },
- "digest_day": "2026-11-29",
+ "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
 }
