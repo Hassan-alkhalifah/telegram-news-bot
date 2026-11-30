@@ -2278,6 +2278,17 @@
    "summary": "Hikawa to appear as herself, an old witch in anime's 2 consecutive episodes",
    "title_ar": "سلسلة أنمي Ojarumaru الـ 29 تكشف عن شخصيات قصة Kiyoshi Hikawa"
   },
+  "animenewsnetwork.com/news/2026-11-30/5th-gegege-no-kitaro-tv-anime-gets-new-sequel-short-next-fall/.244334": {
+   "at": "2026-11-30T13:15:39.733764+00:00",
+   "title": "5th Gegege no Kitarō TV Anime Gets New Sequel Short Next Fall",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-30/5th-gegege-no-kitaro-tv-anime-gets-new-sequel-short-next-fall/.244334",
+   "score": 1,
+   "sources": 1,
+   "summary": "\"101st tale\" marks TV anime's 20th anniversary with returning lead voice, lead staff",
+   "title_ar": "أنمي التلفزيون Gegege no Kitarō في موسمه الخامس يحصل على حلقة قصيرة مكملة جديدة الخريف القادم"
+  },
   "animenewsnetwork.com/news/2026-11-30/klab-announces-entry-to-ai-generated-vertical-short-form-animation-production-with-1st-title-magic-/.244320": {
    "at": "2026-11-30T09:30:46.548540+00:00",
    "title": "KLab Announces Entry to AI-Generated Vertical Short-Form Animation Production With 1st Title Magic thief RAN",
@@ -2288,6 +2299,17 @@
    "sources": 1,
    "summary": "Magic thief RAN short scheduled for release between 2026, 2027 in over 100 countries worldwide",
    "title_ar": "شركة KLab تععلن دخولها مجال إنتاج الرسوم المتحركة القصيرة العمودية المُولّدة بالذكاء الاصطناعي مع عنوانها الأول Magic thief RAN"
+  },
+  "animenewsnetwork.com/news/2026-11-30/kono-light-novel-ga-sugoi-book-reveals-2027-series-rankings/.244279": {
+   "at": "2026-11-30T13:15:39.733764+00:00",
+   "title": "Kono Light Novel ga Sugoi! Book Reveals 2027 Series Rankings",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-30/kono-light-novel-ga-sugoi-book-reveals-2027-series-rankings/.244279",
+   "score": 0,
+   "sources": 1,
+   "summary": "Too Many Losing Heroines! illustrator Imigimuru ranks #1 illustrator from #2 last year",
+   "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-11-30/live-action-haguregumo-series-announces-2nd-season-reveals-returning-guest-cast-january-10-debut/.244327": {
    "at": "2026-11-30T11:30:40.279231+00:00",
@@ -9516,6 +9538,17 @@
    "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems.",
    "title_ar": ""
   },
+  "theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides": {
+   "at": "2026-11-30T13:15:39.733764+00:00",
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "score": 2,
+   "sources": 1,
+   "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace.",
+   "title_ar": "أمازون تطلق تطبيقات مكتبية مدعومة بالذكاء الاصطناعي لتحدي مايكروسوفت وغوغل"
+  },
   "tomshardware.com/desktops/gaming-pcs/get-an-rtx-5060-gaming-pc-with-ddr5-for-just-usd1-141-intel-core-i5-14400f-build-is-one-of-the-most-solid-budget-options-weve-seen": {
    "at": "2026-11-26T14:30:37.995880+00:00",
    "title": "Get an RTX 5060 gaming PC with DDR5 for just $1,141",
@@ -10187,6 +10220,17 @@
    "summary": "Arion Kurtaj was deemed to fit to stand trial earlier this year",
    "title_ar": ""
   },
+  "videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues": {
+   "at": "2026-11-30T13:15:39.733764+00:00",
+   "title": "GTA 6 has a new update which fixes around 120 bugs and other issues",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The version 930.087.001 patch is available now",
+   "title_ar": ""
+  },
   "videogameschronicle.com/news/gta-6-has-more-framerate-drops-on-ps5-than-xbox-series-x-according-to-analysis": {
    "at": "2026-11-24T22:00:44.054820+00:00",
    "title": "GTA 6 has more framerate drops on PS5 than Xbox Series X, according to analysis",
@@ -10475,8 +10519,8 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-29T21:30:41.998238+00:00",
-  "Anime": "2026-11-30T11:30:40.279231+00:00",
+  "AI": "2026-11-30T13:15:39.733764+00:00",
+  "Anime": "2026-11-30T13:15:39.733764+00:00",
   "Games": "2026-11-30T13:00:49.994486+00:00",
   "Tech": "2026-11-30T12:45:50.162325+00:00"
  },
