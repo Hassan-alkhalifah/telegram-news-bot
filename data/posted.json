@@ -5149,6 +5149,17 @@
    "summary": "Keen smartphone buyers know that models with 128GB storage usually get slower UFS 3.1 chips, while 256GB models (at least on higher-end phones) get faster UFS 4.x.",
    "title_ar": "فقط فئات الذاكرة الأعلى من Galaxy S27 Pro و S27 Ultra ستحصل على LPDDR6 و UFS 5.0"
   },
+  "gsmarena.com/qualcomm_to_reportedly_drop_lpddr6_support_in_next_snapdragon_flagship-news-75691.php": {
+   "at": "2026-11-30T10:45:31.794432+00:00",
+   "title": "Qualcomm to reportedly drop LPDDR6 support in next Snapdragon flagship",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/qualcomm_to_reportedly_drop_lpddr6_support_in_next_snapdragon_flagship-news-75691.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Qualcomm may be making critical changes to its next year's flagship chip amidst memory shortages.",
+   "title_ar": "تقارير تفيد بأن Qualcomm ستتخلي عن دعم LPDDR6 في معالج Snapdragon الرائد القادم"
+  },
   "gsmarena.com/realme_17_pro_design_fully_revealed_in_leaked_images-news-75636.php": {
    "at": "2026-11-26T02:30:36.275276+00:00",
    "title": "Realme 17 Pro design fully revealed in leaked images",
@@ -10044,6 +10055,17 @@
    "summary": "The workers rejected a deal that would recognize the Rockstar Game Workers Union",
    "title_ar": ""
   },
+  "videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count": {
+   "at": "2026-11-30T10:45:31.794432+00:00",
+   "title": "As PC players continue to wait for GTA 6, Red Dead Redemption 2 hits its all-time highest Steam concurrent player count",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count/",
+   "score": 0,
+   "sources": 1,
+   "summary": "PC players are turning to Rockstar's previous game as they await news of Grand Theft Auto 6",
+   "title_ar": ""
+  },
   "videogameschronicle.com/news/capcoms-online-dinosaur-shooter-exoprimal-is-officially-shutting-down-next-year": {
    "at": "2026-11-25T09:45:27.988470+00:00",
    "title": "Capcom’s online dinosaur shooter Exoprimal is officially shutting down next year",
@@ -10456,7 +10478,7 @@
   "AI": "2026-11-29T21:30:41.998238+00:00",
   "Anime": "2026-11-30T09:30:46.548540+00:00",
   "Games": "2026-11-30T01:45:29.463086+00:00",
-  "Tech": "2026-11-30T09:00:48.781726+00:00"
+  "Tech": "2026-11-30T10:45:31.794432+00:00"
  },
  "digest_day": "2026-11-29",
  "weekly_day": "2026-11-27"
