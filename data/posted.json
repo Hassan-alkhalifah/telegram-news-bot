@@ -628,17 +628,6 @@
    "summary": "Apple Pay is a go-to feature for iPhone users when shopping in stores, online, and in apps.",
    "title_ar": "خدمة Apple Pay تصبح أفضل مع أربعة مزايا جديدة والمزيد"
   },
-  "9to5mac.com/2026/11/23/apple-releasing-productred-homepod-mini-and-airpods-max-per-report": {
-   "at": "2026-11-23T20:00:40.935025+00:00",
-   "title": "Apple releasing Product(RED) versions of two products soon, per report",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/23/apple-releasing-productred-homepod-mini-and-airpods-max-per-report/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple plans to launch new Product(RED) versions of AirPods Max and the HomePod mini 2, according to a new Bloomberg report .",
-   "title_ar": "تقرير: آبل ستطلق قريباً إصدارات (Product(RED)) من منتجين"
-  },
   "9to5mac.com/2026/11/23/chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models": {
    "at": "2026-11-23T22:00:42.983752+00:00",
    "title": "ChatGPT expands GPT-6.2 Sol as OpenAI sets retirement date for two models",
@@ -1309,6 +1298,17 @@
    "sources": 1,
    "summary": "Today Apple Music Replay debuted , and for the first time, Apple Podcasts has launched its own Replay feature too.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays": {
+   "at": "2026-11-30T20:00:44.560100+00:00",
+   "title": "Apple reportedly moves away from unit replacements for cracked iPhone Duo displays",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays/",
+   "score": 1,
+   "sources": 1,
+   "summary": "With replacement parts now available to service providers, Apple is reportedly prioritizing repairs over whole-unit replacements for iPhone Duo devices affected by the inner display cracking issue.",
+   "title_ar": "تقرير: آبل تتخلل عن استبدال الوحدات بالكامل للشاشات المكسورة في أجهزة iPhone Duo"
   },
   "9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more": {
    "at": "2026-11-30T14:00:46.354834+00:00",
@@ -3244,17 +3244,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The SlideTag will come in a blind box with nine fun designs.",
-   "title_ar": ""
-  },
-  "engadget.com/2325643/the-infamous-gta-6-hacker-has-been-released-after-pleading-guilty": {
-   "at": "2026-11-23T20:00:40.935025+00:00",
-   "title": "The infamous GTA 6 hacker has been released after pleading guilty",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2325643/the-infamous-gta-6-hacker-has-been-released-after-pleading-guilty/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A judge warned the hacker not to \"let this happen again.\"",
    "title_ar": ""
   },
   "engadget.com/2325655/nvidia-jensen-huang-will-testify-publlicly-before-senators-on-december-3": {
@@ -7690,17 +7679,6 @@
    "summary": "I cannot get over all the ways Rockstar has turned a controller into an immersion tool.",
    "title_ar": ""
   },
-  "pcgamer.com/games/grand-theft-auto/gta-6-players-swore-the-weather-system-was-broken-and-the-latest-patch-has-confirmed-those-suspicions": {
-   "at": "2026-11-23T20:00:40.935025+00:00",
-   "title": "GTA 6 players swore the weather system was broken and the latest patch has confirmed those suspicions",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-players-swore-the-weather-system-was-broken-and-the-latest-patch-has-confirmed-those-suspicions/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Rockstar brought weather back to Leonida.",
-   "title_ar": ""
-  },
   "pcgamer.com/games/grand-theft-auto/gta-6-recomp-explained": {
    "at": "2026-11-24T22:00:44.054820+00:00",
    "title": "The race to port GTA 6 to PC, explained",
@@ -9296,28 +9274,6 @@
    "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US.",
    "title_ar": ""
   },
-  "theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return": {
-   "at": "2026-11-23T20:00:40.935025+00:00",
-   "title": "How Jensen Huang ended up as Nvidia CEO again",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Jensen Huang era of Nvidia nearly came to an end this month.",
-   "title_ar": ""
-  },
-  "theverge.com/tech/1040487/nvidia-ceo-jensen-huang-staff-applauds-return": {
-   "at": "2026-11-23T20:00:40.935025+00:00",
-   "title": "Jensen Huang says he’ll be a ‘better CEO’ as staff applauds his return",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1040487/nvidia-ceo-jensen-huang-staff-applauds-return",
-   "score": 0,
-   "sources": 1,
-   "summary": "Jensen Huang returned to Nvidia's office as CEO today to a crowd of applauding employees who stood and filmed the co-founder's first moments back.",
-   "title_ar": ""
-  },
   "theverge.com/tech/1041000/kagi-mail-email-google-gmail-alternative": {
    "at": "2026-11-24T00:15:30.735605+00:00",
    "title": "Google alternative Kagi launches an email service",
@@ -10434,7 +10390,7 @@
   "AI": "2026-11-30T19:30:41.319283+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-11-30T19:45:32.330790+00:00",
-  "Tech": "2026-11-30T19:15:35.190772+00:00"
+  "Tech": "2026-11-30T20:00:44.560100+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
