@@ -551,17 +551,6 @@
    "summary": "Apple Photos got a lot of new features in iOS 27, but the recent release of iOS 27.2 brought even more improvements.",
    "title_ar": "iOS 27.2 يطور تطبيق Apple Photos بطريقتين، إليك ما هو جديد"
   },
-  "9to5mac.com/2026/11/23/ios-27-gave-your-iphone-an-alarm-feature-thats-long-been-missing": {
-   "at": "2026-11-23T23:00:43.960158+00:00",
-   "title": "iOS 27 gave your iPhone an alarm feature that’s long been missing",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/23/ios-27-gave-your-iphone-an-alarm-feature-thats-long-been-missing/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Alarms are one of the most important iPhone features, and iOS 27 offers a key feature that should help your alarm actually wake you: a new volume setting for alarms that’s independent of other…",
-   "title_ar": "نظام iOS 17 يمنح آيفون ميزة تنبيه افتقدها طويلاً"
-  },
   "9to5mac.com/2026/11/23/these-are-my-two-must-have-iphone-duo-accessories": {
    "at": "2026-11-24T01:30:35.432889+00:00",
    "title": "These are my two must-have iPhone Duo accessories",
@@ -8977,6 +8966,17 @@
    "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks.",
    "title_ar": ""
   },
+  "the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers": {
+   "at": "2026-11-30T23:15:29.819538+00:00",
+   "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi.",
+   "title_ar": "تقارير تفيد بأن Anthropic استخدمت Claude للعثور على ثغرة محتملة في التشفير المصمم لمقاومة أجهزة الكمبيوتر الكمومية المستقبلية"
+  },
   "the-decoder.com/anthropic-researcher-stands-by-his-ai-assisted-riemann-proof-but-owns-up-to-stupid-things-in-the-rollout": {
    "at": "2026-11-24T14:30:37.352184+00:00",
    "title": "Anthropic researcher stands by his AI-assisted Riemann proof but owns up to \"stupid things\" in the rollout",
@@ -10475,7 +10475,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-30T22:45:36.003548+00:00",
+  "AI": "2026-11-30T23:15:29.819538+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-11-30T22:45:36.003548+00:00",
   "Tech": "2026-11-30T23:00:42.216875+00:00"
