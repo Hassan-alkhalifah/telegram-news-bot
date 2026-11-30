@@ -9131,6 +9131,17 @@
    "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace.",
    "title_ar": "الرئيس التنفيذي لشركة Anthropic لا يزال يدعو إلى إيقاف الذكاء الاصطناعي مؤقتاً"
   },
+  "theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach": {
+   "at": "2026-11-30T20:45:29.239556+00:00",
+   "title": "The College Board says SAT test taker data was breached with help from AI",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "score": 1,
+   "sources": 1,
+   "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported…",
+   "title_ar": "منظمة The College Board تقرر أن بيانات المتقدمين لاختبار SAT تم اختراقها بمساعدة الذكاء الاصطناعي"
+  },
   "theverge.com/entertainment/1040699/ted-lasso-season-5-apple-tv": {
    "at": "2026-11-23T21:30:33.327316+00:00",
    "title": "Apple renews Ted Lasso for season 5",
@@ -10379,7 +10390,7 @@
   "AI": "2026-11-30T20:15:33.053992+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-11-30T20:30:36.597153+00:00",
-  "Tech": "2026-11-30T20:00:44.560100+00:00"
+  "Tech": "2026-11-30T20:45:29.239556+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
