@@ -694,17 +694,6 @@
    "summary": "If you’re an iPhone Duo user, two must-have Apple accessories are at all-time low prices today.",
    "title_ar": "هذان هما إكسسوارا iPhone Duo اللذان لا أستغني عنهما"
   },
-  "9to5mac.com/2026/11/23/threads-app-for-ipad-launching-very-soon": {
-   "at": "2026-11-23T18:45:38.977778+00:00",
-   "title": "Threads app for iPad launching ‘very soon’",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/23/threads-app-for-ipad-launching-very-soon/",
-   "score": 2,
-   "sources": 1,
-   "summary": "More than three years after it launched, Meta’s Threads social network is coming to the iPad.",
-   "title_ar": "تطبيق Threads لأجهزة iPad سيتم إطلاقه قريبًا جداً"
-  },
   "9to5mac.com/2026/11/24/anthropic-just-gave-claude-users-a-new-way-to-make-mac-apps": {
    "at": "2026-11-24T20:45:27.303493+00:00",
    "title": "Anthropic just gave Claude users a new way to make Mac apps",
@@ -3268,17 +3257,6 @@
    "summary": "That big catch is that this monitor's refresh rate only gets that high in HD mode.",
    "title_ar": "شاشة Samsung Odyssey G6 G60H هي أول شاشة ألعاب بمعدل 1100 هرتز في العالم"
   },
-  "engadget.com/2325472/uber-now-lets-riders-request-drivers-who-are-recording-their-trips": {
-   "at": "2026-11-23T18:45:38.977778+00:00",
-   "title": "Uber now lets riders request drivers who are recording their trips",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2325472/uber-now-lets-riders-request-drivers-who-are-recording-their-trips/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Uber's Recorded Rides option is rolling out to Baltimore, Raleigh, Indianapolis and St.",
-   "title_ar": ""
-  },
   "engadget.com/2325598/kodak-slidetag-combines-a-digital-photo-frame-and-an-airtag": {
    "at": "2026-11-23T21:15:26.278479+00:00",
    "title": "Kodak's SlideTag combines a digital photo frame and an AirTag",
@@ -3915,6 +3893,17 @@
    "score": 0,
    "sources": 1,
    "summary": "AWS' Quick Docs will be available in December, with Quick Sheets and Quick Slides coming a month later.",
+   "title_ar": ""
+  },
+  "engadget.com/2331213/we-finally-have-a-trailer-for-the-mysterious-star-wars-starfighter": {
+   "at": "2026-11-30T19:00:50.025204+00:00",
+   "title": "We finally have a trailer for the mysterious Star Wars: Starfighter",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2331213/we-finally-have-a-trailer-for-the-mysterious-star-wars-starfighter/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Ryan Gosling plays a guy named Kade Auberon, who may or may not be a Jedi.",
    "title_ar": ""
   },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
@@ -5732,6 +5721,17 @@
    "summary": "Deborah Ann Woll will reprise her role as Faye in Prime Video's live-action God of War show.",
    "title_ar": ""
   },
+  "ign.com/articles/disney-debuts-first-star-wars-starfighter-trailer": {
+   "at": "2026-11-30T19:00:50.025204+00:00",
+   "title": "Disney Debuts First Actual Star Wars Starfighter Trailer, Shows Matt Smith With a Computer Stapled to His Face",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/disney-debuts-first-star-wars-starfighter-trailer",
+   "score": 0,
+   "sources": 1,
+   "summary": "Star Wars: Starfighter is coming May 28, 2027, and Disney just dropped the second teaser, and the first one with actual footage from the upcoming movie.",
+   "title_ar": ""
+  },
   "ign.com/articles/excitement-builds-for-hollow-knight-silksong-news-ahead-of-cherry-time-special-presentation": {
    "at": "2026-11-27T15:30:38.192878+00:00",
    "title": "Hollow Knight: Silksong Cherry Time! Special Presentation Live Blog",
@@ -5752,6 +5752,17 @@
    "score": 0,
    "sources": 1,
    "summary": "A cease and desist from Rockstar parent company Take-Two has put an end to a fan-made port of GTA 5 for Apple devices a month after the creator went public with it.",
+   "title_ar": ""
+  },
+  "ign.com/articles/fortnite-teases-new-map-free-skins-and-maybe-even-drake-ahead-of-infinite-reveal": {
+   "at": "2026-11-30T19:00:50.025204+00:00",
+   "title": "Fortnite Teases New Map, Free Skins, and Maybe Even Drake Ahead of 'Infinite' Reveal",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/fortnite-teases-new-map-free-skins-and-maybe-even-drake-ahead-of-infinite-reveal",
+   "score": 0,
+   "sources": 1,
+   "summary": "Epic Games has shared first details for its Out of Time event and Fortnite Infinite reveals, teasing a new map, free skins, and maybe even Drake himself.",
    "title_ar": ""
   },
   "ign.com/articles/github-tweet-gta-6-anyps5-repo-microsoft": {
@@ -6082,6 +6093,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The Rockstar Games union vote has failed, with 75% voting against a recognition agreement with the IWGB Game Workers Union.",
+   "title_ar": ""
+  },
+  "ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch": {
+   "at": "2026-11-30T19:00:50.025204+00:00",
+   "title": "Rockstar Kills GTA 6 Xbox 60fps Glitch With Latest Patch",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch",
+   "score": 0,
+   "sources": 1,
+   "summary": "Shortly after launch, GTA 6 players found a glitch that unlocks the game's framerate on Xbox Series X, but Rockstar has now patched it out of the game.",
    "title_ar": ""
   },
   "ign.com/articles/rockstar-north-chief-was-praying-gta-6s-big-story-reveal-stayed-under-wraps-ahead-of-launch": {
@@ -6733,17 +6755,6 @@
    "summary": "A certain someone from the franchise's past makes a fun, brief, and important appearance near the end of GTA 6",
    "title_ar": "مسؤول في GTA 6 يكشف كيف حدثت تلك الظهور الخاص المفاجئ للغاية وما يعنيه للشخصية"
   },
-  "kotaku.com/gta-6-leaker-cyberleek-claims-to-have-to-released-exe-file-that-could-lead-to-unofficial-pc-port-2000759529": {
-   "at": "2026-11-23T18:45:38.977778+00:00",
-   "title": "The Race Is On To Unofficially Port GTA 6 To PC After Cyberleek Drops .Exe File",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/gta-6-leaker-cyberleek-claims-to-have-to-released-exe-file-that-could-lead-to-unofficial-pc-port-2000759529",
-   "score": 0,
-   "sources": 1,
-   "summary": "They swear it's not all lies and crypto schemes",
-   "title_ar": ""
-  },
   "kotaku.com/gta6-grand-theft-auto-6-ps5-playstation-sony-record-sales-2001000009": {
    "at": "2026-11-24T15:45:31.014052+00:00",
    "title": "GTA 6 Is PlayStation’s Biggest Launch Of All Time, With Over 39 Million Players",
@@ -6897,6 +6908,17 @@
    "sources": 1,
    "summary": "Worry not, 'the computers are doing it on their own' says the Treasury official",
    "title_ar": ""
+  },
+  "kotaku.com/we-finally-have-a-trailer-for-star-wars-starfighter-and-it-looks-like-a-blast-2001001951": {
+   "at": "2026-11-30T19:00:50.025204+00:00",
+   "title": "We Finally Have A Trailer For Star Wars: Starfighter And It Looks Like A Blast",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://kotaku.com/we-finally-have-a-trailer-for-star-wars-starfighter-and-it-looks-like-a-blast-2001001951",
+   "score": 5,
+   "sources": 3,
+   "summary": "Fast-paced starship combat seems to be a big part of Star Wars: Starfighter starring Ryan Gosling",
+   "title_ar": "أخيراً لدينا عرض دعائي لـ Star Wars: Starfighter ويبدو ممتعاً للغاية"
   },
   "kotaku.com/yes-despite-what-some-say-online-there-are-thunderstorms-in-gta-6-2001000112": {
    "at": "2026-11-24T22:15:28.848468+00:00",
@@ -8922,17 +8944,6 @@
    "summary": "Anthropic now lets you install Claude Artifacts as desktop apps on Mac and Windows, and a free account is enough.",
    "title_ar": ""
   },
-  "the-decoder.com/anthropics-appetite-for-compute-is-pushing-xai-toward-a-rent-over-build-strategy": {
-   "at": "2026-11-23T19:00:41.499044+00:00",
-   "title": "Anthropic's appetite for compute is pushing xAI toward a rent-over-build strategy",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/anthropics-appetite-for-compute-is-pushing-xai-toward-a-rent-over-build-strategy/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Since May, SpaceXSI has been renting compute to competitors like Anthropic and Google while scaling back its own AI projects.",
-   "title_ar": ""
-  },
   "the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports": {
    "at": "2026-11-27T18:30:35.515070+00:00",
    "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
@@ -9086,17 +9097,6 @@
    "sources": 1,
    "summary": "OpenAI is testing a new feature called \"Private Inference\" that lets companies run queries on its most powerful models without OpenAI being able to access the data.",
    "title_ar": "OpenAI تريد من الشركات الوثوق بها في المهام الحساسة من خلال وعدها بعدم الاطلاع على بياناتها."
-  },
-  "the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits": {
-   "at": "2026-11-23T18:45:38.977778+00:00",
-   "title": "OpenAI warns that upcoming AI systems could outpace safety checks and urges rivals to agree on shared limits",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/",
-   "score": 0,
-   "sources": 1,
-   "summary": "OpenAI chief scientist Jakub Pachocki has released internal perplexity scores for the entire GPT series for the first time, up to an unreleased model beyond the current generation.",
-   "title_ar": ""
   },
   "the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots": {
    "at": "2026-11-28T11:00:51.837954+00:00",
@@ -10444,7 +10444,7 @@
  "topic_last_posted": {
   "AI": "2026-11-30T18:45:28.556205+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
-  "Games": "2026-11-30T18:15:29.333466+00:00",
+  "Games": "2026-11-30T19:00:50.025204+00:00",
   "Tech": "2026-11-30T18:30:41.088804+00:00"
  },
  "digest_day": "2026-11-30",
