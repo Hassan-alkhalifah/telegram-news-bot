@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/23/antigravity-gemini-4-carbon": {
-   "at": "2026-11-23T21:45:27.685382+00:00",
-   "title": "Gemini 4 Carbon is now available in Google Antigravity for AI Pro",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/23/antigravity-gemini-4-carbon/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Following all the model launches this month, Google is bringing Gemini 4 Carbon to paid AI Pro subscribers in Antigravity. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/11/23/claude-android-material-3-update": {
    "at": "2026-11-23T22:15:30.597617+00:00",
    "title": "Claude rolling out updated Android app with Material 3 Expressive redesign",
@@ -1244,6 +1233,17 @@
    "summary": "Today Apple Music Replay debuted , and for the first time, Apple Podcasts has launched its own Replay feature too.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone": {
+   "at": "2026-11-30T21:45:30.749887+00:00",
+   "title": "Apple releases iOS 27.3 beta 3 for iPhone",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple has released iOS 27.3 beta 3 for developers.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays": {
    "at": "2026-11-30T20:00:44.560100+00:00",
    "title": "Apple reportedly moves away from unit replacements for cracked iPhone Duo displays",
@@ -2320,6 +2320,17 @@
    "score": 0,
    "sources": 1,
    "summary": "AI songs account for 6.3 percent of Tidal's catalog, but it's about to be zero.",
+   "title_ar": ""
+  },
+  "arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years": {
+   "at": "2026-11-30T21:45:30.749887+00:00",
+   "title": "Apple launches its first (RED) products in three years",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+   "score": 0,
+   "sources": 1,
+   "summary": "(RED) Apple products return for World AIDS day.",
    "title_ar": ""
   },
   "arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival": {
@@ -6678,17 +6689,6 @@
    "summary": "‘All this for the crime of being cute and huggable’",
    "title_ar": "حظر بدلات الفرو، صائدو الفرو، وعملية إنقاذ فوضوية: ما الذي يحدث حقاً مع مجتمع الفرو في لعبة GTA 6"
   },
-  "kotaku.com/grand-theft-auto-6-gta-6-hacker-sentence-warning-rockstar-2000759580": {
-   "at": "2026-11-23T21:45:27.685382+00:00",
-   "title": "The 2022 GTA 6 Hacker Goes Free With A Warning And Reduced Sentence: ‘Don’t Let This Happen Again’",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/grand-theft-auto-6-gta-6-hacker-sentence-warning-rockstar-2000759580",
-   "score": 0,
-   "sources": 1,
-   "summary": "Arion Kurtaj was 17 years old when he hacked into Rockstar",
-   "title_ar": ""
-  },
   "kotaku.com/grand-theft-auto-6-gta6-npc-fight-back-car-hijack-2001000086": {
    "at": "2026-11-24T19:45:28.568888+00:00",
    "title": "The GTA 6 NPCs Who Crash Out When You Steal From Them Are Some Of The Funniest In The Game",
@@ -8735,6 +8735,17 @@
    "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
    "title_ar": "Nvidia تشدد قيود الرقاقات بتعيينات جديدة ومتطلبات تتبع"
   },
+  "techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details": {
+   "at": "2026-11-30T21:45:30.749887+00:00",
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "score": 1,
+   "sources": 1,
+   "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+   "title_ar": "OpenAI تردد صدى دعوة Anthropic لإبطاء وتيرة الذكاء الاصطناعي مع غياب التفاصيل"
+  },
   "techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future": {
    "at": "2026-11-30T20:15:33.053992+00:00",
    "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
@@ -10343,7 +10354,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-30T21:00:45.286805+00:00",
+  "AI": "2026-11-30T21:45:30.749887+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-11-30T21:15:32.588604+00:00",
   "Tech": "2026-11-30T21:30:40.787617+00:00"
