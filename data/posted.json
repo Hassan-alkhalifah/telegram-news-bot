@@ -6249,17 +6249,6 @@
    "summary": "After extensive testing from Digital Foundry, it's been found that GTA 6 performs better on Xbox Series X compared to base PS5.",
    "title_ar": ""
   },
-  "insider-gaming.com/halo-infinite-project-tatanka-concept-art": {
-   "at": "2026-11-23T12:45:27.338609+00:00",
-   "title": "Concept Art From The Cancelled Halo Battle Royale Mode ‘Project Tatanka’ Surfaces Online",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://insider-gaming.com/halo-infinite-project-tatanka-concept-art/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Over 20 pieces of concept arts belonging to Halo Infinite's cancelled Project Tatanka mode have surfaced online.",
-   "title_ar": "تسرب صور فنية من طور باتل رويال Halo الملغي المشروع Project Tatanka على الإنترنت"
-  },
   "insider-gaming.com/hollow-knight-silksong-sea-of-sorrow-update-coming": {
    "at": "2026-11-25T16:30:36.722871+00:00",
    "title": "Hollow Knight: Silksong – Sea of Sorrow Update Coming Friday",
@@ -6325,6 +6314,17 @@
    "sources": 1,
    "summary": "Marvel Rivals and ATEEZ are releasing a song called Doomsday on December 4, during Season 11, ahead of Avengers: Doomsday on December 18.",
    "title_ar": "Marvel Rivals تعلن عن تعاون غنائي مع فرقة K-Pop المسمى ATEEZ لأجل أغنية Doomsday المنفردة"
+  },
+  "insider-gaming.com/new-gta-6-update-rolling-out-today-in-phases": {
+   "at": "2026-11-30T12:45:50.162325+00:00",
+   "title": "Huge New GTA 6 Update Rolling Out Today in Phases",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/new-gta-6-update-rolling-out-today-in-phases/",
+   "score": 0,
+   "sources": 1,
+   "summary": "There's a new Grand Theft Auto 6 update coming out today in phases, and it could address some of the issues and glitches we've seen.",
+   "title_ar": ""
   },
   "insider-gaming.com/playstation-plus-monthly-games-for-december-2026-revealed": {
    "at": "2026-11-25T17:15:30.148843+00:00",
@@ -8933,17 +8933,6 @@
    "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when…",
    "title_ar": "اختبار Humanity's First Exam من Google DeepMind يظهر أن أفضل نماذج الذكاء الاصطناعي لا تزال تفشل في المهام اليومية البسيطة عند تكرار تشغيلها"
   },
-  "the-decoder.com/gpt-6-2-astra-solved-a-math-theorem-no-other-ai-could-crack-then-invented-its-own-proof-strategy": {
-   "at": "2026-11-23T12:30:38.285314+00:00",
-   "title": "GPT-6.2 Astra solved a math theorem no other AI could crack, then invented its own proof strategy",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/gpt-6-2-astra-solved-a-math-theorem-no-other-ai-could-crack-then-invented-its-own-proof-strategy/",
-   "score": 1,
-   "sources": 1,
-   "summary": "OpenAI's GPT-6.2 Astra independently produced a machine-verifiable Lean proof of Smoktunowicz's gap theorem, the first of its kind according to Vals AI.",
-   "title_ar": "GPT-6.2 Astra يحل نظرية رياضية لم نستطع أي ذكاء اصطناعي آخر فك طلاسمها، ثم يبتكر استراتيجية إثبات خاصة به"
-  },
   "the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error": {
    "at": "2026-11-26T17:45:30.596718+00:00",
    "title": "GPT-6.2 Astra users now hit limits 40% faster after OpenAI patched a pricing error",
@@ -9669,6 +9658,17 @@
    "sources": 1,
    "summary": "AMD's Radeon RX 9060 XT has reached a new GPU frequency world record of 4,837 MHz.",
    "title_ar": "بطاقة Radeon RX 9060 XT من AMD تسجل رقماً قياسياً عالمياً جديداً في تردد معالجات الرسوميات بلغ 4.837 GHz"
+  },
+  "tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design": {
+   "at": "2026-11-30T12:45:50.162325+00:00",
+   "title": "Samsung to reveal 500-plus-layer NAND with 1.5Tb per die in February",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design",
+   "score": 2,
+   "sources": 1,
+   "summary": "Samsung will present a 500-plus-layer, 1.5Tb TLC 3D NAND die at ISSCC 2027 with 42 Gb/mm² density and 6.8 Gb/s per-pin I/O.",
+   "title_ar": "Samsung ستكشف عن ذواكر NAND بأكثر من 500 طبقة وسعة 1.5 تيرابت لكل شريحة في شهر فبراير"
   },
   "tomshardware.com/pc-components/ssds/samsungs-speedy-9100-pro-gen-5-2tb-ssd-is-half-price-get-super-fast-ssd-storage-back-to-lowest-price-this-year": {
    "at": "2026-11-28T13:15:27.729338+00:00",
@@ -10456,7 +10456,7 @@
   "AI": "2026-11-29T21:30:41.998238+00:00",
   "Anime": "2026-11-30T11:30:40.279231+00:00",
   "Games": "2026-11-30T12:30:37.127274+00:00",
-  "Tech": "2026-11-30T12:15:37.356573+00:00"
+  "Tech": "2026-11-30T12:45:50.162325+00:00"
  },
  "digest_day": "2026-11-29",
  "weekly_day": "2026-11-27"
