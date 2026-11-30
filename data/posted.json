@@ -111,17 +111,6 @@
    "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
    "title_ar": "ما الجديد في تحديثات نظام Google لشهر نوفمبر 2026 لنظام Android [تحديث]"
   },
-  "9to5google.com/2026/11/23/oneplus-us-website-shuts-down": {
-   "at": "2026-11-23T15:45:28.235141+00:00",
-   "title": "OnePlus starts shutting down its website to ‘focus on customer support’",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/23/oneplus-us-website-shuts-down/",
-   "score": 2,
-   "sources": 1,
-   "summary": "After shutting down its US operations earlier this year, OnePlus has quietly closed its website in some regions as it shifts to “focus on customer support.” more…",
-   "title_ar": "OnePlus تبدأ في إغلاق موقعها الإلكتروني \"للتركيز على دعم العملاء\""
-  },
   "9to5google.com/2026/11/23/oura-ring-5-black-friday-week-2026-deal": {
    "at": "2026-11-23T19:30:36.152676+00:00",
    "title": "You’ll be aura farming with this amazing $100-off Oura Ring 5 deal",
@@ -583,6 +572,17 @@
    "sources": 1,
    "summary": "Over the weekend, there was a viral instance of someone’s Google Account being suspended, and the company detailed how it’s working to reduce this issue going forward. more…",
    "title_ar": "Google توسّع التحقق عبر الرسائل النصية القصيرة بشكل ملحوظ للتقليل من تعليق حسابات Google"
+  },
+  "9to5google.com/2026/11/30/samsung-galaxy-free-screen-protector-replacement-ends": {
+   "at": "2026-11-30T15:45:31.589570+00:00",
+   "title": "Samsung ends free screen protector replacements for Galaxy foldables as price doubles",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/11/30/samsung-galaxy-free-screen-protector-replacement-ends/",
+   "score": 3,
+   "sources": 2,
+   "summary": "Samsung is making an interesting change for its Galaxy Z series foldables, stripping away a long-running promotion that offered free screen protector replacements for the inner display while also…",
+   "title_ar": "سامسونج توهي استبدال حوايات الشاشة المجانية لهواتف Galaxy القابلة للطي مع تضاعف السعر"
   },
   "9to5google.com/2026/11/30/spotify-confirms-wrapped-2026-drops-soon-probably-this-week": {
    "at": "2026-11-30T15:00:47.408281+00:00",
@@ -3862,6 +3862,17 @@
    "summary": "This error had nothing to do with AI use, the company claims.",
    "title_ar": ""
   },
+  "engadget.com/2330814/after-several-years-on-hiatus-apple-revisits-red-collection": {
+   "at": "2026-11-30T15:45:31.589570+00:00",
+   "title": "After several years on hiatus, Apple revisits (RED) collection",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2330814/after-several-years-on-hiatus-apple-revisits-red-collection/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The AirPods Max 2, HomePod mini 2 and others get new colorways.",
+   "title_ar": ""
+  },
   "eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map": {
    "at": "2026-11-30T13:00:49.994486+00:00",
    "title": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\"",
@@ -5314,6 +5325,17 @@
    "summary": "Samsung announced the Galaxy SmartTag3 back in late September, and the tracker went on sale in the US earlier this month.",
    "title_ar": "سامسونج توضح التقنية الكامنة وراء نطاق البحث الأطول في Galaxy SmartTag3"
   },
+  "gsmarena.com/samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693.php": {
+   "at": "2026-11-30T15:45:31.589570+00:00",
+   "title": "Samsung drops free Galaxy Z screen protector replacements in US",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Seemingly out of nowhere, Samsung has quietly altered its free inner screen protector replacement program for Galaxy Z series foldables in the US.",
+   "title_ar": ""
+  },
   "gsmarena.com/samsung_galaxy_a38_runs_geekbench_confirms_its_chipset-news-75662.php": {
    "at": "2026-11-27T03:45:33.904053+00:00",
    "title": "Samsung Galaxy A38 runs Geekbench, confirms its chipset",
@@ -5587,17 +5609,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Marvel Studios has released a new Avengers: Doomsday poster that gives us our closest look at Doctor Doom's mask yet.",
-   "title_ar": ""
-  },
-  "ign.com/articles/avengers-doomsday-runtime-revealed-as-trailer-teased-for-today": {
-   "at": "2026-11-23T15:45:28.235141+00:00",
-   "title": "Avengers: Doomsday Runtime Revealed as Trailer Teased for Today",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/avengers-doomsday-runtime-revealed-as-trailer-teased-for-today",
-   "score": 0,
-   "sources": 1,
-   "summary": "Fans are expecting a fresh Avengers: Doomsday trailer today, and now have a good idea of the movie's runtime.",
    "title_ar": ""
   },
   "ign.com/articles/bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-amid-focus-on-major-franchises-like-fallout": {
@@ -7887,6 +7898,17 @@
    "sources": 1,
    "summary": "Take off.",
    "title_ar": "الموسم الثاني عبر الإنترنت لـ Ace Combat 8 يضيف مهام وطائرات جديدة الشهر القادم على PS5"
+  },
+  "pushsquare.com/news/2026/11/anime-the-eminence-in-shadow-goes-roguelite-next-year-in-ps5-debut": {
+   "at": "2026-11-30T15:45:31.589570+00:00",
+   "title": "Anime The Eminence in Shadow Goes Roguelite Next Year in PS5 Debut",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/11/anime-the-eminence-in-shadow-goes-roguelite-next-year-in-ps5-debut",
+   "score": 0,
+   "sources": 1,
+   "summary": "Phantom echoes.",
+   "title_ar": ""
   },
   "pushsquare.com/news/2026/11/another-big-ps5-game-will-be-delisted-in-the-coming-months": {
    "at": "2026-11-25T18:30:38.812392+00:00",
@@ -10412,7 +10434,7 @@
   "AI": "2026-11-30T15:15:28.409028+00:00",
   "Anime": "2026-11-30T15:30:41.665697+00:00",
   "Games": "2026-11-30T13:00:49.994486+00:00",
-  "Tech": "2026-11-30T15:00:47.408281+00:00"
+  "Tech": "2026-11-30T15:45:31.589570+00:00"
  },
  "digest_day": "2026-11-29",
  "weekly_day": "2026-11-27"
