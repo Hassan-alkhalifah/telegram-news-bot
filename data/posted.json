@@ -683,17 +683,6 @@
    "summary": "Alarms are one of the most important iPhone features, and iOS 27 offers a key feature that should help your alarm actually wake you: a new volume setting for alarms that’s independent of other…",
    "title_ar": "نظام iOS 17 يمنح آيفون ميزة تنبيه افتقدها طويلاً"
   },
-  "9to5mac.com/2026/11/23/jensen-huang-reinstated-as-ceo-of-nvidia-despite-companys-previous-statement": {
-   "at": "2026-11-23T14:15:28.309955+00:00",
-   "title": "Jensen Huang reinstated as CEO of Nvidia despite company’s previous statement",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/11/23/jensen-huang-reinstated-as-ceo-of-nvidia-despite-companys-previous-statement/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nvidia has announced that disgraced CEO Jensen Huang has been reinstated to the role, effective immediately.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/11/23/kodak-slidetag-e-ink-iphone-tracker-airtag": {
    "at": "2026-11-23T21:15:26.278479+00:00",
    "title": "Kodak SlideTag is a $35 AirTag alternative with an E-Ink display for your photos",
@@ -1309,6 +1298,17 @@
    "sources": 1,
    "summary": "Apple Wallet driver’s licenses keeps expanding to more US states, but two states recently indicated they won’t launch support anytime soon—if at all. more…",
    "title_ar": "هذه الولايات الأمريكية رفضت مؤخراً رخص القيادة عبر Apple Wallet"
+  },
+  "9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers": {
+   "at": "2026-11-30T14:15:43.355675+00:00",
+   "title": "Apple announces Siri AI upgrade to integrate news from many publishers",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Apple announced today that it has struck deals with many news publishers to upgrade Siri AI with information from sources like Associated Press , The Atlantic , CNN , The Washington Post , and a lot…",
+   "title_ar": "أبل تععلن عن ترقية ذكاء Siri الاصطناعي لدمج الأخبار من العديد من الناشرين"
   },
   "9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more": {
    "at": "2026-11-30T14:00:46.354834+00:00",
@@ -2353,17 +2353,6 @@
    "score": 0,
    "sources": 1,
    "summary": "'Drama-like adventure' game launches for Switch, PC via Steam",
-   "title_ar": ""
-  },
-  "arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair": {
-   "at": "2026-11-23T14:15:28.309955+00:00",
-   "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Board says senior government officials confirmed Huang is \"no national security risk.\"",
    "title_ar": ""
   },
   "arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9": {
@@ -4753,6 +4742,17 @@
    "summary": "Hollow Knight: Silksong free expansion “Sea of Sorrow” will launch on December 11, developer Team …",
    "title_ar": ""
   },
+  "gematsu.com/2026/11/jurassic-world-evolution-3-dlc-sanctuary-expansion-announced": {
+   "at": "2026-11-30T14:15:43.355675+00:00",
+   "title": "Jurassic World Evolution 3 DLC ‘Sanctuary Expansion’ announced",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/11/jurassic-world-evolution-3-dlc-sanctuary-expansion-announced",
+   "score": 0,
+   "sources": 1,
+   "summary": "Frontier Developments have announced Jurassic World Evolution 3 downloadable content “Sanctuary Expansion.” It will launch …",
+   "title_ar": ""
+  },
   "gematsu.com/2026/11/kendo-rage-1-2-announced-for-ps5-switch-and-pc": {
    "at": "2026-11-24T02:15:29.911367+00:00",
    "title": "Kendo Rage 1&2 announced for PS5, Switch, and PC",
@@ -6832,17 +6832,6 @@
    "summary": "The Switch 2 exclusive is mostly remixing content",
    "title_ar": ""
   },
-  "kotaku.com/nvidia-makes-jensen-huang-ceo-again-just-days-after-saying-it-would-never-do-that-2000759433": {
-   "at": "2026-11-23T14:15:28.309955+00:00",
-   "title": "Nvidia Makes Jensen Huang CEO Again Just Days After Saying It Would Never Do That",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/nvidia-makes-jensen-huang-ceo-again-just-days-after-saying-it-would-never-do-that-2000759433",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Board of Directors voted unanimously to bring back the man they fired",
-   "title_ar": ""
-  },
   "kotaku.com/pikachu-and-mario-might-not-fly-as-gale-force-winds-threaten-the-100th-macys-thanksgiving-day-parade-2001000348": {
    "at": "2026-11-25T23:45:25.363928+00:00",
    "title": "Pikachu And Mario Might Not Fly As Gale Force Winds Threaten The 100th Macy’s Thanksgiving Day Parade (Update: It’s Been Delayed!)",
@@ -8438,17 +8427,6 @@
    "summary": "\"I spoke to them, let me put it that way...",
    "title_ar": ""
   },
-  "techcrunch.com/2026/11/23/uber-now-lets-you-book-rides-that-record-the-drive-by-default": {
-   "at": "2026-11-23T14:00:51.937032+00:00",
-   "title": "Uber now lets you book rides that record the drive by default",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/11/23/uber-now-lets-you-book-rides-that-record-the-drive-by-default/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Uber is piloting a new feature in the U.S. that offers rides in which drivers have enabled the company’s recording feature, Record My Ride.",
-   "title_ar": "أوبر تتيح لك الآن حجز رحلات تسجل القيادة افتراضياً"
-  },
   "techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race": {
    "at": "2026-11-24T16:00:43.321259+00:00",
    "title": "Amazon’s Decart acquisition is a bet on using software to narrow the gap with Nvidia in the AI chip race",
@@ -8867,6 +8845,17 @@
    "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of…",
    "title_ar": ""
   },
+  "techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks": {
+   "at": "2026-11-30T14:15:43.355675+00:00",
+   "title": "Google to roll out SMS verification to resolve automated account locks",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google said it is expanding SMS-based verification to resolve automated account suspensions.",
+   "title_ar": ""
+  },
   "technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument": {
    "at": "2026-11-23T18:15:30.436100+00:00",
    "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
@@ -9086,17 +9075,6 @@
    "sources": 1,
    "summary": "Hackers breached the US Air Force's flagship cloud platform.",
    "title_ar": "تقرير يفيد بأن قراصنة اخترقوا منصة Cloud One الرائدة التابعة للقوات الجوية الأمريكية"
-  },
-  "the-decoder.com/metas-alexandr-wang-warns-the-ai-industry-isnt-ready-for-whats-coming-after-riemann-breakthrough": {
-   "at": "2026-11-23T14:15:28.309955+00:00",
-   "title": "Meta's Alexandr Wang warns the AI industry isn't ready for what's coming after Riemann breakthrough",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/metas-alexandr-wang-warns-the-ai-industry-isnt-ready-for-whats-coming-after-riemann-breakthrough/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Meta's Chief AI Officer Alexandr Wang sees the recent AI-assisted proof sketch of the Riemann Hypothesis as a clear sign that superintelligence is right around the corner.",
-   "title_ar": "ألكسندر وانغ من Meta يحذر من أن قطاع الذكاء الاصطناعي ليس مستعداً لما هو قادم بعد إنجاز Riemann"
   },
   "the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks": {
    "at": "2026-11-26T12:00:44.889835+00:00",
@@ -9426,17 +9404,6 @@
    "score": 0,
    "sources": 1,
    "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US.",
-   "title_ar": ""
-  },
-  "theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated": {
-   "at": "2026-11-23T14:15:28.309955+00:00",
-   "title": "Jensen Huang is back as Nvidia’s CEO",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1039937/nvidia-ceo-jensen-huang-reinstated",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nvidia has reinstated Jensen Huang as its CEO.",
    "title_ar": ""
   },
   "theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay": {
@@ -10077,17 +10044,6 @@
    "summary": "An Nvidia robotics engineer that quit in response to Jensen Huang's resignation says he \"may have moved too quickly\" now that CEO is back in charge.",
    "title_ar": ""
   },
-  "tomshardware.com/tech-industry/nvidia-reinstates-jensen-huang-as-ceo-following-unanimous-vote-by-company-board-11-day-exit-from-company-saw-stock-prices-fall-by-24-percent-after-affair-scandal": {
-   "at": "2026-11-23T14:15:28.309955+00:00",
-   "title": "Nvidia reinstates Jensen Huang as CEO following unanimous vote by company board",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/nvidia-reinstates-jensen-huang-as-ceo-following-unanimous-vote-by-company-board-11-day-exit-from-company-saw-stock-prices-fall-by-24-percent-after-affair-scandal",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nvidia has reinstated Jensen Huang.",
-   "title_ar": ""
-  },
   "tomshardware.com/tech-industry/policy/lawsuit-reveals-trumps-alleged-strong-arming-of-intel-troubled-chipmaker-allegedly-forced-to-give-white-house-10-percent-stake-for-release-of-chips-act-funds": {
    "at": "2026-11-25T17:00:45.687832+00:00",
    "title": "Lawsuit alleges Trump strong-armed Intel",
@@ -10610,7 +10566,7 @@
   "AI": "2026-11-30T13:15:39.733764+00:00",
   "Anime": "2026-11-30T13:45:37.506408+00:00",
   "Games": "2026-11-30T13:00:49.994486+00:00",
-  "Tech": "2026-11-30T14:00:46.354834+00:00"
+  "Tech": "2026-11-30T14:15:43.355675+00:00"
  },
  "digest_day": "2026-11-29",
  "weekly_day": "2026-11-27"
