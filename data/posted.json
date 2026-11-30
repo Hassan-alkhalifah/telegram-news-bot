@@ -23,17 +23,6 @@
    "summary": "RCS is coming to GrapheneOS without Google Messages, as a proof-of-concept app shows how the privacy-focused version Android can implement the messaging standard. more…",
    "title_ar": "نظام GrapheneOS يستعرض خطط توفير دعم تقنية RCS بدون استخدام Google Messages"
   },
-  "9to5google.com/2026/11/23/meta-quest-3s-black-friday-week-2026-deal": {
-   "at": "2026-11-23T22:30:35.881811+00:00",
-   "title": "The $297 Meta Quest 3S deal is finally back in stock",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/23/meta-quest-3s-black-friday-week-2026-deal/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Black Friday week is already giving us lots of surprises, and the previously sold-out Meta Quest 3S deal is now back in stock. more…",
-   "title_ar": "عرض نظارة Meta Quest 3S بسعر 297 دولاراً يعود للتوفر في المخزون مجدداً"
-  },
   "9to5google.com/2026/11/23/new-google-translate-icon": {
    "at": "2026-11-23T23:30:34.430300+00:00",
    "title": "Google Translate gets a new gradient icon after 11 years",
@@ -1275,6 +1264,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Apple is rolling out the third developer beta for macOS 27.3, ahead of next month’s official release.",
+   "title_ar": ""
+  },
+  "9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store": {
+   "at": "2026-11-30T22:30:37.740661+00:00",
+   "title": "Report: Researchers uncover spyware disguised as a diagnostics app on the App Store",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/",
+   "score": 0,
+   "sources": 1,
+   "summary": "404 Media reports that Apple has removed an app from the App Store after security researchers discovered that it contained spyware capable of recording ambient audio, tracking users’ locations, and…",
    "title_ar": ""
   },
   "9to5mac.com/2026/11/30/should-revamped-iphone-notifications-allow-us-to-block-promos-poll": {
@@ -3850,6 +3850,17 @@
    "sources": 1,
    "summary": "Keep your search history without giving Google yet more data.",
    "title_ar": ""
+  },
+  "engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months": {
+   "at": "2026-11-30T22:30:37.740661+00:00",
+   "title": "A spyware app was reportedly on the App Store for six months",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
+   "score": 2,
+   "sources": 2,
+   "summary": "UltraMob could access an iPhone's mic, photos, videos and even WhatsApp chats.",
+   "title_ar": "تقارير تفيد بأن تطبيق برمجية تجسس كان متواجداً على متجر App Store لمدة ستة أشهر"
   },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
    "at": "2026-11-30T18:00:56.961060+00:00",
@@ -7910,17 +7921,6 @@
    "summary": "The IWGB says efforts will continue, but with only 25% of Rockstar workers voting in favor, there's a long way to go.",
    "title_ar": ""
   },
-  "pcgamer.com/movies-tv/god-of-war-laufey-star-deborah-ann-woll-will-reprise-the-role-in-amazons-god-of-war-show": {
-   "at": "2026-11-23T22:30:35.881811+00:00",
-   "title": "God of War: Laufey star Deborah Ann Woll will reprise the role in Amazon's God of War show",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/movies-tv/god-of-war-laufey-star-deborah-ann-woll-will-reprise-the-role-in-amazons-god-of-war-show/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Woll will portray Faye, the \"mysterious\" wife of Kratos and mother of Atreus.",
-   "title_ar": ""
-  },
   "pcgamer.com/software/ai/as-the-us-treasury-suffers-a-cybersecurity-breach-its-chief-tech-guy-is-vibecoding-a-civilization-clone": {
    "at": "2026-11-25T19:10:24.127315+00:00",
    "title": "As the US Treasury suffers a cybersecurity breach, its chief tech guy is vibecoding a Civilization clone",
@@ -9152,17 +9152,6 @@
    "sources": 1,
    "summary": "The UK Parliament is turning up the pressure on Anthropic.",
    "title_ar": "البرلمان البريطاني يطالب بتقرير أمان METR غير محجوب بعد أن حَجَبَت Anthropic معظم الأدلة"
-  },
-  "theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated": {
-   "at": "2026-11-23T22:30:35.881811+00:00",
-   "title": "Trump engineered a risky comeback for Jensen Huang",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-   "score": 0,
-   "sources": 1,
-   "summary": "After Nvidia's board accepted Jensen Huang's resignation as CEO, following reports that Huang had an affair with an alleged Chinese spy, President Donald Trump, too, appeared to submit to the new…",
-   "title_ar": ""
   },
   "theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": {
    "at": "2026-11-30T19:30:41.319283+00:00",
@@ -10423,7 +10412,7 @@
   "AI": "2026-11-30T21:45:30.749887+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-11-30T22:26:03.293713+00:00",
-  "Tech": "2026-11-30T21:30:40.787617+00:00"
+  "Tech": "2026-11-30T22:30:37.740661+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
