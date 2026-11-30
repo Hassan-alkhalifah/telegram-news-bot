@@ -78,17 +78,6 @@
    "summary": "Get a gorgeous new TCL Designer Series Picture Frame TV with Google TV built-in for as low as $649.99 during the company’s Black Friday week sales. more…",
    "title_ar": "خصومات تصل إلى 800 دولار على تلفزيونات Picture Frame من TCL المزودة بنظام Google TV هذا الأسبوع"
   },
-  "9to5google.com/2026/11/23/youtube-custom-icons-ios-tv-return": {
-   "at": "2026-11-23T22:00:42.983752+00:00",
-   "title": "YouTube’s iconic iOS app icon may soon return with new customizable icons [Gallery]",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/23/youtube-custom-icons-ios-tv-return/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The iconic YouTube app icon that looked like a retro TV found on iOS might be making a comeback, with new customizable icons showing up behind the scenes of a new YouTube update. more…",
-   "title_ar": "أيقه ՄYouTube الشهيرة لتطبيق iOS قد تعود قريبًا مع أيقونات جديدة قابلة للتخصيص [معرض الصور]"
-  },
   "9to5google.com/2026/11/24/amazon-tv-black-friday-sale-2026": {
    "at": "2026-11-25T04:00:43.912140+00:00",
    "title": "This $199 Amazon TV is an easy choice for your guest bedroom",
@@ -572,17 +561,6 @@
    "sources": 1,
    "summary": "Apple Pay is a go-to feature for iPhone users when shopping in stores, online, and in apps.",
    "title_ar": "خدمة Apple Pay تصبح أفضل مع أربعة مزايا جديدة والمزيد"
-  },
-  "9to5mac.com/2026/11/23/chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models": {
-   "at": "2026-11-23T22:00:42.983752+00:00",
-   "title": "ChatGPT expands GPT-6.2 Sol as OpenAI sets retirement date for two models",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/11/23/chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models/",
-   "score": 0,
-   "sources": 1,
-   "summary": "OpenAI is bringing GPT-6.2 Sol to the Chat tab in ChatGPT today, less than a week after the model debuted in Work and Codex .",
-   "title_ar": ""
   },
   "9to5mac.com/2026/11/23/ios-27-2-just-upgraded-apple-photos-in-two-ways-heres-whats-new": {
    "at": "2026-11-24T00:30:36.710944+00:00",
@@ -1233,6 +1211,17 @@
    "summary": "Today Apple Music Replay debuted , and for the first time, Apple Podcasts has launched its own Replay feature too.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/11/30/apple-releases-beta-3-for-ipados-27-3-watchos-27-3-and-more": {
+   "at": "2026-11-30T22:00:45.063363+00:00",
+   "title": "Apple releases beta 3 for iPadOS 27.3, watchOS 27.3, and more",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/11/30/apple-releases-beta-3-for-ipados-27-3-watchos-27-3-and-more/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple has just released new beta software for developers, with iPadOS 27.3 beta 3 and more rolling out now for testing. more…",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone": {
    "at": "2026-11-30T21:45:30.749887+00:00",
    "title": "Apple releases iOS 27.3 beta 3 for iPhone",
@@ -1288,6 +1277,17 @@
    "summary": "iOS 27.3 and watchOS 27.3 introduce a powerful new AI feature on compatible hardware: Siri Recap.",
    "title_ar": "ميزة الملخص القوية في iOS 27.3 تحصل على ترقيات إضافية قريباً، وفقاً لتسريبات"
   },
+  "9to5mac.com/2026/11/30/macos-27-3-beta-3-now-available-heres-whats-coming": {
+   "at": "2026-11-30T22:00:45.063363+00:00",
+   "title": "macOS 27.3 beta 3 now available, here’s what’s coming",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/11/30/macos-27-3-beta-3-now-available-heres-whats-coming/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple is rolling out the third developer beta for macOS 27.3, ahead of next month’s official release.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/11/30/should-revamped-iphone-notifications-allow-us-to-block-promos-poll": {
    "at": "2026-11-30T12:15:37.356573+00:00",
    "title": "Should revamped iPhone notifications allow us to block promos? [Poll]",
@@ -1298,6 +1298,17 @@
    "sources": 1,
    "summary": "Way back in 2020, I wrote a feature request asking for more finely grained control over notifications .",
    "title_ar": "هل يجب أن تسمح إشعارات iPhone المجددة لنا بحظر العروض الترويجية؟ [استطلاع رأي]"
+  },
+  "9to5mac.com/2026/11/30/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out": {
+   "at": "2026-11-30T22:00:45.063363+00:00",
+   "title": "Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/11/30/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out/",
+   "score": 0,
+   "sources": 1,
+   "summary": "In addition to releasing the third developer betas across multiple OS 27.3 platforms, Apple is rolling out the third developer RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4.",
+   "title_ar": ""
   },
   "9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch": {
    "at": "2026-11-30T13:30:43.457214+00:00",
@@ -6315,6 +6326,17 @@
    "summary": "A new report reveals that GTA 6 is the biggest physical launch in the UK since 2019, generating £32 million in revenue within three days.",
    "title_ar": "تقارير تفيد بأن GTA 6 هي أكبر إطلاق لأقراص الألعاب في المملكة المتحدة منذ عام 2019"
   },
+  "insider-gaming.com/gta-6-game-awards-players-voice": {
+   "at": "2026-11-30T22:00:45.063363+00:00",
+   "title": "GTA 6 Highlights Game Awards Players’ Voice Category",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://insider-gaming.com/gta-6-game-awards-players-voice/",
+   "score": 3,
+   "sources": 2,
+   "summary": "Despite some pushback after GTA 6's initial GOTY nomination, players now seem to agree it belongs based on fan-voted TGA category.",
+   "title_ar": "لعبة GTA 6 تتصدر فئة صوت اللاعبين في حفل The Game Awards"
+  },
   "insider-gaming.com/gta-6-patch-notes": {
    "at": "2026-11-25T16:30:36.722871+00:00",
    "title": "Grand Theft Auto 6 Patch Notes: Latest Update and Full Patch History (November 2026)",
@@ -8053,6 +8075,17 @@
    "summary": "GTA 6 update 1.003.000 patch notes revealed.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/11/here-are-the-28-games-thatll-lose-to-a-gacha-game-in-the-game-awards-players-voice": {
+   "at": "2026-11-30T22:00:45.063363+00:00",
+   "title": "Here Are the 28 Games That'll Lose to a Gacha Game in The Game Awards' Player's Voice",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/11/here-are-the-28-games-thatll-lose-to-a-gacha-game-in-the-game-awards-players-voice",
+   "score": 0,
+   "sources": 1,
+   "summary": "Will it be Genshin Impact or Wuthering Waves this year?",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/11/hollow-knight-silksong-dlc-news-and-exciting-reveals-from-dev-team-cherry-coming-this-week": {
    "at": "2026-11-25T18:15:30.732103+00:00",
    "title": "Hollow Knight: Silksong DLC News and 'Exciting' Reveals from Dev Team Cherry Coming This Week",
@@ -8227,17 +8260,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Set for 28th October 2027 on PS5.",
-   "title_ar": ""
-  },
-  "techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal": {
-   "at": "2026-11-23T22:00:42.983752+00:00",
-   "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-   "score": 0,
-   "sources": 1,
-   "summary": "\"The mistake has been corrected,\" Elon Musk chimed in.",
    "title_ar": ""
   },
   "techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios": {
@@ -10356,7 +10378,7 @@
  "topic_last_posted": {
   "AI": "2026-11-30T21:45:30.749887+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
-  "Games": "2026-11-30T21:15:32.588604+00:00",
+  "Games": "2026-11-30T22:00:45.063363+00:00",
   "Tech": "2026-11-30T21:30:40.787617+00:00"
  },
  "digest_day": "2026-11-30",
