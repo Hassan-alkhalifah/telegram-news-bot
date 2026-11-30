@@ -628,17 +628,6 @@
    "summary": "Apple plans to launch new Product(RED) versions of AirPods Max and the HomePod mini 2, according to a new Bloomberg report .",
    "title_ar": "تقرير: آبل ستطلق قريباً إصدارات (Product(RED)) من منتجين"
   },
-  "9to5mac.com/2026/11/23/apple-tv-announces-timberlake-series-coming-soon": {
-   "at": "2026-11-23T14:45:33.706042+00:00",
-   "title": "Apple TV announces TIMBERLAKE series coming soon",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/23/apple-tv-announces-timberlake-series-coming-soon/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Apple TV ( now $6.99/month for limited time ) has just announced a four-part documentary event series on Justin Timberlake that’s premiering next month.",
-   "title_ar": "Apple TV تعلن عن مسلسل TIMBERLAKE القادم قريباً"
-  },
   "9to5mac.com/2026/11/23/apple-wallet-id-support-coming-soon-to-connecticut": {
    "at": "2026-11-23T16:45:30.148249+00:00",
    "title": "The latest on Apple Wallet ID support in long-promised three states",
@@ -2432,6 +2421,17 @@
    "summary": "Huang’s allies enlisted Trump and Vance to pressure Nvidia’s board into taking him back.",
    "title_ar": ""
   },
+  "arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions": {
+   "at": "2026-11-30T14:45:36.342683+00:00",
+   "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+   "title_ar": "OpenAI تقول إن Apple تحاول سحق طموحاتها في مجال الأجهزة"
+  },
   "crunchyroll.com/news/latest/2026/11/23/akane-banashi-season-2-anime-january-9-2027-premiere": {
    "at": "2026-11-23T16:30:44.151198+00:00",
    "title": "Akane-banashi Season 2 Anime Premieres on January 9, 2027",
@@ -3004,6 +3004,17 @@
    "summary": "The world premiere screening will be held at Comic Con Experience 2026",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/11/30/gegege-no-kitaro-fifth-anime-adaptation-20th-anniversary-short-film": {
+   "at": "2026-11-30T14:45:36.342683+00:00",
+   "title": "GeGeGe no Kitaro Celebrates Fifth Anime Adaptation's 20th Anniversary with New Short Film",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/11/30/gegege-no-kitaro-fifth-anime-adaptation-20th-anniversary-short-film",
+   "score": 0,
+   "sources": 1,
+   "summary": "The \"101st episode\" will premiere in fall 2027",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/11/30/golden-kamuy-live-action-drama-karafuto-pursuit-arc-new-teaser-trailer-bz-theme-song": {
    "at": "2026-11-30T04:45:32.003324+00:00",
    "title": "Golden Kamuy Live-Action Drama Karafuto Pursuit Arc Releases New Teaser Trailer Featuring B'z Theme Song",
@@ -3036,6 +3047,17 @@
    "sources": 1,
    "summary": "The new arc will be available on Crunchyroll, starting on January 9",
    "title_ar": "أنمي MASHLE: MAGIC AND MUSCLES في موسمه الثالث يشاركنا العرض الدعائي لشخصية Lévis Rosequartz والملصق البصري"
+  },
+  "crunchyroll.com/news/latest/2026/11/30/pokemon-evergreen-music-video-naoko-yamada-official-hige-dandism-madhouse": {
+   "at": "2026-11-30T14:45:36.342683+00:00",
+   "title": "Pokémon Teams up With Acclaimed Anime Director Naoko Yamada for Special Music Video",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://crunchyroll.com/news/latest/2026/11/30/pokemon-evergreen-music-video-naoko-yamada-official-hige-dandism-madhouse",
+   "score": 1,
+   "sources": 1,
+   "summary": "Official HIGE DANdism sing the song “Evergreen” for the video",
+   "title_ar": "Pokémon تتعاونกับ مخرجة الأنمي الشهيرة Naoko Yamada لفيديو موسيقي خاص"
   },
   "crunchyroll.com/news/quizzes/2026/11/23/anime-crosswords-puzzles-vol-82": {
    "at": "2026-11-23T15:00:46.538114+00:00",
@@ -7855,17 +7877,6 @@
    "summary": "The IWGB says efforts will continue, but with only 25% of Rockstar workers voting in favor, there's a long way to go.",
    "title_ar": ""
   },
-  "pcgamer.com/hardware/graphics-cards/jensen-huang-has-been-reinstated-as-nvidia-ceo-i-take-this-responsibility-with-the-greatest-humility-and-renewed-commitment": {
-   "at": "2026-11-23T14:45:33.706042+00:00",
-   "title": "Jensen Huang has been reinstated as Nvidia CEO: 'I take this responsibility with the greatest humility and renewed commitment'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-has-been-reinstated-as-nvidia-ceo-i-take-this-responsibility-with-the-greatest-humility-and-renewed-commitment/",
-   "score": 0,
-   "sources": 1,
-   "summary": "That was quick.",
-   "title_ar": ""
-  },
   "pcgamer.com/hardware/graphics-cards/trump-praises-jensen-huangs-reinstatement-as-nvidia-ceo-calls-him-a-great-patriot-and-national-treasure-while-musk-says-the-mistake-has-been-corrected": {
    "at": "2026-11-23T15:15:29.725530+00:00",
    "title": "Trump praises Jensen Huang's reinstatement as Nvidia CEO, calls him a 'great patriot and national treasure,' while Musk says 'the mistake has been corrected'",
@@ -8007,17 +8018,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Action (not) required.",
-   "title_ar": ""
-  },
-  "pushsquare.com/news/2026/11/first-gta-6-ps5-patch-live-now-get-all-the-details-here": {
-   "at": "2026-11-23T14:45:33.706042+00:00",
-   "title": "First GTA 6 PS5 Patch Live Now, Get All the Details Here",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/11/first-gta-6-ps5-patch-live-now-get-all-the-details-here",
-   "score": 0,
-   "sources": 1,
-   "summary": "Rolling launch across PS5 consoles.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/11/god-of-war-laufey-star-will-reprise-role-for-live-action-tv-show": {
@@ -10440,17 +10440,6 @@
    "summary": "The reinstated Nvidia CEO acknowledged violating the company’s code of conduct and said he had made some “very serious personal mistakes.”",
    "title_ar": ""
   },
-  "wired.com/story/jensen-huang-is-back-as-nvidia-ceo": {
-   "at": "2026-11-23T14:45:33.706042+00:00",
-   "title": "Jensen Huang Is Back as Nvidia CEO",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The company’s board of directors has reinstated Huang a little more than a week after the CEO resigned amid allegations of multiple affairs, including with a direct report.",
-   "title_ar": ""
-  },
   "wired.com/story/jensen-huang-nvidia-us-national-security-risks": {
    "at": "2026-11-24T23:45:31.954412+00:00",
    "title": "Jensen Huang’s Return Shows Nvidia Is Too Big to Police",
@@ -10486,8 +10475,8 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-30T13:15:39.733764+00:00",
-  "Anime": "2026-11-30T13:45:37.506408+00:00",
+  "AI": "2026-11-30T14:45:36.342683+00:00",
+  "Anime": "2026-11-30T14:45:36.342683+00:00",
   "Games": "2026-11-30T13:00:49.994486+00:00",
   "Tech": "2026-11-30T14:30:40.740080+00:00"
  },
