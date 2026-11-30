@@ -45,17 +45,6 @@
    "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
    "title_ar": "ما الجديد في تحديثات نظام Google لشهر نوفمبر 2026 لنظام Android [تحديث]"
   },
-  "9to5google.com/2026/11/23/tcls-picture-frame-tvs-with-google-tv-are-up-to-800-off-this-week": {
-   "at": "2026-11-23T22:45:29.024901+00:00",
-   "title": "TCL’s Picture Frame TVs with Google TV are up to $800 off this week",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/23/tcls-picture-frame-tvs-with-google-tv-are-up-to-800-off-this-week/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Get a gorgeous new TCL Designer Series Picture Frame TV with Google TV built-in for as low as $649.99 during the company’s Black Friday week sales. more…",
-   "title_ar": "خصومات تصل إلى 800 دولار على تلفزيونات Picture Frame من TCL المزودة بنظام Google TV هذا الأسبوع"
-  },
   "9to5google.com/2026/11/24/amazon-tv-black-friday-sale-2026": {
    "at": "2026-11-25T04:00:43.912140+00:00",
    "title": "This $199 Amazon TV is an easy choice for your guest bedroom",
@@ -1166,6 +1155,17 @@
    "sources": 1,
    "summary": "Apple announced today that it has struck deals with many news publishers to upgrade Siri AI with information from sources like Associated Press , The Atlantic , CNN , The Washington Post , and a lot…",
    "title_ar": "أبل تععلن عن ترقية ذكاء Siri الاصطناعي لدمج الأخبار من العديد من الناشرين"
+  },
+  "9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3": {
+   "at": "2026-11-30T22:45:36.003548+00:00",
+   "title": "Apple enables Siri AI on HomePod mini 2 with iOS 27.3 beta 3",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3/",
+   "score": 0,
+   "sources": 1,
+   "summary": "With today’s release of iOS 27.3 beta 3 and audioOS 27.3 beta 3, Apple has finally enabled Siri AI support on the HomePod mini 2, just over a month after the device hit stores.",
+   "title_ar": ""
   },
   "9to5mac.com/2026/11/30/apple-music-replay-2026-now-available-highlight-reel": {
    "at": "2026-11-30T16:00:46.371396+00:00",
@@ -4544,6 +4544,17 @@
    "summary": "CI Games has announced that Lords of the Fallen II is coming in April 2027, meaning it's been delayed again.",
    "title_ar": ""
   },
+  "gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree": {
+   "at": "2026-11-30T22:45:36.003548+00:00",
+   "title": "Man Claims To Be Jason From GTA 6 After Unhinged Crime Spree",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gamespot.com/articles/man-claims-to-be-jason-from-gta-6-after-unhinged-crime-spree/",
+   "score": 5,
+   "sources": 3,
+   "summary": "It's implied whenever you play a Grand Theft Auto game that you shouldn't try this at home, but one Washington DC-area man appeared to take things too far.",
+   "title_ar": "شخص يدعي أنه Jason من لعبة GTA 6 بعد سلسلة جرائم جنونية"
+  },
   "gamespot.com/articles/playstation-plus-essential-free-games-for-december-2026": {
    "at": "2026-11-25T16:45:40.966411+00:00",
    "title": "PlayStation Plus Free Games For December 2026 Revealed",
@@ -6227,6 +6238,17 @@
    "summary": "CD Projekt Red expects a leap between The Witcher 3 and 4 that is comparable to the one between GTA 5 and 6.",
    "title_ar": ""
   },
+  "ign.com/articles/thief-behind-real-life-robberies-uses-name-of-gta-6-protagonist-jason-duval-during-thanksgiving-day-crime-spree": {
+   "at": "2026-11-30T22:45:36.003548+00:00",
+   "title": "Thief Behind Real-Life Robberies Uses Name of GTA 6 Protagonist Jason Duval as an Alias During Thanksgiving Day Crime Spree",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/thief-behind-real-life-robberies-uses-name-of-gta-6-protagonist-jason-duval-during-thanksgiving-day-crime-spree",
+   "score": 0,
+   "sources": 1,
+   "summary": "A man who identified himself as GTA 6 protagonist Jason Duval has been charged with several felonies after going on a Thanksgiving crime spree.",
+   "title_ar": ""
+  },
   "ign.com/articles/todd-howard-promises-the-elder-scrolls-6-sentinel-progress-is-moving-at-a-really-good-clip-says-bethesda-is-where-it-planned-to-be": {
    "at": "2026-11-29T19:45:38.875122+00:00",
    "title": "Todd Howard Promises The Elder Scrolls 6: Sentinel Progress Is Moving 'at a Really Good Clip,' Says Bethesda Is Where It 'Planned to Be'",
@@ -6754,6 +6776,17 @@
    "sources": 1,
    "summary": "‘All this for the crime of being cute and huggable’",
    "title_ar": "حظر بدلات الفرو، صائدو الفرو، وعملية إنقاذ فوضوية: ما الذي يحدث حقاً مع مجتمع الفرو في لعبة GTA 6"
+  },
+  "kotaku.com/grand-theft-auto-6-gta-6-jason-duval-crimes-arrest-2001001952": {
+   "at": "2026-11-30T22:45:36.003548+00:00",
+   "title": "Man Commits GTA-Style Crime Spree And Says He’s ‘Jason Duval’ When He’s Caught",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/grand-theft-auto-6-gta-6-jason-duval-crimes-arrest-2001001952",
+   "score": 0,
+   "sources": 1,
+   "summary": "Busted",
+   "title_ar": ""
   },
   "kotaku.com/grand-theft-auto-6-gta6-npc-fight-back-car-hijack-2001000086": {
    "at": "2026-11-24T19:45:28.568888+00:00",
@@ -9175,6 +9208,17 @@
    "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace.",
    "title_ar": "الرئيس التنفيذي لشركة Anthropic لا يزال يدعو إلى إيقاف الذكاء الاصطناعي مؤقتاً"
   },
+  "theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit": {
+   "at": "2026-11-30T22:45:36.003548+00:00",
+   "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee.",
+   "title_ar": "OpenAI ترد بدعوى قضائية ضد Apple بتهمة سرقة أسرار تجارية زعمًا"
+  },
   "theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach": {
    "at": "2026-11-30T20:45:29.239556+00:00",
    "title": "The College Board says SAT test taker data was breached with help from AI",
@@ -10409,9 +10453,9 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-30T21:45:30.749887+00:00",
+  "AI": "2026-11-30T22:45:36.003548+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
-  "Games": "2026-11-30T22:26:03.293713+00:00",
+  "Games": "2026-11-30T22:45:36.003548+00:00",
   "Tech": "2026-11-30T22:30:37.740661+00:00"
  },
  "digest_day": "2026-11-30",
