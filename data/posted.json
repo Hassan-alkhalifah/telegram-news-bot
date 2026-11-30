@@ -3180,17 +3180,6 @@
    "summary": "The struggle in GTA6 is both real and virtual.",
    "title_ar": ""
   },
-  "engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau": {
-   "at": "2026-11-23T21:30:33.327316+00:00",
-   "title": "New leaks reveal the iPhone 18e will have a redesigned camera plateau",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/",
-   "score": 2,
-   "sources": 1,
-   "summary": "We've also got further confirmation the iPhone Air 2 will have a second camera lens.",
-   "title_ar": "تسريبات جديدة تكشف أن iPhone 18e سيأتي بتصميم جديد لمنصة الكاميرا"
-  },
   "engadget.com/2325979/iphone-update-improves-carplay-experience": {
    "at": "2026-11-28T16:30:36.254366+00:00",
    "title": "Why updating your iPhone can improve your CarPlay experience",
@@ -3818,6 +3807,17 @@
    "summary": "Jagex temporarily took login servers offline after it detected unauthorized access to some systems.",
    "title_ar": ""
   },
+  "engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse": {
+   "at": "2026-11-30T21:30:40.787617+00:00",
+   "title": "Perplexity hit with class action lawsuit over Comet browser's privacy lapse",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The legal action revolves around the effectiveness of Comet's Browsing History Access Setting toggle.",
+   "title_ar": "شركة Perplexity تواجه دعوى قضائية جماعية بسبب ثغرة تتعلق بالخصوصية في متصفح Comet"
+  },
   "engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs": {
    "at": "2026-11-30T21:15:32.588604+00:00",
    "title": "Google is adding a new way to opt out of its AI training programs",
@@ -4432,6 +4432,17 @@
    "score": 0,
    "sources": 1,
    "summary": "One of the most talked-about characters in GTA 6 outside of Jason and Lucia has been Mandy , a woman who tries to seduce Jason early in the game.",
+   "title_ar": ""
+  },
+  "gamespot.com/articles/heavy-rain-dev-hit-with-layoffs-during-troubled-production-on-star-wars-game": {
+   "at": "2026-11-30T21:30:40.787617+00:00",
+   "title": "Heavy Rain Dev Hit With Layoffs During Troubled Production On Star Wars Game",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/heavy-rain-dev-hit-with-layoffs-during-troubled-production-on-star-wars-game/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Developers for the in-production narrative game Star Wars Eclipse have been laid off by studio Quantic Dream, according to a report.",
    "title_ar": ""
   },
   "gamespot.com/articles/is-gta-6-too-easy-rockstar-weighs-in": {
@@ -7701,17 +7712,6 @@
    "summary": "The industry is finding new milestones to measure GTA 6's success.",
    "title_ar": ""
   },
-  "pcgamer.com/games/grand-theft-auto/the-grand-theft-auto-6-hacker-who-was-hospitalized-in-2023-has-been-released-on-parole-with-a-warning-not-to-do-it-again": {
-   "at": "2026-11-23T21:30:33.327316+00:00",
-   "title": "The Grand Theft Auto 6 hacker who was hospitalized in 2023 has been released on parole with a warning not to do it again",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/the-grand-theft-auto-6-hacker-who-was-hospitalized-in-2023-has-been-released-on-parole-with-a-warning-not-to-do-it-again/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Following his guilty plea, Arion Kurtaj was given a seven-year sentence but released \"on license\" with a warning and restrictions to his online activity..",
-   "title_ar": ""
-  },
   "pcgamer.com/games/mass-effect/mass-effect-writer-says-as-a-fan-i-would-have-been-happy-with-the-solution-they-came-up-with-for-me3s-endings-in-me-universe": {
    "at": "2026-11-24T17:15:31.648321+00:00",
    "title": "Mass Effect writer says 'as a fan I would have been happy with the solution' they came up with for ME3's endings in ME Universe",
@@ -9120,17 +9120,6 @@
    "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported…",
    "title_ar": "منظمة The College Board تقرر أن بيانات المتقدمين لاختبار SAT تم اختراقها بمساعدة الذكاء الاصطناعي"
   },
-  "theverge.com/entertainment/1040699/ted-lasso-season-5-apple-tv": {
-   "at": "2026-11-23T21:30:33.327316+00:00",
-   "title": "Apple renews Ted Lasso for season 5",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/entertainment/1040699/ted-lasso-season-5-apple-tv",
-   "score": 0,
-   "sources": 1,
-   "summary": "One of Apple's biggest shows is sticking around for at least one more season.",
-   "title_ar": ""
-  },
   "theverge.com/entertainment/1041362/tidal-ai-music-ban": {
    "at": "2026-11-24T17:45:30.670879+00:00",
    "title": "Tidal will start banning AI-generated music next month",
@@ -10357,7 +10346,7 @@
   "AI": "2026-11-30T21:00:45.286805+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-11-30T21:15:32.588604+00:00",
-  "Tech": "2026-11-30T20:45:29.239556+00:00"
+  "Tech": "2026-11-30T21:30:40.787617+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
