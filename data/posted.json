@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/23/ai-mode-wallet-gemini": {
-   "at": "2026-11-23T17:45:29.489626+00:00",
-   "title": "AI Mode adding Google Drive, Wallet, & Gemini app integration",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/23/ai-mode-wallet-gemini/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Personal Intelligence in AI Mode is expanding today with Google Drive, Wallet, and even Gemini app integrations. more…",
-   "title_ar": "وضع الذكاء الاصطناعي يضيف تكاملاً مع Google Drive وWallet وتطبيق Gemini"
-  },
   "9to5google.com/2026/11/23/antigravity-gemini-4-carbon": {
    "at": "2026-11-23T21:45:27.685382+00:00",
    "title": "Gemini 4 Carbon is now available in Google Antigravity for AI Pro",
@@ -1331,6 +1320,17 @@
    "sources": 1,
    "summary": "As expected, Apple has today officially released its new lineup of (RED) products, combining striking looks with fundraising for the global effort to end AIDS.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/11/30/ios-27-3-adds-two-factor-authentication-redesign-heres-whats-new": {
+   "at": "2026-11-30T17:45:30.738806+00:00",
+   "title": "iOS 27.3 adds two-factor authentication redesign, here’s what’s new",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/11/30/ios-27-3-adds-two-factor-authentication-redesign-heres-whats-new/",
+   "score": 1,
+   "sources": 1,
+   "summary": "iOS 27.3 is currently in beta and launches to all users very soon .",
+   "title_ar": "iOS 27.3 يضيف إعادة تصميم للمصادقة الثنائية، إليك ما هو جديد"
   },
   "9to5mac.com/2026/11/30/ios-27-3s-powerful-recap-feature-is-getting-more-upgrades-soon-per-leak": {
    "at": "2026-11-30T16:15:28.698759+00:00",
@@ -3895,6 +3895,17 @@
    "summary": "Apple Podcasts Replay is available for the first time as well.",
    "title_ar": ""
   },
+  "engadget.com/2331109/amazon-ai-workspace-launches-docs-sheets-and-slides-apps": {
+   "at": "2026-11-30T17:45:30.738806+00:00",
+   "title": "Amazon's AI workspace launches docs, sheets and slides apps",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2331109/amazon-ai-workspace-launches-docs-sheets-and-slides-apps/",
+   "score": 0,
+   "sources": 1,
+   "summary": "AWS' Quick Docs will be available in December, with Quick Sheets and Quick Slides coming a month later.",
+   "title_ar": ""
+  },
   "eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map": {
    "at": "2026-11-30T13:00:49.994486+00:00",
    "title": "Todd Howard confirms The Elder Scrolls 6: Sentinel definitely takes place in Hammerfell, insists Bethesda's progress is \"where we planned to be\"",
@@ -4962,6 +4973,17 @@
    "summary": "Apple announced the HomePod mini 2 in October, which comes in five colors: white, blue, green, pink, and midnight.",
    "title_ar": ""
   },
+  "gsmarena.com/apple_introduces_new_product_red_device_lineup_-news-75702.php": {
+   "at": "2026-11-30T17:45:30.738806+00:00",
+   "title": "Apple introduces new Product (Red) device lineup",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/apple_introduces_new_product_red_device_lineup_-news-75702.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple introduced its new Product (Red) collection today, which includes versions of the Watch Series 12, AirPods Max 2, AirPods Pro 3, HomePod mini 2 and AirTag FineWoven Key Ring.",
+   "title_ar": ""
+  },
   "gsmarena.com/apple_is_running_macos_on_ipads_internally_new_report_claims-news-75641.php": {
    "at": "2026-11-26T00:15:29.183388+00:00",
    "title": "Apple is running macOS on iPads internally, new report claims",
@@ -5796,17 +5818,6 @@
    "score": 3,
    "sources": 2,
    "summary": "Rockstar is teaming up with Panini America to bring the hunt for GTA 6 trading cards to life.",
-   "title_ar": ""
-  },
-  "ign.com/articles/gta-6-hacker-free-after-time-served-over-2022-cyber-attack": {
-   "at": "2026-11-23T17:45:29.489626+00:00",
-   "title": "Judge Lets Hacker Behind Massive GTA 6 Leak of 2022 Go Free With a Warning: 'Don't Let This Happen Again'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/gta-6-hacker-free-after-time-served-over-2022-cyber-attack",
-   "score": 0,
-   "sources": 1,
-   "summary": "The hacker behind the massive GTA 6 leak in September 2022 has been released on license with a strong warning from the judge.",
    "title_ar": ""
   },
   "ign.com/articles/gta-6-leaker-cyberleek-reportedly-releases-exe-file-for-xbox-build-sparking-concern-an-unofficial-pc-port-could-be-around-the-corner": {
@@ -10445,7 +10456,7 @@
   "AI": "2026-11-30T17:15:31.064379+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-11-30T17:30:42.409275+00:00",
-  "Tech": "2026-11-30T16:45:35.280323+00:00"
+  "Tech": "2026-11-30T17:45:30.738806+00:00"
  },
  "digest_day": "2026-11-29",
  "weekly_day": "2026-11-27"
