@@ -45,17 +45,6 @@
    "summary": "RCS is coming to GrapheneOS without Google Messages, as a proof-of-concept app shows how the privacy-focused version Android can implement the messaging standard. more…",
    "title_ar": "نظام GrapheneOS يستعرض خطط توفير دعم تقنية RCS بدون استخدام Google Messages"
   },
-  "9to5google.com/2026/11/23/kodak-slidetag-android-iphone-e-ink-tracker": {
-   "at": "2026-11-23T21:15:26.278479+00:00",
-   "title": "Kodak SlideTag is a $35 Android & iPhone tracker with an E-Ink display to show your photos and more [Gallery]",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/11/23/kodak-slidetag-android-iphone-e-ink-tracker/",
-   "score": 0,
-   "sources": 1,
-   "summary": "AirTag-like trackers for Android and iPhone are everywhere nowadays, but Kodak’s new SlideTag steps it up with a built-in E-Ink display that can show off your photos, widgets, and more along with…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/11/23/meta-quest-3s-black-friday-week-2026-deal": {
    "at": "2026-11-23T22:30:35.881811+00:00",
    "title": "The $297 Meta Quest 3S deal is finally back in stock",
@@ -584,17 +573,6 @@
    "summary": "It’s almost time.",
    "title_ar": "Spotify تؤكد أن ميزة Wrapped 2026 قادمة قريباً، ومن المحتمل أن تكون هذا الأسبوع"
   },
-  "9to5mac.com/2026/11/23/apple-announces-ted-lasso-season-5-is-coming": {
-   "at": "2026-11-23T21:15:26.278479+00:00",
-   "title": "Apple announces Ted Lasso season 5 is coming",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/11/23/apple-announces-ted-lasso-season-5-is-coming/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple TV ( now $6.99/month for limited time ) has just announced that Ted Lasso will return for season 5.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/11/23/apple-pay-is-getting-even-better-with-four-new-features": {
    "at": "2026-11-24T00:45:30.955684+00:00",
    "title": "Apple Pay just got even better with four new features and more",
@@ -638,17 +616,6 @@
    "sources": 1,
    "summary": "Alarms are one of the most important iPhone features, and iOS 27 offers a key feature that should help your alarm actually wake you: a new volume setting for alarms that’s independent of other…",
    "title_ar": "نظام iOS 17 يمنح آيفون ميزة تنبيه افتقدها طويلاً"
-  },
-  "9to5mac.com/2026/11/23/kodak-slidetag-e-ink-iphone-tracker-airtag": {
-   "at": "2026-11-23T21:15:26.278479+00:00",
-   "title": "Kodak SlideTag is a $35 AirTag alternative with an E-Ink display for your photos",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/23/kodak-slidetag-e-ink-iphone-tracker-airtag/",
-   "score": 5,
-   "sources": 3,
-   "summary": "Offering support for iPhone and Android’s tracking networks, the new Kodak SlideTag offers the neat added functionality over an AirTag of being able to show your photos and more on an E-Ink display…",
-   "title_ar": "Kodak SlideTag هو بديل لـ AirTag بسعر 35 دولاراً مع شاشة الحبر الإلكتروني لصورك"
   },
   "9to5mac.com/2026/11/23/these-are-my-two-must-have-iphone-duo-accessories": {
    "at": "2026-11-24T01:30:35.432889+00:00",
@@ -3202,17 +3169,6 @@
    "summary": "That big catch is that this monitor's refresh rate only gets that high in HD mode.",
    "title_ar": "شاشة Samsung Odyssey G6 G60H هي أول شاشة ألعاب بمعدل 1100 هرتز في العالم"
   },
-  "engadget.com/2325598/kodak-slidetag-combines-a-digital-photo-frame-and-an-airtag": {
-   "at": "2026-11-23T21:15:26.278479+00:00",
-   "title": "Kodak's SlideTag combines a digital photo frame and an AirTag",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2325598/kodak-slidetag-combines-a-digital-photo-frame-and-an-airtag/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The SlideTag will come in a blind box with nine fun designs.",
-   "title_ar": ""
-  },
   "engadget.com/2325713/grand-theft-auto": {
    "at": "2026-11-24T07:45:28.900502+00:00",
    "title": "Grand Theft Auto 6 is really about the death of the American Dream",
@@ -3531,6 +3487,17 @@
    "sources": 1,
    "summary": "WhatsApp's newest public beta includes the ability to create stickers with sounds.",
    "title_ar": "WhatsApp تختبر ملصقات أصوات"
+  },
+  "engadget.com/2328106/apple-calendar-ios-27-3-new-features": {
+   "at": "2026-11-30T21:15:32.588604+00:00",
+   "title": "Apple Calendar users are getting two new features with iOS 27.3",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The update moves Calendar's main buttons and expands what Siri AI can do with it.",
+   "title_ar": ""
   },
   "engadget.com/2328122/nothings-ear-note-is-a-pair-of-earbuds-with-built-in-ai-notetaking": {
    "at": "2026-11-25T16:15:41.912830+00:00",
@@ -3851,6 +3818,17 @@
    "summary": "Jagex temporarily took login servers offline after it detected unauthorized access to some systems.",
    "title_ar": ""
   },
+  "engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs": {
+   "at": "2026-11-30T21:15:32.588604+00:00",
+   "title": "Google is adding a new way to opt out of its AI training programs",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Keep your search history without giving Google yet more data.",
+   "title_ar": ""
+  },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
    "at": "2026-11-30T18:00:56.961060+00:00",
    "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
@@ -4125,6 +4103,17 @@
    "sources": 1,
    "summary": "If you've played the first 20 minutes or so of Grand Theft Auto 6 , you'll know there's a hugely significant plot revelation there - one Rockstar somehow managed to keep entirely secret until the…",
    "title_ar": "مدير Rockstar \"ممتن للغاية\" للحفاظ على سرية مفاجأة التمهيد الكبير في لعبة GTA 6 - ويكشف أن قصة Tomás كان يمكن أن تكون مختلفة تماماً"
+  },
+  "eurogamer.net/gta6-album-breaking-records-billboard": {
+   "at": "2026-11-30T21:15:32.588604+00:00",
+   "title": "Even GTA 6: The Album is breaking records after becoming the first video game soundtrack to ever top the Billboard charts",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/gta6-album-breaking-records-billboard",
+   "score": 0,
+   "sources": 1,
+   "summary": "GTA 6 's record-breaking success has extended well beyond the game itself.",
+   "title_ar": ""
   },
   "eurogamer.net/hideki-kamiya-konami-truly-insane-castlevania": {
    "at": "2026-11-25T21:30:35.239269+00:00",
@@ -5808,6 +5797,17 @@
    "sources": 2,
    "summary": "GTA 6 players are convinced that Rockstar Games painted a fake tunnel in Vice City just to trick them into ramming into it in a Looney Tunes-style crash.",
    "title_ar": "لاعبو GTA 6 متأكدون من أن Rockstar رسمت نفقاً مزيفاً فقط لخداعهم بحادث على طريقة Looney Tunes"
+  },
+  "ign.com/articles/gta-6-soundtrack-billboard-number-1": {
+   "at": "2026-11-30T21:15:32.588604+00:00",
+   "title": "GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/gta-6-soundtrack-billboard-number-1",
+   "score": 3,
+   "sources": 2,
+   "summary": "GTA 6: The Album is officially the first game soundtrack to land at No.",
+   "title_ar": "قائمة أغاني GTA 6 تصبح أول ألبوم لعبة فيديو يصل إلى المركز الأول رسمياً في Billboard"
   },
   "ign.com/articles/gta-6-update-01003000-out-now-patch-notes": {
    "at": "2026-11-30T12:30:37.127274+00:00",
@@ -9736,17 +9736,6 @@
    "summary": "Jensen Huang says he didn't get special treatment from the government at first Nvidia all-hands meeting since his return — \"there are rumors on the internet that apparently I’m a tech bro, and…",
    "title_ar": ""
   },
-  "tomshardware.com/tech-industry/big-tech/jensen-huang-returns-to-applause-from-employees-at-nvidia-hq-some-employees-reportedly-disgruntled-by-return-saying-this-is-the-worst-outcome": {
-   "at": "2026-11-23T21:15:26.278479+00:00",
-   "title": "Jensen Huang returns to applause from employees at Nvidia HQ",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/jensen-huang-returns-to-applause-from-employees-at-nvidia-hq-some-employees-reportedly-disgruntled-by-return-saying-this-is-the-worst-outcome",
-   "score": 0,
-   "sources": 1,
-   "summary": "Jensen Huang returned to the office after being reinstated to CEO to cheers, according to videos spread on social media.",
-   "title_ar": ""
-  },
   "tomshardware.com/tech-industry/big-tech/nvidia-agrees-to-usd290-million-settlement-over-2018-crypto-mining-gpu-sales-ends-eight-year-investor-lawsuit-without-admitting-wrongdoing": {
    "at": "2026-11-27T11:30:36.307960+00:00",
    "title": "Nvidia agrees to $290 million settlement over 2018 crypto mining GPU sales",
@@ -10367,7 +10356,7 @@
  "topic_last_posted": {
   "AI": "2026-11-30T21:00:45.286805+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
-  "Games": "2026-11-30T20:30:36.597153+00:00",
+  "Games": "2026-11-30T21:15:32.588604+00:00",
   "Tech": "2026-11-30T20:45:29.239556+00:00"
  },
  "digest_day": "2026-11-30",
