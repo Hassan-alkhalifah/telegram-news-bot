@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/23/claude-android-material-3-update": {
-   "at": "2026-11-23T22:15:30.597617+00:00",
-   "title": "Claude rolling out updated Android app with Material 3 Expressive redesign",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/23/claude-android-material-3-update/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Anthropic is rolling out a new Claude app for Android that picks up a Material 3 Expressive redesign. more…",
-   "title_ar": "Claude يطرح تطبيق Android محدثاً بتصميم Material 3 Expressive الجديد"
-  },
   "9to5google.com/2026/11/23/google-meet-web-makes-1080p-streaming-free": {
    "at": "2026-11-23T23:45:28.061890+00:00",
    "title": "Google Meet unlocks 1080p video streaming for all accounts on web",
@@ -4148,6 +4137,17 @@
    "summary": "Action game maestro Hideki Kamiya really wants to make a new Castlevania game with publisher Konami.",
    "title_ar": ""
   },
+  "eurogamer.net/hideo-kojima-od-scary-thought-about-diapers": {
+   "at": "2026-11-30T22:15:42.076491+00:00",
+   "title": "Hideo Kojima's upcoming horror game OD is so scary, the Metal Gear Solid creator thought about giving players diapers",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/hideo-kojima-od-scary-thought-about-diapers",
+   "score": 0,
+   "sources": 1,
+   "summary": "Hideo Kojima 's OD might scare the crap out of you, so the acclaimed game director once considered adding diapers to special editions of the upcoming horror game.",
+   "title_ar": ""
+  },
   "eurogamer.net/hollow-knight-silksong-dlc-livestream-sea-of-sorrows-update": {
    "at": "2026-11-25T16:00:52.553912+00:00",
    "title": "Hollow Knight: Silksong devs announce a livestream for Friday, promise updates on the hotly-anticipated Sea of Sorrow DLC",
@@ -5875,6 +5875,17 @@
    "summary": "GTA 6 is here, and IGN has gathered all of the best (spoiler-free) clips from the world's first weekend with the game.",
    "title_ar": ""
   },
+  "ign.com/articles/hideo-kojima-diapers-horror-game-od": {
+   "at": "2026-11-30T22:15:42.076491+00:00",
+   "title": "Hideo Kojima Considered Including Diapers With a Special Edition of His Horror Game OD",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/hideo-kojima-diapers-horror-game-od",
+   "score": 5,
+   "sources": 3,
+   "summary": "The legendary game developer has revealed he considered including diapers with a special edition of his upcoming horror game, OD",
+   "title_ar": "هideo Kojima فكر في إرفاق حفاضات مع نسخة خاصة من لعبة الرعب الخاصة به OD"
+  },
   "ign.com/articles/hollow-knight-silksong-dev-gets-into-the-direct-business-with-cherry-time-special-presentation": {
    "at": "2026-11-25T17:15:30.148843+00:00",
    "title": "Hollow Knight: Silksong Dev Gets Into the Direct Business With Cherry Time! Special Presentation",
@@ -6016,17 +6027,6 @@
    "score": 0,
    "sources": 1,
    "summary": "GameCube launch title Wave Race: Blue Storm is now available via the Nintendo Switch Online + Expansion Pack service, alongside a long-awaited new feature.",
-   "title_ar": ""
-  },
-  "ign.com/articles/nvidia-ceo-jensen-huang-will-have-to-testify-publicly-before-us-senate": {
-   "at": "2026-11-23T22:15:30.597617+00:00",
-   "title": "Nvidia CEO Jensen Huang Will Have to Testify Publicly Before US Senate",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/nvidia-ceo-jensen-huang-will-have-to-testify-publicly-before-us-senate",
-   "score": 0,
-   "sources": 1,
-   "summary": "Earlier today, Nvidia reinstated Jensen Huang as CEO, after two weeks of scandals involving multiple affairs and a suspected spy.",
    "title_ar": ""
   },
   "ign.com/articles/one-of-gta-6s-best-features-was-actually-planned-for-gta-vice-city-reveals-ex-rockstar-dev": {
@@ -7734,6 +7734,17 @@
    "summary": "The industry is finding new milestones to measure GTA 6's success.",
    "title_ar": ""
   },
+  "pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well": {
+   "at": "2026-11-30T22:15:42.076491+00:00",
+   "title": "Kojima considered including diapers with OD's special edition, because it'll make us do 'not just number one, but number two as well'",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well/",
+   "score": 0,
+   "sources": 1,
+   "summary": "That means pooping and peeing, for the kids at home.",
+   "title_ar": ""
+  },
   "pcgamer.com/games/mass-effect/mass-effect-writer-says-as-a-fan-i-would-have-been-happy-with-the-solution-they-came-up-with-for-me3s-endings-in-me-universe": {
    "at": "2026-11-24T17:15:31.648321+00:00",
    "title": "Mass Effect writer says 'as a fan I would have been happy with the solution' they came up with for ME3's endings in ME Universe",
@@ -8260,17 +8271,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Set for 28th October 2027 on PS5.",
-   "title_ar": ""
-  },
-  "techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios": {
-   "at": "2026-11-23T22:15:30.597617+00:00",
-   "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Think you know where the market is headed?",
    "title_ar": ""
   },
   "techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race": {
@@ -10378,7 +10378,7 @@
  "topic_last_posted": {
   "AI": "2026-11-30T21:45:30.749887+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
-  "Games": "2026-11-30T22:00:45.063363+00:00",
+  "Games": "2026-11-30T22:15:42.076491+00:00",
   "Tech": "2026-11-30T21:30:40.787617+00:00"
  },
  "digest_day": "2026-11-30",
