@@ -584,6 +584,17 @@
    "summary": "Over the weekend, there was a viral instance of someone’s Google Account being suspended, and the company detailed how it’s working to reduce this issue going forward. more…",
    "title_ar": "Google توسّع التحقق عبر الرسائل النصية القصيرة بشكل ملحوظ للتقليل من تعليق حسابات Google"
   },
+  "9to5google.com/2026/11/30/spotify-confirms-wrapped-2026-drops-soon-probably-this-week": {
+   "at": "2026-11-30T15:00:47.408281+00:00",
+   "title": "Spotify confirms Wrapped 2026 ‘drops soon,’ probably this week",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/11/30/spotify-confirms-wrapped-2026-drops-soon-probably-this-week/",
+   "score": 1,
+   "sources": 1,
+   "summary": "It’s almost time.",
+   "title_ar": "Spotify تؤكد أن ميزة Wrapped 2026 قادمة قريباً، ومن المحتمل أن تكون هذا الأسبوع"
+  },
   "9to5mac.com/2026/11/23/anthropic-launches-new-claude-ship-feature-for-builders": {
    "at": "2026-11-23T20:45:29.714033+00:00",
    "title": "Anthropic launches new Claude Ship feature for builders",
@@ -3059,17 +3070,6 @@
    "summary": "Official HIGE DANdism sing the song “Evergreen” for the video",
    "title_ar": "Pokémon تتعاونกับ مخرجة الأنمي الشهيرة Naoko Yamada لفيديو موسيقي خاص"
   },
-  "crunchyroll.com/news/quizzes/2026/11/23/anime-crosswords-puzzles-vol-82": {
-   "at": "2026-11-23T15:00:46.538114+00:00",
-   "title": "Crunchyroll News Puzzles Vol. 82: Product Testing and Cold Calling",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/quizzes/2026/11/23/anime-crosswords-puzzles-vol-82",
-   "score": 1,
-   "sources": 1,
-   "summary": "Test your anime knowledge with our latest puzzle collection!",
-   "title_ar": ""
-  },
   "engadget.com/2317988/ios-27-automatic-subtitles-simply-turn-off": {
    "at": "2026-11-28T22:45:30.102978+00:00",
    "title": "iOS 27 has automatic subtitles, but you can simply turn them off",
@@ -3983,17 +3983,6 @@
    "summary": "Grand Theft Auto 6 has just received a big new patch on PlayStation 5 and Xbox Series X/S.",
    "title_ar": ""
   },
-  "eurogamer.net/grand-theft-auto-6-60-fps-glitch-xbox": {
-   "at": "2026-11-23T15:00:46.538114+00:00",
-   "title": "GTA 6 can run at 60fps on Xbox Series X if you use a glitch, but there's a catch",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-60-fps-glitch-xbox",
-   "score": 0,
-   "sources": 1,
-   "summary": "Grand Theft Auto 6 runs at 30 frames-per-second across all the consoles it's currently available on , including the more powerful PlayStation 5 Pro .",
-   "title_ar": ""
-  },
   "eurogamer.net/grand-theft-auto-6-first-week-hours-watched-record": {
    "at": "2026-11-26T15:45:36.078344+00:00",
    "title": "GTA 6 reportedly sets massive livestreaming record, watched more in its first week than Elden Ring, Diablo 4, Valorant, and Lost Ark combined",
@@ -4520,17 +4509,6 @@
    "score": 0,
    "sources": 1,
    "summary": "CI Games has announced that Lords of the Fallen II is coming in April 2027, meaning it's been delayed again.",
-   "title_ar": ""
-  },
-  "gamespot.com/articles/new-hunger-games-movie-blows-past-expectations-after-some-feared-gta-6-could-limit-its-reach": {
-   "at": "2026-11-23T15:00:46.538114+00:00",
-   "title": "New Hunger Games Movie Blows Past Expectations After Some Feared GTA 6 Could Limit Its Reach",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/new-hunger-games-movie-blows-past-expectations-after-some-feared-gta-6-could-limit-its-reach/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The newest Hunger Games movie, Sunrise on the Reaping, had a gigantic opening weekend that exceeded expectations.",
    "title_ar": ""
   },
   "gamespot.com/articles/playstation-plus-essential-free-games-for-december-2026": {
@@ -6588,6 +6566,17 @@
    "score": 0,
    "sources": 1,
    "summary": "There's also a fun reference to Cyclops' iconic 'To me, my X-Men' line",
+   "title_ar": ""
+  },
+  "kotaku.com/bethesda-boss-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-2001001893": {
+   "at": "2026-11-30T15:00:47.408281+00:00",
+   "title": "Bethesda Boss Says ‘Nobody’s Forcing Anybody to Build Anything They Don’t Want To’",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/bethesda-boss-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-2001001893",
+   "score": 0,
+   "sources": 1,
+   "summary": "My 'nobody's forcing anybody' t-shirt has people asking a lot of questions already answered by the shirt",
    "title_ar": ""
   },
   "kotaku.com/cyberpunk-2-cd-projekt-red-the-witcher-4-sirius-gta6-rockstar-2001000233": {
@@ -10478,7 +10467,7 @@
   "AI": "2026-11-30T14:45:36.342683+00:00",
   "Anime": "2026-11-30T14:45:36.342683+00:00",
   "Games": "2026-11-30T13:00:49.994486+00:00",
-  "Tech": "2026-11-30T14:30:40.740080+00:00"
+  "Tech": "2026-11-30T15:00:47.408281+00:00"
  },
  "digest_day": "2026-11-29",
  "weekly_day": "2026-11-27"
