@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/23/google-meet-web-makes-1080p-streaming-free": {
-   "at": "2026-11-23T23:45:28.061890+00:00",
-   "title": "Google Meet unlocks 1080p video streaming for all accounts on web",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/23/google-meet-web-makes-1080p-streaming-free/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Streaming in 1080p will be the default in Google Meet, regardless of whether you pay for Google Workspace.",
-   "title_ar": "Google Meet يتيح بث الفيديو بدقة 1080p لجميع الحسابات على الويب"
-  },
   "9to5google.com/2026/11/23/grapheneos-rcs-support-coming": {
    "at": "2026-11-24T04:57:32.295410+00:00",
    "title": "GrapheneOS shows off how it plans RCS support without Google Messages",
@@ -1221,6 +1210,17 @@
    "sources": 1,
    "summary": "With replacement parts now available to service providers, Apple is reportedly prioritizing repairs over whole-unit replacements for iPhone Duo devices affected by the inner display cracking issue.",
    "title_ar": "تقرير: آبل تتخلل عن استبدال الوحدات بالكامل للشاشات المكسورة في أجهزة iPhone Duo"
+  },
+  "9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion": {
+   "at": "2026-11-30T23:45:37.344327+00:00",
+   "title": "Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Users in the US looking to expand their digital movie and TV show collections can now take advantage of this year’s holiday promotion in the Apple TV app, with a different deal every day for the…",
+   "title_ar": "Apple TV تطلق عروض \"صفقة العطلات اليومية\" التي تستمر لمدة 18 يوماً"
   },
   "9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more": {
    "at": "2026-11-30T14:00:46.354834+00:00",
@@ -10478,7 +10478,7 @@
   "AI": "2026-11-30T23:15:29.819538+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-11-30T22:45:36.003548+00:00",
-  "Tech": "2026-11-30T23:30:39.514096+00:00"
+  "Tech": "2026-11-30T23:45:37.344327+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
