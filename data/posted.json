@@ -6689,6 +6689,17 @@
    "summary": "Not every potential grand theft auto victim will go quietly into the night",
    "title_ar": ""
   },
+  "kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934": {
+   "at": "2026-11-30T18:45:28.556205+00:00",
+   "title": "Grand Theft Auto 6 Is Likely To Only Get Bigger In The Future",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
+   "score": 0,
+   "sources": 1,
+   "summary": "Rockstar isn't going to make you wait a decade to play new GTA content",
+   "title_ar": ""
+  },
   "kotaku.com/grand-theft-auto-6-last-of-us-reference-easter-egg-2001000427": {
    "at": "2026-11-25T19:45:26.581059+00:00",
    "title": "Grand Theft Auto 6 Roasts Naughty Dog For Constantly Repackaging The Last Of Us",
@@ -8194,6 +8205,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Well, duh.",
+   "title_ar": ""
+  },
+  "pushsquare.com/news/2026/11/were-very-happy-with-how-its-looking-bethesda-full-steam-ahead-on-elder-scrolls-6": {
+   "at": "2026-11-30T18:45:28.556205+00:00",
+   "title": "'We're Very Happy with How It's Looking': Bethesda Full Steam Ahead on Elder Scrolls 6",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/11/were-very-happy-with-how-its-looking-bethesda-full-steam-ahead-on-elder-scrolls-6",
+   "score": 0,
+   "sources": 1,
+   "summary": "Sentinel shaping up nicely.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/11/yooka-laylee-and-the-impossible-lair-gets-a-ps5-definitive-edition-out-this-december": {
@@ -10374,6 +10396,17 @@
    "summary": "A new test assumes AI agents can go rogue—and asks whether they can resist temptation.",
    "title_ar": "Anthropic تبتكر مصيدة للعسل لجذب وكلاء الذكاء الاصطناعي نحو السلوك الخاطئ"
   },
+  "wired.com/story/anthropic-lattice-post-quantum-encryption-research": {
+   "at": "2026-11-30T18:45:28.556205+00:00",
+   "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+   "title_ar": "اطمئن، Anthropic لم تقسر التشفير على الأرجح. لكنها قد تشكل تهديداً بعد حقبة الحوسبة الكمومية"
+  },
   "wired.com/story/jensen-huang-apologizes-to-nvidia-employees-in-first-all-hands-since-his-return": {
    "at": "2026-11-24T18:00:40.032240+00:00",
    "title": "Jensen Huang Apologizes to Nvidia Employees in First All-Hands Since His Return",
@@ -10409,7 +10442,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-30T18:00:56.961060+00:00",
+  "AI": "2026-11-30T18:45:28.556205+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-11-30T18:15:29.333466+00:00",
   "Tech": "2026-11-30T18:30:41.088804+00:00"
