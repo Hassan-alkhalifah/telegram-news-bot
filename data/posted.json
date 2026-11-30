@@ -1310,6 +1310,17 @@
    "summary": "Apple announced today that it has struck deals with many news publishers to upgrade Siri AI with information from sources like Associated Press , The Atlantic , CNN , The Washington Post , and a lot…",
    "title_ar": "أبل تععلن عن ترقية ذكاء Siri الاصطناعي لدمج الأخبار من العديد من الناشرين"
   },
+  "9to5mac.com/2026/11/30/apple-music-replay-2026-now-available-highlight-reel": {
+   "at": "2026-11-30T16:00:46.371396+00:00",
+   "title": "Apple Music Replay 2026 now available: Highlight Reel, new data, more",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/11/30/apple-music-replay-2026-now-available-highlight-reel/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The full-year Apple Music Replay 2026 recap is now available .",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/11/30/here-are-all-the-new-apple-red-products-airtag-apple-watch-homepod-and-more": {
    "at": "2026-11-30T14:00:46.354834+00:00",
    "title": "Here are all the new Apple (RED) products – AirTag, Apple Watch, HomePod, and more",
@@ -8724,6 +8735,17 @@
    "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of…",
    "title_ar": ""
   },
+  "techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier": {
+   "at": "2026-11-30T16:00:46.371396+00:00",
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+   "score": 4,
+   "sources": 2,
+   "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+   "title_ar": "Anthropic تؤؤجل نموذج الذكاء الاصطناعي القادم الخاص بها بينما يدعو Amodei إلى سن قوانين لإبطاء النماذج المتطورة"
+  },
   "techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard": {
    "at": "2026-11-30T15:30:41.665697+00:00",
    "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
@@ -8821,6 +8843,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Anthropic CEO Dario Amodei is pushing back on an Axios report saying some employees believe humanity will hand power to superintelligent systems.",
+   "title_ar": ""
+  },
+  "the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation": {
+   "at": "2026-11-30T16:00:46.371396+00:00",
+   "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams.",
    "title_ar": ""
   },
   "the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development": {
@@ -9086,17 +9119,6 @@
    "sources": 1,
    "summary": "The UK Parliament is turning up the pressure on Anthropic.",
    "title_ar": "البرلمان البريطاني يطالب بتقرير أمان METR غير محجوب بعد أن حَجَبَت Anthropic معظم الأدلة"
-  },
-  "the-decoder.com/us-spies-tracked-nvidia-scandal-figures-ties-to-chinese-intelligence-for-over-a-year": {
-   "at": "2026-11-23T16:00:44.821504+00:00",
-   "title": "US spies tracked Nvidia scandal figure's ties to Chinese intelligence for over a year",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/us-spies-tracked-nvidia-scandal-figures-ties-to-chinese-intelligence-for-over-a-year/",
-   "score": 1,
-   "sources": 1,
-   "summary": "US intelligence agencies tracked contacts between Alice Huang and China's Ministry of State Security for over a year, the New York Times reports.",
-   "title_ar": ""
   },
   "theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated": {
    "at": "2026-11-23T22:30:35.881811+00:00",
@@ -10431,7 +10453,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-30T15:15:28.409028+00:00",
+  "AI": "2026-11-30T16:00:46.371396+00:00",
   "Anime": "2026-11-30T15:30:41.665697+00:00",
   "Games": "2026-11-30T13:00:49.994486+00:00",
   "Tech": "2026-11-30T15:45:31.589570+00:00"
