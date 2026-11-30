@@ -2278,6 +2278,17 @@
    "summary": "Announced at franchise's event with teaser on Sunday",
    "title_ar": ""
   },
+  "animenewsnetwork.com/news/2026-11-30/klab-announces-entry-to-ai-generated-vertical-short-form-animation-production-with-1st-title-magic-/.244320": {
+   "at": "2026-11-30T09:30:46.548540+00:00",
+   "title": "KLab Announces Entry to AI-Generated Vertical Short-Form Animation Production With 1st Title Magic thief RAN",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-11-30/klab-announces-entry-to-ai-generated-vertical-short-form-animation-production-with-1st-title-magic-/.244320",
+   "score": 1,
+   "sources": 1,
+   "summary": "Magic thief RAN short scheduled for release between 2026, 2027 in over 100 countries worldwide",
+   "title_ar": "شركة KLab تععلن دخولها مجال إنتاج الرسوم المتحركة القصيرة العمودية المُولّدة بالذكاء الاصطناعي مع عنوانها الأول Magic thief RAN"
+  },
   "arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair": {
    "at": "2026-11-23T14:15:28.309955+00:00",
    "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
@@ -4113,6 +4124,17 @@
    "score": 0,
    "sources": 1,
    "summary": "There's a chill in the air and a snowman (plastic) at the end of the street, meaning winter is firmly upon us.",
+   "title_ar": ""
+  },
+  "eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6": {
+   "at": "2026-11-30T09:30:46.548540+00:00",
+   "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
+   "score": 0,
+   "sources": 1,
+   "summary": "The focus might be on Grand Theft Auto 6 at the moment, but Red Dead Redemption 2 just broke its all-time peak concurrent player record on Steam.",
    "title_ar": ""
   },
   "eurogamer.net/red-dead-redemption-movie-tv-rights-100-million-usd-no-gta": {
@@ -10465,7 +10487,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-11-29T21:30:41.998238+00:00",
-  "Anime": "2026-11-30T08:45:38.799092+00:00",
+  "Anime": "2026-11-30T09:30:46.548540+00:00",
   "Games": "2026-11-30T01:45:29.463086+00:00",
   "Tech": "2026-11-30T09:00:48.781726+00:00"
  },
