@@ -23,17 +23,6 @@
    "summary": "RCS is coming to GrapheneOS without Google Messages, as a proof-of-concept app shows how the privacy-focused version Android can implement the messaging standard. more…",
    "title_ar": "نظام GrapheneOS يستعرض خطط توفير دعم تقنية RCS بدون استخدام Google Messages"
   },
-  "9to5google.com/2026/11/23/new-google-translate-icon": {
-   "at": "2026-11-23T23:30:34.430300+00:00",
-   "title": "Google Translate gets a new gradient icon after 11 years",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/23/new-google-translate-icon/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google Translate is the latest first-party app to get a new icon, and it comes 11 years after the last redesign. more…",
-   "title_ar": "Google Translate يحصل على أيقونة متدرجة جديدة بعد 11 عاماً"
-  },
   "9to5google.com/2026/11/23/november-2026-google-system-updates": {
    "at": "2026-11-24T02:45:29.298763+00:00",
    "title": "What’s new in Android’s November 2026 Google System Updates [U]",
@@ -1165,6 +1154,17 @@
    "score": 0,
    "sources": 1,
    "summary": "With today’s release of iOS 27.3 beta 3 and audioOS 27.3 beta 3, Apple has finally enabled Siri AI support on the HomePod mini 2, just over a month after the device hit stores.",
+   "title_ar": ""
+  },
+  "9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving": {
+   "at": "2026-11-30T23:30:39.514096+00:00",
+   "title": "Apple escalates OpenAI lawsuit, alleges ex-hardware VP cloned his work Mac before leaving",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple is escalating its legal battle against OpenAI, filing a proposed amended complaint on Monday.",
    "title_ar": ""
   },
   "9to5mac.com/2026/11/30/apple-music-replay-2026-now-available-highlight-reel": {
@@ -5215,6 +5215,17 @@
    "summary": "Last month Counterpoint Research (CR) told us that the Q3 smartphone market dropped 20%, and today the firm has published its breakdown of sales share by operating system for the same quarter.",
    "title_ar": "iOS و HarmonyOS تكسبان أرضاً مع وصول حصة Android في الربع الثالث إلى أدنى مستوياتها على الإطلاق"
   },
+  "gsmarena.com/iphone_18_and_iphone_18e_may_share_more_of_their_build_than_expected-news-75706.php": {
+   "at": "2026-11-30T23:30:39.514096+00:00",
+   "title": "iPhone 18 and iPhone 18e may share more of their build than expected",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_may_share_more_of_their_build_than_expected-news-75706.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Earlier this month, a tipster on Weibo said the iPhone 18 and iPhone 18e would share a 6.3-inch screen and a 4,430 mAh battery.",
+   "title_ar": "قد يتشارك هاتفا iPhone 18 و iPhone 18e في تصميم هيكل أكبر من المتوقع"
+  },
   "gsmarena.com/iphone_18_and_iphone_18e_production_reportedly_delayed_again-news-75682.php": {
    "at": "2026-11-27T22:45:28.804735+00:00",
    "title": "iPhone 18 and iPhone 18e production reportedly delayed again",
@@ -5390,17 +5401,6 @@
    "sources": 1,
    "summary": "Samsung announced that it started seeding the One UI 9 Watch update to the Galaxy Watch8 series.",
    "title_ar": ""
-  },
-  "gsmarena.com/samsung_details_the_tech_behind_the_galaxy_smarttag3s_longer_finding_range-news-75596.php": {
-   "at": "2026-11-23T23:15:39.480052+00:00",
-   "title": "Samsung details the tech behind the Galaxy SmartTag3's longer finding range",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/samsung_details_the_tech_behind_the_galaxy_smarttag3s_longer_finding_range-news-75596.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Samsung announced the Galaxy SmartTag3 back in late September, and the tracker went on sale in the US earlier this month.",
-   "title_ar": "سامسونج توضح التقنية الكامنة وراء نطاق البحث الأطول في Galaxy SmartTag3"
   },
   "gsmarena.com/samsung_drops_free_galaxy_z_screen_protector_replacements_in_us-news-75693.php": {
    "at": "2026-11-30T15:45:31.589570+00:00",
@@ -8009,6 +8009,17 @@
    "summary": "US politicians on both sides of the aisle are reeling.",
    "title_ar": ""
   },
+  "pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from": {
+   "at": "2026-11-30T23:30:39.514096+00:00",
+   "title": "Valve cancels Steam Next Fest planned for February because of 'substantial increase in games' on the platform, makes no mention of where they're all coming from",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Improvements enabling Steam to deal with the deluge will hopefully be in place in time for the June 2027 event.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/11/ace-combat-8s-online-season-2-adds-new-missions-and-aircraft-next-month-on-ps5": {
    "at": "2026-11-24T14:45:29.801702+00:00",
    "title": "Ace Combat 8's Online Season 2 Adds New Missions & Aircraft Next Month on PS5",
@@ -10297,17 +10308,6 @@
    "summary": "GTA 6's in-game trading cards are getting a physical release this December",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/one-of-gta-6s-most-elaborate-easter-eggs-has-been-solved": {
-   "at": "2026-11-23T23:30:34.430300+00:00",
-   "title": "One of GTA 6’s most elaborate Easter eggs has been solved",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/one-of-gta-6s-most-elaborate-easter-eggs-has-been-solved/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A YouTuber has discovered one of GTA 6's biggest secrets",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/playstation-plus-games-for-december-include-tony-hawks-pro-skater-34": {
    "at": "2026-11-25T22:30:38.562593+00:00",
    "title": "PlayStation Plus games for December include Tony Hawk’s Pro Skater 3+4",
@@ -10478,7 +10478,7 @@
   "AI": "2026-11-30T23:15:29.819538+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-11-30T22:45:36.003548+00:00",
-  "Tech": "2026-11-30T23:00:42.216875+00:00"
+  "Tech": "2026-11-30T23:30:39.514096+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
