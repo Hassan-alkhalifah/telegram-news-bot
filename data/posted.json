@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/23/grapheneos-rcs-support-coming": {
-   "at": "2026-11-24T04:57:32.295410+00:00",
-   "title": "GrapheneOS shows off how it plans RCS support without Google Messages",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/23/grapheneos-rcs-support-coming/",
-   "score": 1,
-   "sources": 1,
-   "summary": "RCS is coming to GrapheneOS without Google Messages, as a proof-of-concept app shows how the privacy-focused version Android can implement the messaging standard. more…",
-   "title_ar": "نظام GrapheneOS يستعرض خطط توفير دعم تقنية RCS بدون استخدام Google Messages"
-  },
   "9to5google.com/2026/11/24/amazon-tv-black-friday-sale-2026": {
    "at": "2026-11-25T04:00:43.912140+00:00",
    "title": "This $199 Amazon TV is an easy choice for your guest bedroom",
@@ -1210,6 +1199,17 @@
    "sources": 1,
    "summary": "With replacement parts now available to service providers, Apple is reportedly prioritizing repairs over whole-unit replacements for iPhone Duo devices affected by the inner display cracking issue.",
    "title_ar": "تقرير: آبل تتخلل عن استبدال الوحدات بالكامل للشاشات المكسورة في أجهزة iPhone Duo"
+  },
+  "9to5mac.com/2026/11/30/apple-tv-comedy-from-ted-lasso-creator-hailed-as-tvs-funniest-show-in-return": {
+   "at": "2026-12-01T05:00:48.263219+00:00",
+   "title": "Apple TV comedy from Ted Lasso creator hailed as ‘TV’s funniest show’ in return",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/11/30/apple-tv-comedy-from-ted-lasso-creator-hailed-as-tvs-funniest-show-in-return/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple TV ( now only $6.99 for Cyber Monday ) debuts a new season of Bad Monkey this week from the co-creator of Ted Lasso and Shrinking, and critics call it a “must-see.” Here a roundup of the first…",
+   "title_ar": "مسلسل كوميدي من Apple TV لمبتكر Ted Lasso يُشادة به كأضحك برنامج تلفزيوني عند عودته"
   },
   "9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion": {
    "at": "2026-11-30T23:45:37.344327+00:00",
@@ -7503,17 +7503,6 @@
    "summary": "\"Switch 2 is clearly getting left behind\".",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/11/pikmin-4-switch-2-edition-plus-dandori-academy-x-tetris-99-event-announced-unlock-a-special-theme": {
-   "at": "2026-11-24T04:45:30.647286+00:00",
-   "title": "Pikmin 4 Switch 2 Edition + Dandori Academy X Tetris 99 Event Announced, Unlock A Special Theme",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.nintendolife.com/news/2026/11/pikmin-4-switch-2-edition-plus-dandori-academy-x-tetris-99-event-announced-unlock-a-special-theme",
-   "score": 2,
-   "sources": 1,
-   "summary": "Dropping later this week.",
-   "title_ar": "الإعلان عن إصدار Pikmin 4 Switch 2 Edition + Dandori Academy X Tetris 99 مع حدث لفتح سمة خاصة"
-  },
   "nintendolife.com/news/2026/11/pokemon-winds-and-waves-release-date-speculation-rises-from-gap-in-anime-scheduling": {
    "at": "2026-11-27T13:30:37.366163+00:00",
    "title": "Pokémon Winds & Waves Release Date Speculation Rises From Gap In Anime Scheduling",
@@ -10434,7 +10423,7 @@
   "AI": "2026-12-01T00:45:28.246606+00:00",
   "Anime": "2026-12-01T04:15:38.481046+00:00",
   "Games": "2026-12-01T03:00:45.396338+00:00",
-  "Tech": "2026-12-01T04:45:29.894306+00:00"
+  "Tech": "2026-12-01T05:00:48.263219+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
