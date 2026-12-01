@@ -12,17 +12,6 @@
    "summary": "RCS is coming to GrapheneOS without Google Messages, as a proof-of-concept app shows how the privacy-focused version Android can implement the messaging standard. more…",
    "title_ar": "نظام GrapheneOS يستعرض خطط توفير دعم تقنية RCS بدون استخدام Google Messages"
   },
-  "9to5google.com/2026/11/23/november-2026-google-system-updates": {
-   "at": "2026-11-24T02:45:29.298763+00:00",
-   "title": "What’s new in Android’s November 2026 Google System Updates [U]",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/23/november-2026-google-system-updates/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
-   "title_ar": "ما الجديد في تحديثات نظام Google لشهر نوفمبر 2026 لنظام Android [تحديث]"
-  },
   "9to5google.com/2026/11/24/amazon-tv-black-friday-sale-2026": {
    "at": "2026-11-25T04:00:43.912140+00:00",
    "title": "This $199 Amazon TV is an easy choice for your guest bedroom",
@@ -1485,17 +1474,6 @@
    "sources": 1,
    "summary": "Kaori Maeda, Yūko Natsuyoshi, more star in romcom debuting in 2027",
    "title_ar": "الكشف عن طاقم عمل أنمي Jimoto no Ijimekko-tachi ni Shikaeshi Shiyō to Shitara في فيديو جديد"
-  },
-  "animenewsnetwork.com/news/2026-11-23/manga-creator-tsukasa-sei-dies/.244102": {
-   "at": "2026-11-24T02:30:38.432647+00:00",
-   "title": "Manga Creator Tsukasa Sei Dies",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-23/manga-creator-tsukasa-sei-dies/.244102",
-   "score": 1,
-   "sources": 1,
-   "summary": "Sei serialized Mukashi wa Yokatta manga in Shonen Jump+ in 2023",
-   "title_ar": "وفاة مؤلف المانغا Tsukasa Sei"
   },
   "animenewsnetwork.com/news/2026-11-23/psyren-tv-anime-adds-6-cast-members/.244142": {
    "at": "2026-11-24T03:30:39.033348+00:00",
@@ -5016,6 +4994,17 @@
    "sources": 1,
    "summary": "Apple has revamped its iOS notification system several times over the years, including the infamous AI-generated notification summaries that were introduced with iOS 18.",
    "title_ar": "تقرير: شركة Apple تعمل على إعادة تصميم الإشعارات مرة أخرى مع نظام iOS 28"
+  },
+  "gsmarena.com/apple_responds_to_uks_authorities_over_opening_its_nfc_payments_to_other_competitors-news-75703.php": {
+   "at": "2026-12-01T02:45:36.881758+00:00",
+   "title": "Apple responds to UK's authorities over opening its NFC payments to other competitors",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/apple_responds_to_uks_authorities_over_opening_its_nfc_payments_to_other_competitors-news-75703.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "After the EU forced Apple to open up its NFC payment system to third-party banking apps, the UK's Competition and Markets Authority (CMA) is trying to do the same.",
+   "title_ar": "Apple ترد على السلطات البريطانية بشأن فتح مدفوعات NFC أمام المنافسين الآخرين"
   },
   "gsmarena.com/case_maker_leaks_galaxy_s27_series_cases_in_handson_video-news-75638.php": {
    "at": "2026-11-25T21:45:27.047916+00:00",
@@ -10412,7 +10401,7 @@
   "AI": "2026-12-01T00:45:28.246606+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-12-01T02:30:35.966885+00:00",
-  "Tech": "2026-12-01T02:15:32.834298+00:00"
+  "Tech": "2026-12-01T02:45:36.881758+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
