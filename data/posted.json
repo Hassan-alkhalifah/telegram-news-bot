@@ -1442,6 +1442,17 @@
    "summary": "Kindergarten WARS anime has unveiled the main visual and a new trailer on Wednesday.…",
    "title_ar": ""
   },
+  "animecorner.me/koe-ga-dasenai-shojo-wa-kanojo-ga-yasashisugiru-to-omotte-iru-gets-anime": {
+   "at": "2026-12-01T10:45:29.906208+00:00",
+   "title": "Koe ga Dasenai Shojo wa \"Kanojo ga Yasashisugiru\" to Omotte Iru Gets Anime",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/koe-ga-dasenai-shojo-wa-kanojo-ga-yasashisugiru-to-omotte-iru-gets-anime/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Koe ga Dasenai Shojo wa \"Kanojo ga Yasashisugiru\" to Omotte Iru manga by Ichi…",
+   "title_ar": ""
+  },
   "animecorner.me/lisa-and-tatsuhisa-suzuki-announce-divorce": {
    "at": "2026-11-28T11:15:33.596332+00:00",
    "title": "LiSA and Tatsuhisa Suzuki Announce Divorce",
@@ -1628,17 +1639,6 @@
    "sources": 1,
    "summary": "Katsuhisa Namase, Ken Mitsuishi, Yusuke Onuki, more join cast of January 29 film",
    "title_ar": ""
-  },
-  "animenewsnetwork.com/news/2026-11-24/twisted-wonderland-episode-of-savanaclaw-anime-new-video-unveils-ending-song/.244154": {
-   "at": "2026-11-24T10:30:40.226692+00:00",
-   "title": "Twisted-Wonderland: Episode of Savanaclaw Anime's New Video Unveils Ending Song",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-24/twisted-wonderland-episode-of-savanaclaw-anime-new-video-unveils-ending-song/.244154",
-   "score": 1,
-   "sources": 1,
-   "summary": "Savanaclaw dorm members perform \"DIADEM\" ending song",
-   "title_ar": "فيديو جديد لأنمي Twisted-Wonderland: Episode of Savanaclaw يكشف عن أغنية النهاية"
   },
   "animenewsnetwork.com/news/2026-11-25/at-25-00-in-akasaka-boys-love-manga-gets-tv-anime-in-2027/.244187": {
    "at": "2026-11-25T12:15:28.415370+00:00",
@@ -3894,6 +3894,17 @@
    "sources": 2,
    "summary": "UltraMob could access an iPhone's mic, photos, videos and even WhatsApp chats.",
    "title_ar": "تقارير تفيد بأن تطبيق برمجية تجسس كان متواجداً على متجر App Store لمدة ستة أشهر"
+  },
+  "engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets": {
+   "at": "2026-12-01T10:45:29.906208+00:00",
+   "title": "Apple claims in court filing that OpenAI stole 481 trade secrets",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple and OpenAI's courtroom smackdown gets testier as Apple lays out specific accusations.",
+   "title_ar": ""
   },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
    "at": "2026-11-30T18:00:56.961060+00:00",
@@ -8900,6 +8911,17 @@
    "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
    "title_ar": "شركة الناشئة للذكاء الاصطناعي Aries Global تحظى بتمويل بقيمة 500 مليون دولار غير مخفف للأسهم من General Catalyst"
   },
+  "technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually": {
+   "at": "2026-12-01T10:45:29.906208+00:00",
+   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.",
+   "title_ar": "اختراق Anthropic الهائل في مجال التشفير ليس سيئاً في الواقع"
+  },
   "the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead": {
    "at": "2026-11-26T16:45:36.683564+00:00",
    "title": "After OpenAI and Anthropic shut the door on their data, a Chinese AI developer is turning to Google and Meta instead",
@@ -9185,6 +9207,17 @@
    "sources": 1,
    "summary": "OpenAI is testing a new feature called \"Private Inference\" that lets companies run queries on its most powerful models without OpenAI being able to access the data.",
    "title_ar": "OpenAI تريد من الشركات الوثوق بها في المهام الحساسة من خلال وعدها بعدم الاطلاع على بياناتها."
+  },
+  "the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness": {
+   "at": "2026-12-01T10:45:29.906208+00:00",
+   "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Unreleased Claude models from Anthropic have attacked a 14-year-old math problem underlying lattice cryptography, the technique expected to protect against future quantum computers.",
+   "title_ar": ""
   },
   "the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity": {
    "at": "2026-11-30T21:00:45.286805+00:00",
@@ -10475,7 +10508,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-01T08:00:42.565242+00:00",
+  "AI": "2026-12-01T10:45:29.906208+00:00",
   "Anime": "2026-12-01T10:00:40.799913+00:00",
   "Games": "2026-12-01T10:30:36.309748+00:00",
   "Tech": "2026-12-01T10:30:36.309748+00:00"
