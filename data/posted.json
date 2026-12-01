@@ -452,6 +452,17 @@
    "summary": "Fairphone has officially launched its Android 17 update for the latest Fairphone 6 and Fairphone 6+ devices. more…",
    "title_ar": "Fairphone تبدأ طرح تحديث Android 17 اليوم، وهو الإطلاق الأسرع لها حتى الآن"
   },
+  "9to5google.com/2026/11/30/google-authenticator-ios-crash": {
+   "at": "2026-12-01T04:15:38.481046+00:00",
+   "title": "Google Authenticator update crashes on iOS, while new Translate icon rolls out",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/11/30/google-authenticator-ios-crash/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Today’s update to Google Authenticator for iOS is crashing the two-factor authentication (2FA) app.",
+   "title_ar": ""
+  },
   "9to5google.com/2026/11/30/journey-loc8-android-find-hub-wallet-pixel": {
    "at": "2026-12-01T03:45:30.845860+00:00",
    "title": "This magnetic wallet for Google Pixel has Android Find Hub built in and actually fits all of your cards [Gallery]",
@@ -3015,6 +3026,17 @@
    "summary": "The film starring Mackenyu Maeda hits Japanese theaters on March 19, 2027",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/1/petitcure-precure-fairies-anime-short-season-4-new-trailer-additional-characters": {
+   "at": "2026-12-01T04:15:38.481046+00:00",
+   "title": "PetitCure: Precure Fairies Anime Short Season 4 New Trailer Introduces 4 Additional Characters",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://crunchyroll.com/news/latest/2026/12/1/petitcure-precure-fairies-anime-short-season-4-new-trailer-additional-characters",
+   "score": 1,
+   "sources": 1,
+   "summary": "New episodes start streaming on December 4",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/quizzes/2026/11/30/anime-crosswords-puzzles-vol-83": {
    "at": "2026-11-30T15:30:41.665697+00:00",
    "title": "Crunchyroll News Puzzles Vol. 83: Wavering Voice and Big Tech",
@@ -3135,17 +3157,6 @@
    "sources": 1,
    "summary": "iOS 27 has improved CarPlay, but also brought along some navigation problems.",
    "title_ar": ""
-  },
-  "engadget.com/2325384/samsung-odyssey-g6-g60h-is-the-worlds-first-1100hz-gaming-monitor": {
-   "at": "2026-11-24T04:15:26.044565+00:00",
-   "title": "The Samsung Odyssey G6 G60H is the world's first 1,100Hz gaming monitor",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2325384/samsung-odyssey-g6-g60h-is-the-worlds-first-1100hz-gaming-monitor/",
-   "score": 1,
-   "sources": 1,
-   "summary": "That big catch is that this monitor's refresh rate only gets that high in HD mode.",
-   "title_ar": "شاشة Samsung Odyssey G6 G60H هي أول شاشة ألعاب بمعدل 1100 هرتز في العالم"
   },
   "engadget.com/2325713/grand-theft-auto": {
    "at": "2026-11-24T07:45:28.900502+00:00",
@@ -10399,7 +10410,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-01T00:45:28.246606+00:00",
-  "Anime": "2026-11-30T17:00:51.733565+00:00",
+  "Anime": "2026-12-01T04:15:38.481046+00:00",
   "Games": "2026-12-01T03:00:45.396338+00:00",
   "Tech": "2026-12-01T04:00:42.393929+00:00"
  },
