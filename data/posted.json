@@ -518,17 +518,6 @@
    "summary": "iOS 27 brought new features to Apple Wallet , Maps , Notes , Messages , and more —and it includes key upgrades for the Mail app too.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/11/24/leaks-say-apple-has-four-special-edition-products-launching-next-week-in-red": {
-   "at": "2026-11-24T16:45:29.292029+00:00",
-   "title": "Leaks say Apple has four special edition products launching next week in red",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/11/24/leaks-say-apple-has-four-special-edition-products-launching-next-week-in-red/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple has had a busy fall for new products, but leaks indicate next week will bring another launch, with special edition Product(RED) versions of AirPods Max 2, HomePod mini 2, and more coming. more…",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/11/24/tiktok-is-currently-down-for-some-users": {
    "at": "2026-11-25T01:45:30.129699+00:00",
    "title": "TikTok is currently down for some users",
@@ -4720,6 +4709,17 @@
    "summary": "While everyone was full of turkey after the Thanksgiving holiday, developer Jagex was working to contain a data breach that exposed the emails and (potentially) passwords of RuneScape players.",
    "title_ar": ""
   },
+  "gamespot.com/articles/the-latest-kirby-is-on-a-game-key-card-and-players-have-some-thoughts": {
+   "at": "2026-12-01T16:45:33.590564+00:00",
+   "title": "The Latest Kirby Is On A Game-Key Card, And Players Have Some Thoughts",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/the-latest-kirby-is-on-a-game-key-card-and-players-have-some-thoughts/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The exciting news that Kirby and the World Beyond has a release date has been marred for some Nintendo devotees due to the nature of its physical edition.",
+   "title_ar": ""
+  },
   "gamespot.com/articles/the-witcher-4-wants-to-be-the-gta-6-of-the-witcher-franchise": {
    "at": "2026-11-25T14:45:38.247297+00:00",
    "title": "The Witcher 4 Wants To Be The GTA 6 Of The Witcher Franchise",
@@ -6546,6 +6546,17 @@
    "summary": "The Legend of Zelda: Ocarina of Time remake players who somehow went almost 30 years without having the big Sheik reveal spoiled are now seeing it for the first time, and their reactions are…",
    "title_ar": "لاعبو نسخة الإعادة لـ The Legend of Zelda: Ocarina of Time يشهدون الكشف عن شخصية Sheik لأول مرة وردود أفعالهم لا تقدر بثمن"
   },
+  "ign.com/articles/the-studio-season-2-release-date-guest-star-emma-stone-madonna-asap-rocky-channing-tatum": {
+   "at": "2026-12-01T16:45:33.590564+00:00",
+   "title": "The Studio Season 2 Gets Release Date, First Trailer, and Celeb Guest Star Lineup",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/the-studio-season-2-release-date-guest-star-emma-stone-madonna-asap-rocky-channing-tatum",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Studio Season 2 has its debut trailer, a release date on Apple TV, and plenty of celebrity guest stars.",
+   "title_ar": ""
+  },
   "ign.com/articles/the-witcher-3-and-assassins-creed-reset-player-expectations-for-open-world-action-rpgs-so-the-fable-reboot-devs-had-to-look-beyond-the-original-trilogy-for-inspiration": {
    "at": "2026-11-25T20:00:41.983196+00:00",
    "title": "The Witcher 3 and Assassin's Creed 'Reset Player Expectations' for Open-World Action RPGs, So the Fable Reboot Devs Had to Look Beyond the Original Trilogy for Inspiration",
@@ -8240,17 +8251,6 @@
    "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
    "title_ar": ""
   },
-  "pcgamer.com/games/grand-theft-auto/gta-6-is-great-because-of-all-its-murderous-npcs-not-in-spite-of-them": {
-   "at": "2026-11-24T16:45:29.292029+00:00",
-   "title": "GTA 6 is great because of all its murderous NPCs, not in spite of them",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-great-because-of-all-its-murderous-npcs-not-in-spite-of-them/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nobody wants to work for their crimes anymore, smh.",
-   "title_ar": ""
-  },
   "pcgamer.com/games/grand-theft-auto/gta-6-recomp-explained": {
    "at": "2026-11-24T22:00:44.054820+00:00",
    "title": "The race to port GTA 6 to PC, explained",
@@ -9373,6 +9373,17 @@
    "summary": "Amazon is also discontinuing its e-book subscriptions, and dropping support for local payment methods.",
    "title_ar": "أمازون تغلق متجر الكتب الإلكترونية Kindle التابع لها في الهند"
   },
+  "techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app": {
+   "at": "2026-12-01T16:45:33.590564+00:00",
+   "title": "Disney+ and Hulu officially merge into one streaming app",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Disney+ and Hulu have officially come together in one app.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome": {
    "at": "2026-12-01T14:30:46.368838+00:00",
    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
@@ -9923,17 +9934,6 @@
    "summary": "X is finally rolling out parental controls that allow parents and guardians to manage teens' accounts on the platform.",
    "title_ar": "منصة X تحصل أخيراً على أولى أدوات الرقابة الأائلية لديه"
   },
-  "theverge.com/policy/1041270/nvidia-megaspeed-commerce-dept-entity-list": {
-   "at": "2026-11-24T16:45:29.292029+00:00",
-   "title": "US Commerce Department adds Megaspeed to trade blacklist as Huang retakes control of Nvidia",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/policy/1041270/nvidia-megaspeed-commerce-dept-entity-list",
-   "score": 0,
-   "sources": 1,
-   "summary": "As Jensen Huang returns to his post as Nvidia's CEO with support from the Trump Administration, the Department of Commerce has added Megaspeed to its Entity List, which blocks trade with the…",
-   "title_ar": ""
-  },
   "theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats": {
    "at": "2026-11-26T10:00:46.168178+00:00",
    "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
@@ -10241,6 +10241,17 @@
    "sources": 1,
    "summary": "The TP-Link LS1005G Lightwave 5-port unmanaged Ethernet switch is back down to its lowest-ever price at just $7.99 on Amazon as a part of their Black Friday sale.",
    "title_ar": "محول إيثرنت TP-Link خماسي المنافذ بسرعة جيجابت يعود إلى أدنى سعر له على الإطلاق بقيمة 8 دولارات على موقع Amazon - وهو مثالي لمختبرات المنازل، وإعدادات المكاتب، وشبكات إنترنت الأشياء"
+  },
+  "tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks": {
+   "at": "2026-12-01T16:45:33.590564+00:00",
+   "title": "Amazon launches Eero Enterprise hardware subscription service",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks",
+   "score": 2,
+   "sources": 1,
+   "summary": "Eero Enterprise runs on a mix of existing Eero consumer Wi-Fi and new dedicated enterprise-grade switches.",
+   "title_ar": "Amazon تطلق خدمة اشتراك الأجهزة Eero Enterprise"
   },
   "tomshardware.com/pc-components/air-cooling/legendary-cooler-master-hyper-212-halo-cpu-air-cooler-drops-to-an-all-time-low-of-usd15-keep-your-amd-or-intel-processor-running-cool-on-the-cheap": {
    "at": "2026-11-24T19:00:54.862646+00:00",
@@ -10924,17 +10935,6 @@
    "summary": "Yooka-Laylee and the Impossible Lair will boast better visuals and 120FPS on Switch 2",
    "title_ar": "لعبة Yooka-Laylee and the Impossible Lair ستحصل على نسخة Definitive Edition لجهاز Switch 2"
   },
-  "wired.com/story/ai-agents-can-get-honeypotted-too-aw": {
-   "at": "2026-11-24T16:45:29.292029+00:00",
-   "title": "Anthropic Created a Honeypot to Lure AI Agents Into Misbehaving",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A new test assumes AI agents can go rogue—and asks whether they can resist temptation.",
-   "title_ar": "Anthropic تبتكر مصيدة للعسل لجذب وكلاء الذكاء الاصطناعي نحو السلوك الخاطئ"
-  },
   "wired.com/story/anthropic-lattice-post-quantum-encryption-research": {
    "at": "2026-11-30T18:45:28.556205+00:00",
    "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
@@ -10995,7 +10995,7 @@
   "AI": "2026-12-01T16:15:38.583037+00:00",
   "Anime": "2026-12-01T16:30:36.018918+00:00",
   "Games": "2026-12-01T16:00:52.203733+00:00",
-  "Tech": "2026-12-01T15:45:30.546261+00:00"
+  "Tech": "2026-12-01T16:45:33.590564+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
