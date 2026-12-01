@@ -595,17 +595,6 @@
    "summary": "TikTok loading slowly or not at all?",
    "title_ar": "تطبيق TikTok متوقف عن العمل حالياً لدى بعض المستخدمين"
   },
-  "9to5mac.com/2026/11/24/two-billion-credentials-publicly-exposed-including-everything-needed-for-identity-theft": {
-   "at": "2026-11-24T14:00:56.861572+00:00",
-   "title": "Two billion credentials publicly exposed, including everything needed for identity theft",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/24/two-billion-credentials-publicly-exposed-including-everything-needed-for-identity-theft/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A security researcher has discovered a publicly exposed database containing approximately two billion credentials.",
-   "title_ar": "تسريب ملياري بيان اعتماد علناً، بما في ذلك كل ما يلزم لسرقة الهوية"
-  },
   "9to5mac.com/2026/11/24/walmart-drops-apple-pay-support-from-its-app-and-website": {
    "at": "2026-11-24T22:00:44.054820+00:00",
    "title": "Walmart drops Apple Pay support from its app and website",
@@ -4566,6 +4555,17 @@
    "summary": "CD Projekt Red has announced that just today, November 24, the Polish studio signed new deals with Sony Interactive Entertainment for The Witcher 4 's upcoming marketing campaign, among other efforts.",
    "title_ar": ""
   },
+  "gamespot.com/articles/kirby-and-the-world-beyond-gets-march-2027-release-date": {
+   "at": "2026-12-01T14:15:29.211784+00:00",
+   "title": "Kirby And The World Beyond Gets March 2027 Release Date",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gamespot.com/articles/kirby-and-the-world-beyond-gets-march-2027-release-date/",
+   "score": 10,
+   "sources": 5,
+   "summary": "With 2026 wrapping up and several big exclusives in the bag, Nintendo has announced that one of its next big first-party games, Kirby and the World Beyond , will launch on March 4, 2027, for Switch 2.",
+   "title_ar": "تحديد موعد إطلاق لعبة Kirby And The World Beyond في مارس 2027"
+  },
   "gamespot.com/articles/lego-first-marvel-rivals-set-is-a-495-piece-tribute-to-the-games-most-adorable-terror": {
    "at": "2026-11-24T20:15:36.430479+00:00",
    "title": "Lego’s First Marvel Rivals Set Is A 495-Piece Tribute To The Game’s Most Adorable Terror",
@@ -5081,6 +5081,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Long-form mystery adventure game KILLUMINATE, formerly Project Code M, will launch for PlayStation 5, Switch …",
+   "title_ar": ""
+  },
+  "gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027": {
+   "at": "2026-12-01T14:15:29.211784+00:00",
+   "title": "Kirby and the World Beyond launches March 4, 2027",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027",
+   "score": 0,
+   "sources": 1,
+   "summary": "Kirby and the World Beyond will launch for Switch 2 on March 4, 2027, Nintendo …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/little-cheese-works-launches-in-2027": {
@@ -7118,6 +7129,17 @@
    "summary": "The expansion is out this December",
    "title_ar": ""
   },
+  "kotaku.com/kirby-and-the-world-beyond-gets-its-2027-release-date-2001002063": {
+   "at": "2026-12-01T14:15:29.211784+00:00",
+   "title": "Kirby And The World Beyond Gets Its 2027 Release Date And Some Adorable Pink Joy-Cons",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/kirby-and-the-world-beyond-gets-its-2027-release-date-2001002063",
+   "score": 0,
+   "sources": 1,
+   "summary": "Who would LIE to KIRBY?!",
+   "title_ar": ""
+  },
   "kotaku.com/mass-effect-5-universe-3-me3-canon-ending-destroy-control-synthesis-2001000044": {
    "at": "2026-11-24T17:15:31.648321+00:00",
    "title": "Mass Effect: Universe Writer Says BioWare Spent A ‘Long And Laborious’ Time On Making Sure It Handled ME3’s Endings In A Way That ‘Wouldn’t Piss Everyone Off’",
@@ -7952,6 +7974,17 @@
    "score": 0,
    "sources": 1,
    "summary": "See it in motion here.",
+   "title_ar": ""
+  },
+  "nintendolife.com/news/2026/12/kirby-and-the-world-beyond-release-date-revealed-in-stunning-new-trailer": {
+   "at": "2026-12-01T14:15:29.211784+00:00",
+   "title": "Kirby And The World Beyond Release Date Revealed In Stunning New Trailer",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-release-date-revealed-in-stunning-new-trailer",
+   "score": 0,
+   "sources": 1,
+   "summary": "Open world goodness.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/level-5-reveals-yet-another-professor-layton-game-the-second-in-a-new-trilogy": {
@@ -10396,17 +10429,6 @@
    "summary": "The Nvidia CEO will face the Select Committee on China December 1 and then the Senate Banking Committee on December 3.",
    "title_ar": ""
   },
-  "tomshardware.com/tech-industry/policy/trump-pressured-nvidia-to-bring-jensen-back-called-into-board-meeting-to-push-reinstatement-reports-claim-president-concerned-over-falling-stock-prices-with-huangs-return-reversing-slide": {
-   "at": "2026-11-24T14:00:56.861572+00:00",
-   "title": "Trump pressured Nvidia to bring Jensen back, called into board meeting to push reinstatement, reports claim",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/policy/trump-pressured-nvidia-to-bring-jensen-back-called-into-board-meeting-to-push-reinstatement-reports-claim-president-concerned-over-falling-stock-prices-with-huangs-return-reversing-slide",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nvidia's crashing stock market prices is threatening to take down the entire market with it, which is why President Donald Trump decided to intervene and steady the situation.",
-   "title_ar": ""
-  },
   "tomshardware.com/tech-industry/semiconductors/the-state-of-chinas-memory-industry-in-2026-cxmt-and-ymtc-are-booming-but-hbm-remains-a-headache": {
    "at": "2026-11-25T14:45:38.247297+00:00",
    "title": "China's memory giants have a record year as Huawei ships HBM without a named source",
@@ -10614,6 +10636,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Sea of Sorrow will add new areas and bosses to Silksong",
+   "title_ar": ""
+  },
+  "videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo": {
+   "at": "2026-12-01T14:15:29.211784+00:00",
+   "title": "Kirby and the World Beyond release date and special Joy-Con controllers confirmed by Nintendo",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The 3D Kirby platformer will be released in March",
    "title_ar": ""
   },
   "videogameschronicle.com/news/lucia-actress-manni-l-perez-claims-she-worked-on-gta-6-for-almost-a-decade": {
@@ -10835,12 +10868,23 @@
    "sources": 1,
    "summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
    "title_ar": "ميتا ترفض مشاركة نموذج Muse للاختبار وفقاً لشكوى هيئة الرقابة المالية البريطانية"
+  },
+  "wired.com/story/youtube-year-end-recaps-generative-ai": {
+   "at": "2026-12-01T14:15:29.211784+00:00",
+   "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+   "score": 0,
+   "sources": 1,
+   "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history.",
+   "title_ar": ""
   }
  },
  "topic_last_posted": {
   "AI": "2026-12-01T13:45:36.924491+00:00",
   "Anime": "2026-12-01T11:00:48.531576+00:00",
-  "Games": "2026-12-01T13:30:37.534637+00:00",
+  "Games": "2026-12-01T14:15:29.211784+00:00",
   "Tech": "2026-12-01T14:00:42.926769+00:00"
  },
  "digest_day": "2026-11-30",
