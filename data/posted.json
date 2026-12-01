@@ -3037,17 +3037,6 @@
    "summary": "iOS 27 turns on automatic subtitles but you can switch them off in seconds.",
    "title_ar": ""
   },
-  "engadget.com/2320294/reasons-android-phone-icons-wont-move-fix": {
-   "at": "2026-11-24T04:00:40.496978+00:00",
-   "title": "Commons reasons your Android phone's icons won't move and how to fix it",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2320294/reasons-android-phone-icons-wont-move-fix/",
-   "score": 1,
-   "sources": 1,
-   "summary": "It's most likely your home screen settings.",
-   "title_ar": "أسباب شائعة لعدم تحرك أيقونات هاتفك الأندرويد وكيفية إصلاحها"
-  },
   "engadget.com/2320821/wireless-android-auto-battery-drain-fix": {
    "at": "2026-11-25T04:15:31.838536+00:00",
    "title": "Wireless Android Auto has a phone battery draining problem, but you can fix it",
@@ -4796,17 +4785,6 @@
    "sources": 2,
    "summary": "Nintendo has released the version 1.9.0 update for Mario Kart World, which adds Feather Rally …",
    "title_ar": "تحديث Mario Kart World الإصدار 1.9.0 متوفر الآن، ويضيف سباقات ومسارات جديدة"
-  },
-  "gematsu.com/2026/11/nioh-3-dlc-bloody-insurrection-launches-december-17-complete-edition-launches-january-28-2027-alongside-xbox-series-version": {
-   "at": "2026-11-24T03:45:37.399363+00:00",
-   "title": "Nioh 3 DLC ‘Bloody Insurrection’ launches December 17; Complete Edition launches January 28, 2027 alongside Xbox Series version",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gematsu.com/2026/11/nioh-3-dlc-bloody-insurrection-launches-december-17-complete-edition-launches-january-28-2027-alongside-xbox-series-version",
-   "score": 2,
-   "sources": 1,
-   "summary": "Nioh 3 downloadable content “Bloody Insurrection” will launch on December 17, and a Nioh 3 …",
-   "title_ar": "إطلاق محتوى Nioh 3 الإضافي بعنوان Bloody Insurrection في 17 ديسمبر، والإصدار الكامل Complete Edition في 28 يناير 2027 بالتزامن مع نسخة Xbox Series"
   },
   "gematsu.com/2026/11/nobunagas-ambition-hishou-launches-march-12-2027-in-japan-asia": {
    "at": "2026-11-25T12:45:30.982914+00:00",
@@ -8757,6 +8735,17 @@
    "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say": {
+   "at": "2026-12-01T04:00:42.393929+00:00",
+   "title": "Automattic’s troubles continue with more layoffs, sources say",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+   "title_ar": "مصادر تقول إن مشاكل شركة Automattic تتواصل مع المزيد من عمليات التسريح"
+  },
   "techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy": {
    "at": "2026-11-30T17:15:31.064379+00:00",
    "title": "Google backtracks on controversial AI training policy",
@@ -10412,7 +10401,7 @@
   "AI": "2026-12-01T00:45:28.246606+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-12-01T03:00:45.396338+00:00",
-  "Tech": "2026-12-01T03:45:30.845860+00:00"
+  "Tech": "2026-12-01T04:00:42.393929+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
