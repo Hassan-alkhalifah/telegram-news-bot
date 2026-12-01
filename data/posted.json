@@ -1310,6 +1310,17 @@
    "summary": "Way back in 2020, I wrote a feature request asking for more finely grained control over notifications .",
    "title_ar": "هل يجب أن تسمح إشعارات iPhone المجددة لنا بحظر العروض الترويجية؟ [استطلاع رأي]"
   },
+  "9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface": {
+   "at": "2026-12-01T04:45:29.894306+00:00",
+   "title": "SpaceX gives Cursor a new name and faster interface",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/",
+   "score": 1,
+   "sources": 1,
+   "summary": "SpaceX is renaming Cursor to Grok Build as it brings its AI coding tools under one brand.",
+   "title_ar": "SpaceX تمنح Cursor اسمًا جديدًا واجهة أسرع"
+  },
   "9to5mac.com/2026/11/30/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out": {
    "at": "2026-11-30T22:00:45.063363+00:00",
    "title": "Third RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out",
@@ -7646,6 +7657,17 @@
    "summary": "See it in motion here.",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite": {
+   "at": "2026-12-01T04:45:29.894306+00:00",
+   "title": "\"Something Big Is On The Horizon\" - Epic Teases Fortnite Infinite",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite",
+   "score": 0,
+   "sources": 1,
+   "summary": "\"The beginning of something new\".",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/the-zelda-movie-had-a-hard-time-finding-link-even-after-a-massive-search-worldwide": {
    "at": "2026-12-01T01:30:36.912598+00:00",
    "title": "The Zelda Movie Had A Hard Time Finding Link, Even After A \"Massive Search\" Worldwide",
@@ -10412,7 +10434,7 @@
   "AI": "2026-12-01T00:45:28.246606+00:00",
   "Anime": "2026-12-01T04:15:38.481046+00:00",
   "Games": "2026-12-01T03:00:45.396338+00:00",
-  "Tech": "2026-12-01T04:30:41.959875+00:00"
+  "Tech": "2026-12-01T04:45:29.894306+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
