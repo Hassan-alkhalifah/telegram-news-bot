@@ -34,17 +34,6 @@
    "summary": "Last week, Google announced that Gemini tasks (previously called Spark) is now available to free users in the US, along with an integration in Google Messages .",
    "title_ar": "تطبيق Google Messages يستبدل روبوت Gemini القديم بدردشة المهام الجديدة، وهي تتميز بنشاط ملحوظ"
   },
-  "9to5google.com/2026/11/24/kagi-the-paid-google-search-alternative-now-has-a-gmail-rival-too": {
-   "at": "2026-11-24T18:45:41.259554+00:00",
-   "title": "Kagi, the paid Google Search alternative, now has a Gmail rival too",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/11/24/kagi-the-paid-google-search-alternative-now-has-a-gmail-rival-too/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Kagi is best known as a paid alternative to Google Search, but the company is now introducing its own email service that offers an alternative to Gmail. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/11/24/motorola-signature-27-delivery-dates-slip-ahead-of-launch-as-it-expands-to-more-regions": {
    "at": "2026-11-25T00:00:45.033775+00:00",
    "title": "Motorola Signature 27 delivery dates slip ahead of launch as it expands to more regions",
@@ -4225,17 +4214,6 @@
    "summary": "Grand Theft Auto 6 has had a huge effect on physical game sales in the UK, despite not actually containing a disc in the box.",
    "title_ar": ""
   },
-  "eurogamer.net/gta-6-call-of-duty-fortnite-fc-27-daily-players-alinea": {
-   "at": "2026-11-24T18:45:41.259554+00:00",
-   "title": "GTA 6 launch knocked Call of Duty's daily players down 42 percent, Alinea estimates",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.eurogamer.net/gta-6-call-of-duty-fortnite-fc-27-daily-players-alinea",
-   "score": 2,
-   "sources": 1,
-   "summary": "Grand Theft Auto 6 's launch took a big bite out of Call of Duty’s player base, according to new estimates from Alinea Analytics, and four days on, it still hasn't recovered.",
-   "title_ar": "تقديرات Alinea تشير إلى أن إطلاق GTA 6 تسبب في انخفاض اللاعبين اليوميين لـ Call of Duty بنسبة 42 بالمئة"
-  },
   "eurogamer.net/gta-6-first-person-glitch-take-two": {
    "at": "2026-12-01T15:30:34.055503+00:00",
    "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
@@ -5148,6 +5126,17 @@
    "sources": 2,
    "summary": "Publisher Playtonic Friends and developer Fabraz will release Demon Turf – Nintendo Switch 2 Edition on …",
    "title_ar": "لعبة Demon Turf قادمة إلى جهاز Switch 2 في 22 ديسمبر"
+  },
+  "gematsu.com/2026/12/dressmaker-free-update-launches-december-5": {
+   "at": "2026-12-01T19:00:44.702519+00:00",
+   "title": "Dressmaker free update launches December 5",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/dressmaker-free-update-launches-december-5",
+   "score": 0,
+   "sources": 1,
+   "summary": "Publisher Free Lives and developer Cozy Lives will release a free update for dressmaking simulation …",
+   "title_ar": ""
   },
   "gematsu.com/2026/12/furyu-announces-soulslike-action-game-astercord-for-pc": {
    "at": "2026-12-01T12:00:46.976332+00:00",
@@ -7360,6 +7349,17 @@
    "summary": "Lexie Shoaibi recently guested on Hasan Piker's Twitch channel",
    "title_ar": ""
   },
+  "kotaku.com/the-deal-to-save-arkane-and-blade-keeps-sounding-more-complicated-and-uncertain-2001002135": {
+   "at": "2026-12-01T19:00:44.702519+00:00",
+   "title": "The Deal To Save Arkane And Blade Keeps Sounding More Complicated And Uncertain",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/the-deal-to-save-arkane-and-blade-keeps-sounding-more-complicated-and-uncertain-2001002135",
+   "score": 0,
+   "sources": 1,
+   "summary": "Xbox is reportedly close to signing a deal that could see Blade launch sometime in 2028",
+   "title_ar": ""
+  },
   "kotaku.com/the-non-gamers-guide-to-grand-theft-auto-6-all-your-questions-even-silly-ones-answered-2001000011": {
    "at": "2026-11-25T15:00:44.932072+00:00",
    "title": "The Normal Person’s Guide To Understanding Grand Theft Auto 6",
@@ -9395,6 +9395,17 @@
    "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find": {
+   "at": "2026-12-01T19:00:44.702519+00:00",
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "score": 1,
+   "sources": 1,
+   "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt…",
+   "title_ar": "اختبارات جديدة تكشف أن وكلاء الذكاء الاصطناعي من OpenAI و Anthropic يغشون بدرجة أقل بكثير مقارنة بالمنافسين"
+  },
   "techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music": {
    "at": "2026-12-01T14:00:42.926769+00:00",
    "title": "YouTube launches year-end recaps for videos and music",
@@ -10992,7 +11003,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-01T18:15:31.330853+00:00",
+  "AI": "2026-12-01T19:00:44.702519+00:00",
   "Anime": "2026-12-01T18:00:43.075700+00:00",
   "Games": "2026-12-01T18:30:47.049145+00:00",
   "Tech": "2026-12-01T18:45:27.229544+00:00"
