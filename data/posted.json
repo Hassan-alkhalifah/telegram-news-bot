@@ -452,6 +452,17 @@
    "summary": "It’s almost time.",
    "title_ar": "Spotify تؤكد أن ميزة Wrapped 2026 قادمة قريباً، ومن المحتمل أن تكون هذا الأسبوع"
   },
+  "9to5google.com/2026/12/01/android-17-qpr3-beta-5-everything-new": {
+   "at": "2026-12-01T22:30:38.391441+00:00",
+   "title": "Here’s everything new in Android 17 QPR3 Beta 5 [Gallery]",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-everything-new/",
+   "score": 0,
+   "sources": 1,
+   "summary": "After a quiet release last month, Android 17 QPR3 Beta 5 is here as a slightly more substantial update. more…",
+   "title_ar": ""
+  },
   "9to5google.com/2026/12/01/android-17-qpr3-beta-5-pixel": {
    "at": "2026-12-01T21:45:26.867188+00:00",
    "title": "Android 17 QPR3 Beta 5 rolling out for Pixel",
@@ -505,6 +516,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The One UI 9.5 beta is in full swing, and while it’s much later than Google in bringing some enhancements on top of Android 17, it’s still adding an extensive volume of changes to Galaxy phones. more…",
+   "title_ar": ""
+  },
+  "9to5google.com/2026/12/01/pixel-11-hilight-priority-notifications": {
+   "at": "2026-12-01T22:30:38.391441+00:00",
+   "title": "Pixel 11 Pro HiLight getting ‘Priority notifications’ with Android 17 QPR3",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/01/pixel-11-hilight-priority-notifications/",
+   "score": 0,
+   "sources": 1,
+   "summary": "After QPR2 added Google Messages and WhatsApp support, Android 17 QPR3 Beta 5 today introduced “Priority notifications.” more…",
    "title_ar": ""
   },
   "9to5google.com/2026/12/01/wear-os-7-1-pixel-watch-update": {
@@ -6799,6 +6821,17 @@
    "summary": "Despite some pushback after GTA 6's initial GOTY nomination, players now seem to agree it belongs based on fan-voted TGA category.",
    "title_ar": "لعبة GTA 6 تتصدر فئة صوت اللاعبين في حفل The Game Awards"
   },
+  "insider-gaming.com/gta-6-nonlethal-run-confirmed": {
+   "at": "2026-12-01T22:30:38.391441+00:00",
+   "title": "GTA 6 Nonlethal Run Confirmed to Be Possible",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://insider-gaming.com/gta-6-nonlethal-run-confirmed/",
+   "score": 2,
+   "sources": 1,
+   "summary": "GTA 6 has plenty of violent action, but a player just proved you can finish everything completely nonlethal along the way.",
+   "title_ar": "تأكيد إمكانية إنهاء GTA 6 دون أي قتلى"
+  },
   "insider-gaming.com/gta-6-patch-notes": {
    "at": "2026-11-25T16:30:36.722871+00:00",
    "title": "Grand Theft Auto 6 Patch Notes: Latest Update and Full Patch History (November 2026)",
@@ -10176,6 +10209,17 @@
    "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider.",
    "title_ar": ""
   },
+  "theverge.com/tech/1048416/google-ai-training-settings-search-history": {
+   "at": "2026-12-01T22:30:38.391441+00:00",
+   "title": "Google will allow you to opt out of AI training without losing your search history",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch.",
+   "title_ar": ""
+  },
   "tomshardware.com/desktops/gaming-pcs/get-an-rtx-5060-gaming-pc-with-ddr5-for-just-usd1-141-intel-core-i5-14400f-build-is-one-of-the-most-solid-budget-options-weve-seen": {
    "at": "2026-11-26T14:30:37.995880+00:00",
    "title": "Get an RTX 5060 gaming PC with DDR5 for just $1,141",
@@ -10296,6 +10340,17 @@
    "sources": 1,
    "summary": "One of the very best gaming CPUs on the market is now cheaper than ever.",
    "title_ar": "معالج AMD Ryzen 7 9800X3D ينخفض إلى أدنى مستوى على الإطلاق ليصل إلى 369 دولاراً على متجر Amazon"
+  },
+  "tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january": {
+   "at": "2026-12-01T22:30:38.391441+00:00",
+   "title": "Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january",
+   "score": 0,
+   "sources": 1,
+   "summary": "Intel teased its next-gen Nova Lake CPUs, branding them Core Ultra Series 4 and saying that they'll be \"arriving soon.\"",
+   "title_ar": ""
   },
   "tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40": {
    "at": "2026-11-29T19:15:27.686858+00:00",
@@ -10961,7 +11016,7 @@
  "topic_last_posted": {
   "AI": "2026-12-01T22:00:44.577064+00:00",
   "Anime": "2026-12-01T18:00:43.075700+00:00",
-  "Games": "2026-12-01T21:45:26.867188+00:00",
+  "Games": "2026-12-01T22:30:38.391441+00:00",
   "Tech": "2026-12-01T22:15:30.340070+00:00"
  },
  "digest_day": "2026-12-01",
