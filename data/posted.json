@@ -4027,6 +4027,17 @@
    "summary": "The latest Android 17 updates include lock-screen and Gemini controls for hearing aids.",
    "title_ar": ""
   },
+  "engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles": {
+   "at": "2026-12-01T20:00:45.471958+00:00",
+   "title": "Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/",
+   "score": 0,
+   "sources": 1,
+   "summary": "This sounds both potentially useful and dangerous.",
+   "title_ar": ""
+  },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
    "at": "2026-11-30T18:00:56.961060+00:00",
    "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
@@ -10132,6 +10143,17 @@
    "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space.",
    "title_ar": ""
   },
+  "theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration": {
+   "at": "2026-12-01T20:00:45.471958+00:00",
+   "title": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
+   "score": 3,
+   "sources": 2,
+   "summary": "Mercedes-Benz announced a \"strategic collaboration\" with Meta today with the goal of improving how smart glasses integrate and work with a vehicle's infotainment system.",
+   "title_ar": "مرسيدس-بنز تتعاون مع Meta لتحسين تكامل النظارات الذكية مع سيارتك"
+  },
   "theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl": {
    "at": "2026-12-01T19:15:28.976935+00:00",
    "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
@@ -10973,7 +10995,7 @@
   "AI": "2026-12-01T19:45:34.740766+00:00",
   "Anime": "2026-12-01T18:00:43.075700+00:00",
   "Games": "2026-12-01T19:30:39.631848+00:00",
-  "Tech": "2026-12-01T19:15:28.976935+00:00"
+  "Tech": "2026-12-01T20:00:45.471958+00:00"
  },
  "digest_day": "2026-12-01",
  "weekly_day": "2026-11-27"
