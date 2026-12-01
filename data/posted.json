@@ -507,17 +507,6 @@
    "summary": "Use Claude on Mac or Windows?",
    "title_ar": ""
   },
-  "9to5mac.com/2026/11/24/apple-home-accessories-here-are-my-five-top-picks-for-your-smart-home": {
-   "at": "2026-11-24T19:45:28.568888+00:00",
-   "title": "Apple Home accessories: Here are my five top picks for your smart home",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/24/apple-home-accessories-here-are-my-five-top-picks-for-your-smart-home/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple Home is kicking off a new era with Siri AI-driven products like HomeView, making it a great time to upgrade your smart home with Apple Home-compatible accessories.",
-   "title_ar": "إكسسوارات Apple Home: إليكم أفضل 5 خيارات لمنزلك الذكي"
-  },
   "9to5mac.com/2026/11/24/heres-everything-new-for-apple-mail-in-ios-27": {
    "at": "2026-11-25T00:00:45.033775+00:00",
    "title": "Apple Mail added four convenient new features in iOS 27",
@@ -2508,6 +2497,17 @@
    "sources": 1,
    "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
    "title_ar": ""
+  },
+  "arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means": {
+   "at": "2026-12-01T19:45:34.740766+00:00",
+   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "score": 1,
+   "sources": 1,
+   "summary": "New algorithm is wildly impractical.",
+   "title_ar": "انسَ المبالغة. إليك ما تعنيه ورقة عمل تشفير Anthropic حقاً."
   },
   "arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions": {
    "at": "2026-11-30T14:45:36.342683+00:00",
@@ -6975,17 +6975,6 @@
    "summary": "The Witcher 3's update 5.02 is live for all platforms, bringing a whole range of fixes to the game.",
    "title_ar": ""
   },
-  "insider-gaming.com/the-witcher-4-takes-up-nearly-half-of-cd-projekt-reds-development": {
-   "at": "2026-11-24T19:45:28.568888+00:00",
-   "title": "The Witcher 4 Takes Up Nearly Half of CD Projekt Red’s Development Team",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/the-witcher-4-takes-up-nearly-half-of-cd-projekt-reds-development/",
-   "score": 0,
-   "sources": 1,
-   "summary": "CD Projekt Red has shared the data on how many developers they have on each of its current projects, The Witcher 4 takes a majority.",
-   "title_ar": ""
-  },
   "insider-gaming.com/ubisoft-generative-ai-denied": {
    "at": "2026-11-26T20:45:26.908986+00:00",
    "title": "Ubisoft Denies It Requires Developers to Use Generative AI, But The Full Story is Blurry",
@@ -7127,17 +7116,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Busted",
-   "title_ar": ""
-  },
-  "kotaku.com/grand-theft-auto-6-gta6-npc-fight-back-car-hijack-2001000086": {
-   "at": "2026-11-24T19:45:28.568888+00:00",
-   "title": "The GTA 6 NPCs Who Crash Out When You Steal From Them Are Some Of The Funniest In The Game",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/grand-theft-auto-6-gta6-npc-fight-back-car-hijack-2001000086",
-   "score": 0,
-   "sources": 1,
-   "summary": "Not every potential grand theft auto victim will go quietly into the night",
    "title_ar": ""
   },
   "kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934": {
@@ -10682,17 +10660,6 @@
    "summary": "CDPR investors asked bosses how The Witcher 4 compares to GTA 6",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/cdpr-has-entered-a-marketing-agreement-with-sony-for-the-witcher-4": {
-   "at": "2026-11-24T19:45:28.568888+00:00",
-   "title": "CDPR has entered a marketing agreement with Sony for The Witcher 4",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/cdpr-has-entered-a-marketing-agreement-with-sony-for-the-witcher-4/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Like GTA 6, Sony has an exclusive marketing deal for The Witcher 4",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/despite-being-a-code-in-a-box-gta-6s-physical-release-broke-sales-records": {
    "at": "2026-11-26T17:00:43.760702+00:00",
    "title": "Despite being a code in a box, GTA 6’s physical release broke sales records",
@@ -11003,7 +10970,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-01T19:00:44.702519+00:00",
+  "AI": "2026-12-01T19:45:34.740766+00:00",
   "Anime": "2026-12-01T18:00:43.075700+00:00",
   "Games": "2026-12-01T19:30:39.631848+00:00",
   "Tech": "2026-12-01T19:15:28.976935+00:00"
