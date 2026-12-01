@@ -3356,17 +3356,6 @@
    "summary": "If movies just don't look right on your Apple TV 4K, don't worry; you're not imagining it.",
    "title_ar": "جهاز Apple TV 4K قد يجعل أفلامك تبدو أسوأ، ولكن هذا الإعداد يساعد"
   },
-  "engadget.com/2326351/grand-theft-auto-6-is-the-biggest-playstation-launch-of-all-time": {
-   "at": "2026-11-24T12:30:38.888465+00:00",
-   "title": "Grand Theft Auto 6 is the biggest PlayStation launch of all time",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2326351/grand-theft-auto-6-is-the-biggest-playstation-launch-of-all-time/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Sony says GTA 6 is the biggest launch in PlayStation history, across five generations of consoles.",
-   "title_ar": ""
-  },
   "engadget.com/2326365/uber-and-lucid-start-testing-fully-driverless-rides-for-their-robotaxis-in-san-francisco": {
    "at": "2026-11-24T17:30:40.453460+00:00",
    "title": "Uber and Lucid start testing fully driverless rides for their robotaxis in San Francisco",
@@ -5258,17 +5247,6 @@
    "sources": 1,
    "summary": "More details about the camera setup on the Samsung Galaxy S27 lineup have surfaced online.",
    "title_ar": "هاتفا Galaxy S27 Ultra و S27 Pro قد يحصلان على كاميرا أمامية مطورة وتسجيل فيديو بخاصية Open Gate"
-  },
-  "gsmarena.com/galaxy_s27_ultra_could_lose_another_camera_component_alongside_3x_telephoto-news-75608.php": {
-   "at": "2026-11-24T12:30:38.888465+00:00",
-   "title": "Galaxy S27 Ultra could lose another camera feature alongside 3x telephoto",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/galaxy_s27_ultra_could_lose_another_camera_component_alongside_3x_telephoto-news-75608.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "The Samsung Galaxy S27 Ultra, expected to launch in early 2027, is rumored to get a redesigned rear camera module with three sensors instead of four.",
-   "title_ar": "هاتف Galaxy S27 Ultra قد يفقد ميزة كاميرا أخرى إلى جانب التقريب البصري 3x"
   },
   "gsmarena.com/galaxy_s27_ultra_tipped_to_improve_night_photography_and_video-news-75678.php": {
    "at": "2026-11-28T00:30:35.253331+00:00",
@@ -7910,6 +7888,17 @@
    "summary": "See it in motion here.",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/level-5-reveals-yet-another-professor-layton-game-the-second-in-a-new-trilogy": {
+   "at": "2026-12-01T12:45:28.579191+00:00",
+   "title": "Level-5 Reveals Yet Another Professor Layton Game, The Second In A New Trilogy",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/level-5-reveals-yet-another-professor-layton-game-the-second-in-a-new-trilogy",
+   "score": 0,
+   "sources": 1,
+   "summary": "The professor's heading to Japan.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite": {
    "at": "2026-12-01T04:45:29.894306+00:00",
    "title": "\"Something Big Is On The Horizon\" - Epic Teases Fortnite Infinite",
@@ -8591,6 +8580,17 @@
    "sources": 1,
    "summary": "Nothing comes close to GTA 6.",
    "title_ar": "بيانات مذهلة لجهاز PS5 تكشف عن الألعاب الأكثر لعباً على الجهاز"
+  },
+  "pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out": {
+   "at": "2026-12-01T12:45:28.579191+00:00",
+   "title": "Level-5 Announces Another Professor Layton Game Before PS5's New World of Steam Is Even Out",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/level-5-announces-another-professor-layton-game-before-ps5s-new-world-of-steam-is-even-out",
+   "score": 0,
+   "sources": 1,
+   "summary": "Princess Kaguya of the Moon is official.",
+   "title_ar": ""
   },
   "techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race": {
    "at": "2026-11-24T16:00:43.321259+00:00",
@@ -9383,6 +9383,17 @@
    "sources": 1,
    "summary": "Nvidia has told partners such as Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand, and Indonesia.",
    "title_ar": "Nvidia توقف شحنات الخوادم إلى ماليزيا وسنغافورة وتايلاند وإندونيسيا بعد تشديد قيود التصدير الأمريكية"
+  },
+  "the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral": {
+   "at": "2026-12-01T12:45:28.579191+00:00",
+   "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year.",
+   "title_ar": ""
   },
   "the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers": {
    "at": "2026-11-27T19:45:29.398513+00:00",
