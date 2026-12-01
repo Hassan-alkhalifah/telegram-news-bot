@@ -78,28 +78,6 @@
    "summary": "Motorola and Best Buy websites are now showing an early December shipping date, despite at least one customer already receiving tracking info. more…",
    "title_ar": ""
   },
-  "9to5google.com/2026/11/24/openai-anthropic-new-models-safety-concerns-report": {
-   "at": "2026-11-24T15:00:44.316092+00:00",
-   "title": "New OpenAI and Anthropic models sound alarms on safety and control, report",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/11/24/openai-anthropic-new-models-safety-concerns-report/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Frontier AI models that have yet to be released by OpenAI and Anthropic are reportedly reaching the point where employees believe they cannot be safely released or controlled, employees reportedly…",
-   "title_ar": ""
-  },
-  "9to5google.com/2026/11/24/samsung-galaxy-watch-wear-os-7-rollout": {
-   "at": "2026-11-24T15:00:44.316092+00:00",
-   "title": "Samsung officially starts rolling out Wear OS 7 to these older Galaxy Watch models",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/11/24/samsung-galaxy-watch-wear-os-7-rollout/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Following its debut on the Galaxy Watch 9 earlier this year, Samsung is finally rolling out Wear OS 7 to older Galaxy Watch models with its One UI 9 Watch update. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/11/24/yes-the-pixel-10-is-still-a-great-buy-video": {
    "at": "2026-11-25T04:30:35.895671+00:00",
    "title": "Yes, the Pixel 10 is still a great buy [Video]",
@@ -1298,6 +1276,17 @@
    "sources": 1,
    "summary": "Apple’s UK campus is based inside the iconic Battersea Power Station, and the company last year lit up the frontage and its famous chimneys with Christmas graphics contributed by British iPad users .",
    "title_ar": "أبل تضيء محطة طاقة Battersea مجدداً للاحتفال بعيد الميلاد بمساعدة مستخدمي iPad في المملكة المتحدة"
+  },
+  "9to5mac.com/2026/12/01/ios-27-gave-apple-photos-a-new-feature-photographers-have-long-wanted": {
+   "at": "2026-12-01T15:00:48.074756+00:00",
+   "title": "iOS 27 gave Apple Photos a new feature photographers have long wanted",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/01/ios-27-gave-apple-photos-a-new-feature-photographers-have-long-wanted/",
+   "score": 0,
+   "sources": 1,
+   "summary": "iOS 27 is packed with new features for Apple Photos, including a hidden addition photographers have long wanted: star ratings. more…",
+   "title_ar": ""
   },
   "9to5mac.com/2026/12/01/leaker-claims-iphone-18e-will-have-a-dynamic-island-but-reports-differ": {
    "at": "2026-12-01T12:30:36.488572+00:00",
@@ -5050,6 +5039,17 @@
    "summary": "Dark visual novel Come to my Party! will launch for PC via Steam and Epic …",
    "title_ar": ""
   },
+  "gematsu.com/2026/12/demon-turf-coming-to-switch-2-on-december-22": {
+   "at": "2026-12-01T15:00:48.074756+00:00",
+   "title": "Demon Turf coming to Switch 2 on December 22",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gematsu.com/2026/12/demon-turf-coming-to-switch-2-on-december-22",
+   "score": 3,
+   "sources": 2,
+   "summary": "Publisher Playtonic Friends and developer Fabraz will release Demon Turf – Nintendo Switch 2 Edition on …",
+   "title_ar": "لعبة Demon Turf قادمة إلى جهاز Switch 2 في 22 ديسمبر"
+  },
   "gematsu.com/2026/12/furyu-announces-soulslike-action-game-astercord-for-pc": {
    "at": "2026-12-01T12:00:46.976332+00:00",
    "title": "FuRyu announces Soulslike action game ASTERCORD for PC",
@@ -7965,6 +7965,17 @@
    "summary": "And it's out next month!",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/ahead-of-demon-tides-the-original-demon-turf-is-getting-a-switch-2-edition": {
+   "at": "2026-12-01T15:00:48.074756+00:00",
+   "title": "Ahead Of Demon Tides, The Original Demon Turf Is Getting A Switch 2 Edition",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/ahead-of-demon-tides-the-original-demon-turf-is-getting-a-switch-2-edition",
+   "score": 0,
+   "sources": 1,
+   "summary": "No free upgrade for this one, though.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/attack-on-titan-3-demo-is-now-available-complete-with-free-in-game-item": {
    "at": "2026-12-01T11:10:52.535667+00:00",
    "title": "Attack On Titan 3 Demo Is Now Available, Complete With Free In-Game Item",
@@ -7996,6 +8007,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Open world goodness.",
+   "title_ar": ""
+  },
+  "nintendolife.com/news/2026/12/kirby-and-the-world-beyond-will-be-a-game-key-card-on-switch-2": {
+   "at": "2026-12-01T15:00:48.074756+00:00",
+   "title": "Kirby And The World Beyond Will Be A Game-Key Card On Switch 2",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-will-be-a-game-key-card-on-switch-2",
+   "score": 0,
+   "sources": 1,
+   "summary": "Yet it's still more expensive than digital.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/level-5-reveals-yet-another-professor-layton-game-the-second-in-a-new-trilogy": {
@@ -9428,17 +9450,6 @@
    "summary": "Two Chinese companies installed Nvidia's powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation.",
    "title_ar": "تقرير لـ Bloomberg: شرائح Nvidia Blackwell المحظورة تظهر في مركز بيانات في شانغهاي مرتبط بـ Alice Huang"
   },
-  "the-decoder.com/dozens-of-insiders-say-openai-and-anthropics-unreleased-models-have-outgrown-their-safety-measures": {
-   "at": "2026-11-24T15:00:44.316092+00:00",
-   "title": "Dozens of insiders say OpenAI and Anthropic's unreleased models have outgrown their safety measures",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/dozens-of-insiders-say-openai-and-anthropics-unreleased-models-have-outgrown-their-safety-measures/",
-   "score": 3,
-   "sources": 2,
-   "summary": "According to an Axios report, many employees at OpenAI and Anthropic believe the companies' own unreleased frontier models can no longer be safely controlled.",
-   "title_ar": ""
-  },
   "the-decoder.com/fcc-clears-spacex-to-deploy-up-to-1-million-starmind-satellites-for-orbital-ai-data-centers-by-2040": {
    "at": "2026-11-26T13:45:39.277541+00:00",
    "title": "FCC clears SpaceX to deploy up to 1 million Starmind satellites for orbital AI data centers by 2040",
@@ -10010,6 +10021,17 @@
    "sources": 1,
    "summary": "iFixit once again opened up the Nintendo Switch 2 but this time the story has a happier ending for those hoping to extend the life of their console through future battery swaps.",
    "title_ar": "تفكيك موقع iFixit لنسخة Switch 2 المعدلة يكشف مدى سهولة استبدال البطارية لبعض المستخدمين"
+  },
+  "theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": {
+   "at": "2026-12-01T15:00:48.074756+00:00",
+   "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+   "score": 0,
+   "sources": 1,
+   "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space.",
+   "title_ar": ""
   },
   "tomshardware.com/desktops/gaming-pcs/get-an-rtx-5060-gaming-pc-with-ddr5-for-just-usd1-141-intel-core-i5-14400f-build-is-one-of-the-most-solid-budget-options-weve-seen": {
    "at": "2026-11-26T14:30:37.995880+00:00",
@@ -10884,7 +10906,7 @@
  "topic_last_posted": {
   "AI": "2026-12-01T14:30:46.368838+00:00",
   "Anime": "2026-12-01T11:00:48.531576+00:00",
-  "Games": "2026-12-01T14:15:29.211784+00:00",
+  "Games": "2026-12-01T15:00:48.074756+00:00",
   "Tech": "2026-12-01T14:45:35.612527+00:00"
  },
  "digest_day": "2026-11-30",
