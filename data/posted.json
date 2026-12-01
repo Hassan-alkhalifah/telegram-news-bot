@@ -1255,6 +1255,17 @@
    "summary": "As WhatsApp announced in June , it is raising its minimum system requirements for iPhone and iPad users starting today.",
    "title_ar": "واتساب ينهي الدعم للإصدارات القديمة من نظامي iOS و iPadOS بدءاً من اليوم"
   },
+  "9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch": {
+   "at": "2026-12-01T23:45:30.239651+00:00",
+   "title": "Anthropic just released the first Claude app for Apple Watch",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Claude users can now access Anthropic’s AI tools directly on the Apple Watch .",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/01/apple-again-lighting-up-battersea-power-station-for-xmas-with-help-from-uk-ipad-users": {
    "at": "2026-12-01T13:00:44.364012+00:00",
    "title": "Apple again lighting up Battersea Power Station for Xmas with help from UK iPad users",
@@ -3587,17 +3598,6 @@
    "summary": "Legitimate Apple warnings don't ask you to run tests or open links.",
    "title_ar": "لا تقع ضحية لعملية احتيال — إليك الشكل الحقيقي لإشعارات التهديد من Apple"
   },
-  "engadget.com/2327450/huawei-is-guilty-of-conspiracy-to-steal-trade-secrets-us-jury-rules": {
-   "at": "2026-11-24T23:30:37.781423+00:00",
-   "title": "Huawei is guilty of conspiracy to steal trade secrets, US jury rules",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2327450/huawei-is-guilty-of-conspiracy-to-steal-trade-secrets-us-jury-rules/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The charges against the Chinese tech company date back to 2019.",
-   "title_ar": ""
-  },
   "engadget.com/2327693/amazon-autos-is-coming-to-the-uk-in-its-first-expansion-outside-the-us": {
    "at": "2026-11-25T09:30:40.001428+00:00",
    "title": "Amazon Autos is coming to the UK in its first expansion outside the US",
@@ -5610,6 +5610,17 @@
    "sources": 1,
    "summary": "Back in mid-October, a tipster on Weibo said the iPhone 18 was scheduled to enter production at the end of November, and that it would launch in March alongside the iPhone 18e.",
    "title_ar": "تقارير تفيد بتأجيل إنتاج iPhone 18 و iPhone 18e مرة أخرى"
+  },
+  "gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php": {
+   "at": "2026-12-01T23:45:30.239651+00:00",
+   "title": "iPhone 18 and iPhone 18e RAM details surface in new leak",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple is expected to unveil the iPhone 18 and iPhone 18e in Spring 2027.",
+   "title_ar": ""
   },
   "gsmarena.com/iqoo_16s_design_colors-news-75626.php": {
    "at": "2026-11-25T10:45:26.117189+00:00",
@@ -9318,6 +9329,17 @@
    "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
    "title_ar": "SpaceX تخطط لإطلاق رقائق بقيمة 19 مليار دولار إلى الفضاء كل عام"
   },
+  "techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch": {
+   "at": "2026-12-01T23:45:30.239651+00:00",
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "score": 3,
+   "sources": 2,
+   "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+   "title_ar": "يمكنك الآن استخدام Claude من خلال التحدث إلى ساعتك Apple Watch"
+  },
   "techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music": {
    "at": "2026-12-01T14:00:42.926769+00:00",
    "title": "YouTube launches year-end recaps for videos and music",
@@ -9900,17 +9922,6 @@
    "sources": 1,
    "summary": "The Disney Plus app is finally finishing its merge with Hulu.",
    "title_ar": ""
-  },
-  "theverge.com/tech/1041820/huawei-guilty-trade-secrets-trial": {
-   "at": "2026-11-24T23:30:37.781423+00:00",
-   "title": "Huawei found guilty of stealing trade secrets",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1041820/huawei-guilty-trade-secrets-trial",
-   "score": 2,
-   "sources": 2,
-   "summary": "A jury has found Huawei guilty of stealing US trade secrets, as reported earlier by NBC News and Bloomberg.",
-   "title_ar": "إدانة شركة Huawei بسرقة أسرار تجارية"
   },
   "theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions": {
    "at": "2026-11-25T14:30:35.513029+00:00",
@@ -10948,7 +10959,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-01T23:15:26.977258+00:00",
+  "AI": "2026-12-01T23:45:30.239651+00:00",
   "Anime": "2026-12-01T18:00:43.075700+00:00",
   "Games": "2026-12-01T22:30:38.391441+00:00",
   "Tech": "2026-12-01T23:30:35.286495+00:00"
