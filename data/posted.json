@@ -3268,17 +3268,6 @@
    "summary": "After Microsoft's outage, Google Workspace is on many shortlists.",
    "title_ar": "6 سلبيات للانتقال من Microsoft إلى Google"
   },
-  "engadget.com/2326238/apple-confirms-ted-lasso-will-return-for-season-5": {
-   "at": "2026-11-24T06:15:26.702609+00:00",
-   "title": "Apple confirms Ted Lasso will return for Season 5",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2326238/apple-confirms-ted-lasso-will-return-for-season-5/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Ted Lasso, which everyone thought was ending with Season 3, has just been renewed for a fifth season.",
-   "title_ar": ""
-  },
   "engadget.com/2326245/apple-tv-4k-movies-look-worse-setting-fix": {
    "at": "2026-11-29T20:00:41.697464+00:00",
    "title": "Your Apple TV 4K may be making your movies look worse, but this setting helps",
@@ -5544,6 +5533,17 @@
    "sources": 1,
    "summary": "A US jury has found Huawei guilty of 10 out of 12 counts, including charges of conspiracy to steal trade secrets, wire fraud, bank fraud, violation of US economic sanctions, and money laundering.",
    "title_ar": ""
+  },
+  "gsmarena.com/vivo_x500_e_listed_online_complete_specs_and_design_revealed-news-75708.php": {
+   "at": "2026-12-01T06:15:32.273043+00:00",
+   "title": "vivo X500 E listed online, complete specs and design revealed",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/vivo_x500_e_listed_online_complete_specs_and_design_revealed-news-75708.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Recently, third-party cases for the rumored vivo X500 E appeared on Amazon Italy, suggesting that the phone could be a rebranded vivo V80.",
+   "title_ar": "رصد هاتف vivo X500 E على الإنترنت مع الكشف عن المواصفات الكاملة والتصميم"
   },
   "gsmarena.com/vivo_x500_pro_max_apex_orange_hands_on-news-75651.php": {
    "at": "2026-11-27T05:15:26.160852+00:00",
@@ -10434,7 +10434,7 @@
   "AI": "2026-12-01T00:45:28.246606+00:00",
   "Anime": "2026-12-01T05:30:36.598230+00:00",
   "Games": "2026-12-01T03:00:45.396338+00:00",
-  "Tech": "2026-12-01T05:15:28.397570+00:00"
+  "Tech": "2026-12-01T06:15:32.273043+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
