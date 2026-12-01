@@ -4720,17 +4720,6 @@
    "summary": "EA Sports FC 27 is adding an AI-generated commentator for the first time in the series' history, with famed British commentator John Motson having his voice synthesized for the football title.",
    "title_ar": ""
   },
-  "gamespot.com/articles/thursday-night-football-had-lowest-viewership-all-season-on-gta-6-launch-day": {
-   "at": "2026-11-24T16:15:36.953024+00:00",
-   "title": "Thursday Night Football Had Lowest Viewership All Season On GTA 6 Launch Day",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gamespot.com/articles/thursday-night-football-had-lowest-viewership-all-season-on-gta-6-launch-day/",
-   "score": 2,
-   "sources": 1,
-   "summary": "The Thursday Night Football matchup on November 19, the day that GTA 6 came out, had the lowest viewership of the entire season so far for a TNF game, but the low ratings might not be due entirely…",
-   "title_ar": "مباراة Thursday Night Football تسجل أدنى نسبة مشاهدة طوال الموسم في يوم إطلاق GTA 6"
-  },
   "gamespot.com/articles/why-gta-6-doesnt-let-you-replay-missions-it-felt-alien-and-disconnected": {
    "at": "2026-11-25T22:15:38.027140+00:00",
    "title": "Why GTA 6 Doesn’t Let You Replay Missions–It Felt “Alien And Disconnected”",
@@ -6865,17 +6854,6 @@
    "summary": "Pokémon debuted a special music video, \"Evergreen\" on November 30, 2026 with a special feature of the Winds & Waves starters.",
    "title_ar": ""
   },
-  "insider-gaming.com/red-dead-redemption-developer-reportedly-open-to-selling-tv-rights": {
-   "at": "2026-11-24T16:15:36.953024+00:00",
-   "title": "Rockstar Reportedly Open to Selling Red Dead Redemption TV Rights",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/red-dead-redemption-developer-reportedly-open-to-selling-tv-rights/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Rockstar Games is reportedly interested in selling the licensing rights to its popular game series Red Dead Redemption.",
-   "title_ar": ""
-  },
   "insider-gaming.com/rockstar-games-addresses-weather-related-issues-in-new-gta-6-update": {
    "at": "2026-11-30T13:00:49.994486+00:00",
    "title": "Rockstar Games Addresses ‘Weather-Related Issues’ in New GTA 6 Update",
@@ -6885,17 +6863,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Rockstar Games has acknowledged more issues with GTA 6's weather system in a new update, as indicated by the patch notes.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/rockstar-shuts-down-discord-server-trying-to-port-gta-6-to-pc": {
-   "at": "2026-11-24T16:15:36.953024+00:00",
-   "title": "Rockstar Shuts Down Discord Server Trying to Port GTA 6 to PC",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/rockstar-shuts-down-discord-server-trying-to-port-gta-6-to-pc/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Rockstar Games and Take-Two have shut down a Discord server that was working on an unauthorized PC port for GTA 6",
    "title_ar": ""
   },
   "insider-gaming.com/rockstar-workers-vote-against-unionization": {
@@ -9417,6 +9384,28 @@
    "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare…",
    "title_ar": "شركة FoodMarble تجمع 8.9 ملايين دولار لاستخدام اختبارات التنفس والذكاء الاصطناعي لفهم ميكروبيوم الأمعاء"
   },
+  "techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up": {
+   "at": "2026-12-01T16:15:38.583037+00:00",
+   "title": "Google expands its tools for publishers as search traffic dries up",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+   "title_ar": "Google توسع أدواتها للناشرين مع جفاف حركة مرور البحث"
+  },
+  "techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts": {
+   "at": "2026-12-01T16:15:38.583037+00:00",
+   "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music": {
    "at": "2026-12-01T14:00:42.926769+00:00",
    "title": "YouTube launches year-end recaps for videos and music",
@@ -11025,7 +11014,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-01T14:30:46.368838+00:00",
+  "AI": "2026-12-01T16:15:38.583037+00:00",
   "Anime": "2026-12-01T11:00:48.531576+00:00",
   "Games": "2026-12-01T16:00:52.203733+00:00",
   "Tech": "2026-12-01T15:45:30.546261+00:00"
