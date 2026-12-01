@@ -1310,6 +1310,17 @@
    "summary": "Apple TV has a fresh batch of classic movies now available for subscribers to stream for free, including popular titles like The Great Gatsby, Friends with Benefits, Titanic, and a lot more.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/01/car-keys-in-apple-wallet-coming-to-major-new-vehicle-brand-soon": {
+   "at": "2026-12-01T23:00:58.246701+00:00",
+   "title": "Car Keys in Apple Wallet coming to major new vehicle brand soon",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/01/car-keys-in-apple-wallet-coming-to-major-new-vehicle-brand-soon/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple Wallet car keys keep expanding to new vehicle brands, and per evidence discovered by leaker Aaron Perris , Honda looks set to launch support soon. more…",
+   "title_ar": "مفاتيح السيارات في Apple Wallet قريباً لتكون متاحة لعلامة تجارية كبرى جديدة للسيارات"
+  },
   "9to5mac.com/2026/12/01/disney-and-hulus-app-merger-starts-rolling-out-today": {
    "at": "2026-12-01T16:30:36.018918+00:00",
    "title": "Disney+ and Hulu’s app merger starts rolling out today",
@@ -6238,6 +6249,17 @@
    "summary": "GTA 6 gives players a lot of freedom in how the story and quests play out, but it came at the cost of letting players replay missions, according to Rockstar.",
    "title_ar": "لعبة GTA 6 لا تتيح لك إعادة لعب المهام، وRockstar تقول إن هناك سبباً وجيهاً لذلك"
   },
+  "ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations": {
+   "at": "2026-12-01T23:00:58.246701+00:00",
+   "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
+   "score": 0,
+   "sources": 1,
+   "summary": "GTA 6 is so realistic that it’s stunning real-life experts across numerous different fields, including geologists and tower technicians.",
+   "title_ar": ""
+  },
   "ign.com/articles/gta-6-new-first-person-glitch-post-patch": {
    "at": "2026-12-01T13:30:37.534637+00:00",
    "title": "Less Than 24 Hours After Rockstar Patched Out GTA 6's First-Person Glitch, Players Have Discovered a New One",
@@ -6764,17 +6786,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Find the latest GTA 6 patch notes, update details, changes, fixes, and patch history in one place, updated whenever a new patch goes live.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/gta-6-runs-better-xbox-series-x": {
-   "at": "2026-11-24T23:00:41.564488+00:00",
-   "title": "GTA 6 Runs Better On Xbox Series X Than Base PS5",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/gta-6-runs-better-xbox-series-x/",
-   "score": 0,
-   "sources": 1,
-   "summary": "After extensive testing from Digital Foundry, it's been found that GTA 6 performs better on Xbox Series X compared to base PS5.",
    "title_ar": ""
   },
   "insider-gaming.com/hollow-knight-silksong-sea-of-sorrow-update-coming": {
@@ -9626,17 +9637,6 @@
    "summary": "OpenAI's data agent in ChatGPT Work still isn't accurate enough.",
    "title_ar": "OpenAI تبني منصة البيانات \"Athena\" لتقليل التخمين لدى وكلاء الذكاء الاصطناعي"
   },
-  "the-decoder.com/openai-o1-co-creator-noam-brown-urges-promising-students-to-drop-out-as-ai-enters-a-very-steep-rate-of-progress": {
-   "at": "2026-11-24T23:00:41.564488+00:00",
-   "title": "OpenAI o1 co-creator Noam Brown urges promising students to drop out as AI enters a \"very steep rate of progress\"",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/openai-o1-co-creator-noam-brown-urges-promising-students-to-drop-out-as-ai-enters-a-very-steep-rate-of-progress/",
-   "score": 1,
-   "sources": 1,
-   "summary": "OpenAI researcher Noam Brown is urging promising students to drop out, saying it's \"not a great time to sit on the sidelines.\" The o1 co-creator says AI is still in a \"centaur period\" and struggles…",
-   "title_ar": "مشارس مبيتكر OpenAI o1 نوعام براون يحث الطلاب الواعدين على ترك الدراسة مع دخول الذكاء الاصطناعي \"معدل تقدم شديد الانحدار\""
-  },
   "the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss": {
    "at": "2026-12-01T13:45:36.924491+00:00",
    "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
@@ -10940,7 +10940,7 @@
   "AI": "2026-12-01T22:45:39.296946+00:00",
   "Anime": "2026-12-01T18:00:43.075700+00:00",
   "Games": "2026-12-01T22:30:38.391441+00:00",
-  "Tech": "2026-12-01T22:15:30.340070+00:00"
+  "Tech": "2026-12-01T23:00:58.246701+00:00"
  },
  "digest_day": "2026-12-01",
  "weekly_day": "2026-11-27"
