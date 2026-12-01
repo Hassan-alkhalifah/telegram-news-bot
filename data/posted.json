@@ -9285,6 +9285,17 @@
    "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported…",
    "title_ar": "منظمة The College Board تقرر أن بيانات المتقدمين لاختبار SAT تم اختراقها بمساعدة الذكاء الاصطناعي"
   },
+  "theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": {
+   "at": "2026-12-01T00:45:28.246606+00:00",
+   "title": "Anthropic says its AI hasn’t broken current encryption standards",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "score": 1,
+   "sources": 1,
+   "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website.",
+   "title_ar": "Anthropic تؤكد أن ذكاءها الاصطناعي لم يكسر معايير التشفير الحالية"
+  },
   "theverge.com/entertainment/1041362/tidal-ai-music-ban": {
    "at": "2026-11-24T17:45:30.670879+00:00",
    "title": "Tidal will start banning AI-generated music next month",
@@ -10475,7 +10486,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-11-30T23:15:29.819538+00:00",
+  "AI": "2026-12-01T00:45:28.246606+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-12-01T00:15:27.870344+00:00",
   "Tech": "2026-12-01T00:30:39.189083+00:00"
