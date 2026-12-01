@@ -485,6 +485,17 @@
    "summary": "Alongside its new AI recorder, Ear (note), Nothing is launching an “Essential” app that will be able to organize recordings and act on what it “hears.” more…",
    "title_ar": "Nothing تشوق لإطلاق تطبيق Essential قريباً مع سماعاتها الجديدة - إليك ما يمكنه فعله"
   },
+  "9to5google.com/2026/11/30/november-2026-google-system-updates": {
+   "at": "2026-12-01T02:15:32.834298+00:00",
+   "title": "What’s new in Android’s November 2026 Google System Updates [U]",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/11/30/november-2026-google-system-updates/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
+   "title_ar": "ما الجديد في تحديثات نظام Google لنظام Android لشهر نوفمبر 2026 [تحديث]"
+  },
   "9to5google.com/2026/11/30/samsung-galaxy-free-screen-protector-replacement-ends": {
    "at": "2026-11-30T15:45:31.589570+00:00",
    "title": "Samsung ends free screen protector replacements for Galaxy foldables as price doubles",
@@ -4764,17 +4775,6 @@
    "summary": "Frontier Developments have announced Jurassic World Evolution 3 downloadable content “Sanctuary Expansion.” It will launch …",
    "title_ar": ""
   },
-  "gematsu.com/2026/11/kendo-rage-1-2-announced-for-ps5-switch-and-pc": {
-   "at": "2026-11-24T02:15:29.911367+00:00",
-   "title": "Kendo Rage 1&2 announced for PS5, Switch, and PC",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gematsu.com/2026/11/kendo-rage-1-2-announced-for-ps5-switch-and-pc",
-   "score": 2,
-   "sources": 1,
-   "summary": "Edia has announced Kendo Rage 1&2, a two-game collection featuring side-scrolling action game Kendo Rage …",
-   "title_ar": "الإعلان عن لعبة Kendo Rage 1&2 لأجهزة PS5 و Switch و PC"
-  },
   "gematsu.com/2026/11/little-re-collector-launches-december-24-for-pc-later-for-switch": {
    "at": "2026-11-30T13:45:37.506408+00:00",
    "title": "Little Re-collector launches December 24 for PC, later for Switch",
@@ -8053,6 +8053,17 @@
    "summary": "That makes sense.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/11/gta-6-dlc-and-content-updates-could-happen-as-rockstar-is-set-up-for-sideways-expansion": {
+   "at": "2026-12-01T02:15:32.834298+00:00",
+   "title": "GTA 6 DLC and Content Updates Could Happen, as Rockstar Is Set Up for 'Sideways Expansion'",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/11/gta-6-dlc-and-content-updates-could-happen-as-rockstar-is-set-up-for-sideways-expansion",
+   "score": 0,
+   "sources": 1,
+   "summary": "Bang for your buck.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/11/gta-6-fashion-is-taking-social-media-by-storm": {
    "at": "2026-11-24T15:15:30.782488+00:00",
    "title": "GTA 6 Fashion Is Taking Social Media by Storm",
@@ -8062,17 +8073,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Dressed to impress.",
-   "title_ar": ""
-  },
-  "pushsquare.com/news/2026/11/gta-6-is-probably-the-greatest-artistic-achievement-in-history-says-cyberpunk-2-director": {
-   "at": "2026-11-24T02:15:29.911367+00:00",
-   "title": "GTA 6 Is 'Probably the Greatest Artistic Achievement in History', Says Cyberpunk 2 Director",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/11/gta-6-is-probably-the-greatest-artistic-achievement-in-history-says-cyberpunk-2-director",
-   "score": 0,
-   "sources": 1,
-   "summary": "\"Cyberpunk 2 is cancelled\".",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/11/gta-6-performs-better-on-xbox-series-x-than-base-ps5-despite-all-of-sonys-marketing": {
@@ -10401,7 +10401,7 @@
   "AI": "2026-12-01T00:45:28.246606+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-12-01T02:00:43.847343+00:00",
-  "Tech": "2026-12-01T01:45:30.501520+00:00"
+  "Tech": "2026-12-01T02:15:32.834298+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
