@@ -45,17 +45,6 @@
    "summary": "Kagi is best known as a paid alternative to Google Search, but the company is now introducing its own email service that offers an alternative to Gmail. more…",
    "title_ar": ""
   },
-  "9to5google.com/2026/11/24/lenovo-legion-go-beam-leak": {
-   "at": "2026-11-24T18:15:40.507881+00:00",
-   "title": "Lenovo Legion Go Beam leaks with Android instead of SteamOS",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/24/lenovo-legion-go-beam-leak/",
-   "score": 2,
-   "sources": 1,
-   "summary": "The variety of gaming handhelds from Lenovo is about to get larger.",
-   "title_ar": "تسريبات جهاز Lenovo Legion Go Beam بنظام Android بدلاً من SteamOS"
-  },
   "9to5google.com/2026/11/24/motorola-signature-27-delivery-dates-slip-ahead-of-launch-as-it-expands-to-more-regions": {
    "at": "2026-11-25T00:00:45.033775+00:00",
    "title": "Motorola Signature 27 delivery dates slip ahead of launch as it expands to more regions",
@@ -3092,6 +3081,17 @@
    "summary": "Official HIGE DANdism sing the song “Evergreen” for the video",
    "title_ar": "Pokémon تتعاونกับ مخرجة الأنمي الشهيرة Naoko Yamada لفيديو موسيقي خاص"
   },
+  "crunchyroll.com/news/latest/2026/12/1/detective-conan-the-movie-the-two-great-detectives-announcement-premiere-date-visual": {
+   "at": "2026-12-01T18:30:47.049145+00:00",
+   "title": "Detective Conan the Movie: The Two Great Detectives Announced for April 16, 2027 Premiere",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/1/detective-conan-the-movie-the-two-great-detectives-announcement-premiere-date-visual",
+   "score": 0,
+   "sources": 1,
+   "summary": "Teaser art revealed for film celebrating 30 years of Detective Conan anime",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/12/1/furyu-astercord-soulslike-announcement-trailer": {
    "at": "2026-12-01T14:00:42.926769+00:00",
    "title": "FURYU Unveils Soulslike Action Game ASTERCORD",
@@ -3433,17 +3433,6 @@
    "summary": "Find a Google Chrome alternative with better privacy, fewer distractions or more customization.",
    "title_ar": "5 متصفحات بديلة لإنترنت لمستخدمي Google Chrome الراغبين في الاستغناء عنه"
   },
-  "engadget.com/2326663/meta-is-bringing-muse-to-instagram": {
-   "at": "2026-11-24T18:30:36.671489+00:00",
-   "title": "Meta is bringing Muse to Instagram",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2326663/meta-is-bringing-muse-to-instagram/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Instagram will prompt people to use the agent to sort through their saved content.",
-   "title_ar": ""
-  },
   "engadget.com/2326681/google-maps-dark-mode-is-getting-even-darker": {
    "at": "2026-11-25T03:00:40.474317+00:00",
    "title": "Google Maps' Dark Mode is getting even darker",
@@ -3487,28 +3476,6 @@
    "sources": 1,
    "summary": "It hides your IP address and privately accesses remote content.",
    "title_ar": "هذا الإعداد المهم لأمان Apple Mail يجعل تعقبك أكثر صعوبة"
-  },
-  "engadget.com/2326812/tidal-is-banning-ai-generated-music-entirely": {
-   "at": "2026-11-24T18:15:40.507881+00:00",
-   "title": "Tidal is banning AI-generated music entirely",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music-entirely/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The company expects to purge 29 million tracks starting on December 9.",
-   "title_ar": ""
-  },
-  "engadget.com/2326845/gta-6-cloud-streaming-comes-to-ps5-and-playstation-portal": {
-   "at": "2026-11-24T18:30:36.671489+00:00",
-   "title": "GTA 6 cloud streaming comes to PS5 and PlayStation Portal",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2326845/gta-6-cloud-streaming-comes-to-ps5-and-playstation-portal/",
-   "score": 0,
-   "sources": 1,
-   "summary": "You no longer need to free up 212GB on your PS5 for Rockstar's blockbuster.",
-   "title_ar": ""
   },
   "engadget.com/2326970/what-apple-threat-notifications-look-like": {
    "at": "2026-11-30T01:00:49.105651+00:00",
@@ -4555,6 +4522,17 @@
    "summary": "To state the obvious, Grand Theft Auto 6 made bank in just its first few days of release.",
    "title_ar": ""
   },
+  "gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect": {
+   "at": "2026-12-01T18:30:47.049145+00:00",
+   "title": "GTA 6 Could Get Bigger Much Faster Than You’d Expect",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/gta-6-could-get-bigger-much-faster-than-youd-expect/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Grand Theft Auto 6 has an absurdly massive world to explore--around the same playable area as Red Dead Redemption 2, GTA 4, and GTA 5 combined--and it could get even bigger over time.",
+   "title_ar": ""
+  },
   "gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2": {
    "at": "2026-11-30T11:45:28.734157+00:00",
    "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
@@ -4818,6 +4796,17 @@
    "sources": 1,
    "summary": "CD Projekt Red and Sony Interactive Entertainment just announced a marketing deal for The Witcher 4 , but that doesn't mean the game will be exclusive to PlayStation.",
    "title_ar": ""
+  },
+  "gamespot.com/articles/xbox-close-to-selling-off-arkane-lyon-and-blade-is-isnt-dead-report": {
+   "at": "2026-12-01T18:30:47.049145+00:00",
+   "title": "Xbox Close To Selling Off Arkane Lyon, And Blade Is Isn’t Dead – Report",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gamespot.com/articles/xbox-close-to-selling-off-arkane-lyon-and-blade-is-isnt-dead-report/",
+   "score": 3,
+   "sources": 2,
+   "summary": "We might be able to put our fangs away for now, as a new report suggests that Xbox is closing in on a deal to divest from Arkane Lyon, the French developer behind the Dishonored franchise , with the…",
+   "title_ar": "تقرير: Xbox أقرب لبيع استوديو Arkane Lyon، ولعبة Blade لم تموت"
   },
   "gematsu.com/2026/11/arcade-archives-dirt-dash-launches-november-26": {
    "at": "2026-11-25T12:00:42.011450+00:00",
@@ -8570,17 +8559,6 @@
    "summary": "Bang for your buck.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/11/gta-6-performs-better-on-xbox-series-x-than-base-ps5-despite-all-of-sonys-marketing": {
-   "at": "2026-11-24T18:15:40.507881+00:00",
-   "title": "GTA 6 Performs Better on Xbox Series X Than Base PS5, Despite All of Sony's Marketing",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/11/gta-6-performs-better-on-xbox-series-x-than-base-ps5-despite-all-of-sonys-marketing",
-   "score": 0,
-   "sources": 1,
-   "summary": "Digital Foundry discovers.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here": {
    "at": "2026-11-30T12:30:37.127274+00:00",
    "title": "GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
@@ -8855,17 +8833,6 @@
    "sources": 1,
    "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
    "title_ar": "شركة Maple تجمع 5.3 ملايين دولار لبناء منتجات ذكاء اصطناعي تحمي بياناتك حتى منها نفسها"
-  },
-  "techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms": {
-   "at": "2026-11-24T18:30:36.671489+00:00",
-   "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-   "score": 3,
-   "sources": 2,
-   "summary": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent.",
-   "title_ar": "Meta تدمج مساعدها الذكي Muse مباشرة في رسائل Instagram المباشرة"
   },
   "techcrunch.com/2026/11/24/threads-comes-to-ipad-and-takes-a-page-from-xs-playbook-with-cashtags": {
    "at": "2026-11-25T03:30:36.060757+00:00",
@@ -10110,6 +10077,17 @@
    "summary": "iFixit once again opened up the Nintendo Switch 2 but this time the story has a happier ending for those hoping to extend the life of their console through future battery swaps.",
    "title_ar": "تفكيك موقع iFixit لنسخة Switch 2 المعدلة يكشف مدى سهولة استبدال البطارية لبعض المستخدمين"
   },
+  "theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad": {
+   "at": "2026-12-01T18:30:47.049145+00:00",
+   "title": "Xbox finds a way forward for its Blade game and Arkane",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
+   "score": 0,
+   "sources": 1,
+   "summary": "Microsoft is close to finalizing a deal to divest Arkane Lyon, the development studio behind the Dishonored games and the upcoming Blade title.",
+   "title_ar": ""
+  },
   "theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space": {
    "at": "2026-12-01T15:00:48.074756+00:00",
    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
@@ -10961,7 +10939,7 @@
  "topic_last_posted": {
   "AI": "2026-12-01T18:15:31.330853+00:00",
   "Anime": "2026-12-01T18:00:43.075700+00:00",
-  "Games": "2026-12-01T17:30:37.129198+00:00",
+  "Games": "2026-12-01T18:30:47.049145+00:00",
   "Tech": "2026-12-01T17:45:28.030886+00:00"
  },
  "digest_day": "2026-12-01",
