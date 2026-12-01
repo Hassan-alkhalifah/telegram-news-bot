@@ -6392,6 +6392,17 @@
    "summary": "The developer behind MindsEye is suing a YouTuber in a $200 million lawsuit, alleging that he is responsible for the game's failure.",
    "title_ar": ""
   },
+  "ign.com/articles/netflix-releases-first-trailer-for-robert-pattinson-denzel-washington-heist-movie-which-feels-perfectly-timed-after-gta-6": {
+   "at": "2026-12-01T21:00:46.575538+00:00",
+   "title": "Netflix Releases First Trailer for Robert Pattinson, Denzel Washington Heist Movie Which Feels Perfectly Timed After GTA 6",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/netflix-releases-first-trailer-for-robert-pattinson-denzel-washington-heist-movie-which-feels-perfectly-timed-after-gta-6",
+   "score": 2,
+   "sources": 1,
+   "summary": "Netflix has released a new trailer for The Take, a heist movie starring Robert Pattinson and Denzel Washington that feels like a perfect follow-up for GTA 6 fans.",
+   "title_ar": "نتفليكس تطلق العرض الدعائي الأول لفيلم السرقة من بطولة Robert Pattinson و Denzel Washington والذي يبدو ملائماً تماماً بعد GTA 6"
+  },
   "ign.com/articles/one-of-gta-6s-best-features-was-actually-planned-for-gta-vice-city-reveals-ex-rockstar-dev": {
    "at": "2026-11-25T19:15:32.375856+00:00",
    "title": "One of GTA 6's Best Features Was Actually Planned for GTA: Vice City, Reveals Ex-Rockstar Dev",
@@ -9329,6 +9340,17 @@
    "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline": {
+   "at": "2026-12-01T21:00:46.575538+00:00",
+   "title": "Meta’s next social app, IRL, is designed to get people offline",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find": {
    "at": "2026-12-01T19:00:44.702519+00:00",
    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
@@ -10950,7 +10972,7 @@
  "topic_last_posted": {
   "AI": "2026-12-01T20:30:41.079232+00:00",
   "Anime": "2026-12-01T18:00:43.075700+00:00",
-  "Games": "2026-12-01T20:15:29.544761+00:00",
+  "Games": "2026-12-01T21:00:46.575538+00:00",
   "Tech": "2026-12-01T20:45:29.025420+00:00"
  },
  "digest_day": "2026-12-01",
