@@ -617,17 +617,6 @@
    "summary": "Apple has had a busy fall for new products, but leaks indicate next week will bring another launch, with special edition Product(RED) versions of AirPods Max 2, HomePod mini 2, and more coming. more…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/11/24/smplify-wants-ai-agents-to-manage-your-macs-with-a-human-approving-every-change": {
-   "at": "2026-11-24T13:00:45.380040+00:00",
-   "title": "Apple @ Work Podcast: Smplify wants AI agents to manage your Macs, with a human approving every change.",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/11/24/smplify-wants-ai-agents-to-manage-your-macs-with-a-human-approving-every-change/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/11/24/tiktok-is-currently-down-for-some-users": {
    "at": "2026-11-25T01:45:30.129699+00:00",
    "title": "TikTok is currently down for some users",
@@ -5072,6 +5061,17 @@
    "summary": "Long-form mystery adventure game KILLUMINATE, formerly Project Code M, will launch for PlayStation 5, Switch …",
    "title_ar": ""
   },
+  "gematsu.com/2026/12/moonhack-launches-in-summer-2027": {
+   "at": "2026-12-01T13:15:26.992335+00:00",
+   "title": "MoonHack launches in summer 2027",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/moonhack-launches-in-summer-2027",
+   "score": 0,
+   "sources": 1,
+   "summary": "MoonHack, an “emotional cyber-noir adventure game,” will launch for PC via Steam in summer 2027, …",
+   "title_ar": ""
+  },
   "gematsu.com/2026/12/professor-layton-and-the-new-world-of-steam-launch-trailer": {
    "at": "2026-12-01T11:10:52.535667+00:00",
    "title": "Professor Layton and the New World of Steam launch trailer",
@@ -9120,6 +9120,17 @@
    "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
    "title_ar": "شركة الناشئة للذكاء الاصطناعي Aries Global تحظى بتمويل بقيمة 500 مليون دولار غير مخفف للأسهم من General Catalyst"
   },
+  "techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india": {
+   "at": "2026-12-01T13:15:26.992335+00:00",
+   "title": "Amazon is shutting down its Kindle e-book store in India",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Amazon is also discontinuing its e-book subscriptions, and dropping support for local payment methods.",
+   "title_ar": "أمازون تغلق متجر الكتب الإلكترونية Kindle التابع لها في الهند"
+  },
   "technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually": {
    "at": "2026-12-01T10:45:29.906208+00:00",
    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
@@ -10220,17 +10231,6 @@
    "summary": "The U.S.",
    "title_ar": "وزارة العدل الأمريكية تروج لأكبر حملة قمع على الإطلاق ضد المحتالين حول العالم مع مصادرة 14000 جهاز و 17 مليار دولار من الأموال غير المشروعة"
   },
-  "tomshardware.com/tech-industry/cyber-security/vulnerability-could-let-hacker-hijack-electric-trailer-braking-system-remotely-via-bluetooth-apply-any-amount-of-force-remotely-elecbrakes-flaw-reverse-engineered-using-claude-patched-by-manufacturer": {
-   "at": "2026-11-24T13:00:45.380040+00:00",
-   "title": "Vulnerability could let hacker hijack electric trailer braking system remotely via Bluetooth, apply any amount of force remotely",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/vulnerability-could-let-hacker-hijack-electric-trailer-braking-system-remotely-via-bluetooth-apply-any-amount-of-force-remotely-elecbrakes-flaw-reverse-engineered-using-claude-patched-by-manufacturer",
-   "score": 1,
-   "sources": 1,
-   "summary": "After noticing that his Elecbrakes remote had automatically paired to a stranger's trailer, Patrick Forck's cyber security spider senses tingled.",
-   "title_ar": ""
-  },
   "tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain": {
    "at": "2026-11-29T13:00:44.245044+00:00",
    "title": "AI data centers are moving into downtown skyscrapers",
@@ -10362,6 +10362,17 @@
    "sources": 1,
    "summary": "ZeroPage Homebrew has canceled the ninth Atari Homebrew Awards, citing a flood of AI-made games and no fair way to judge AI use.",
    "title_ar": "تدفق الألعاب المكتوبة بالذكاء الاصطناعي يلغي جوائز Atari Homebrew لهذا العام"
+  },
+  "tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format": {
+   "at": "2026-12-01T13:15:26.992335+00:00",
+   "title": "Valve cancels Steam's February 2027 Next Fest as it faces deluge of AI-generated games",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format",
+   "score": 0,
+   "sources": 1,
+   "summary": "The popular gaming platform is making major changes as it teams face delays due to the massive number of games made with AI awaiting approval.",
+   "title_ar": ""
   },
   "videogameschronicle.com/news/75-of-rockstars-workers-have-voted-against-unionizing": {
    "at": "2026-11-26T15:45:36.078344+00:00",
@@ -10753,7 +10764,7 @@
   "AI": "2026-12-01T10:45:29.906208+00:00",
   "Anime": "2026-12-01T11:00:48.531576+00:00",
   "Games": "2026-12-01T12:00:46.976332+00:00",
-  "Tech": "2026-12-01T13:00:44.364012+00:00"
+  "Tech": "2026-12-01T13:15:26.992335+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
