@@ -1244,6 +1244,17 @@
    "summary": "Meta’s Facebook Messenger app now works with Apple CarPlay, bringing another popular messaging service to your car’s built-in display. more…",
    "title_ar": "تطبيق Apple CarPlay يدعم الآن تطبيق Facebook Messenger من Meta"
   },
+  "9to5mac.com/2026/12/01/apple-one-keeps-getting-better-heres-whats-new-and-coming-next": {
+   "at": "2026-12-01T21:30:42.059271+00:00",
+   "title": "Apple One keeps getting better, here’s what’s new and coming next",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/01/apple-one-keeps-getting-better-heres-whats-new-and-coming-next/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple One bundles together iCloud+, Apple TV, Apple Music, and more at a discount.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/01/apple-releases-ios-27-3-public-beta-3-heres-whats-new": {
    "at": "2026-12-01T18:15:31.330853+00:00",
    "title": "Apple releases iOS 27.3 public beta 3, here’s what’s new",
@@ -8790,17 +8801,6 @@
    "summary": "Princess Kaguya of the Moon is official.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/11/24/dozens-of-oil-and-shipping-tankers-hacked-in-recent-weeks-per-report": {
-   "at": "2026-11-24T21:15:31.231920+00:00",
-   "title": "Dozens of oil and shipping tankers hacked in recent weeks, per report",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/11/24/dozens-of-oil-and-shipping-tankers-hacked-in-recent-weeks-per-report/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Iran is the chief suspect behind the dozens of cyberattacks targeting oil and chemical shipping vessels.",
-   "title_ar": "تقرير: تعرض عشرات ناقلات النفط والشحن للاختراق في الأسابيع الأخيرة"
-  },
   "techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy": {
    "at": "2026-11-24T22:00:44.054820+00:00",
    "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
@@ -8811,17 +8811,6 @@
    "sources": 1,
    "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
    "title_ar": ""
-  },
-  "techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself": {
-   "at": "2026-11-24T21:30:36.227910+00:00",
-   "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-   "title_ar": "شركة Maple تجمع 5.3 ملايين دولار لبناء منتجات ذكاء اصطناعي تحمي بياناتك حتى منها نفسها"
   },
   "techcrunch.com/2026/11/24/threads-comes-to-ipad-and-takes-a-page-from-xs-playbook-with-cashtags": {
    "at": "2026-11-25T03:30:36.060757+00:00",
@@ -10264,6 +10253,17 @@
    "summary": "Eero Enterprise runs on a mix of existing Eero consumer Wi-Fi and new dedicated enterprise-grade switches.",
    "title_ar": "Amazon تطلق خدمة اشتراك الأجهزة Eero Enterprise"
   },
+  "tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu": {
+   "at": "2026-12-01T21:30:42.059271+00:00",
+   "title": "AMD launches new Ryzen 8000 APUs for the AM5 socket",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu",
+   "score": 2,
+   "sources": 1,
+   "summary": "AMD is expanding its Ryzen 8000 lineup with several new APU models that add an NPU to socketed, desktop processors.",
+   "title_ar": "AMD تطلق معالجات Ryzen 8000 APUs الجديدة لمقبس AM5"
+  },
   "tomshardware.com/pc-components/cpus/amds-dominant-ryzen-7-9800x3d-plummets-to-all-time-low-of-usd369-at-amazon-astonishing-gaming-performance-for-am5": {
    "at": "2026-11-26T12:45:28.844808+00:00",
    "title": "AMD Ryzen 7 9800X3D plummets to an all-time low of $369 at Amazon",
@@ -10362,17 +10362,6 @@
    "sources": 1,
    "summary": "It's easy to find Blackwell chips for sale in China even today — uneven enforcement of export controls and gray market trading ensure continued availability",
    "title_ar": "خوادم Nvidia Blackwell B300 المحظور تصديرها معروضة للبيع علناً في الصين بسعر يصل إلى 3.4 مليون دولار"
-  },
-  "tomshardware.com/tech-industry/artificial-intelligence/frontier-ai-employees-alarmed-that-unseen-open-ai-and-anthropic-models-are-too-powerful-to-release-report-claims-worry-spreads-that-executives-are-out-of-touch-with-severity-of-risks-will-choose-profit-over-safety": {
-   "at": "2026-11-24T21:15:31.231920+00:00",
-   "title": "Frontier AI employees alarmed that unseen Open AI and Anthropic models are too powerful to release, report claims",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/frontier-ai-employees-alarmed-that-unseen-open-ai-and-anthropic-models-are-too-powerful-to-release-report-claims-worry-spreads-that-executives-are-out-of-touch-with-severity-of-risks-will-choose-profit-over-safety",
-   "score": 0,
-   "sources": 1,
-   "summary": "Researchers are still looking for ways to contain and control unreleased models, but one source said that these could trick human testers successfully.",
-   "title_ar": ""
   },
   "tomshardware.com/tech-industry/artificial-intelligence/google-deepmind-ai-engineers-conjure-mathematical-proof-of-signals-encryption-protocol-alphaproof-code-framework-powered-human-bot-cooperation-for-speedy-work": {
    "at": "2026-11-25T12:00:42.011450+00:00",
@@ -10693,17 +10682,6 @@
    "summary": "An online harassment campaign is targeting one of the writers behind GTA 6",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return": {
-   "at": "2026-11-24T21:15:31.231920+00:00",
-   "title": "GTA 6 Chapter 5 Mission List: Every Mission in Order & Point Of No Return",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/gta-6-chapter-5-mission-list-every-mission-in-order-point-of-no-return/",
-   "score": 0,
-   "sources": 1,
-   "summary": "How many missions are in GTA 6 Chapter 5?",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues": {
    "at": "2026-11-30T13:15:39.733764+00:00",
    "title": "GTA 6 has a new update which fixes around 120 bugs and other issues",
@@ -10962,7 +10940,7 @@
   "AI": "2026-12-01T21:15:29.969652+00:00",
   "Anime": "2026-12-01T18:00:43.075700+00:00",
   "Games": "2026-12-01T21:00:46.575538+00:00",
-  "Tech": "2026-12-01T20:45:29.025420+00:00"
+  "Tech": "2026-12-01T21:30:42.059271+00:00"
  },
  "digest_day": "2026-12-01",
  "weekly_day": "2026-11-27"
