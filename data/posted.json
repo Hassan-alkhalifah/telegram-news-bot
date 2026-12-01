@@ -3521,6 +3521,17 @@
    "summary": "The company has promised to share more details on December 8.",
    "title_ar": ""
   },
+  "engadget.com/2328187/apple-spotlight-search-capabilities": {
+   "at": "2026-12-01T00:00:49.109391+00:00",
+   "title": "Apple's Spotlight can do a lot more than just search for apps",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2328187/apple-spotlight-search-capabilities/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Spotlight can search the corners of your Apple devices quickly and fetch information online, all in one place.",
+   "title_ar": "ميزة Spotlight من Apple قادرة على فعل أكثر بكثير من مجرد البحث عن التطبيقات"
+  },
   "engadget.com/2328242/whatsapp-is-finally-offering-scheduled-messages": {
    "at": "2026-11-25T17:30:37.596566+00:00",
    "title": "WhatsApp is finally offering scheduled messages",
@@ -10242,17 +10253,6 @@
    "summary": "Analysis of GTA 6 on Xbox One shows that it can handle streaming the Series S port",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/gta-6-was-the-biggest-launch-in-playstation-history-with-over-39-million-players": {
-   "at": "2026-11-24T00:00:42.018277+00:00",
-   "title": "GTA 6 was the ‘biggest launch in PlayStation history’ with over 39 million players",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.videogameschronicle.com/news/gta-6-was-the-biggest-launch-in-playstation-history-with-over-39-million-players/",
-   "score": 2,
-   "sources": 1,
-   "summary": "GTA 6 has broken another record",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/hollow-knight-silksongs-first-expansion-sea-of-sorrow-is-officially-out-next-month": {
    "at": "2026-11-27T16:15:28.291398+00:00",
    "title": "Hollow Knight: Silksong’s first expansion, Sea of Sorrow, is officially out next month",
@@ -10478,7 +10478,7 @@
   "AI": "2026-11-30T23:15:29.819538+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-11-30T22:45:36.003548+00:00",
-  "Tech": "2026-11-30T23:45:37.344327+00:00"
+  "Tech": "2026-12-01T00:00:49.109391+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
