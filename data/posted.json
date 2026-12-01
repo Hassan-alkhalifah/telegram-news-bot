@@ -518,17 +518,6 @@
    "summary": "Apple Pay is a go-to feature for iPhone users when shopping in stores, online, and in apps.",
    "title_ar": "خدمة Apple Pay تصبح أفضل مع أربعة مزايا جديدة والمزيد"
   },
-  "9to5mac.com/2026/11/23/ios-27-2-just-upgraded-apple-photos-in-two-ways-heres-whats-new": {
-   "at": "2026-11-24T00:30:36.710944+00:00",
-   "title": "iOS 27.2 upgraded Apple Photos in two ways, here’s what’s new",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/23/ios-27-2-just-upgraded-apple-photos-in-two-ways-heres-whats-new/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple Photos got a lot of new features in iOS 27, but the recent release of iOS 27.2 brought even more improvements.",
-   "title_ar": "iOS 27.2 يطور تطبيق Apple Photos بطريقتين، إليك ما هو جديد"
-  },
   "9to5mac.com/2026/11/23/these-are-my-two-must-have-iphone-duo-accessories": {
    "at": "2026-11-24T01:30:35.432889+00:00",
    "title": "These are my two must-have iPhone Duo accessories",
@@ -1265,6 +1254,17 @@
    "sources": 1,
    "summary": "Apple is rolling out the third developer beta for macOS 27.3, ahead of next month’s official release.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/11/30/openais-dots-are-everything-siri-ai-should-and-could-be": {
+   "at": "2026-12-01T00:30:39.189083+00:00",
+   "title": "OpenAI’s dots are everything Siri AI should (and could) be",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/11/30/openais-dots-are-everything-siri-ai-should-and-could-be/",
+   "score": 1,
+   "sources": 1,
+   "summary": "9to5Mac is brought to you by Memoket : Memoket Gem is a 0.4 oz AI wearable that slots beside your Apple Watch.",
+   "title_ar": "نقاط OpenAI هي كل ما يجب (ويمكن) أن تكونه Siri AI"
   },
   "9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store": {
    "at": "2026-11-30T22:30:37.740661+00:00",
@@ -6337,17 +6337,6 @@
    "summary": "Yooka-Laylee and the Impossible Lair: Definitive Edition developer Playtonic has come under fire from Xbox owners after it ruled out an Xbox Series X and S version of the rerelease.",
    "title_ar": ""
   },
-  "insider-gaming.com/40-million-gta-6-players-ps5": {
-   "at": "2026-11-24T00:30:36.710944+00:00",
-   "title": "Sony Touts Nearly 40 Million GTA 6 Players on PS5",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/40-million-gta-6-players-ps5/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Four days removed from launch, Sony is already reporting insane player numbers for GTA 6.",
-   "title_ar": ""
-  },
   "insider-gaming.com/arc-raiders-pve-map-condition": {
    "at": "2026-11-30T17:30:42.409275+00:00",
    "title": "ARC Raiders PvE Coming Back as a Map Condition",
@@ -7866,17 +7855,6 @@
    "summary": "Maybe even more will open up for Online, too.",
    "title_ar": ""
   },
-  "pcgamer.com/games/grand-theft-auto/sony-gta-6-set-record-for-highest-number-of-concurrent-players-for-any-game-on-playstation-ever": {
-   "at": "2026-11-24T00:30:36.710944+00:00",
-   "title": "Sony: GTA 6 set record for 'highest number of concurrent players for any game on PlayStation' ever",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/sony-gta-6-set-record-for-highest-number-of-concurrent-players-for-any-game-on-playstation-ever/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The industry is finding new milestones to measure GTA 6's success.",
-   "title_ar": ""
-  },
   "pcgamer.com/games/horror/kojima-considered-including-diapers-with-ods-special-edition-because-itll-make-us-do-not-just-number-one-but-number-two-as-well": {
    "at": "2026-11-30T22:15:42.076491+00:00",
    "title": "Kojima considered including diapers with OD's special edition, because it'll make us do 'not just number one, but number two as well'",
@@ -8183,17 +8161,6 @@
    "score": 0,
    "sources": 1,
    "summary": "\"Cyberpunk 2 is cancelled\".",
-   "title_ar": ""
-  },
-  "pushsquare.com/news/2026/11/gta-6-officially-the-biggest-launch-in-playstation-history-with-over-39-million-players": {
-   "at": "2026-11-24T00:15:30.735605+00:00",
-   "title": "GTA 6 Officially the 'Biggest Launch in PlayStation History' with Over 39 Million Players",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/11/gta-6-officially-the-biggest-launch-in-playstation-history-with-over-39-million-players",
-   "score": 0,
-   "sources": 1,
-   "summary": "Highest number of concurrent players ever on PlayStation.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/11/gta-6-owners-can-now-stream-the-game-to-ps5-ps-portal-with-ps-plus-premium": {
@@ -9450,17 +9417,6 @@
    "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US.",
    "title_ar": ""
   },
-  "theverge.com/tech/1041000/kagi-mail-email-google-gmail-alternative": {
-   "at": "2026-11-24T00:15:30.735605+00:00",
-   "title": "Google alternative Kagi launches an email service",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1041000/kagi-mail-email-google-gmail-alternative",
-   "score": 2,
-   "sources": 1,
-   "summary": "Kagi, which already offers a paid alternative to Google Search and its own Orion browser as a rival to Chrome, is taking on another Google service: Gmail.",
-   "title_ar": "منصة Kagi البديلة لـ Google تطلق خدمة بريد إلكتروني"
-  },
   "theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology": {
    "at": "2026-11-24T20:15:36.430479+00:00",
    "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
@@ -10522,7 +10478,7 @@
   "AI": "2026-11-30T23:15:29.819538+00:00",
   "Anime": "2026-11-30T17:00:51.733565+00:00",
   "Games": "2026-12-01T00:15:27.870344+00:00",
-  "Tech": "2026-12-01T00:00:49.109391+00:00"
+  "Tech": "2026-12-01T00:30:39.189083+00:00"
  },
  "digest_day": "2026-11-30",
  "weekly_day": "2026-11-27"
