@@ -5831,6 +5831,17 @@
    "summary": "Back in early October, a tipster claimed the Galaxy S27 Ultra would come in Black, Blue, Light Pink, and White, plus a special Violet shade.",
    "title_ar": "تسريب خيارات ألوان هاتفي Samsung Galaxy S27 و S27+"
   },
+  "gsmarena.com/samsung_galaxy_tab_s9_fe_tab_s9_fe_plus_one_ui_9_update-news-75712.php": {
+   "at": "2026-12-01T22:15:30.340070+00:00",
+   "title": "Samsung Galaxy Tab S9 FE and Tab S9 FE+ receive One UI 9 update",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/samsung_galaxy_tab_s9_fe_tab_s9_fe_plus_one_ui_9_update-news-75712.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Samsung has released the Android 17-based stable One UI 9 update for the Galaxy Tab S9 FE and Galaxy Tab S9 FE+.",
+   "title_ar": ""
+  },
   "gsmarena.com/samsung_galaxy_z_trifold2_codename_and_availability_details_leak-news-75630.php": {
    "at": "2026-11-25T13:00:41.463037+00:00",
    "title": "Samsung Galaxy Z Trifold2 codename and availability details leak",
@@ -7414,17 +7425,6 @@
    "sources": 3,
    "summary": "Fast-paced starship combat seems to be a big part of Star Wars: Starfighter starring Ryan Gosling",
    "title_ar": "أخيراً لدينا عرض دعائي لـ Star Wars: Starfighter ويبدو ممتعاً للغاية"
-  },
-  "kotaku.com/yes-despite-what-some-say-online-there-are-thunderstorms-in-gta-6-2001000112": {
-   "at": "2026-11-24T22:15:28.848468+00:00",
-   "title": "Yes, Despite What Some Say Online, There Are Thunderstorms In GTA 6",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/yes-despite-what-some-say-online-there-are-thunderstorms-in-gta-6-2001000112",
-   "score": 0,
-   "sources": 1,
-   "summary": "It seems like things weren't working properly for some people until a recent patch, though",
-   "title_ar": ""
   },
   "kotaku.com/youtuber-says-build-a-rocket-boy-lawsuit-will-likely-cost-him-his-home-it-raises-more-questions-than-it-answers-2001001699": {
    "at": "2026-11-29T20:30:35.105443+00:00",
@@ -9824,17 +9824,6 @@
    "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it.",
    "title_ar": "شركة Anthropic بدت مستعدة للقضاء على الخصوصية - ثم صدر بحثها"
   },
-  "theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive": {
-   "at": "2026-11-24T22:15:28.848468+00:00",
-   "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-   "score": 1,
-   "sources": 1,
-   "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised…",
-   "title_ar": "ديفيد فينشر يتعرض لانتقادات بسبب الاشتباه في استخدامه الذكاء الاصطناعي في أحدث أفلامه"
-  },
   "theverge.com/entertainment/1041596/blade-runner-2099-interview-showrunner-silka-luisa": {
    "at": "2026-11-25T18:15:30.732103+00:00",
    "title": "‘It’s not for the timid’: Blade Runner 2099’s showrunner on adapting the series for TV",
@@ -10340,6 +10329,17 @@
    "sources": 1,
    "summary": "AMD's Radeon RX 9060 XT has reached a new GPU frequency world record of 4,837 MHz.",
    "title_ar": "بطاقة Radeon RX 9060 XT من AMD تسجل رقماً قياسياً عالمياً جديداً في تردد معالجات الرسوميات بلغ 4.837 GHz"
+  },
+  "tomshardware.com/pc-components/motherboards/msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-reveal-confirming-lga-1954-branding-motherboard-showcases-2l-ilm-double-cpu-retention-arm-design": {
+   "at": "2026-12-01T22:15:30.340070+00:00",
+   "title": "MSI teases new Z990 motherboard ahead of Intel Nova Lake CPU reveal, confirming LGA 1954 branding",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/motherboards/msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-reveal-confirming-lga-1954-branding-motherboard-showcases-2l-ilm-double-cpu-retention-arm-design",
+   "score": 2,
+   "sources": 1,
+   "summary": "MSI teased its MAG Z990 TOMAHAWK WIFI7, with a bonus teaser within the video of a TOMAHAWK TI in white.",
+   "title_ar": "شركة MSI تشوق للوحة أم جديدة من طراز Z990 قبل الكشف عن معגלات Intel Nova Lake، مؤكدة تسمية LGA 1954"
   },
   "tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design": {
    "at": "2026-11-30T12:45:50.162325+00:00",
@@ -10962,7 +10962,7 @@
   "AI": "2026-12-01T22:00:44.577064+00:00",
   "Anime": "2026-12-01T18:00:43.075700+00:00",
   "Games": "2026-12-01T21:45:26.867188+00:00",
-  "Tech": "2026-12-01T21:30:42.059271+00:00"
+  "Tech": "2026-12-01T22:15:30.340070+00:00"
  },
  "digest_day": "2026-12-01",
  "weekly_day": "2026-11-27"
