@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/24/yes-the-pixel-10-is-still-a-great-buy-video": {
-   "at": "2026-11-25T04:30:35.895671+00:00",
-   "title": "Yes, the Pixel 10 is still a great buy [Video]",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/24/yes-the-pixel-10-is-still-a-great-buy-video/",
-   "score": 1,
-   "sources": 1,
-   "summary": "If you’re looking for a decent replacement for an older phone or a backup, and the Pixel 10 looks eerily similar to the Pixel 11, is it still worth it?",
-   "title_ar": "نعم، هاتف Pixel 10 لا يزال صفقة رائعة [فيديو]"
-  },
   "9to5google.com/2026/11/25/android-auto-wide-display-update": {
    "at": "2026-11-26T03:15:29.507230+00:00",
    "title": "Android Auto update improves support for wide displays, but not everyone will see it [Gallery]",
@@ -1739,17 +1728,6 @@
    "summary": "Ao no Hana Utsuwa no Mori Spinoff Ano Ko no Kuchibeni features new story, cast members; main series also to end on December 17",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-11-24/historie-anime-video-unveils-more-cast-and-staff-theme-songs-january-8-debut/.244173": {
-   "at": "2026-11-25T04:30:35.895671+00:00",
-   "title": "Historie Anime's Video Unveils More Cast & Staff, Theme Songs, January 8 Debut",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-24/historie-anime-video-unveils-more-cast-and-staff-theme-songs-january-8-debut/.244173",
-   "score": 0,
-   "sources": 1,
-   "summary": "Fumihiko Tachiki, Akira Sekine, Toshiki Masuda, Ryōta Takeuchi, Seiichirō Yamashita join cast",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-11-25/at-25-00-in-akasaka-boys-love-manga-gets-tv-anime-in-2027/.244187": {
    "at": "2026-11-25T12:15:28.415370+00:00",
    "title": "'At 25:00, in Akasaka' Boys-Love Manga Gets TV Anime in 2027",
@@ -2705,17 +2683,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The adaptation of Yuka Oshima's manga premieres on January 4",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/11/25/historie-anime-january-8-release-date-trailer-key-visual": {
-   "at": "2026-11-25T04:30:35.895671+00:00",
-   "title": "Historie Anime Reveals Premiere Date, Theme Songs in New Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/11/25/historie-anime-january-8-release-date-trailer-key-visual",
-   "score": 0,
-   "sources": 1,
-   "summary": "A key visual, staff details and six cast additions were also shared",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/11/25/kindergarten-wars-anime-april-2027-premiere-new-trailer-main-visual-ado-opening-theme-song": {
@@ -7481,17 +7448,6 @@
    "summary": "Blaming the failure of their open world 2025 game on 'saboteurs,' the studio is seeking to cover its mounting debts through litigious vengeance-seeking",
    "title_ar": ""
   },
-  "myanimelist.net/news/74978922?_location=rss": {
-   "at": "2026-11-25T04:45:28.053100+00:00",
-   "title": "'Historie' Unveils Production Staff, Additional Cast, Theme Songs, Second Promo",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/74978922?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "The official website for the television anime adaptation of Hitoshi Iwaaki's Historie manga revealed the production staff, additional cast, theme songs, key visual (pictured), and a second…",
-   "title_ar": ""
-  },
   "myanimelist.net/news/74979057?_location=rss": {
    "at": "2026-11-25T06:15:27.279233+00:00",
    "title": "Supporting Cast for 'Cheat Fuyo' Announced",
@@ -8239,6 +8195,17 @@
    "sources": 1,
    "summary": "The casting directors had to dig deep.",
    "title_ar": "فيلم Zelda واجه صعوبة في العثور على Link، حتى بعد \"بحث ضخم\" حول العالم"
+  },
+  "nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-arrival": {
+   "at": "2026-12-02T04:45:31.818194+00:00",
+   "title": "Wahoo! The Mario Galaxy Movie Tops Netflix's US Movie Charts On Arrival",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-arrival",
+   "score": 2,
+   "sources": 1,
+   "summary": "Encore.",
+   "title_ar": "يا هو! فيلم Mario Galaxy يتصدر قائمة الأفلام الأمريكية على Netflix فور صدوره"
   },
   "pcgamer.com/games/action/dev-team-who-delayed-their-game-a-year-to-avoid-silksong-says-they-wont-do-it-again-for-whatever-team-cherry-announces-tomorrow-this-time-were-staying-put": {
    "at": "2026-11-26T18:45:25.829826+00:00",
@@ -10983,7 +10950,7 @@
  "topic_last_posted": {
   "AI": "2026-12-01T23:45:30.239651+00:00",
   "Anime": "2026-12-02T01:45:36.724922+00:00",
-  "Games": "2026-12-02T01:15:27.571462+00:00",
+  "Games": "2026-12-02T04:45:31.818194+00:00",
   "Tech": "2026-12-02T04:30:35.488363+00:00"
  },
  "digest_day": "2026-12-01",
