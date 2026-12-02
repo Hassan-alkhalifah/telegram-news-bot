@@ -5853,6 +5853,17 @@
    "summary": "OpenAI introduced Dots in ChatGPT back in late September, calling them proactive personal assistants that can take on ongoing responsibilities.",
    "title_ar": ""
   },
+  "gsmarena.com/pixel_11_pros_hilight_gets_support_for_priority_notifications_in_android_17_beta-news-75738.php": {
+   "at": "2026-12-02T23:45:38.674400+00:00",
+   "title": "Pixel 11 Pro's HiLight gets support for priority notifications in Android 17 beta",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/pixel_11_pros_hilight_gets_support_for_priority_notifications_in_android_17_beta-news-75738.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google's latest Pixel 11 Pro phones feature a rear LED notification light called HiLight.",
+   "title_ar": ""
+  },
   "gsmarena.com/qualcomm_to_reportedly_drop_lpddr6_support_in_next_snapdragon_flagship-news-75691.php": {
    "at": "2026-11-30T10:45:31.794432+00:00",
    "title": "Qualcomm to reportedly drop LPDDR6 support in next Snapdragon flagship",
@@ -7326,17 +7337,6 @@
    "sources": 1,
    "summary": "The hit action game has reached a 96 percent positive rating on Steam",
    "title_ar": ""
-  },
-  "kotaku.com/pikachu-and-mario-might-not-fly-as-gale-force-winds-threaten-the-100th-macys-thanksgiving-day-parade-2001000348": {
-   "at": "2026-11-25T23:45:25.363928+00:00",
-   "title": "Pikachu And Mario Might Not Fly As Gale Force Winds Threaten The 100th Macy’s Thanksgiving Day Parade (Update: It’s Been Delayed!)",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://kotaku.com/pikachu-and-mario-might-not-fly-as-gale-force-winds-threaten-the-100th-macys-thanksgiving-day-parade-2001000348",
-   "score": 2,
-   "sources": 1,
-   "summary": "Parade officials are discussing a few options to avoid a nasty storm, including an earlier-than-normal start",
-   "title_ar": "Pikachu و Mario قد لا يطيران بينما تهدد رياح عاتية موكب Macy’s Thanksgiving Day Parade المئة (تحديث: تم تأجيله!)"
   },
   "kotaku.com/pokemon-pokopia-alcremie-galcremie-dazzling-decorations-expansion-2001002636": {
    "at": "2026-12-02T15:00:49.272720+00:00",
@@ -10308,6 +10308,17 @@
    "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use.",
    "title_ar": "شارة \"Capturing\" الجديدة في Google Meet توضح أنه يتم تسجيل المكالمة"
   },
+  "theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs": {
+   "at": "2026-12-02T23:45:38.674400+00:00",
+   "title": "The iPhone Duo might have more hinge issues",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+   "score": 1,
+   "sources": 1,
+   "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that…",
+   "title_ar": "هاتف iPhone Duo قد يواجه المزيد من مشاكل المفصلات"
+  },
   "tomshardware.com/desktops/gaming-pcs/get-an-rtx-5060-gaming-pc-with-ddr5-for-just-usd1-141-intel-core-i5-14400f-build-is-one-of-the-most-solid-budget-options-weve-seen": {
    "at": "2026-11-26T14:30:37.995880+00:00",
    "title": "Get an RTX 5060 gaming PC with DDR5 for just $1,141",
@@ -10995,7 +11006,7 @@
   "AI": "2026-12-02T19:00:58.865046+00:00",
   "Anime": "2026-12-02T18:45:34.197840+00:00",
   "Games": "2026-12-02T22:30:40.525286+00:00",
-  "Tech": "2026-12-02T23:30:37.236391+00:00"
+  "Tech": "2026-12-02T23:45:38.674400+00:00"
  },
  "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
