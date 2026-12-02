@@ -4379,17 +4379,6 @@
    "summary": "Seemingly unperturbed by the criticism it faced after selling new Mass Effect merchandise following the shock closure of developer BioWare, EA is now flogging new merchandise for the studio's other…",
    "title_ar": ""
   },
-  "eurogamer.net/ea-sports-fc27-dead-commentator-ai": {
-   "at": "2026-11-25T19:00:42.603890+00:00",
-   "title": "EA is resurrecting a dead commentator with AI for EA Sports FC 27, years after his last appearance in a FIFA game",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.eurogamer.net/ea-sports-fc27-dead-commentator-ai",
-   "score": 3,
-   "sources": 2,
-   "summary": "EA Sports FC 27 is using gen-AI to digitally recreate the voice of veteran football commentator John Motson - the FIFA video game series' first ever real-world announcer who died in 2023.",
-   "title_ar": ""
-  },
   "eurogamer.net/fable-the-witcher-3-gold-standard": {
    "at": "2026-11-25T20:00:41.983196+00:00",
    "title": "The Fable reboot had to look beyond Lionhead's RPG trilogy because games like The Witcher 3 \"became the gold standard\"",
@@ -6799,17 +6788,6 @@
    "summary": "Star Wars Eclipse developers impacted by the layoffs happening at Quanitc Dream following the discontinuation of Spellcaster Chronicles.",
    "title_ar": ""
   },
-  "insider-gaming.com/ea-uses-ai-to-add-john-motson-back-in-ea-sports-fc-27": {
-   "at": "2026-11-25T19:00:42.603890+00:00",
-   "title": "EA Uses AI to Add John Motson Back in EA Sports FC 27",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/ea-uses-ai-to-add-john-motson-back-in-ea-sports-fc-27/",
-   "score": 0,
-   "sources": 1,
-   "summary": "EA Sports FC 27 is set to add deceased broadcaster John Motson back to the game as commentary, three years after his passing.",
-   "title_ar": ""
-  },
   "insider-gaming.com/elder-scrolls-6-sentinel-full-production": {
    "at": "2026-11-29T19:45:38.875122+00:00",
    "title": "Todd Howard: Elder Scrolls 6 Sentinel Is in Full Production",
@@ -7072,6 +7050,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The Witcher 3's update 5.02 is live for all platforms, bringing a whole range of fixes to the game.",
+   "title_ar": ""
+  },
+  "insider-gaming.com/twitch-ceo-stepping-down": {
+   "at": "2026-12-02T19:00:58.865046+00:00",
+   "title": "Twitch CEO Dan Clancy Stepping Down After Four Years",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/twitch-ceo-stepping-down/",
+   "score": 0,
+   "sources": 1,
+   "summary": "In an announcement on the Twitch blog on December 2, Dan Clancy, CEO of Twitch, announced plans to step down from his position.",
    "title_ar": ""
   },
   "insider-gaming.com/ubisoft-generative-ai-denied": {
@@ -8966,17 +8955,6 @@
    "summary": "Early access launch on 2nd March 2027.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe": {
-   "at": "2026-11-25T19:00:42.603890+00:00",
-   "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The password manager maker said an attacker gained access to an employee's corporate account and took some information about customers.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd": {
    "at": "2026-11-25T19:45:26.581059+00:00",
    "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
@@ -9581,6 +9559,17 @@
    "sources": 1,
    "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets.",
    "title_ar": "فلكيون هواة يستخدمون OpenAI Codex لاكتشاف كواكب خارجية محتملة جديدة في بيانات قديمة لـ NASA"
+  },
+  "the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028": {
+   "at": "2026-12-02T19:00:58.865046+00:00",
+   "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+   "score": 1,
+   "sources": 1,
+   "summary": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028.",
+   "title_ar": "أمازون تبني رقاقات ذكاء اصطناعي خاصة بها وأسرع، بينما تخطط لإضافة مليوني معالج من Nvidia بحلول أواخر عام 2028"
   },
   "the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million": {
    "at": "2026-12-01T20:45:29.025420+00:00",
@@ -11047,7 +11036,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-02T18:00:45.432527+00:00",
+  "AI": "2026-12-02T19:00:58.865046+00:00",
   "Anime": "2026-12-02T18:45:34.197840+00:00",
   "Games": "2026-12-02T18:30:37.811844+00:00",
   "Tech": "2026-12-02T18:15:30.823860+00:00"
