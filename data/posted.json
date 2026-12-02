@@ -1893,17 +1893,6 @@
    "summary": "Game launches on PS5, Switch",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-11-25/the-kept-man-of-the-princess-knight-anime-new-video-reveals-more-cast-ending-song-january-3-debut/.244177": {
-   "at": "2026-11-25T08:30:37.933779+00:00",
-   "title": "The Kept Man of the Princess Knight Anime's New Video Reveals More Cast, Ending Song, January 3 Debut",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-25/the-kept-man-of-the-princess-knight-anime-new-video-reveals-more-cast-ending-song-january-3-debut/.244177",
-   "score": 0,
-   "sources": 1,
-   "summary": "Yūya Hirose, Manaka Iwami, Shion Wakayama, Saori Ōnishi join anime's cast",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-11-26/1st-witch-on-the-holy-night-film-opens-at-no.2/.244181": {
    "at": "2026-11-26T07:45:28.639536+00:00",
    "title": "1st Witch on the Holy Night Film Opens at #2",
@@ -3388,6 +3377,17 @@
    "sources": 1,
    "summary": "Fans can vote for the songs they want included",
    "title_ar": ""
+  },
+  "crunchyroll.com/news/latest/2026/12/2/yura-yura-queen-anime-april-2027-release-date-cast-teaser-trailer-key-visual": {
+   "at": "2026-12-02T08:45:31.876892+00:00",
+   "title": "Yura Yura Queen Anime Reveals April 2027 Broadcast, Main Cast in Teaser Trailer",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://crunchyroll.com/news/latest/2026/12/2/yura-yura-queen-anime-april-2027-release-date-cast-teaser-trailer-key-visual",
+   "score": 1,
+   "sources": 1,
+   "summary": "The series is Gido Amagakure's third to be adapted",
+   "title_ar": "أنمي Yura Yura Queen كشف عن موعد العرض في أبريل 2027 وطاقم الأداء الصوتي الرئيسي في مقطع دعائي تشويقي"
   },
   "crunchyroll.com/news/quizzes/2026/11/30/anime-crosswords-puzzles-vol-83": {
    "at": "2026-11-30T15:30:41.665697+00:00",
@@ -7855,6 +7855,17 @@
    "summary": "The wraparound band on the 28th and final volume of Kouji Miura's Ao no Hako (Blue Box) manga announced a live-action movie adaptation on Wednesday.",
    "title_ar": "إعلان عن فيلم واقعي (Live-Action) لمانغا Ao no Hako في شتاء 2027"
   },
+  "myanimelist.net/news/75009740?_location=rss": {
+   "at": "2026-12-02T08:45:31.876892+00:00",
+   "title": "'Yurayura Q' Reveals Main Cast, Staff, Teaser Promo for Spring 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75009740?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "The official website of the Yurayura Q (Yura Yura Queen) television anime revealed the main cast, staff, a key visual (pictured), and teaser promotional video on Wednesday.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/11/ea-sports-fc-27-is-using-ai-to-add-the-voice-of-late-commentator-john-motson": {
    "at": "2026-11-26T11:30:35.220997+00:00",
    "title": "EA Sports FC 27 Is Using AI To Add The Voice Of Late Commentator John Motson",
@@ -10982,7 +10993,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-01T23:45:30.239651+00:00",
-  "Anime": "2026-12-02T05:15:30.216470+00:00",
+  "Anime": "2026-12-02T08:45:31.876892+00:00",
   "Games": "2026-12-02T04:45:31.818194+00:00",
   "Tech": "2026-12-02T05:00:42.110572+00:00"
  },
