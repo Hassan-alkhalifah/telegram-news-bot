@@ -67,17 +67,6 @@
    "summary": "It’s hard to believe we finally got a proper premium phone from Motorola again, and it feels a bit like the return of the Moto X. more…",
    "title_ar": ""
   },
-  "9to5google.com/2026/11/25/whatsapp-officially-adds-scheduled-messages-and-the-rollout-is-scheduled-too": {
-   "at": "2026-11-25T17:30:37.596566+00:00",
-   "title": "WhatsApp officially adds scheduled messages, and the rollout is scheduled too",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/11/25/whatsapp-officially-adds-scheduled-messages-and-the-rollout-is-scheduled-too/",
-   "score": 0,
-   "sources": 1,
-   "summary": "It’s about time .",
-   "title_ar": ""
-  },
   "9to5google.com/2026/11/26/the-motorola-signature-27s-haptics-finally-feel-more-like-a-pixel-and-its-about-time": {
    "at": "2026-11-26T16:15:29.247924+00:00",
    "title": "The Motorola Signature 27’s haptics finally feel more like a Pixel, and it’s about time",
@@ -3708,17 +3697,6 @@
    "summary": "Spotlight can search the corners of your Apple devices quickly and fetch information online, all in one place.",
    "title_ar": "ميزة Spotlight من Apple قادرة على فعل أكثر بكثير من مجرد البحث عن التطبيقات"
   },
-  "engadget.com/2328242/whatsapp-is-finally-offering-scheduled-messages": {
-   "at": "2026-11-25T17:30:37.596566+00:00",
-   "title": "WhatsApp is finally offering scheduled messages",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2328242/whatsapp-is-finally-offering-scheduled-messages/",
-   "score": 3,
-   "sources": 2,
-   "summary": "You'll be able to schedule a text, photo or video message up to 14 days in advance.",
-   "title_ar": "واتساب يتيح أخيرًا ميزة الرسائل المجدولة"
-  },
   "engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories": {
    "at": "2026-11-25T20:30:37.525264+00:00",
    "title": "State AGs are trying to stop Character.AI from auctioning off users' chat histories",
@@ -4687,6 +4665,17 @@
    "summary": "Capcom has had a big year, but amid the hits comes news that its Overwatch-with-dinosaurs game, Exoprimal, will join the live-service graveyard next year.",
    "title_ar": ""
   },
+  "gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games": {
+   "at": "2026-12-02T17:30:39.202399+00:00",
+   "title": "Despite Being A Code In A Box, GTA 6 Just Outsold Years Of Physical Games",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/",
+   "score": 3,
+   "sources": 2,
+   "summary": "Grand Theft Auto 6 has been out for almost two weeks, and it's selling like hotcakes.",
+   "title_ar": "على الرغم من كونها مجرد رمز داخل علبة، إلا أن GTA 6 باعت للتو أكثر مما باعتته ألعاب قرصية أخرى خلال سنوات"
+  },
   "gamespot.com/articles/diablo-4-is-making-helltides-a-hell-of-a-lot-easier": {
    "at": "2026-11-25T18:15:30.732103+00:00",
    "title": "Diablo 4 Is Making Helltides A Hell Of A Lot Easier",
@@ -4773,17 +4762,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Somehow, Grand Theft Auto 6 's first-person glitch has returned, and it's a little easier to activate.",
-   "title_ar": ""
-  },
-  "gamespot.com/articles/gta-6s-mandy-actor-reacts-to-the-online-weirdos": {
-   "at": "2026-11-25T17:30:37.596566+00:00",
-   "title": "GTA 6’s Mandy Actor Reacts To The Online “Weirdos”",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/gta-6s-mandy-actor-reacts-to-the-online-weirdos/",
-   "score": 0,
-   "sources": 1,
-   "summary": "One of the most talked-about characters in GTA 6 outside of Jason and Lucia has been Mandy , a woman who tries to seduce Jason early in the game.",
    "title_ar": ""
   },
   "gamespot.com/articles/heavy-rain-dev-hit-with-layoffs-during-troubled-production-on-star-wars-game": {
@@ -6249,6 +6227,17 @@
    "summary": "Star Wars: Starfighter is coming May 28, 2027, and Disney just dropped the second teaser, and the first one with actual footage from the upcoming movie.",
    "title_ar": ""
   },
+  "ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image": {
+   "at": "2026-12-02T17:30:39.202399+00:00",
+   "title": "EA Sets Up Iron Man Game Reveal With Trailer Teaser, First Look Image",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image",
+   "score": 0,
+   "sources": 1,
+   "summary": "EA has released the first teaser video for Marvel’s Iron Man and confirmed plans to release its debut trailer this week.",
+   "title_ar": ""
+  },
   "ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month": {
    "at": "2026-12-02T00:15:27.636018+00:00",
    "title": "Every BioShock Game Is Coming to Xbox Game Pass This Month",
@@ -6622,6 +6611,28 @@
    "sources": 1,
    "summary": "Spotify has released new data that shows huge spikes in streams for music featured in GTA 6, including a Carly Rae Jepsen song from over a decade ago.",
    "title_ar": "Spotify يكشف عن ارتفاع هائل في تشغيل الأغاني الظاهرة في GTA 6"
+  },
+  "ign.com/articles/state-of-decay-3-devs-discuss-xbox-divorce-finding-a-new-publisher-and-surviving-with-their-community": {
+   "at": "2026-12-02T17:30:39.202399+00:00",
+   "title": "State of Decay 3 Devs Discuss Xbox Divorce, Finding a New Publisher, and Surviving With Their Community",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/state-of-decay-3-devs-discuss-xbox-divorce-finding-a-new-publisher-and-surviving-with-their-community",
+   "score": 0,
+   "sources": 1,
+   "summary": "Last month I visited Undead Labs in Seattle to talk to studio leadership about a range of topics, from how they’re holding up in the wake of Microsoft spinning them out, what the period immediately…",
+   "title_ar": ""
+  },
+  "ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced": {
+   "at": "2026-12-02T17:30:39.202399+00:00",
+   "title": "State of Decay 3: New Publisher and Early Access Launch Date Announced",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/state-of-decay-3-new-publisher-and-early-access-launch-date-announced",
+   "score": 0,
+   "sources": 1,
+   "summary": "State of Decay 3, which was put into limbo earlier this year when developer Undead Labs was one of five studios that Microsoft parted ways with as part of its Xbox \"reset,\" has found a new publisher…",
+   "title_ar": ""
   },
   "ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-players-are-experiencing-the-sheik-reveal-for-the-first-time-and-their-reactions-are-priceless": {
    "at": "2026-12-01T02:30:35.966885+00:00",
@@ -7292,6 +7303,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Professor Layton and Moon Princess Kaguya brings the puzzle-solving professor to Japan for the first time in the series",
+   "title_ar": ""
+  },
+  "kotaku.com/marvel-iron-man-video-game-trailer-announcement-date-2001002661": {
+   "at": "2026-12-02T17:30:39.202399+00:00",
+   "title": "After Leaks, We’re Finally Getting An Officially Sanctioned Iron Man Trailer",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/marvel-iron-man-video-game-trailer-announcement-date-2001002661",
+   "score": 0,
+   "sources": 1,
+   "summary": "EA Motive's swing at the superhero was first announced in 2022",
    "title_ar": ""
   },
   "kotaku.com/michael-caine-death-died-age-batman-alfred-pennyworth-2001002120": {
@@ -8416,6 +8438,17 @@
    "summary": "Grinding Gear Games' Jonathan Rogers urges devs to lead with their best stuff.",
    "title_ar": "مدير لعبة Path of Exile 2 ينتقد إعلانات الألعاب \"السيئة حقاً\" التي تؤجل التفاصيل الأهم حتى النهاية"
   },
+  "pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade": {
+   "at": "2026-12-02T17:30:39.202399+00:00",
+   "title": "Xbox has reportedly found a buyer for Arkane, allowing it to finish Blade",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/sim/xbox-has-reportedly-found-a-buyer-for-arkane-allowing-it-to-finish-blade/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The dhampir ain't dead yet.",
+   "title_ar": ""
+  },
   "pcgamer.com/games/survival-crafting/6-years-and-1-xbox-divorce-later-state-of-decay-3-has-an-early-access-release-date": {
    "at": "2026-12-02T16:00:46.085097+00:00",
    "title": "6 years and 1 Xbox divorce later, State of Decay 3 has an early access release date",
@@ -8909,6 +8942,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Off your Rocket Boy.",
+   "title_ar": ""
+  },
+  "pushsquare.com/news/2026/12/no-disc-no-buy-gta-6s-code-in-box-is-already-usas-biggest-physical-release-of-2026": {
+   "at": "2026-12-02T17:30:39.202399+00:00",
+   "title": "'No Disc, No Buy': GTA 6's Code-in-Box Is Already USA's Biggest Physical Release of 2026",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/no-disc-no-buy-gta-6s-code-in-box-is-already-usas-biggest-physical-release-of-2026",
+   "score": 0,
+   "sources": 1,
+   "summary": "In fact, it's the biggest since Tears of the Kingdom.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/physical-game-fans-turn-on-nintendo-after-new-switch-2-announcement": {
@@ -11038,7 +11082,7 @@
  "topic_last_posted": {
   "AI": "2026-12-02T17:00:47.862978+00:00",
   "Anime": "2026-12-02T16:45:32.509803+00:00",
-  "Games": "2026-12-02T16:30:52.784934+00:00",
+  "Games": "2026-12-02T17:30:39.202399+00:00",
   "Tech": "2026-12-02T17:15:31.416356+00:00"
  },
  "digest_day": "2026-12-01",
