@@ -5589,17 +5589,6 @@
    "summary": "In May last year, the UK Court of Appeal ordered Apple to pay patent holder Optis $502 million plus interest for a worldwide license to its standard-essential 4G patents, covering the period from…",
    "title_ar": ""
   },
-  "gsmarena.com/case_maker_leaks_galaxy_s27_series_cases_in_handson_video-news-75638.php": {
-   "at": "2026-11-25T21:45:27.047916+00:00",
-   "title": "Galaxy S27 series cases leak in hands-on video",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/case_maker_leaks_galaxy_s27_series_cases_in_handson_video-news-75638.php",
-   "score": 2,
-   "sources": 1,
-   "summary": "We've already seen design renders, dummy units, and leaked cases for the upcoming Samsung Galaxy S27 lineup.",
-   "title_ar": "تسريب أغطية سلسلة Galaxy S27 في فيديو عملي"
-  },
   "gsmarena.com/chatgpt_for_android_could_soon_make_calls_and_send_texts-news-75677.php": {
    "at": "2026-11-27T15:45:36.163861+00:00",
    "title": "ChatGPT for Android could soon make calls and send texts",
@@ -8537,17 +8526,6 @@
    "summary": "Turns out they weren't meant to be that hard to kill after all.",
    "title_ar": ""
   },
-  "pcgamer.com/games/third-person-shooter/capcoms-quirky-dinosaur-fighting-hero-shooter-is-shutting-down-in-2027": {
-   "at": "2026-11-25T21:45:27.047916+00:00",
-   "title": "Capcom's quirky dinosaur-fighting hero shooter is shutting down in 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/third-person-shooter/capcoms-quirky-dinosaur-fighting-hero-shooter-is-shutting-down-in-2027/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Exoprimal was intriguing, but it never caught fire with players.",
-   "title_ar": ""
-  },
   "pcgamer.com/games/third-person-shooter/pve-is-finally-coming-back-to-arc-raiders-but-embark-still-tries-to-manage-expectations-we-probably-wont-get-everything-right-the-first-time": {
    "at": "2026-11-30T17:30:42.409275+00:00",
    "title": "PvE is finally coming back to Arc Raiders, but Embark still tries to manage expectations: 'We probably won't get everything right the first time'",
@@ -8656,17 +8634,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Yes, I counted them.",
-   "title_ar": ""
-  },
-  "pcgamer.com/software/ai/trump-admin-didnt-investigate-jensen-huang-before-pushing-nvidia-to-bring-him-back-what-does-that-mean-had-huang-been-investigated-for-what": {
-   "at": "2026-11-25T21:45:27.047916+00:00",
-   "title": "Trump admin didn't investigate Jensen Huang before pushing Nvidia to bring him back: 'What does that mean, had Huang been investigated? For what?'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/software/ai/trump-admin-didnt-investigate-jensen-huang-before-pushing-nvidia-to-bring-him-back-what-does-that-mean-had-huang-been-investigated-for-what/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nvidia is also not under investigation, according to US Attorney General Todd Blanche.",
    "title_ar": ""
   },
   "pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from": {
@@ -10517,6 +10484,17 @@
    "summary": "The Intel Core i9-14900K is down to its lowest price ever for Cyber Monday at $359.99, beating its previous all-time low by around $40.",
    "title_ar": "انخفاض سعر المعالج الرئيسي Core i9-14900K من Intel إلى أدنى مستوى على الإطلاق عند 359.99 دولاراً"
   },
+  "tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits": {
+   "at": "2026-12-02T21:45:29.638870+00:00",
+   "title": "Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits",
+   "score": 2,
+   "sources": 1,
+   "summary": "A developer has uncovered various new overclocking features for AMD's upcoming Zen 6 desktop CPUs, including per-chiplet control.",
+   "title_ar": "تسريبات ميزات كسر السرعة لمعالجات AMD Zen 6 القادمة تحمل اسم Olympic Ridge تكشف عن تحكم لكل شريحة وحدود تردد فردية للأذرع - وهي ميزات قد تكون مهمة للاستقرار وحدود كسر السرعة الأعلى"
+  },
   "tomshardware.com/pc-components/motherboards/msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-reveal-confirming-lga-1954-branding-motherboard-showcases-2l-ilm-double-cpu-retention-arm-design": {
    "at": "2026-12-01T22:15:30.340070+00:00",
    "title": "MSI teases new Z990 motherboard ahead of Intel Nova Lake CPU reveal, confirming LGA 1954 branding",
@@ -11039,7 +11017,7 @@
   "AI": "2026-12-02T19:00:58.865046+00:00",
   "Anime": "2026-12-02T18:45:34.197840+00:00",
   "Games": "2026-12-02T21:30:37.565579+00:00",
-  "Tech": "2026-12-02T21:15:38.743060+00:00"
+  "Tech": "2026-12-02T21:45:29.638870+00:00"
  },
  "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
