@@ -496,6 +496,17 @@
    "summary": "When it comes to parenting, there’s no easy answer on screen time.",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/01/google-messages-settings-redesign-26": {
+   "at": "2026-12-02T00:30:45.213990+00:00",
+   "title": "Google Messages settings getting complete redesign",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/01/google-messages-settings-redesign-26/",
+   "score": 1,
+   "sources": 1,
+   "summary": "As testing on the homepage and pinned chats redesign continues, Google Messages is also overhauling its in-app Settings page. more…",
+   "title_ar": "إعدادات Google Messages تحصل على إعادة تصميم كاملة"
+  },
   "9to5google.com/2026/12/01/one-ui-9-5-hands-on-samsung-video": {
    "at": "2026-12-01T22:00:44.577064+00:00",
    "title": "One UI 9.5 hands-on: Samsung is cooking right now [Video]",
@@ -8097,6 +8108,17 @@
    "summary": "Open world goodness.",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/kirby-and-the-world-beyond-switch-2-estimated-file-size-revealed": {
+   "at": "2026-12-02T00:30:45.213990+00:00",
+   "title": "Kirby And The World Beyond Switch 2 Estimated File Size Revealed",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-switch-2-estimated-file-size-revealed",
+   "score": 0,
+   "sources": 1,
+   "summary": "All digital, Kirby.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/kirby-and-the-world-beyond-will-be-a-game-key-card-on-switch-2": {
    "at": "2026-12-01T15:00:48.074756+00:00",
    "title": "Kirby And The World Beyond Will Be A Game-Key Card On Switch 2",
@@ -8789,17 +8811,6 @@
    "sources": 1,
    "summary": "The addition of live stock quotes and charts could help Threads attract the financial community that has historically relied on X.",
    "title_ar": "تطبيق Threads يصل إلى أجهزة iPad ويقتبس ميزة من منصة X عبر إضافة رموز الأسهم المالية (Cashtags)"
-  },
-  "techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion": {
-   "at": "2026-11-25T00:15:29.826914+00:00",
-   "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to U.S. industrial might — not a champion",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to…",
-   "title_ar": ""
   },
   "techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe": {
    "at": "2026-11-25T19:00:42.603890+00:00",
@@ -10484,17 +10495,6 @@
    "summary": "AMD and Winbond vulnerabilities let hacks let malfeasants guess Bitlocker PINs on millions of machines — brute-forcing a six-digit PIN takes 20 days instead of 19 years, at most",
    "title_ar": "ثغرات AMD و Winbond تتيح للمهاجمين تخمين رموز PIN لخاصية BitLocker على ملايين أجهزة الحواسيب الشخصية"
   },
-  "tomshardware.com/tech-industry/cyber-security/us-doj-touts-largest-ever-crackdown-on-scammers-across-the-globe-as-it-seizes-14-000-devices-and-usd17-billion-in-illicit-funds-operation-results-in-800-defendants-and-frees-2-200-forced-laborers": {
-   "at": "2026-11-25T00:15:29.826914+00:00",
-   "title": "US DOJ touts \"largest-ever\" crackdown on scammers across the globe as it seizes 14,000 devices and $17 billion in illicit funds",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/us-doj-touts-largest-ever-crackdown-on-scammers-across-the-globe-as-it-seizes-14-000-devices-and-usd17-billion-in-illicit-funds-operation-results-in-800-defendants-and-frees-2-200-forced-laborers",
-   "score": 1,
-   "sources": 1,
-   "summary": "The U.S.",
-   "title_ar": "وزارة العدل الأمريكية تروج لأكبر حملة قمع على الإطلاق ضد المحتالين حول العالم مع مصادرة 14000 جهاز و 17 مليار دولار من الأموال غير المشروعة"
-  },
   "tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain": {
    "at": "2026-11-29T13:00:44.245044+00:00",
    "title": "AI data centers are moving into downtown skyscrapers",
@@ -10929,7 +10929,7 @@
   "AI": "2026-12-01T23:45:30.239651+00:00",
   "Anime": "2026-12-02T00:00:44.526819+00:00",
   "Games": "2026-12-01T22:30:38.391441+00:00",
-  "Tech": "2026-12-02T00:15:27.636018+00:00"
+  "Tech": "2026-12-02T00:30:45.213990+00:00"
  },
  "digest_day": "2026-12-01",
  "weekly_day": "2026-11-27"
