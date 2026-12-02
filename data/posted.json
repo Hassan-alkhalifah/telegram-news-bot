@@ -5897,17 +5897,6 @@
    "summary": "Samsung has released the Android 17-based stable One UI 9 update for the Galaxy Tab S9 FE and Galaxy Tab S9 FE+.",
    "title_ar": ""
   },
-  "gsmarena.com/samsung_galaxy_z_trifold2_codename_and_availability_details_leak-news-75630.php": {
-   "at": "2026-11-25T13:00:41.463037+00:00",
-   "title": "Samsung Galaxy Z Trifold2 codename and availability details leak",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/samsung_galaxy_z_trifold2_codename_and_availability_details_leak-news-75630.php",
-   "score": 2,
-   "sources": 1,
-   "summary": "Samsung unveiled its first tri-folding phone, the Galaxy Z TriFold, last year.",
-   "title_ar": ""
-  },
   "gsmarena.com/samsung_is_working_on_vision_mode_and_auto_portrait_for_its_camera_app-news-75679.php": {
    "at": "2026-11-28T06:15:33.481648+00:00",
    "title": "Samsung is working on Vision mode and Auto portrait for its Camera app",
@@ -8911,17 +8900,6 @@
    "summary": "The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall.",
    "title_ar": "شاحنة Tesla Cybertruck الملغاة هي الشاحنة المستعملة الأسرع مبيعاً في أمريكا"
   },
-  "techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed": {
-   "at": "2026-11-25T13:00:41.463037+00:00",
-   "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Huang still faces questions from Congress and his own board about his romantic relationship with an alleged chip smuggler.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach": {
    "at": "2026-11-25T14:30:35.513029+00:00",
    "title": "Todoist confirms 6% of customers’ details were stolen in data breach",
@@ -9504,6 +9482,17 @@
    "sources": 1,
    "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when…",
    "title_ar": "اختبار Humanity's First Exam من Google DeepMind يظهر أن أفضل نماذج الذكاء الاصطناعي لا تزال تفشل في المهام اليومية البسيطة عند تكرار تشغيلها"
+  },
+  "the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior": {
+   "at": "2026-12-02T13:00:48.776551+00:00",
+   "title": "Google Deepmind's new AI maps active human genes to predict how drugs and immune signals alter cell behavior",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments.",
+   "title_ar": "الذكاء الاصطناعي الجديد من Google Deepmind يرسم خريطة للجينات البشرية النشطة للتنبؤ بكيفية تأثير الأدوية وإشارات المناعة على سلوك الخلايا"
   },
   "the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them": {
    "at": "2026-12-01T20:45:29.025420+00:00",
@@ -10484,15 +10473,15 @@
    "summary": "Google's permit to construct was revoked after protests, yet it has continued construction.",
    "title_ar": ""
   },
-  "tomshardware.com/tech-industry/huawei-convicted-of-money-laundering-conspiracy-to-steal-trade-secrets-and-fraud-by-us-jury-fbi-says-chinese-tech-giant-built-its-success-on-deception-and-theft": {
-   "at": "2026-11-25T13:00:41.463037+00:00",
-   "title": "Huawei convicted of money laundering, conspiracy to steal trade secrets, and fraud by US jury",
+  "tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang": {
+   "at": "2026-12-02T13:00:48.776551+00:00",
+   "title": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China",
    "topic": "Tech",
    "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/huawei-convicted-of-money-laundering-conspiracy-to-steal-trade-secrets-and-fraud-by-us-jury-fbi-says-chinese-tech-giant-built-its-success-on-deception-and-theft",
+   "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang",
    "score": 0,
    "sources": 1,
-   "summary": "A jury found Huawei guilty on 10 out of 12 counts, although it was acquitted of racketeering and conspiracy to obstruct justice.",
+   "summary": "The Nvidia CEO finally admitted to having some knowledge of chip diversion but still denied knowing about a lot of things regarding his trillion-dollar company.",
    "title_ar": ""
   },
   "tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china": {
@@ -10882,7 +10871,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-02T12:30:37.059348+00:00",
+  "AI": "2026-12-02T13:00:48.776551+00:00",
   "Anime": "2026-12-02T08:45:31.876892+00:00",
   "Games": "2026-12-02T04:45:31.818194+00:00",
   "Tech": "2026-12-02T12:45:36.287832+00:00"
