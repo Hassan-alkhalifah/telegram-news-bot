@@ -3279,6 +3279,17 @@
    "summary": "The adaptation debuts on May 5, 2027",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/2/blue-box-live-action-film-announced-for-winter-2027": {
+   "at": "2026-12-02T13:15:28.289783+00:00",
+   "title": "Blue Box Live-Action Film Announced for Winter 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/2/blue-box-live-action-film-announced-for-winter-2027",
+   "score": 0,
+   "sources": 1,
+   "summary": "Hiroki Kazama directs adaptation based on Kouji Miura's manga",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/12/2/fairy-tail-manga-memorable-scene-voting-project": {
    "at": "2026-12-02T01:45:36.724922+00:00",
    "title": "Fairy Tail Manga Launches \"Memorable Scene\" Voting Project",
@@ -4114,6 +4125,17 @@
    "sources": 1,
    "summary": "It's the latest protest against the company baking AI features into its search tools.",
    "title_ar": "دفع جوجل نحو الذكاء الاصطناعي في المدارس يثير دعوى جماعية من أولياء الأمور"
+  },
+  "engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes": {
+   "at": "2026-12-02T13:15:28.289783+00:00",
+   "title": "Spotify Wrapped 2026 will reveal an 'Audio Twin' that shares your musical tastes",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/",
+   "score": 3,
+   "sources": 2,
+   "summary": "Spotify Wrapped has arrived on schedule to help you reflect on the music you listened to in 2026.",
+   "title_ar": "ميزة Spotify Wrapped لعام 2026 ستكشف عن \"توأم صوتي\" يشاركك أذواقك الموسيقية"
   },
   "engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china": {
    "at": "2026-12-02T11:00:46.035167+00:00",
@@ -8779,6 +8801,17 @@
    "summary": "Force your way.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/sega-saturn-fans-rejoice-panzer-dragoon-2-remake-finally-lands-on-ps5-in-january": {
+   "at": "2026-12-02T13:15:28.289783+00:00",
+   "title": "SEGA Saturn Fans Rejoice: Panzer Dragoon 2 Remake Finally Lands on PS5 in January",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/sega-saturn-fans-rejoice-panzer-dragoon-2-remake-finally-lands-on-ps5-in-january",
+   "score": 0,
+   "sources": 1,
+   "summary": "Winging it.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe": {
    "at": "2026-11-25T19:00:42.603890+00:00",
    "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
@@ -9306,6 +9339,17 @@
    "sources": 1,
    "summary": "The YouTube Recap features up to 13 cards highlighting users’ viewing habits and interests, including their daily activity patterns and most-watched topics.",
    "title_ar": "يوتيوب تطلق ملخصات نهاية العام للفيديوهات والموسيقى"
+  },
+  "techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine": {
+   "at": "2026-12-02T13:15:28.289783+00:00",
+   "title": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/",
+   "score": 0,
+   "sources": 1,
+   "summary": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes.",
+   "title_ar": ""
   },
   "technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually": {
    "at": "2026-12-01T10:45:29.906208+00:00",
@@ -10874,7 +10918,7 @@
   "AI": "2026-12-02T13:00:48.776551+00:00",
   "Anime": "2026-12-02T08:45:31.876892+00:00",
   "Games": "2026-12-02T04:45:31.818194+00:00",
-  "Tech": "2026-12-02T12:45:36.287832+00:00"
+  "Tech": "2026-12-02T13:15:28.289783+00:00"
  },
  "digest_day": "2026-12-01",
  "weekly_day": "2026-11-27"
