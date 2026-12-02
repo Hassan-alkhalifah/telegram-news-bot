@@ -496,6 +496,17 @@
    "summary": "As testing on the homepage and pinned chats redesign continues, Google Messages is also overhauling its in-app Settings page. more…",
    "title_ar": "إعدادات Google Messages تحصل على إعادة تصميم كاملة"
   },
+  "9to5google.com/2026/12/01/google-photos-video-maker-upgrades": {
+   "at": "2026-12-02T03:30:35.746594+00:00",
+   "title": "Google Photos upgrades ‘Video maker’ with music sync, updated templates, more [Video]",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/01/google-photos-video-maker-upgrades/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google Photos is upgrading its “Video maker” with an easier workflow for creating shareable videos from your existing library, complete with music, templates, and more. more…",
+   "title_ar": "تطبيق Google Photos يُحدّث ميزة صانع الفيديو بمزامنة الموسيقى وقوالب محدثة والمزيد [فيديو]"
+  },
   "9to5google.com/2026/12/01/one-ui-9-5-hands-on-samsung-video": {
    "at": "2026-12-01T22:00:44.577064+00:00",
    "title": "One UI 9.5 hands-on: Samsung is cooking right now [Video]",
@@ -1716,17 +1727,6 @@
    "sources": 1,
    "summary": "Ao no Hana Utsuwa no Mori Spinoff Ano Ko no Kuchibeni features new story, cast members; main series also to end on December 17",
    "title_ar": ""
-  },
-  "animenewsnetwork.com/news/2026-11-24/frieren-beyond-journey-end-manga-gets-spinoff-manga-mini-series/.244165": {
-   "at": "2026-11-25T03:15:30.193225+00:00",
-   "title": "Frieren: Beyond Journey's End Manga Gets Spinoff Manga Mini-Series",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-24/frieren-beyond-journey-end-manga-gets-spinoff-manga-mini-series/.244165",
-   "score": 1,
-   "sources": 1,
-   "summary": "Sōsō no Frieren: Betsutan launches on December 2",
-   "title_ar": "مانغا Frieren: Beyond Journey's End تحصل على سلسلة مانغا فرعية قصيرة"
   },
   "animenewsnetwork.com/news/2026-11-24/haru-to-gen-~70-sai-hajimete-kosodate~-anime-teaser-reveals-more-cast-ending-song/.244149": {
    "at": "2026-11-25T03:45:31.867692+00:00",
@@ -10951,7 +10951,7 @@
   "AI": "2026-12-01T23:45:30.239651+00:00",
   "Anime": "2026-12-02T01:45:36.724922+00:00",
   "Games": "2026-12-02T01:15:27.571462+00:00",
-  "Tech": "2026-12-02T03:15:26.933702+00:00"
+  "Tech": "2026-12-02T03:30:35.746594+00:00"
  },
  "digest_day": "2026-12-01",
  "weekly_day": "2026-11-27"
