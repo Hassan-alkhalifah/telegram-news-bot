@@ -485,6 +485,17 @@
    "summary": "Android’s new Tap to Share feature uses NFC to quickly share contact information, photos, and more, but it only works on select devices and Google has just confirmed the full list. more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/02/gemini-4-live": {
+   "at": "2026-12-02T18:15:30.823860+00:00",
+   "title": "Google announces Gemini 4 Live to power Gemini Live, Android XR, & more",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google is following last month’s Neon launch with Gemini 4 Live and Gemini 4 Live Translate to “deliver even faster and more natural real-time interactions.” more…",
+   "title_ar": ""
+  },
   "9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration": {
    "at": "2026-12-02T12:30:37.059348+00:00",
    "title": "Gemini for Android Auto update adds Gmail integration for summaries, rescheduling, more",
@@ -4269,6 +4280,17 @@
    "summary": "Meta just boosted your CarPlay communications options with the addition of Facebook Messenger.",
    "title_ar": ""
   },
+  "engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours": {
+   "at": "2026-12-02T18:15:30.823860+00:00",
+   "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+   "score": 1,
+   "sources": 1,
+   "summary": "AISI expected its test to hold \"for a lot longer.\"",
+   "title_ar": "نموذج GPT-6.2 Astra من OpenAI يجتاز أصعب اختبار للأمن السيبراني في بريطانيا خلال خمس ساعات"
+  },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
    "at": "2026-11-30T18:00:56.961060+00:00",
    "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
@@ -4687,17 +4709,6 @@
    "summary": "Yooka-Laylee and the Impossible Lair : Definitive Edition is notably skipping Xbox Series X/S consoles, and the studio blames \"technical challenges and costs.\"",
    "title_ar": "استوديو Yooka-Laylee يوضح للمعجبين الغاضبين سبب غياب نسخة Definitive Edition القادمة عن أجهزة Xbox"
   },
-  "gamespot.com/articles/another-live-service-game-is-going-extinct-and-this-one-has-dinosaurs": {
-   "at": "2026-11-25T18:15:30.732103+00:00",
-   "title": "Another Live-Service Game Is Going Extinct, And This One Has Dinosaurs",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/another-live-service-game-is-going-extinct-and-this-one-has-dinosaurs/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Capcom has had a big year, but amid the hits comes news that its Overwatch-with-dinosaurs game, Exoprimal, will join the live-service graveyard next year.",
-   "title_ar": ""
-  },
   "gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games": {
    "at": "2026-12-02T17:30:39.202399+00:00",
    "title": "Despite Being A Code In A Box, GTA 6 Just Outsold Years Of Physical Games",
@@ -4708,17 +4719,6 @@
    "sources": 2,
    "summary": "Grand Theft Auto 6 has been out for almost two weeks, and it's selling like hotcakes.",
    "title_ar": "على الرغم من كونها مجرد رمز داخل علبة، إلا أن GTA 6 باعت للتو أكثر مما باعتته ألعاب قرصية أخرى خلال سنوات"
-  },
-  "gamespot.com/articles/diablo-4-is-making-helltides-a-hell-of-a-lot-easier": {
-   "at": "2026-11-25T18:15:30.732103+00:00",
-   "title": "Diablo 4 Is Making Helltides A Hell Of A Lot Easier",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/diablo-4-is-making-helltides-a-hell-of-a-lot-easier/",
-   "score": 0,
-   "sources": 1,
-   "summary": "One of Diablo 4's oldest endgame activities, Helltides, is getting a major refresh for Season 16.",
-   "title_ar": ""
   },
   "gamespot.com/articles/diablo-4s-most-nostalgic-season-is-becoming-mostly-permanent": {
    "at": "2026-11-25T18:45:30.347951+00:00",
@@ -4905,6 +4905,17 @@
    "score": 0,
    "sources": 1,
    "summary": "While everyone was full of turkey after the Thanksgiving holiday, developer Jagex was working to contain a data breach that exposed the emails and (potentially) passwords of RuneScape players.",
+   "title_ar": ""
+  },
+  "gamespot.com/articles/state-of-decay-3-launches-in-early-access-this-march-but-ps5-players-will-have-to-wait": {
+   "at": "2026-12-02T18:15:30.823860+00:00",
+   "title": "State Of Decay 3 Launches In Early Access This March, But PS5 Players Will Have To Wait",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/state-of-decay-3-launches-in-early-access-this-march-but-ps5-players-will-have-to-wait/",
+   "score": 0,
+   "sources": 1,
+   "summary": "State of Decay 3 will officially enter Steam Early Access and the Xbox PC Game Preview program on March 2, 2027, developer Undead Labs and publisher Secret Mode has announced.",
    "title_ar": ""
   },
   "gamespot.com/articles/the-latest-kirby-is-on-a-game-key-card-and-players-have-some-thoughts": {
@@ -6205,17 +6216,6 @@
    "summary": "A new Dragon Age hoodie is available on the BioWare Gear store, as EA continues to sell merch based on BioWare's now dead franchises.",
    "title_ar": ""
   },
-  "ign.com/articles/blade-runner-2099-showrunner-explains-the-references-to-philip-k-dicks-novel-do-androids-dream-of-electric-sheep": {
-   "at": "2026-11-25T18:15:30.732103+00:00",
-   "title": "Blade Runner 2099 Showrunner Explains the References to Philip K. Dick's Novel, Do Androids Dream of Electric Sheep",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/blade-runner-2099-showrunner-explains-the-references-to-philip-k-dicks-novel-do-androids-dream-of-electric-sheep",
-   "score": 2,
-   "sources": 2,
-   "summary": "Silka Luisa, the creator, executive producer, and showrunner of Blade Runner 2099, explained why this series was the first entry in the franchise to include certain references from Philip K.",
-   "title_ar": "منتجة Blade Runner 2099 توضح الإشارات إلى رواية Philip K. Dick الكلاسيكية Do Androids Dream of Electric Sheep"
-  },
   "ign.com/articles/blizzard-announces-holly-longdale-to-lead-new-development-team-teasing-world-of-warcraft-expanding-universe": {
    "at": "2026-12-01T03:00:45.396338+00:00",
    "title": "Blizzard Announces Holly Longdale to Lead New Development Team, Teasing World of Warcraft Expanding Universe",
@@ -7127,17 +7127,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Yooka-Laylee's second title, The Impossible Lair, is getting a Definitive Edition free to previous owners.",
-   "title_ar": ""
-  },
-  "kotaku.com/attempts-to-vibe-code-pc-ports-of-gta-6-are-being-shut-down-but-it-might-be-too-late-to-put-the-genie-back-in-the-bottle-2001000396": {
-   "at": "2026-11-25T18:15:30.732103+00:00",
-   "title": "Attempts To Vibe-Code PC Ports Of GTA 6 Are Being Shut Down, But It Might Be Too Late To Put The Genie Back In The Bottle",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/attempts-to-vibe-code-pc-ports-of-gta-6-are-being-shut-down-but-it-might-be-too-late-to-put-the-genie-back-in-the-bottle-2001000396",
-   "score": 0,
-   "sources": 1,
-   "summary": "Take-Two is already going after projects but may not be able to stop the flood",
    "title_ar": ""
   },
   "kotaku.com/bethesda-boss-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-2001001893": {
@@ -8735,17 +8724,6 @@
    "summary": "Will it be Genshin Impact or Wuthering Waves this year?",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/11/hollow-knight-silksong-dlc-news-and-exciting-reveals-from-dev-team-cherry-coming-this-week": {
-   "at": "2026-11-25T18:15:30.732103+00:00",
-   "title": "Hollow Knight: Silksong DLC News and 'Exciting' Reveals from Dev Team Cherry Coming This Week",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/11/hollow-knight-silksong-dlc-news-and-exciting-reveals-from-dev-team-cherry-coming-this-week",
-   "score": 0,
-   "sources": 1,
-   "summary": "Tune in this Friday.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-launches-next-month-and-its-free": {
    "at": "2026-11-27T16:45:27.131359+00:00",
    "title": "Hollow Knight: Silksong's Sea of Sorrow DLC Launches Next Month, and It's Free",
@@ -10022,17 +10000,6 @@
    "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced.",
    "title_ar": ""
   },
-  "theverge.com/entertainment/1041596/blade-runner-2099-interview-showrunner-silka-luisa": {
-   "at": "2026-11-25T18:15:30.732103+00:00",
-   "title": "‘It’s not for the timid’: Blade Runner 2099’s showrunner on adapting the series for TV",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/entertainment/1041596/blade-runner-2099-interview-showrunner-silka-luisa",
-   "score": 0,
-   "sources": 1,
-   "summary": "As a longtime fan of the films, Blade Runner 2099 showrunner Silka Luisa says she was more excited than scared when it came to adapting the series for TV.",
-   "title_ar": ""
-  },
   "theverge.com/entertainment/1042221/google-my-channel-ai-video-patent": {
    "at": "2026-11-25T22:00:41.405675+00:00",
    "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
@@ -11072,7 +11039,7 @@
   "AI": "2026-12-02T18:00:45.432527+00:00",
   "Anime": "2026-12-02T17:45:29.977338+00:00",
   "Games": "2026-12-02T17:30:39.202399+00:00",
-  "Tech": "2026-12-02T17:15:31.416356+00:00"
+  "Tech": "2026-12-02T18:15:30.823860+00:00"
  },
  "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
