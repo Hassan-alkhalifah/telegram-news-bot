@@ -6139,17 +6139,6 @@
    "summary": "WhatsApp started testing scheduled messages with some Android beta users in October, and expanded that to iOS a few weeks later.",
    "title_ar": ""
   },
-  "gsmarena.com/whatsapp_starts_rolling_out_stickers_with_sound_heres_how_they_work-news-75640.php": {
-   "at": "2026-11-25T22:45:26.800879+00:00",
-   "title": "WhatsApp starts rolling out stickers with sound, here's how they work",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/whatsapp_starts_rolling_out_stickers_with_sound_heres_how_they_work-news-75640.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Sound stickers first appeared in a WhatsApp Android beta back in October, though they were still under development at the time.",
-   "title_ar": ""
-  },
   "gsmarena.com/whatsapp_travel_esim_feature-news-75665.php": {
    "at": "2026-11-27T08:00:47.244264+00:00",
    "title": "WhatsApp announces the Travel eSIM feature",
@@ -8988,17 +8977,6 @@
    "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
    "title_ar": "OpenAI تقرر دمج خياري Chat و Work، وتعلن أن مستخدمي ChatGPT الكثيفين قد يبلغون الحدود المسموحة بشكل أسرع"
   },
-  "techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks": {
-   "at": "2026-11-25T22:45:26.800879+00:00",
-   "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-   "title_ar": "وكالة S&P تدرس خفض التصنيف الائتماني لشركة Nvidia بسبب الحوكمة ومخاطر الشخص الرئيسي"
-  },
   "techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone": {
    "at": "2026-11-26T17:00:43.760702+00:00",
    "title": "A month with the iPhone Duo has changed how I use my phone",
@@ -9395,6 +9373,17 @@
    "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
    "title_ar": "ميزة البث الصوتي الجديدة في Android قد تجعل الأماكن الصاخبة أكثر سهولة في الاستخدام"
   },
+  "techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores": {
+   "at": "2026-12-02T22:45:42.759157+00:00",
+   "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup.",
+   "title_ar": "تعثر إطلاق هاتف iPhone Duo من Apple يستمر بسبب نقص الشاشات في متاجر التجزئة"
+  },
   "techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time": {
    "at": "2026-12-02T18:00:45.432527+00:00",
    "title": "AWS is making Anthropic Claude available on-premises for the first time",
@@ -9625,6 +9614,17 @@
    "sources": 1,
    "summary": "Two Chinese companies installed Nvidia's powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation.",
    "title_ar": "تقرير لـ Bloomberg: شرائح Nvidia Blackwell المحظورة تظهر في مركز بيانات في شانغهاي مرتبط بـ Alice Huang"
+  },
+  "the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake": {
+   "at": "2026-12-02T22:45:42.759157+00:00",
+   "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+   "score": 0,
+   "sources": 1,
+   "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does.",
+   "title_ar": ""
   },
   "the-decoder.com/fcc-clears-spacex-to-deploy-up-to-1-million-starmind-satellites-for-orbital-ai-data-centers-by-2040": {
    "at": "2026-11-26T13:45:39.277541+00:00",
@@ -10995,7 +10995,7 @@
   "AI": "2026-12-02T19:00:58.865046+00:00",
   "Anime": "2026-12-02T18:45:34.197840+00:00",
   "Games": "2026-12-02T22:30:40.525286+00:00",
-  "Tech": "2026-12-02T22:15:33.307280+00:00"
+  "Tech": "2026-12-02T22:45:42.759157+00:00"
  },
  "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
