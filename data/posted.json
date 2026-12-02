@@ -1497,6 +1497,17 @@
    "summary": "Apple’s fall has been packed with new releases, both on the hardware and software side.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie": {
+   "at": "2026-12-02T21:15:38.743060+00:00",
+   "title": "iOS 27.2 adds new age verification feature using selfie",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie/",
+   "score": 0,
+   "sources": 1,
+   "summary": "iOS 27.2 rolled out this fall with a new feature for age verification using a selfie.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/02/ios-27-3-adds-four-new-ways-to-customize-your-iphone": {
    "at": "2026-12-02T15:15:34.263510+00:00",
    "title": "iOS 27.3 adds four new ways to customize your iPhone",
@@ -2650,17 +2661,6 @@
    "score": 0,
    "sources": 1,
    "summary": "(RED) Apple products return for World AIDS day.",
-   "title_ar": ""
-  },
-  "arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival": {
-   "at": "2026-11-25T21:15:28.526262+00:00",
-   "title": "Google search alternative Kagi launches Gmail rival",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The pitch is an unusual combination of privacy promises and AI features.",
    "title_ar": ""
   },
   "arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest": {
@@ -9010,17 +9010,6 @@
    "summary": "U.S. prosecutors accused the former executive of defrauding victims of ransomware by paying the hackers, charging victims more, and pocketing the difference.",
    "title_ar": "وزارة العدل تتهم مسؤولي أمن سيبراني سابق بالاحتيال على ضحايا برامج الفدية عبر دفع الأموال للقراصنة سرا"
   },
-  "techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space": {
-   "at": "2026-11-25T21:15:28.526262+00:00",
-   "title": "FCC approves SpaceX plan to put AI data centers in space",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work": {
    "at": "2026-11-25T23:30:36.238745+00:00",
    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
@@ -10077,17 +10066,6 @@
    "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos.",
    "title_ar": ""
   },
-  "theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers": {
-   "at": "2026-11-25T21:15:28.526262+00:00",
-   "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-   "score": 2,
-   "sources": 2,
-   "summary": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative.",
-   "title_ar": "لجنة الاتصالات الفيدرالية الموافقة على خطة SpaceX لإطلاق ما يصل إلى مليون قمر صناعي لمراكز البيانات في الفضاء"
-  },
   "theverge.com/science/1045688/iran-starlink-war": {
    "at": "2026-11-29T16:15:27.693013+00:00",
    "title": "Iran reportedly used Starlink in war with US",
@@ -10461,6 +10439,17 @@
    "sources": 1,
    "summary": "Eero Enterprise runs on a mix of existing Eero consumer Wi-Fi and new dedicated enterprise-grade switches.",
    "title_ar": "Amazon تطلق خدمة اشتراك الأجهزة Eero Enterprise"
+  },
+  "tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage": {
+   "at": "2026-12-02T21:15:38.743060+00:00",
+   "title": "AMD CTO says high RAM prices ‘will free up for memory for servers’ as desktop PC market declines",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
+   "score": 1,
+   "sources": 1,
+   "summary": "AMD's CTO Mark Papermaster says AMD's client revenue will decline over the next year, but, optimistically, that frees up more RAM for servers.",
+   "title_ar": "المدير التقني لشركة AMD يقول إن أسعار الذاكرة العشوائية المرتفعة \"ستوفر المزيد من الذاكرة للخوادم\" مع تراجع سوق أجهزة الحاسب الشخصي المكتبية"
   },
   "tomshardware.com/pc-components/cpus/amd-launches-new-ryzen-8000-apus-for-the-am5-socket-ryzen-7-8695g-includes-eight-zen-4-cores-radeon-780m-igpu-and-npu": {
    "at": "2026-12-01T21:30:42.059271+00:00",
@@ -11039,7 +11028,7 @@
   "AI": "2026-12-02T19:00:58.865046+00:00",
   "Anime": "2026-12-02T18:45:34.197840+00:00",
   "Games": "2026-12-02T21:00:47.907685+00:00",
-  "Tech": "2026-12-02T20:45:30.346727+00:00"
+  "Tech": "2026-12-02T21:15:38.743060+00:00"
  },
  "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
