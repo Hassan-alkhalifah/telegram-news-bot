@@ -3367,17 +3367,6 @@
    "summary": "Google's Pixel phones have a very cool feature that will make your phone easier to use one-handed.",
    "title_ar": "هذه الميزة التي لم توف حقها في هواتف Pixel أكثر تنوعاً مما تتخيل"
   },
-  "engadget.com/2321253/haptic-navigation-helpful-apple-watch-feature-works-seamlessly-carplay": {
-   "at": "2026-11-25T00:45:28.945277+00:00",
-   "title": "This helpful Apple Watch feature works seamlessly with Apple CarPlay",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2321253/haptic-navigation-helpful-apple-watch-feature-works-seamlessly-carplay/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Long drives call for every trick you can get.",
-   "title_ar": "هذه الميزة المفيدة في Apple Watch تعمل بسلاسة مع Apple CarPlay"
-  },
   "engadget.com/2325008/free-samsung-galaxy-watch-apps-every-owner-should-know-about": {
    "at": "2026-11-28T13:30:36.333228+00:00",
    "title": "5 free Samsung Galaxy Watch apps every owner should know about",
@@ -3806,6 +3795,17 @@
    "sources": 1,
    "summary": "A blinking white light on your Apple TV 4K can be harmless or a sign of trouble.",
    "title_ar": "ماذا يعني الضوء الأبيض الوميض على جهاز Apple TV 4K"
+  },
+  "engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study": {
+   "at": "2026-12-02T00:45:30.936635+00:00",
+   "title": "The accuracy of Fitbit, Apple Watch and other sleep trackers might surprise you",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Wondering if your Fitbit or Apple Watch is giving you good sleep data?",
+   "title_ar": "دقة أجهزة Fitbit وApple Watch وغيرها من أجهزة تتبع النوم قد تفاجئك"
   },
   "engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets": {
    "at": "2026-11-27T20:00:41.970560+00:00",
@@ -5500,17 +5500,6 @@
    "sources": 1,
    "summary": "The OnePlus Pad Go 2 launched in December of last year, and just a couple of days ago we heard that the OnePlus Pad Go 2r is apparently launching in India on December 9.",
    "title_ar": "Google تؤكد قدوم جهازي OnePlus Pad Go 2r و Pad Go 2r Lite Edition القادمين"
-  },
-  "gsmarena.com/gta_vi_was_the_biggest_launch_in_playstation_history-news-75621.php": {
-   "at": "2026-11-25T00:45:28.945277+00:00",
-   "title": "GTA VI was the biggest launch in PlayStation history",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/gta_vi_was_the_biggest_launch_in_playstation_history-news-75621.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "GTA VI has been out for the better part of five days now and it has garnered unparalleled attention.",
-   "title_ar": ""
   },
   "gsmarena.com/heres_our_first_look_at_oneplus_next_nord-news-75625.php": {
    "at": "2026-11-25T06:45:37.837646+00:00",
@@ -7325,17 +7314,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The wait might finally be over",
-   "title_ar": ""
-  },
-  "kotaku.com/the-actor-behind-gta-6s-viral-npc-mandy-reacts-to-all-of-the-attention-its-sort-of-bittersweet-2001000149": {
-   "at": "2026-11-25T00:45:28.945277+00:00",
-   "title": "The Actor Behind GTA 6′s Viral NPC Mandy Reacts To All Of The Attention: ‘It’s Sort Of Bittersweet’",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/the-actor-behind-gta-6s-viral-npc-mandy-reacts-to-all-of-the-attention-its-sort-of-bittersweet-2001000149",
-   "score": 0,
-   "sources": 1,
-   "summary": "Lexie Shoaibi recently guested on Hasan Piker's Twitch channel",
    "title_ar": ""
   },
   "kotaku.com/the-deal-to-save-arkane-and-blade-keeps-sounding-more-complicated-and-uncertain-2001002135": {
@@ -10929,7 +10907,7 @@
   "AI": "2026-12-01T23:45:30.239651+00:00",
   "Anime": "2026-12-02T00:00:44.526819+00:00",
   "Games": "2026-12-01T22:30:38.391441+00:00",
-  "Tech": "2026-12-02T00:30:45.213990+00:00"
+  "Tech": "2026-12-02T00:45:30.936635+00:00"
  },
  "digest_day": "2026-12-01",
  "weekly_day": "2026-11-27"
