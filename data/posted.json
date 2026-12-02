@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/24/amazon-tv-black-friday-sale-2026": {
-   "at": "2026-11-25T04:00:43.912140+00:00",
-   "title": "This $199 Amazon TV is an easy choice for your guest bedroom",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/24/amazon-tv-black-friday-sale-2026/",
-   "score": 1,
-   "sources": 1,
-   "summary": "This Amazon Ember TV Black Friday deal takes up to 40% off the company’s own TV brand, making it ideal for a secondary set. more…",
-   "title_ar": "تلفزيون Amazon هذا بسعر 199 دولاراً هو الخيار الأسهل لغرفة ضيوفك"
-  },
   "9to5google.com/2026/11/24/yes-the-pixel-10-is-still-a-great-buy-video": {
    "at": "2026-11-25T04:30:35.895671+00:00",
    "title": "Yes, the Pixel 10 is still a great buy [Video]",
@@ -3389,6 +3378,17 @@
    "summary": "Crunchyroll will start streaming the new season in January 2027",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/2/voice-actor-nao-toyama-10th-anniversary-best-album-march-2027": {
+   "at": "2026-12-02T04:15:29.593055+00:00",
+   "title": "Voice Actor Nao Toyama to Release 10th Anniversary Best Album in March 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/2/voice-actor-nao-toyama-10th-anniversary-best-album-march-2027",
+   "score": 0,
+   "sources": 1,
+   "summary": "Fans can vote for the songs they want included",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/quizzes/2026/11/30/anime-crosswords-puzzles-vol-83": {
    "at": "2026-11-30T15:30:41.665697+00:00",
    "title": "Crunchyroll News Puzzles Vol. 83: Wavering Voice and Big Tech",
@@ -3828,6 +3828,17 @@
    "sources": 1,
    "summary": "The breach was discovered within the last month during system upgrade work, according to Reuters.",
    "title_ar": ""
+  },
+  "engadget.com/2329588/why-gen-z-is-willing-to-pay-good-money-for-an-old-iphone-5c": {
+   "at": "2026-12-02T04:15:29.593055+00:00",
+   "title": "Why Gen Z is willing to pay good money for an old iPhone 5c",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2329588/why-gen-z-is-willing-to-pay-good-money-for-an-old-iphone-5c/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The point-and-shoot retro craze is spreading to 13-year-old smartphones.",
+   "title_ar": "لماذا يستعد الجيل زد لدفع أموال طائلة مقابل هاتف iPhone 5c قديم"
   },
   "engadget.com/2329614/apple-tv-4k-blinking-white-light-meaning": {
    "at": "2026-12-01T23:30:35.286495+00:00",
@@ -5500,6 +5511,17 @@
    "sources": 1,
    "summary": "You can already set ChatGPT as your default digital assistant on Android, but so far it's been limited to voice conversations and text replies.",
    "title_ar": "تطبيق ChatGPT لنظام أandroid قد يتيح قريباً إجراء المكالمات وإرسال الرسائل"
+  },
+  "gsmarena.com/fairphone_5_will_get_android_updates_through_android_19-news-75723.php": {
+   "at": "2026-12-02T04:15:29.593055+00:00",
+   "title": "Fairphone 5 will get Android updates through Android 19",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/fairphone_5_will_get_android_updates_through_android_19-news-75723.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Yesterday Fairphone started a staged rollout of Android 17 to the Fairphone 6 and the Fairphone 6+, and said the Fairphone 5 would skip Android 16 and go straight to Android 17 in the first half of…",
+   "title_ar": ""
   },
   "gsmarena.com/fairphone_starts_rolling_out_android_17_fairphone_5_will_skip_android_16-news-75698.php": {
    "at": "2026-11-30T19:15:35.190772+00:00",
@@ -10951,7 +10973,7 @@
   "AI": "2026-12-01T23:45:30.239651+00:00",
   "Anime": "2026-12-02T01:45:36.724922+00:00",
   "Games": "2026-12-02T01:15:27.571462+00:00",
-  "Tech": "2026-12-02T04:00:42.717988+00:00"
+  "Tech": "2026-12-02T04:15:29.593055+00:00"
  },
  "digest_day": "2026-12-01",
  "weekly_day": "2026-11-27"
