@@ -1519,6 +1519,17 @@
    "summary": "OpenAI is bringing its proactive Dots assistant to more ChatGPT users today, expanding access worldwide through the $20/month Plus plan.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios": {
+   "at": "2026-12-02T23:30:37.236391+00:00",
+   "title": "Proton Mail expands encrypted email content search to iOS",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Users who rely on Proton’s email service to keep their communications private can now search the contents of their encrypted emails directly from the iOS app.",
+   "title_ar": "Proton Mail يوسع ميزة البحث في محتوى البريد الإلكتروني المشفر لتشمل نظام iOS"
+  },
   "9to5mac.com/2026/12/02/spotify-wrapped-2026": {
    "at": "2026-12-02T13:45:41.522597+00:00",
    "title": "Spotify Wrapped 2026 now available: Listening Place, Audio Twin, Time Machine, more",
@@ -8955,17 +8966,6 @@
    "summary": "U.S. prosecutors accused the former executive of defrauding victims of ransomware by paying the hackers, charging victims more, and pocketing the difference.",
    "title_ar": "وزارة العدل تتهم مسؤولي أمن سيبراني سابق بالاحتيال على ضحايا برامج الفدية عبر دفع الأموال للقراصنة سرا"
   },
-  "techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work": {
-   "at": "2026-11-25T23:30:36.238745+00:00",
-   "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-   "score": 1,
-   "sources": 1,
-   "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-   "title_ar": "OpenAI تقرر دمج خياري Chat و Work، وتعلن أن مستخدمي ChatGPT الكثيفين قد يبلغون الحدود المسموحة بشكل أسرع"
-  },
   "techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone": {
    "at": "2026-11-26T17:00:43.760702+00:00",
    "title": "A month with the iPhone Duo has changed how I use my phone",
@@ -10995,7 +10995,7 @@
   "AI": "2026-12-02T19:00:58.865046+00:00",
   "Anime": "2026-12-02T18:45:34.197840+00:00",
   "Games": "2026-12-02T22:30:40.525286+00:00",
-  "Tech": "2026-12-02T23:15:36.258899+00:00"
+  "Tech": "2026-12-02T23:30:37.236391+00:00"
  },
  "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
