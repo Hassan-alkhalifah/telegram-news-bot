@@ -23,17 +23,6 @@
    "summary": "Google Maps has a pretty consistent style, but a new option appears to be in the works with a darker “high-visibility” setting. more…",
    "title_ar": "تطبيق Google Maps قد يغير ألوانه مرة أخرى، ولكنه اختيار هذه المرة [معرض الصور]"
   },
-  "9to5google.com/2026/11/24/google-messages-gemini-tasks": {
-   "at": "2026-11-25T01:00:41.170689+00:00",
-   "title": "Google Messages replacing old Gemini with new ‘tasks’ chat, and it’s very proactive",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/24/google-messages-gemini-tasks/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Last week, Google announced that Gemini tasks (previously called Spark) is now available to free users in the US, along with an integration in Google Messages .",
-   "title_ar": "تطبيق Google Messages يستبدل روبوت Gemini القديم بدردشة المهام الجديدة، وهي تتميز بنشاط ملحوظ"
-  },
   "9to5google.com/2026/11/24/yes-the-pixel-10-is-still-a-great-buy-video": {
    "at": "2026-11-25T04:30:35.895671+00:00",
    "title": "Yes, the Pixel 10 is still a great buy [Video]",
@@ -1321,6 +1310,17 @@
    "summary": "Apple Wallet car keys keep expanding to new vehicle brands, and per evidence discovered by leaker Aaron Perris , Honda looks set to launch support soon. more…",
    "title_ar": "مفاتيح السيارات في Apple Wallet قريباً لتكون متاحة لعلامة تجارية كبرى جديدة للسيارات"
   },
+  "9to5mac.com/2026/12/01/carplay-gets-a-boost-from-five-recent-app-launches": {
+   "at": "2026-12-02T01:00:43.429167+00:00",
+   "title": "CarPlay gets a boost from five recent app launches",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/01/carplay-gets-a-boost-from-five-recent-app-launches/",
+   "score": 1,
+   "sources": 1,
+   "summary": "CarPlay picked up new ways to follow baseball and track storms over the summer .",
+   "title_ar": "CarPlay يحصل على دفعة مع إطلاق خمس تطبيقات حديثة"
+  },
   "9to5mac.com/2026/12/01/disney-and-hulus-app-merger-starts-rolling-out-today": {
    "at": "2026-12-01T16:30:36.018918+00:00",
    "title": "Disney+ and Hulu’s app merger starts rolling out today",
@@ -2454,6 +2454,17 @@
    "summary": "'Drama-like adventure' game launches for Switch, PC via Steam",
    "title_ar": ""
   },
+  "animenewsnetwork.com/news/2026-12-01/30th-detective-conan-film-reveals-title-april-16-opening/.244373": {
+   "at": "2026-12-02T01:00:43.429167+00:00",
+   "title": "30th Detective Conan Film Reveals Title, April 16 Opening",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-01/30th-detective-conan-film-reveals-title-april-16-opening/.244373",
+   "score": 0,
+   "sources": 1,
+   "summary": "Detective Conan: The Two Great Detectives teases both Conan Edogawa, Shinichi Kudō",
+   "title_ar": ""
+  },
   "animenewsnetwork.com/news/2026-12-01/a-girl-who-cant-speak-thinks-she-is-too-kind-manga-gets-tv-anime/.244361": {
    "at": "2026-12-01T10:30:36.309748+00:00",
    "title": "A girl who can't speak thinks 'she is too kind' Manga Gets TV Anime",
@@ -2474,6 +2485,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Level-5 CEO Akihiro Hino wants to create new trilogy starting with New World of Steam game",
+   "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-01/live-action-voltron-film-teaser-announces-may-5-debut/.244376": {
+   "at": "2026-12-02T01:00:43.429167+00:00",
+   "title": "Live-Action Voltron Film's Teaser Announces May 5 Debut",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-01/live-action-voltron-film-teaser-announces-may-5-debut/.244376",
+   "score": 0,
+   "sources": 1,
+   "summary": "Film featuring Henry Cavill, Sterling K Brown, Rita Ora debuts on Prime Video",
    "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-12-01/marriage-toxin-season-2-main-video-unveils-more-cast-theme-songs-january-5-debut/.244368": {
@@ -10907,7 +10929,7 @@
   "AI": "2026-12-01T23:45:30.239651+00:00",
   "Anime": "2026-12-02T00:00:44.526819+00:00",
   "Games": "2026-12-01T22:30:38.391441+00:00",
-  "Tech": "2026-12-02T00:45:30.936635+00:00"
+  "Tech": "2026-12-02T01:00:43.429167+00:00"
  },
  "digest_day": "2026-12-01",
  "weekly_day": "2026-11-27"
