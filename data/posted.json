@@ -4126,6 +4126,17 @@
    "summary": "This sounds both potentially useful and dangerous.",
    "title_ar": ""
   },
+  "engadget.com/2332757/hackers-breached-a-canadian-government-permit-system": {
+   "at": "2026-12-02T03:15:26.933702+00:00",
+   "title": "Hackers breached a Canadian government permit system",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The Global Affairs Canada platform handles permissions for military goods and tech.",
+   "title_ar": "قراصنة يخترقون نظام تصاريح حكومياً كنديّاً"
+  },
   "engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents": {
    "at": "2026-12-02T01:30:40.439954+00:00",
    "title": "Google's push for AI in schools sparks class action suit from parents",
@@ -10940,7 +10951,7 @@
   "AI": "2026-12-01T23:45:30.239651+00:00",
   "Anime": "2026-12-02T01:45:36.724922+00:00",
   "Games": "2026-12-02T01:15:27.571462+00:00",
-  "Tech": "2026-12-02T03:00:43.910513+00:00"
+  "Tech": "2026-12-02T03:15:26.933702+00:00"
  },
  "digest_day": "2026-12-01",
  "weekly_day": "2026-11-27"
