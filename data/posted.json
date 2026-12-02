@@ -2663,17 +2663,6 @@
    "summary": "More series join Crunchyroll Manga for the United States, Canada on December 7",
    "title_ar": "منصة Crunchyroll Manga تضيف Ranma 1/2 و Magi و Tougen Anki: Legend of the Cursed Blood وغيرها الكثير"
   },
-  "crunchyroll.com/news/latest/2026/11/25/at-25-00-in-akasaka-anime-adaptation-announced-for-2027": {
-   "at": "2026-11-25T11:00:43.499954+00:00",
-   "title": "At 25:00 in Akasaka Anime Adaptation Announced for 2027",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/latest/2026/11/25/at-25-00-in-akasaka-anime-adaptation-announced-for-2027",
-   "score": 1,
-   "sources": 1,
-   "summary": "The lead cast members were also revealed",
-   "title_ar": "الإعلان عن اقتباس أنيمي لـ At 25:00 in Akasaka لعام 2027"
-  },
   "crunchyroll.com/news/latest/2026/11/25/haru-to-gen-anime-new-teaser-trailer-theme-song": {
    "at": "2026-11-25T16:45:40.966411+00:00",
    "title": "Haru to Gen Anime Reveals Theme Song in New Teaser Trailer",
@@ -3343,6 +3332,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Crunchyroll will start streaming the new season in January 2027",
+   "title_ar": ""
+  },
+  "crunchyroll.com/news/latest/2026/12/2/spice-and-wolf-merchant-meets-the-wise-wolf-season-2-anime-january-13-2027-release-date-theme-songs-trailer": {
+   "at": "2026-12-02T11:00:46.035167+00:00",
+   "title": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2 Anime Reveals Premiere Date, Theme Songs in New Trailer",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/2/spice-and-wolf-merchant-meets-the-wise-wolf-season-2-anime-january-13-2027-release-date-theme-songs-trailer",
+   "score": 0,
+   "sources": 1,
+   "summary": "Crunchyroll will stream the next leg of Holo and Lawrence's journey",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/2/voice-actor-nao-toyama-10th-anniversary-best-album-march-2027": {
@@ -4136,6 +4136,17 @@
    "sources": 1,
    "summary": "It's the latest protest against the company baking AI features into its search tools.",
    "title_ar": "دفع جوجل نحو الذكاء الاصطناعي في المدارس يثير دعوى جماعية من أولياء الأمور"
+  },
+  "engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china": {
+   "at": "2026-12-02T11:00:46.035167+00:00",
+   "title": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+   "score": 0,
+   "sources": 1,
+   "summary": "NVIDIA CEO Jensen Huang has admitted to legislators in Washington that NVIDIA chips were diverted to China.",
+   "title_ar": ""
   },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
    "at": "2026-11-30T18:00:56.961060+00:00",
@@ -5941,17 +5952,6 @@
    "summary": "The Trump administration has proposed new tariffs on imports from 14 US trading partners, including China, India, South Korea, Japan, and the European Union.",
    "title_ar": "الولايات المتحدة تفرض رسوماً جمركية جديدة على الصين و13 شريكاً تجارياً آخر، مما يؤثر على شركة Apple"
   },
-  "gsmarena.com/tidal_is_banning_fully_aigenerated_music-news-75623.php": {
-   "at": "2026-11-25T11:00:43.499954+00:00",
-   "title": "Tidal is banning fully AI-generated music",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/tidal_is_banning_fully_aigenerated_music-news-75623.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Tidal introduced an AI Policy back in June to identify, label, and demonetize tracks it determined are 100% AI-generated outputs of tools like Suno, Lyria, and more.",
-   "title_ar": ""
-  },
   "gsmarena.com/us_court_finds_huawei_gealty_of_stealing_trade_secrets-news-75637.php": {
    "at": "2026-11-25T19:45:26.581059+00:00",
    "title": "US court finds Huawei guilty of stealing trade secrets",
@@ -7413,17 +7413,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Blaming the failure of their open world 2025 game on 'saboteurs,' the studio is seeking to cover its mounting debts through litigious vengeance-seeking",
-   "title_ar": ""
-  },
-  "myanimelist.net/news/74979702?_location=rss": {
-   "at": "2026-11-25T11:00:43.499954+00:00",
-   "title": "Manga '25-ji, Akasaka de' Gets TV Anime in 2027",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/74979702?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "An official website opened for a television anime adaptation of Hiroko Natsuno's 25-ji, Akasaka de (At 25:00 in Akasaka) web manga on Wednesday, revealing the main cast, teaser visual (pictured)…",
    "title_ar": ""
   },
   "myanimelist.net/news/74979929?_location=rss": {
