@@ -606,17 +606,6 @@
    "summary": "Back in 2024, developer Simon Støvring launched Festivitas , an app that brings a ton of holiday cheer to your Mac.",
    "title_ar": "تطبيق Festivitas يجلب أجواء العطلات إلى جهاز Mac مع ثلوج يمكنك إزالتها بالمجرفة"
   },
-  "9to5mac.com/2026/11/25/ios-27-3-release-date-heres-when-to-expect-new-iphone-features": {
-   "at": "2026-11-25T19:45:26.581059+00:00",
-   "title": "iOS 27.3 release date: Here’s when new iPhone features are coming",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/11/25/ios-27-3-release-date-heres-when-to-expect-new-iphone-features/",
-   "score": 0,
-   "sources": 1,
-   "summary": "iOS 27.3 is coming soon, packed with new features for iPhone users.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/11/25/major-developers-legal-experts-and-32-states-back-epic-in-apples-scotus-appeal": {
    "at": "2026-11-25T22:30:38.562593+00:00",
    "title": "Major developers, legal experts, and 32 states back Epic in Apple’s SCOTUS appeal",
@@ -1518,6 +1507,17 @@
    "sources": 1,
    "summary": "iOS 27.3 is coming soon , and in addition to packing lots of new features , the update adds several new ways to customize your iPhone.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/02/ios-27-gives-apple-mail-a-convenient-upgrade-with-this-new-setting": {
+   "at": "2026-12-02T19:45:31.691207+00:00",
+   "title": "iOS 27 gives Apple Mail a convenient upgrade with this new setting",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/02/ios-27-gives-apple-mail-a-convenient-upgrade-with-this-new-setting/",
+   "score": 1,
+   "sources": 1,
+   "summary": "iOS 27 adds a variety of new features and fixes for Apple Mail, including a powerful Smart Reply upgrade enabled by a new setting. more…",
+   "title_ar": "iOS 27 يمنح تطبيق Apple Mail ترقية مريحة مع هذا الإعداد الجديد"
   },
   "9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability": {
    "at": "2026-12-02T15:15:34.263510+00:00",
@@ -6040,17 +6040,6 @@
    "summary": "The Trump administration has proposed new tariffs on imports from 14 US trading partners, including China, India, South Korea, Japan, and the European Union.",
    "title_ar": "الولايات المتحدة تفرض رسوماً جمركية جديدة على الصين و13 شريكاً تجارياً آخر، مما يؤثر على شركة Apple"
   },
-  "gsmarena.com/us_court_finds_huawei_gealty_of_stealing_trade_secrets-news-75637.php": {
-   "at": "2026-11-25T19:45:26.581059+00:00",
-   "title": "US court finds Huawei guilty of stealing trade secrets",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/us_court_finds_huawei_gealty_of_stealing_trade_secrets-news-75637.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "A US jury has found Huawei guilty of 10 out of 12 counts, including charges of conspiracy to steal trade secrets, wire fraud, bank fraud, violation of US economic sanctions, and money laundering.",
-   "title_ar": ""
-  },
   "gsmarena.com/vivo_x500_e_listed_online_complete_specs_and_design_revealed-news-75708.php": {
    "at": "2026-12-01T06:15:32.273043+00:00",
    "title": "vivo X500 E listed online, complete specs and design revealed",
@@ -7193,17 +7182,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Rockstar isn't going to make you wait a decade to play new GTA content",
-   "title_ar": ""
-  },
-  "kotaku.com/grand-theft-auto-6-last-of-us-reference-easter-egg-2001000427": {
-   "at": "2026-11-25T19:45:26.581059+00:00",
-   "title": "Grand Theft Auto 6 Roasts Naughty Dog For Constantly Repackaging The Last Of Us",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/grand-theft-auto-6-last-of-us-reference-easter-egg-2001000427",
-   "score": 0,
-   "sources": 1,
-   "summary": "Throwing stones in glass houses, aren’t we?",
    "title_ar": ""
   },
   "kotaku.com/grand-theft-auto-vi-gta6-first-person-exploit-mode-bug-patch-2001002056": {
@@ -8966,17 +8944,6 @@
    "summary": "Early access launch on 2nd March 2027.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd": {
-   "at": "2026-11-25T19:45:26.581059+00:00",
-   "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model…",
-   "title_ar": "Dario Amodei من شركة Anthropic يصف اتهامات التخلي عن التحكم البشري لصالح الذكاء الاصطناعي بأنها \"سخيفة\""
-  },
   "techcrunch.com/2026/11/25/doj-accuses-former-cyber-executive-of-defrauding-ransomware-victims-by-secretly-paying-hackers": {
    "at": "2026-11-26T02:45:29.462093+00:00",
    "title": "DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers",
@@ -9734,6 +9701,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode.",
+   "title_ar": ""
+  },
+  "the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate": {
+   "at": "2026-12-02T19:45:31.691207+00:00",
+   "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate.",
    "title_ar": ""
   },
   "the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses": {
@@ -11061,7 +11039,7 @@
   "AI": "2026-12-02T19:00:58.865046+00:00",
   "Anime": "2026-12-02T18:45:34.197840+00:00",
   "Games": "2026-12-02T19:30:36.975805+00:00",
-  "Tech": "2026-12-02T19:15:32.845943+00:00"
+  "Tech": "2026-12-02T19:45:31.691207+00:00"
  },
  "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
