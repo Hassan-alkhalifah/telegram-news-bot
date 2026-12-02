@@ -474,6 +474,17 @@
    "summary": "As previewed with the November 2026 Pixel Drop , Google is now rolling out Wear OS 7.1 to the Pixel Watch 3, 4, and 5. more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/02/android-tap-to-share-list": {
+   "at": "2026-12-02T18:00:45.432527+00:00",
+   "title": "Google confirms list of Android phones with Tap to Share, no Samsung devices yet",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/02/android-tap-to-share-list/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Android’s new Tap to Share feature uses NFC to quickly share contact information, photos, and more, but it only works on select devices and Google has just confirmed the full list. more…",
+   "title_ar": ""
+  },
   "9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration": {
    "at": "2026-12-02T12:30:37.059348+00:00",
    "title": "Gemini for Android Auto update adds Gmail integration for summaries, rescheduling, more",
@@ -572,17 +583,6 @@
    "sources": 1,
    "summary": "Apple just dropped a playful new iPhone 18 Pro Max ad that touts the model’s “longest battery life ever in an iPhone.” more…",
    "title_ar": "أبل تروج \"لأطول عمر بطارية على الإطلاق في هاتف آيفون\" في إعلان جديد ومرح لهاتف iPhone 18 Pro Max"
-  },
-  "9to5mac.com/2026/11/25/apple-tv-hit-comedy-from-ted-lasso-shrinking-creator-returns-next-week": {
-   "at": "2026-11-25T18:00:42.596970+00:00",
-   "title": "Apple TV hit comedy from Ted Lasso, Shrinking creator returns next week",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/11/25/apple-tv-hit-comedy-from-ted-lasso-shrinking-creator-returns-next-week/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple TV ( now $6.99/month for Black Friday ) has a new season of hit comedy Bad Monkey coming next week from Bill Lawrence, co-creator of Ted Lasso and Shrinking.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/11/25/apple-tv-just-won-prestigious-award-for-hit-drama-series": {
    "at": "2026-11-26T01:45:27.002328+00:00",
@@ -4610,6 +4610,17 @@
    "summary": "Footage that appears to show Orca, a cancelled open-world Star Wars game from EA, has surfaced online.",
    "title_ar": ""
   },
+  "eurogamer.net/state-of-decay-3-new-publisher-early-access": {
+   "at": "2026-12-02T18:00:45.432527+00:00",
+   "title": "State of Decay 3 finds a new publisher after split from Xbox and enters PC early access next March",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access",
+   "score": 0,
+   "sources": 1,
+   "summary": "For the first time in series history, State of Decay 3 is entering early access next year.",
+   "title_ar": ""
+  },
   "eurogamer.net/steam-next-fest-february-2027-cancelled": {
    "at": "2026-12-01T09:15:33.595115+00:00",
    "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
@@ -5632,17 +5643,6 @@
    "sources": 1,
    "summary": "According to a usually reliable source of HMD-related information, the company is currently working on a new device for the Indian market.",
    "title_ar": ""
-  },
-  "gsmarena.com/honor_choice_t20_launches_with_bigger_7000mah_battery_still_runs_android_go_edition-news-75633.php": {
-   "at": "2026-11-25T18:00:42.596970+00:00",
-   "title": "Honor Choice T20 launches with bigger 7,000mAh battery, still runs Android Go edition",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/honor_choice_t20_launches_with_bigger_7000mah_battery_still_runs_android_go_edition-news-75633.php",
-   "score": 2,
-   "sources": 1,
-   "summary": "Earlier this year, Honor unveiled the Choice T10, a basic Android 16 Go edition device.",
-   "title_ar": "إطلاق جهاز Honor Choice T20 ببطارية أكبر سعة 7,000 ميللي أمبير، مع الاستمرار في العمل بنظام Android Go edition"
   },
   "gsmarena.com/huawei_schedules_a_global_launch_event_for_the_pura_x_max-news-75709.php": {
    "at": "2026-12-01T08:15:30.571270+00:00",
@@ -9494,6 +9494,17 @@
    "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
    "title_ar": "ميزة البث الصوتي الجديدة في Android قد تجعل الأماكن الصاخبة أكثر سهولة في الاستخدام"
   },
+  "techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time": {
+   "at": "2026-12-02T18:00:45.432527+00:00",
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "score": 1,
+   "sources": 1,
+   "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+   "title_ar": "AWS توفر نموذج Anthropic Claude محلياً لأول مرة"
+  },
   "techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content": {
    "at": "2026-12-02T16:00:46.085097+00:00",
    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
@@ -10913,17 +10924,6 @@
    "summary": "PlayStation reveals its games for PS Plus in December, and when November's picks will leave",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/team-cherry-will-share-an-update-on-silksongs-dlc-on-november-27": {
-   "at": "2026-11-25T18:00:42.596970+00:00",
-   "title": "Team Cherry will share an ‘update’ on Silksong’s DLC on November 27",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/team-cherry-will-share-an-update-on-silksongs-dlc-on-november-27/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Silksong's DLC could get a release date this week",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games": {
    "at": "2026-12-02T12:30:37.059348+00:00",
    "title": "The next batch of Xbox Game Pass titles includes a number of paid DLC expansions for Bethesda games",
@@ -11069,11 +11069,11 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-02T17:00:47.862978+00:00",
+  "AI": "2026-12-02T18:00:45.432527+00:00",
   "Anime": "2026-12-02T17:45:29.977338+00:00",
   "Games": "2026-12-02T17:30:39.202399+00:00",
   "Tech": "2026-12-02T17:15:31.416356+00:00"
  },
- "digest_day": "2026-12-01",
+ "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
 }
