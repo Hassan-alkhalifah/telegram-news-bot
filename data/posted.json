@@ -529,6 +529,17 @@
    "summary": "As previewed with the November 2026 Pixel Drop , Google is now rolling out Wear OS 7.1 to the Pixel Watch 3, 4, and 5. more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration": {
+   "at": "2026-12-02T12:30:37.059348+00:00",
+   "title": "Gemini for Android Auto update adds Gmail integration for summaries, rescheduling, more",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google is bringing a new feature for Gemini on Android Auto, giving users the ability to triage their inbox, reschedule appointments, and more, all without taking their eyes off of the road. more…",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/11/25/apple-has-ipads-running-macos-already-but-dont-get-too-excited": {
    "at": "2026-11-25T13:45:31.989807+00:00",
    "title": "Apple has iPads running macOS already, but don’t get too excited",
@@ -5160,6 +5171,17 @@
    "summary": "Dark visual novel Come to my Party! will launch for PC via Steam and Epic …",
    "title_ar": ""
   },
+  "gematsu.com/2026/12/console-archives-heavy-barrel-launches-december-3": {
+   "at": "2026-12-02T12:30:37.059348+00:00",
+   "title": "Console Archives Heavy Barrel launches December 3",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/console-archives-heavy-barrel-launches-december-3",
+   "score": 0,
+   "sources": 1,
+   "summary": "Console Archives Heavy Barrel will launch for PlayStation 5 and Switch 2 on December 3 …",
+   "title_ar": ""
+  },
   "gematsu.com/2026/12/demon-turf-coming-to-switch-2-on-december-22": {
    "at": "2026-12-01T15:00:48.074756+00:00",
    "title": "Demon Turf coming to Switch 2 on December 22",
@@ -5257,6 +5279,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Folk horror suspense visual novel Magical Girl Taboo Village will launch for PC via Steam …",
+   "title_ar": ""
+  },
+  "gematsu.com/2026/12/mirth-island-launches-january-28-2027": {
+   "at": "2026-12-02T12:30:37.059348+00:00",
+   "title": "Mirth Island launches January 28, 2027",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/mirth-island-launches-january-28-2027",
+   "score": 0,
+   "sources": 1,
+   "summary": "Cozy rhythm adventure game Mirth Island will launch for PlayStation 5, Xbox Series, PlayStation 4, …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/moonhack-launches-in-summer-2027": {
@@ -10132,6 +10165,17 @@
    "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch.",
    "title_ar": ""
   },
+  "theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries": {
+   "at": "2026-12-02T12:30:37.059348+00:00",
+   "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features.",
+   "title_ar": "Google تسهل العثور على مواقعك المفضلة في Search وDiscover وAI Mode"
+  },
   "tomshardware.com/desktops/gaming-pcs/get-an-rtx-5060-gaming-pc-with-ddr5-for-just-usd1-141-intel-core-i5-14400f-build-is-one-of-the-most-solid-budget-options-weve-seen": {
    "at": "2026-11-26T14:30:37.995880+00:00",
    "title": "Get an RTX 5060 gaming PC with DDR5 for just $1,141",
@@ -10715,6 +10759,17 @@
    "summary": "Silksong's DLC could get a release date this week",
    "title_ar": ""
   },
+  "videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games": {
+   "at": "2026-12-02T12:30:37.059348+00:00",
+   "title": "The next batch of Xbox Game Pass titles includes a number of paid DLC expansions for Bethesda games",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Paid DLC for Starfield, Doom Eternal and others are now part of Game Pass",
+   "title_ar": ""
+  },
   "videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time": {
    "at": "2026-12-01T13:00:44.364012+00:00",
    "title": "The ninth Professor Layton game has been announced, and will be set in Japan for the first time",
@@ -10860,7 +10915,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-01T23:45:30.239651+00:00",
+  "AI": "2026-12-02T12:30:37.059348+00:00",
   "Anime": "2026-12-02T08:45:31.876892+00:00",
   "Games": "2026-12-02T04:45:31.818194+00:00",
   "Tech": "2026-12-02T12:15:30.320439+00:00"
