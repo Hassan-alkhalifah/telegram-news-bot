@@ -529,17 +529,6 @@
    "summary": "Google is bringing a new feature for Gemini on Android Auto, giving users the ability to triage their inbox, reschedule appointments, and more, all without taking their eyes off of the road. more…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/11/25/apple-has-ipads-running-macos-already-but-dont-get-too-excited": {
-   "at": "2026-11-25T13:45:31.989807+00:00",
-   "title": "Apple has iPads running macOS already, but don’t get too excited",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/25/apple-has-ipads-running-macos-already-but-dont-get-too-excited/",
-   "score": 1,
-   "sources": 1,
-   "summary": "With iPads running the same chips as Macs , many have wished Apple would give us the option of running macOS on them instead of the somewhat clunky iPadOS windowing system.",
-   "title_ar": "أجهزة iPad من Apple تشغل نظام macOS بالفعل، ولكن لا تكن متحمسماً للغاية"
-  },
   "9to5mac.com/2026/11/25/apple-pulls-popular-chinese-ai-chatbot-from-the-app-store-amid-child-safety-concerns": {
    "at": "2026-11-26T02:18:09.895230+00:00",
    "title": "Apple pulls popular Chinese AI chatbot from the App Store amid child safety concerns",
@@ -1507,6 +1496,17 @@
    "sources": 1,
    "summary": "Back in May of last year, a British court ordered Apple to pay Optis $502M plus interest for the use of patents purchased by the company.",
    "title_ar": "Apple تفوز بالاستئناف في قضية براءة اختراع Optis بقيمة 502 مليون دولار بسبب خطأين من المحكمة"
+  },
+  "9to5mac.com/2026/12/02/spotify-wrapped-2026": {
+   "at": "2026-12-02T13:45:41.522597+00:00",
+   "title": "Spotify Wrapped 2026 now available: Listening Place, Audio Twin, Time Machine, more",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/02/spotify-wrapped-2026/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Following the launch of Apple Music Replay on Tuesday, Spotify today officially launched Spotify Wrapped 2026.",
+   "title_ar": ""
   },
   "animecorner.me/at-2500-in-akasaka-gets-anime": {
    "at": "2026-11-25T14:45:38.247297+00:00",
@@ -8768,6 +8768,17 @@
    "summary": "Princess Kaguya of the Moon is official.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/physical-game-fans-turn-on-nintendo-after-new-switch-2-announcement": {
+   "at": "2026-12-02T13:45:41.522597+00:00",
+   "title": "Physical Game Fans Turn on Nintendo After New Switch 2 Announcement",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/physical-game-fans-turn-on-nintendo-after-new-switch-2-announcement",
+   "score": 0,
+   "sources": 1,
+   "summary": "Kirby and the Game Key Card.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/promising-story-driven-action-rpg-arisen-force-vonimir-adds-to-january-rush-on-ps5": {
    "at": "2026-12-02T00:15:27.636018+00:00",
    "title": "Promising Story-Driven Action RPG Arisen Force: Vonimir Adds to January Rush on PS5",
@@ -9537,6 +9548,17 @@
    "sources": 1,
    "summary": "Hackers breached the US Air Force's flagship cloud platform.",
    "title_ar": "تقرير يفيد بأن قراصنة اخترقوا منصة Cloud One الرائدة التابعة للقوات الجوية الأمريكية"
+  },
+  "the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout": {
+   "at": "2026-12-02T13:45:41.522597+00:00",
+   "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Meta started selling the $299 Muse Charm in December, a palm-sized AI gadget with an OLED display and 5G that relies on its Muse AI agent.",
+   "title_ar": "ميتا تضع وكيل الذكاء الاصطناعي Muse الخاص بها في جهاز محمول بحجم الجيب بسعر 299 دولاراً للمشترين في الولايات المتحدة بينما ينتظر مستخدمو الاتحاد الأوروبي بعد طرحه في المملكة المتحدة"
   },
   "the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks": {
    "at": "2026-11-26T12:00:44.889835+00:00",
@@ -10871,7 +10893,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-02T13:00:48.776551+00:00",
+  "AI": "2026-12-02T13:45:41.522597+00:00",
   "Anime": "2026-12-02T13:30:36.177529+00:00",
   "Games": "2026-12-02T04:45:31.818194+00:00",
   "Tech": "2026-12-02T13:15:28.289783+00:00"
