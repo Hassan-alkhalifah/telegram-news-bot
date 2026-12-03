@@ -1860,17 +1860,6 @@
    "summary": "Raul, Gaku Sano, Haruse Akune, Hinano Nakayama, Kōki Maeda, Kentarō Maeda join cast",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-11-26/live-action-quiztopia-series-adds-13-cast-members/.244100": {
-   "at": "2026-11-26T19:30:37.413511+00:00",
-   "title": "Live-Action Quiztopia Series Adds 13 Cast Members",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-26/live-action-quiztopia-series-adds-13-cast-members/.244100",
-   "score": 0,
-   "sources": 1,
-   "summary": "Series debuts on Netflix on December 17",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-11-27/gero-performs-opening-theme-for-welcome-to-demon-school-iruma-kun-irumafia-edition-tv-anime/.244256": {
    "at": "2026-11-27T13:30:37.366163+00:00",
    "title": "Gero Performs Opening Theme for Welcome to Demon School! Iruma-kun: IruMafia Edition TV Anime",
@@ -8207,6 +8196,17 @@
    "summary": "Production company Aniplex opened an official website for an anime movie titled Jump+ Shorts, adapting three one-shot manga published on Shounen Jump+: Kiss shitai Otoko, King, and Utsurou…",
    "title_ar": ""
   },
+  "myanimelist.net/news/75015912?_location=rss": {
+   "at": "2026-12-03T19:30:40.388847+00:00",
+   "title": "North American Anime & Manga Releases for December",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75015912?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "Here are the North American anime, manga, and light novel releases for December.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/11/fatal-fury-city-of-the-wolves-announces-tekken-collab": {
    "at": "2026-11-30T01:45:29.463086+00:00",
    "title": "Fatal Fury: City Of The Wolves Announces Tekken Collab",
@@ -10066,6 +10066,17 @@
    "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate.",
    "title_ar": ""
   },
+  "the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers": {
+   "at": "2026-12-03T19:30:40.388847+00:00",
+   "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google is releasing MedGemma 2, an open AI model for healthcare.",
+   "title_ar": "جوجل تطلق MedGemma 2 كذكاء اصطناعي مفتوح للرعاية الصحية يعمل بدون إنترنت على الهواتف والأجهزة المحلية"
+  },
   "the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses": {
    "at": "2026-12-01T20:30:41.079232+00:00",
    "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
@@ -11322,7 +11333,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-03T18:45:28.386238+00:00",
+  "AI": "2026-12-03T19:30:40.388847+00:00",
   "Anime": "2026-12-03T19:00:49.614990+00:00",
   "Games": "2026-12-03T18:15:33.160606+00:00",
   "Tech": "2026-12-03T19:15:29.909578+00:00"
