@@ -3906,17 +3906,6 @@
    "summary": "The small speedometer icon on your Galaxy means Enhanced Processing is on.",
    "title_ar": "ما تعنيه أيقونة عداد السرعة الصغيرة على هاتف Samsung Galaxy الخاص بك"
   },
-  "engadget.com/2329013/1password-hacked-but-users-vaults-are-safe": {
-   "at": "2026-11-26T20:15:29.651407+00:00",
-   "title": "1Password says it was hacked but users' vaults are safe",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2329013/1password-hacked-but-users-vaults-are-safe/",
-   "score": 1,
-   "sources": 1,
-   "summary": "1Password assures customers that their logins and other sensitive information were not compromised in a recent data breach.",
-   "title_ar": "شركة 1Password تعلن تعرضها للاختراق وتؤكد أن خزائن المستخدمين آمنة"
-  },
   "engadget.com/2329256/backloggd-breach-november-2026-password-reset": {
    "at": "2026-11-26T21:45:26.036138+00:00",
    "title": "Backloggd urges users to change their passwords after a breach",
@@ -9296,17 +9285,6 @@
    "summary": "\"Keep an eye on The Game Awards\".",
    "title_ar": "تلميح حول ظهور The Witcher 4 في حفل The Game Awards الأسبوع القادم"
   },
-  "techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia": {
-   "at": "2026-11-26T20:15:29.651407+00:00",
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": {
    "at": "2026-11-28T20:45:29.183033+00:00",
    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -10186,6 +10164,17 @@
    "sources": 1,
    "summary": "OpenAI's data agent in ChatGPT Work still isn't accurate enough.",
    "title_ar": "OpenAI تبني منصة البيانات \"Athena\" لتقليل التخمين لدى وكلاء الذكاء الاصطناعي"
+  },
+  "the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators": {
+   "at": "2026-12-03T20:15:35.007843+00:00",
+   "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+   "score": 1,
+   "sources": 1,
+   "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says.",
+   "title_ar": "OpenAI تقول إن النماذج الأحدث تصبح أفضل في رصد الاختبارات وتخصيص إجاباتها بما يناسب المُقيّمين"
   },
   "the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss": {
    "at": "2026-12-01T13:45:36.924491+00:00",
@@ -11333,7 +11322,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-03T19:30:40.388847+00:00",
+  "AI": "2026-12-03T20:15:35.007843+00:00",
   "Anime": "2026-12-03T19:45:29.559533+00:00",
   "Games": "2026-12-03T18:15:33.160606+00:00",
   "Tech": "2026-12-03T20:00:46.582111+00:00"
