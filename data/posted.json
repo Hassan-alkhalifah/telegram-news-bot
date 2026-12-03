@@ -12,17 +12,6 @@
    "summary": "Google has rolled out a new update for Android Auto that improves support for wider display formats, but there’s a good chance you won’t be able to see it. more…",
    "title_ar": "تحديث Android Auto يحسن الدعم للشاشات العريضة، ولكن لن يراه الجميع [معرض الصور]"
   },
-  "9to5google.com/2026/11/25/google-home-update-nest-cam-thermostat-gemini-features": {
-   "at": "2026-11-26T00:00:45.204416+00:00",
-   "title": "Big Google Home update adds these new Nest Cam, app, and Gemini features",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/25/google-home-update-nest-cam-thermostat-gemini-features/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google Home is rolling out another big update, this time adding features and bringing improvements across Nest Cam, Nest Thermostarts, Gemini, and more. more…",
-   "title_ar": "تحديث كبير لـ Google Home يضيف ميزات جديدة لـ Nest Cam والتطبيق وGemini"
-  },
   "9to5google.com/2026/11/25/googles-pixelsnap-ring-stand-gets-first-sale-that-includes-new-pixel-11-colors": {
    "at": "2026-11-26T01:00:44.356158+00:00",
    "title": "Google’s Pixelsnap Ring Stand gets first sale that includes new Pixel 11 colors",
@@ -1507,6 +1496,17 @@
    "sources": 1,
    "summary": "iOS 27 adds a variety of new features and fixes for Apple Mail, including a powerful Smart Reply upgrade enabled by a new setting. more…",
    "title_ar": "iOS 27 يمنح تطبيق Apple Mail ترقية مريحة مع هذا الإعداد الجديد"
+  },
+  "9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens": {
+   "at": "2026-12-03T00:00:45.647050+00:00",
+   "title": "iPhone Duo repairs slowed by supply shortages of displays and more, per report",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The supply shortages impacting iPhone Duo continue, with Apple Stores now facing constraints on replacement screens and other components for the foldable device.",
+   "title_ar": "تقرير: تباطؤ إصلاحات iPhone Duo بسبب نقص إمدادات الشاشات وغيرها"
   },
   "9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability": {
    "at": "2026-12-02T15:15:34.263510+00:00",
@@ -11006,7 +11006,7 @@
   "AI": "2026-12-02T19:00:58.865046+00:00",
   "Anime": "2026-12-02T18:45:34.197840+00:00",
   "Games": "2026-12-02T22:30:40.525286+00:00",
-  "Tech": "2026-12-02T23:45:38.674400+00:00"
+  "Tech": "2026-12-03T00:00:45.647050+00:00"
  },
  "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
