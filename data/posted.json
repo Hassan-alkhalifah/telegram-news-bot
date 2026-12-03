@@ -617,17 +617,6 @@
    "summary": "South Korea’s Fair Trade Commission (KFTC) announced today that it has opened formal proceedings against Apple over its advertising of Apple Intelligence features for the iPhone 16 lineup.",
    "title_ar": "كوريا الجنوبية تمضي قدماً في قضية بشأن إعلانات Apple Intelligence المضللة المزعومة"
   },
-  "9to5mac.com/2026/11/26/the-character%e2%80%a4ai-mess-underlines-the-importance-of-apples-approach-to-ai-privacy": {
-   "at": "2026-11-26T13:00:43.071219+00:00",
-   "title": "The Character․AI mess underlines the importance of Apple’s approach to AI privacy",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/26/the-character%e2%80%a4ai-mess-underlines-the-importance-of-apples-approach-to-ai-privacy/",
-   "score": 1,
-   "sources": 1,
-   "summary": "With most AI chatbots using your interactions as training data, we’ve previously cautioned against sharing sensitive personal details with them, highlighting the much stronger privacy protections…",
-   "title_ar": "فوضى Character.AI تؤكد على أهمية نهج Apple تجاه خصوصية الذكاء الاصطناعي"
-  },
   "9to5mac.com/2026/11/27/apple-claims-six-of-chinas-10-bestselling-smartphones-during-singles-day": {
    "at": "2026-11-27T22:00:41.579258+00:00",
    "title": "Apple claims six of China’s 10 bestselling smartphones during Singles’ Day",
@@ -5655,6 +5644,17 @@
    "summary": "More details about the camera setup on the Samsung Galaxy S27 lineup have surfaced online.",
    "title_ar": "هاتفا Galaxy S27 Ultra و S27 Pro قد يحصلان على كاميرا أمامية مطورة وتسجيل فيديو بخاصية Open Gate"
   },
+  "gsmarena.com/galaxy_s27_ultra_could_use_insensor_crop_for_3x_zoom-news-75749.php": {
+   "at": "2026-12-03T13:00:47.920712+00:00",
+   "title": "Galaxy S27 Ultra could use in-sensor crop for 3x zoom",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/galaxy_s27_ultra_could_use_insensor_crop_for_3x_zoom-news-75749.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Over the past few days, new details about the camera setup on Samsung's upcoming flagship, the Galaxy S27 Ultra, have leaked.",
+   "title_ar": "Galaxy S27 Ultra قد يستخدم التقريب داخل المستشعر لتكبير 3x"
+  },
   "gsmarena.com/galaxy_s27_ultra_tipped_to_improve_night_photography_and_video-news-75678.php": {
    "at": "2026-11-28T00:30:35.253331+00:00",
    "title": "Galaxy S27 Ultra tipped to improve night photography and video",
@@ -7974,17 +7974,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The biggest physical launch since 2019.",
-   "title_ar": ""
-  },
-  "nintendolife.com/news/2026/11/here-we-go-again-after-delaying-for-silksong-indie-dev-braces-for-a-sea-of-sorrow-clash": {
-   "at": "2026-11-26T13:00:43.071219+00:00",
-   "title": "\"Here We Go Again\" - After Delaying For Silksong, Indie Dev Braces For A Sea Of Sorrow Clash",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/11/here-we-go-again-after-delaying-for-silksong-indie-dev-braces-for-a-sea-of-sorrow-clash",
-   "score": 0,
-   "sources": 1,
-   "summary": "\"Does the universe have it in for us?\".",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/11/hollow-knight-silksong-sea-of-sorrow-dlc-finally-has-a-release-date": {
@@ -11028,7 +11017,7 @@
   "AI": "2026-12-03T02:15:31.450734+00:00",
   "Anime": "2026-12-03T05:00:45.106483+00:00",
   "Games": "2026-12-03T12:45:34.099510+00:00",
-  "Tech": "2026-12-03T12:30:40.903208+00:00"
+  "Tech": "2026-12-03T13:00:47.920712+00:00"
  },
  "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
