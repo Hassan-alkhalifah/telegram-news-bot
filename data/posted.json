@@ -12,17 +12,6 @@
    "summary": "Google has rolled out a new update for Android Auto that improves support for wider display formats, but there’s a good chance you won’t be able to see it. more…",
    "title_ar": "تحديث Android Auto يحسن الدعم للشاشات العريضة، ولكن لن يراه الجميع [معرض الصور]"
   },
-  "9to5google.com/2026/11/25/googles-pixelsnap-ring-stand-gets-first-sale-that-includes-new-pixel-11-colors": {
-   "at": "2026-11-26T01:00:44.356158+00:00",
-   "title": "Google’s Pixelsnap Ring Stand gets first sale that includes new Pixel 11 colors",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/25/googles-pixelsnap-ring-stand-gets-first-sale-that-includes-new-pixel-11-colors/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google’s Pixelsnap Ring Stand is a simple add-on for Pixel 10 and Pixel 11 phones and, for Black Friday, it’s got its first sale since adding new colors alongside the Pixel 11 series. more…",
-   "title_ar": "حامل Pixelsnap Ring Stand من Google يحصل على أول تخفيض في السعر يتضمن ألوان Pixel 11 الجديدة"
-  },
   "9to5google.com/2026/11/26/the-motorola-signature-27s-haptics-finally-feel-more-like-a-pixel-and-its-about-time": {
    "at": "2026-11-26T16:15:29.247924+00:00",
    "title": "The Motorola Signature 27’s haptics finally feel more like a Pixel, and it’s about time",
@@ -6656,17 +6645,6 @@
    "summary": "The team behind Star Wars Eclipse has lost some staff following planned job redundancies at Quantic Dream.",
    "title_ar": ""
   },
-  "ign.com/articles/spotify-reveals-massive-spike-in-streams-for-music-featured-in-gta-6": {
-   "at": "2026-11-26T00:45:28.750167+00:00",
-   "title": "Spotify Reveals Massive Spike in Streams for Music Featured in GTA 6",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/spotify-reveals-massive-spike-in-streams-for-music-featured-in-gta-6",
-   "score": 2,
-   "sources": 1,
-   "summary": "Spotify has released new data that shows huge spikes in streams for music featured in GTA 6, including a Carly Rae Jepsen song from over a decade ago.",
-   "title_ar": "Spotify يكشف عن ارتفاع هائل في تشغيل الأغاني الظاهرة في GTA 6"
-  },
   "ign.com/articles/state-of-decay-3-devs-discuss-xbox-divorce-finding-a-new-publisher-and-surviving-with-their-community": {
    "at": "2026-12-02T17:30:39.202399+00:00",
    "title": "State of Decay 3 Devs Discuss Xbox Divorce, Finding a New Publisher, and Surviving With Their Community",
@@ -10264,6 +10242,17 @@
    "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled.",
    "title_ar": "Instagram يحظر \"محتوى الذكاء الاصطناعي الواقعي غير المُصنَّف\" من التوصيات"
   },
+  "theverge.com/tech/1048839/mastodon-redesign-5-update": {
+   "at": "2026-12-03T01:00:47.189864+00:00",
+   "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
+   "score": 1,
+   "sources": 1,
+   "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads.",
+   "title_ar": "Mastodon يطلق تحديثاً كبيراً يضم أداة إنشاء منشورات منبثقة وتحديثاً بصرياً"
+  },
   "theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down": {
    "at": "2026-12-02T18:30:37.811844+00:00",
    "title": "Twitch’s CEO is stepping down",
@@ -11017,7 +11006,7 @@
   "AI": "2026-12-03T00:15:29.751282+00:00",
   "Anime": "2026-12-02T18:45:34.197840+00:00",
   "Games": "2026-12-02T22:30:40.525286+00:00",
-  "Tech": "2026-12-03T00:45:27.854543+00:00"
+  "Tech": "2026-12-03T01:00:47.189864+00:00"
  },
  "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
