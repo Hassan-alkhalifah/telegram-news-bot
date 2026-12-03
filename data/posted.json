@@ -5534,17 +5534,6 @@
    "summary": "Apple introduced its new Product (Red) collection today, which includes versions of the Watch Series 12, AirPods Max 2, AirPods Pro 3, HomePod mini 2 and AirTag FineWoven Key Ring.",
    "title_ar": ""
   },
-  "gsmarena.com/apple_is_running_macos_on_ipads_internally_new_report_claims-news-75641.php": {
-   "at": "2026-11-26T00:15:29.183388+00:00",
-   "title": "Apple is running macOS on iPads internally, new report claims",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/apple_is_running_macos_on_ipads_internally_new_report_claims-news-75641.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Some iPad models have gotten plenty powerful in the last few years with the introduction of the in-house Apple M silicon, so users are now demanding a more powerful OS that can take advantage of the…",
-   "title_ar": ""
-  },
   "gsmarena.com/apple_reportedly_revamping_notifications_once_again_with_ios_28-news-75646.php": {
    "at": "2026-11-26T15:15:29.778198+00:00",
    "title": "Apple reportedly revamping notifications once again with iOS 28",
@@ -7149,17 +7138,6 @@
    "score": 0,
    "sources": 1,
    "summary": "After almost four years as the head of the live-streaming giant, Dan Clancy is moving on",
-   "title_ar": ""
-  },
-  "kotaku.com/dennys-posts-statement-celebrating-jensen-huangs-return-as-nvidia-ceo-some-things-you-just-dont-take-off-the-menu-2001000521": {
-   "at": "2026-11-26T00:15:29.183388+00:00",
-   "title": "Denny’s Posts Statement Celebrating Jensen Huang’s Return As Nvidia CEO: ‘Some Things You Just Don’t Take Off The Menu’",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/dennys-posts-statement-celebrating-jensen-huangs-return-as-nvidia-ceo-some-things-you-just-dont-take-off-the-menu-2001000521",
-   "score": 0,
-   "sources": 1,
-   "summary": "The temporarily fired Nvidia boss previously worked at the diner chain",
    "title_ar": ""
   },
   "kotaku.com/fans-worry-the-simpsons-hit-run-remake-may-have-been-killed-amid-studio-layoffs-2001001317": {
@@ -10033,17 +10011,6 @@
    "summary": "The Disney Plus app is finally finishing its merge with Hulu.",
    "title_ar": ""
   },
-  "theverge.com/tech/1042870/amazon-recall-order-cpsc": {
-   "at": "2026-11-26T00:15:29.183388+00:00",
-   "title": "Amazon loses its latest attempt to get out of handling more recall notices",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1042870/amazon-recall-order-cpsc",
-   "score": 2,
-   "sources": 1,
-   "summary": "Amazon is on the hook to recall more than 400,000 hazardous products after losing its legal battle against the US Consumer Product Safety Commission (CPSC).",
-   "title_ar": "أمازون تخسر محاولتها الأحدث للتخلّص من التعامل مع المزيد من إشعارات استدعاء المنتجات"
-  },
   "theverge.com/tech/1042938/google-home-familiar-faces-onn-cameras": {
    "at": "2026-11-26T00:30:36.873653+00:00",
    "title": "Now Google’s Familiar Faces AI feature works on Walmart’s $35 smart home camera too",
@@ -10990,6 +10957,17 @@
    "summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
    "title_ar": "ميتا ترفض مشاركة نموذج Muse للاختبار وفقاً لشكوى هيئة الرقابة المالية البريطانية"
   },
+  "wired.com/story/new-human-rights-complaint-targets-openais-emissions": {
+   "at": "2026-12-03T00:15:29.751282+00:00",
+   "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+   "score": 1,
+   "sources": 1,
+   "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+   "title_ar": "شكوى حقوقية جديدة تستهدف انبعاثات OpenAI"
+  },
   "wired.com/story/youtube-year-end-recaps-generative-ai": {
    "at": "2026-12-01T14:15:29.211784+00:00",
    "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
@@ -11003,7 +10981,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-02T19:00:58.865046+00:00",
+  "AI": "2026-12-03T00:15:29.751282+00:00",
   "Anime": "2026-12-02T18:45:34.197840+00:00",
   "Games": "2026-12-02T22:30:40.525286+00:00",
   "Tech": "2026-12-03T00:00:45.647050+00:00"
