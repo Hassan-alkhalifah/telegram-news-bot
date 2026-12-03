@@ -606,17 +606,6 @@
    "summary": "If you thought we could get to 2027 without another major streaming service raising its subscription rates, think again.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute": {
-   "at": "2026-11-26T20:00:43.908972+00:00",
-   "title": "Judge orders Apple to produce 3,200 documents in Epic Games dispute",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/26/judge-orders-apple-to-produce-3200-documents-in-epic-games-dispute/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A federal judge has ordered Apple to produce a random sample of 3,200 documents for Epic Games to review, following Epic’s allegations that Apple improperly withheld more than 122,000 documents…",
-   "title_ar": "قاض يأمر شركة Apple بتقديم 3200 وثيقة في نزاع Epic Games"
-  },
   "9to5mac.com/2026/11/26/report-apple-accounted-for-57-of-us-smartphone-shipments-in-q3": {
    "at": "2026-11-26T21:15:29.048781+00:00",
    "title": "Report: Apple accounted for 57% of US smartphone shipments in Q3",
@@ -6425,6 +6414,17 @@
    "summary": "X says it's not designed for or promoted to children, but anyone aged 13 or older can sign up, and teen accounts already default to protected mode, with sensitive media restricted and targeted ads…",
    "title_ar": ""
   },
+  "gsmarena.com/xiaomi_18_design_camera_specs_and_launch_timeline_revealed-news-75759.php": {
+   "at": "2026-12-03T20:00:46.582111+00:00",
+   "title": "Xiaomi 18 design, camera specs, and launch timeline revealed",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/xiaomi_18_design_camera_specs_and_launch_timeline_revealed-news-75759.php",
+   "score": 2,
+   "sources": 1,
+   "summary": "After opening blind reservations for the Xiaomi 18 last month, the Chinese smartphone maker has now revealed the phone's design, camera features, and launch timeline.",
+   "title_ar": "الكشف عن تصميم ومواصفات كاميرا وموعد إطلاق Xiaomi 18"
+  },
   "gsmarena.com/xiaomi_18_pro_india_launch_2027-news-75713.php": {
    "at": "2026-12-01T11:30:41.779528+00:00",
    "title": "Xiaomi 18 Pro is coming to India, but not this year",
@@ -9835,6 +9835,17 @@
    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China…",
    "title_ar": "هوانغ يوضح سبب حظر Nvidia لشركة Megaspeed في يونيو 2025"
   },
+  "techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling": {
+   "at": "2026-12-03T20:00:46.582111+00:00",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin": {
    "at": "2026-12-03T17:45:31.391723+00:00",
    "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
@@ -11325,7 +11336,7 @@
   "AI": "2026-12-03T19:30:40.388847+00:00",
   "Anime": "2026-12-03T19:45:29.559533+00:00",
   "Games": "2026-12-03T18:15:33.160606+00:00",
-  "Tech": "2026-12-03T19:15:29.909578+00:00"
+  "Tech": "2026-12-03T20:00:46.582111+00:00"
  },
  "digest_day": "2026-12-03",
  "weekly_day": "2026-11-27"
