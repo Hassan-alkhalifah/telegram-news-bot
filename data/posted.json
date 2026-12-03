@@ -562,17 +562,6 @@
    "summary": "Good morning.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/11/26/check-out-this-beautiful-wallpaper-to-celebrate-the-opening-of-the-latest-apple-store": {
-   "at": "2026-11-26T12:30:39.562055+00:00",
-   "title": "Check out this beautiful wallpaper to celebrate the opening of the latest Apple Store",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/26/check-out-this-beautiful-wallpaper-to-celebrate-the-opening-of-the-latest-apple-store/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple has quietly announced the upcoming opening of its latest retail store in Hyderabad, India .",
-   "title_ar": "شاهد هذه الخلفية الجميلة احتفالاً بافتتاح أحدث متجر لشركة Apple"
-  },
   "9to5mac.com/2026/11/26/ios-28-to-revamp-iphone-notifications-per-report": {
    "at": "2026-11-26T18:15:26.013929+00:00",
    "title": "iOS 28 to ‘revamp’ iPhone notifications, per report",
@@ -638,17 +627,6 @@
    "sources": 1,
    "summary": "With most AI chatbots using your interactions as training data, we’ve previously cautioned against sharing sensitive personal details with them, highlighting the much stronger privacy protections…",
    "title_ar": "فوضى Character.AI تؤكد على أهمية نهج Apple تجاه خصوصية الذكاء الاصطناعي"
-  },
-  "9to5mac.com/2026/11/26/x-finally-gets-six-parental-controls-for-teen-accounts-but-kids-must-consent": {
-   "at": "2026-11-26T12:30:39.562055+00:00",
-   "title": "X finally gets six parental controls for teen accounts, but kids must consent",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/11/26/x-finally-gets-six-parental-controls-for-teen-accounts-but-kids-must-consent/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Most social media platforms have long had parental controls to give oversight into the ways teens are using the service and to ensure they get appropriate content in their feeds.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/11/27/apple-claims-six-of-chinas-10-bestselling-smartphones-during-singles-day": {
    "at": "2026-11-27T22:00:41.579258+00:00",
@@ -2640,6 +2618,17 @@
    "sources": 1,
    "summary": "(RED) Apple products return for World AIDS day.",
    "title_ar": ""
+  },
+  "arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants": {
+   "at": "2026-12-03T12:30:40.903208+00:00",
+   "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+   "score": 1,
+   "sources": 1,
+   "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+   "title_ar": "شركة AMD تعيد إطلاق سلسلة معالجات Ryzen 8000 مع 7 إصدارات جديدة"
   },
   "arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest": {
    "at": "2026-12-02T04:30:35.488363+00:00",
@@ -10858,6 +10847,17 @@
    "summary": "Manni L.",
    "title_ar": ""
   },
+  "videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks": {
+   "at": "2026-12-03T12:30:40.903208+00:00",
+   "title": "Sony updates PS5 firmware for the fourth time in six weeks as it continues to fight jailbreaks",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Shortly after a hacker warned players not to update their console, Sony has rolled out another patch",
+   "title_ar": ""
+  },
   "videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games": {
    "at": "2026-12-02T12:30:37.059348+00:00",
    "title": "The next batch of Xbox Game Pass titles includes a number of paid DLC expansions for Bethesda games",
@@ -11017,7 +11017,7 @@
   "AI": "2026-12-03T02:15:31.450734+00:00",
   "Anime": "2026-12-03T05:00:45.106483+00:00",
   "Games": "2026-12-03T12:15:32.415287+00:00",
-  "Tech": "2026-12-03T11:00:46.743316+00:00"
+  "Tech": "2026-12-03T12:30:40.903208+00:00"
  },
  "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
