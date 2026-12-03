@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/26/the-motorola-signature-27s-haptics-finally-feel-more-like-a-pixel-and-its-about-time": {
-   "at": "2026-11-26T16:15:29.247924+00:00",
-   "title": "The Motorola Signature 27’s haptics finally feel more like a Pixel, and it’s about time",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/26/the-motorola-signature-27s-haptics-finally-feel-more-like-a-pixel-and-its-about-time/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Motorola has been content with mid-grade haptics for years, but the Motorola Signature 27’s haptics rightfully upgrade the experience. more…",
-   "title_ar": "الاستشعار اللمسي في هاتف Motorola Signature 27 يبدو أخيرًا أقرب إلى هواتف Pixel، وقد حان الوقت لذلك"
-  },
   "9to5google.com/2026/11/27/android-app-developers-will-have-to-publicly-post-address-phone-number-in-2027": {
    "at": "2026-11-27T15:45:36.163861+00:00",
    "title": "Android app developers will have to publicly post address, phone number in 2027",
@@ -4434,6 +4423,17 @@
    "summary": "A YouTuber being sued by MindsEye developer Build a Rocket Boy (BARB) says he is likely to lose his home, even if he wins the case.",
    "title_ar": "يوتيوبر تقاضيه شركة Build a Rocket Boy مطورة لعبة MindsEye يقول إنه على الأرجح سيخسر منزله حتى لو فاز"
   },
+  "eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal": {
+   "at": "2026-12-03T16:15:33.505411+00:00",
+   "title": "\"Flight, fight, forge\" EA Motive is going all-in on Tony Stark as it aims to make \"the definitive Iron Man experience\"",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal",
+   "score": 0,
+   "sources": 1,
+   "summary": "EA has finally given us our first look at Marvel's Iron Man - the Motive-developed game that was first revealed four years ago .",
+   "title_ar": ""
+  },
   "eurogamer.net/dragon-age-mass-effect-bioware-closure-ea-new-merchandise": {
    "at": "2026-11-27T19:45:29.398513+00:00",
    "title": "After drawing ire for selling new Mass Effect merch following BioWare closure, EA is now flogging new Dragon Age tat too",
@@ -5116,17 +5116,6 @@
    "summary": "“New gameplay content” for Phantom Blade Zero is currently in development, S-GAME announced in a …",
    "title_ar": "الWork على محتوى لعب جديد لـ Phantom Blade Zero"
   },
-  "gematsu.com/2026/11/retail-hell-coming-to-ps5-xbox-series-and-switch": {
-   "at": "2026-11-26T16:15:29.247924+00:00",
-   "title": "Retail Hell coming to PS5, Xbox Series, and Switch",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/11/retail-hell-coming-to-ps5-xbox-series-and-switch",
-   "score": 0,
-   "sources": 1,
-   "summary": "Publisher Feardemic and developer LEAP Game Studios will release simulation horror game Retail Hell for …",
-   "title_ar": ""
-  },
   "gematsu.com/2026/11/seasons-of-books-and-keys-launches-january-28-2027": {
    "at": "2026-11-30T13:00:49.994486+00:00",
    "title": "Seasons of Books and Keys launches January 28, 2027",
@@ -5203,6 +5192,17 @@
    "sources": 1,
    "summary": "Metroidvania / side-scrolling action adventure game Bloodbreaker: Labyrinth of the Witch will launch for PlayStation …",
    "title_ar": ""
+  },
+  "gematsu.com/2026/12/broken-sword-the-smoking-mirror-reforged-launches-january-21-2027": {
+   "at": "2026-12-03T16:15:33.505411+00:00",
+   "title": "Broken Sword: The Smoking Mirror – Reforged launches January 21, 2027",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gematsu.com/2026/12/broken-sword-the-smoking-mirror-reforged-launches-january-21-2027",
+   "score": 4,
+   "sources": 2,
+   "summary": "Point-and-click adventure game remaster Broken Sword: The Smoking Mirror – Reforged will launch for PlayStation …",
+   "title_ar": "إطلاق لعبة Broken Sword: The Smoking Mirror – Reforged في 21 يناير 2027"
   },
   "gematsu.com/2026/12/bullet-hell-platformer-dream-of-limbo-launches-in-march-2027": {
    "at": "2026-12-02T02:15:31.597901+00:00",
@@ -5378,6 +5378,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Publisher Electronic Arts and developer Motive have officially announced Marvel’s Iron Man for PlayStation 5, …",
+   "title_ar": ""
+  },
+  "gematsu.com/2026/12/marvels-iron-man-launches-in-2027-debut-trailer": {
+   "at": "2026-12-03T16:15:33.505411+00:00",
+   "title": "Marvel’s Iron Man launches in 2027, debut trailer",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/marvels-iron-man-launches-in-2027-debut-trailer",
+   "score": 0,
+   "sources": 1,
+   "summary": "Marvel’s Iron Man will launch for PlayStation 5, Xbox Series, and PC in 2027, publisher …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/mirth-island-launches-january-28-2027": {
@@ -6942,6 +6953,17 @@
    "summary": "Todd Howard says most of Bethesda Game Studios is working on Elder Scrolls 6: Sentinel, which is progressing at a \"really good clip.\"",
    "title_ar": ""
   },
+  "insider-gaming.com/first-marvels-iron-man-gameplay-trailer-2027": {
+   "at": "2026-12-03T16:15:33.505411+00:00",
+   "title": "Marvel’s Iron Man Gameplay Trailer Reveals 2027 Release",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/first-marvels-iron-man-gameplay-trailer-2027/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The first gameplay trailer for Marvel's Iron Man, developed by EA's Motive Studio, has finally been released.",
+   "title_ar": ""
+  },
   "insider-gaming.com/former-gta-rockstar-dev-dan-houser-working-on-satirical-aaa-open-world-game": {
    "at": "2026-12-02T16:00:46.085097+00:00",
    "title": "Former GTA & Rockstar Dev, Dan Houser, Working on Satirical AAA Open-World Game",
@@ -7138,17 +7160,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Rockstar Games has acknowledged more issues with GTA 6's weather system in a new update, as indicated by the patch notes.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/rockstar-workers-vote-against-unionization": {
-   "at": "2026-11-26T16:15:29.247924+00:00",
-   "title": "Majority of Rockstar Workers Vote Against Unionization",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/rockstar-workers-vote-against-unionization/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A new update has revealed that 75% of the workers at Rockstar Games UK have voted against unionization.",
    "title_ar": ""
   },
   "insider-gaming.com/s-game-ceo-says-new-phantom-blade-zero-content-is-in-development": {
@@ -7457,6 +7468,17 @@
    "score": 0,
    "sources": 1,
    "summary": "EA Motive's swing at the superhero was first announced in 2022",
+   "title_ar": ""
+  },
+  "kotaku.com/marvel-motive-iron-man-video-game-reveal-trailer-tony-stark-2001003305": {
+   "at": "2026-12-03T16:15:33.505411+00:00",
+   "title": "Motive’s Iron Man Looks Pretty Sick In Its First Trailer",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/marvel-motive-iron-man-video-game-reveal-trailer-tony-stark-2001003305",
+   "score": 0,
+   "sources": 1,
+   "summary": "Also, the 'Icky Thump' song choice is inspired",
    "title_ar": ""
   },
   "kotaku.com/michael-caine-death-died-age-batman-alfred-pennyworth-2001002120": {
@@ -8636,17 +8658,6 @@
    "summary": "This belongs in a museum.",
    "title_ar": "GameStop تطرح في مزاد \"Game Informer Vault\" الذي يحتوي على 14,889 قطعة من مقتنيات ألعاب الفيديو والأجهزة والألعاب التي جمعتها المجلة التي استمرت طويلاً، والموظفون السابقون غير راضين: \"تبرعوا بها، أو أعيدوها إلينا لكي نفعل ذلك\""
   },
-  "pcgamer.com/gaming-industry/rockstar-workers-vote-overwhelmingly-against-union-recognition": {
-   "at": "2026-11-26T16:15:29.247924+00:00",
-   "title": "Rockstar workers vote overwhelmingly against union recognition",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/gaming-industry/rockstar-workers-vote-overwhelmingly-against-union-recognition/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The IWGB says efforts will continue, but with only 25% of Rockstar workers voting in favor, there's a long way to go.",
-   "title_ar": ""
-  },
   "pcgamer.com/hardware/graphics-cards/jensen-huang-lays-out-argument-as-he-arrives-at-us-congress-i-do-not-believe-that-i-ever-provided-sensitive-or-confidential-information-about-nvidia-or-anything-else-to-alice-huang": {
    "at": "2026-12-01T15:15:27.774550+00:00",
    "title": "Jensen Huang lays out argument as he arrives at US Congress: 'I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang'",
@@ -8909,6 +8920,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Scout it out.",
+   "title_ar": ""
+  },
+  "pushsquare.com/news/2026/12/broken-sword-the-smoking-mirrors-stunning-ps5-remaster-discovers-january-release-date": {
+   "at": "2026-12-03T16:15:33.505411+00:00",
+   "title": "Broken Sword: The Smoking Mirror's Stunning PS5 Remaster Discovers January Release Date",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/broken-sword-the-smoking-mirrors-stunning-ps5-remaster-discovers-january-release-date",
+   "score": 0,
+   "sources": 1,
+   "summary": "Quiet reflection.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/fascinating-ps5-data-reveals-consoles-most-played-games": {
@@ -10781,17 +10803,6 @@
    "summary": "The House Select Committee on China accuses Nvidia of systematic negligence of U.S. national security concerns.",
    "title_ar": "لجنة في الكونغرس تدعي أن Nvidia أبرمت اتفاقاً سرياً مع الحزب الشيوعي الصيني"
   },
-  "tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license": {
-   "at": "2026-11-26T16:15:29.247924+00:00",
-   "title": "Nvidia stops AI GPU shipments to Southeast Asia amid purported China cloud access ban, report claims",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license",
-   "score": 0,
-   "sources": 1,
-   "summary": "Data centers in Singapore, Malaysia, Thailand, and Indonesia are now required to obtain export licenses if they want to get their Nvidia AI GPUs delivered.",
-   "title_ar": ""
-  },
   "tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead": {
    "at": "2026-12-03T15:15:32.134146+00:00",
    "title": "GameStop’s 14,000-item eBay auction of gaming memorabilia reaches $100 million",
@@ -10856,6 +10867,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Across Europe, GTA 6 has enjoyed one of the most successful physical launches of all time",
+   "title_ar": ""
+  },
+  "videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of": {
+   "at": "2026-12-03T16:15:33.505411+00:00",
+   "title": "EA officially reveals Marvel’s Iron Man and promises the game ‘fans have always dreamed of’",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/",
+   "score": 0,
+   "sources": 1,
+   "summary": "EA finally reveals the single-player action-adventure game developed by Motive",
    "title_ar": ""
   },
   "videogameschronicle.com/news/former-id-software-devs-say-xboxs-layoffs-were-just-shocking-because-it-was-a-lean-studio-with-nowhere-to-cut": {
@@ -11126,7 +11148,7 @@
  "topic_last_posted": {
   "AI": "2026-12-03T14:15:40.447049+00:00",
   "Anime": "2026-12-03T16:00:48.326269+00:00",
-  "Games": "2026-12-03T15:15:32.134146+00:00",
+  "Games": "2026-12-03T16:15:33.505411+00:00",
   "Tech": "2026-12-03T15:45:31.201986+00:00"
  },
  "digest_day": "2026-12-02",
