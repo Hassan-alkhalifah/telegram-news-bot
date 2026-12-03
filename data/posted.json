@@ -573,6 +573,17 @@
    "summary": "It looks like Google Home is preparing an app update with an improvement for the Favorites page that better allows users to customize their selected tiles. more…",
    "title_ar": "تطبيق Google Home يستعد لتحديث لصفحة Favorites مع مزيد من التخصيص للمربعات"
   },
+  "9to5google.com/2026/12/03/pixel-camera-11-3": {
+   "at": "2026-12-03T18:30:37.144857+00:00",
+   "title": "Pixel Camera 11.3 rolling out to older phones with ‘Quick access’ slider redesign, Launch mode",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/03/pixel-camera-11-3/",
+   "score": 2,
+   "sources": 1,
+   "summary": "After debuting on the Pixel 11 series in August, Pixel Camera 11.x is now coming to older Google phones with a handful of new features. more…",
+   "title_ar": "تطبيق Pixel Camera 11.3 يبدأ بالوصول إلى الهواتف القديمة مع إعادة تصميم شريط \"الوصول السريع\" ووضع الإطلاق"
+  },
   "9to5google.com/2026/12/03/youtube-tv-standard-plan-90-price-hike": {
    "at": "2026-12-03T17:45:31.391723+00:00",
    "title": "YouTube TV’s standard plan hits $90 starting next month, a $7-per-month price hike",
@@ -1551,6 +1562,17 @@
    "sources": 1,
    "summary": "Apple TV just announced the release date for season 5 of The Morning Show, which is set to conclude the series.",
    "title_ar": "Apple تعلن عن موعد إصدار الموسم 5 من The Morning Show"
+  },
+  "9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works": {
+   "at": "2026-12-03T18:30:37.144857+00:00",
+   "title": "iOS 27.2 adds Apple Photos invisible watermark feature, here’s how it works",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/",
+   "score": 0,
+   "sources": 1,
+   "summary": "iOS 27.2 introduced two main changes for Apple Photos , including a new feature that adds an invisible watermark when you use certain editing tools.",
+   "title_ar": ""
   },
   "9to5mac.com/2026/12/03/sonos-brings-home-screen-widgets-to-its-iphone-app-heres-how-they-work": {
    "at": "2026-12-03T16:45:29.802989+00:00",
@@ -4608,6 +4630,17 @@
    "score": 0,
    "sources": 1,
    "summary": "GTA 6 's record-breaking success has extended well beyond the game itself.",
+   "title_ar": ""
+  },
+  "eurogamer.net/halo-new-developer-announced-activision-methodical-games": {
+   "at": "2026-12-03T18:30:37.144857+00:00",
+   "title": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
+   "score": 0,
+   "sources": 1,
+   "summary": "Following Microsoft's decision to hand the Halo series to Activision after it seemingly all but closed previous developer Halo Studios as part of Xbox CEO Asha Sharma's devastating business \"reset\"…",
    "title_ar": ""
   },
   "eurogamer.net/hideo-kojima-od-scary-thought-about-diapers": {
@@ -11270,7 +11303,7 @@
   "AI": "2026-12-03T17:30:38.127808+00:00",
   "Anime": "2026-12-03T18:00:48.932635+00:00",
   "Games": "2026-12-03T18:15:33.160606+00:00",
-  "Tech": "2026-12-03T17:45:31.391723+00:00"
+  "Tech": "2026-12-03T18:30:37.144857+00:00"
  },
  "digest_day": "2026-12-03",
  "weekly_day": "2026-11-27"
