@@ -1860,17 +1860,6 @@
    "summary": "Series debuts on Netflix on December 17",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-11-26/shin-oishinbo-tv-anime-reveals-special-promo-video/.244229": {
-   "at": "2026-11-26T11:45:28.050490+00:00",
-   "title": "Shin Oishinbo TV Anime Reveals Special Promo Video",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-26/shin-oishinbo-tv-anime-reveals-special-promo-video/.244229",
-   "score": 0,
-   "sources": 1,
-   "summary": "Series debuts on January 4",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-11-27/gero-performs-opening-theme-for-welcome-to-demon-school-iruma-kun-irumafia-edition-tv-anime/.244256": {
    "at": "2026-11-27T13:30:37.366163+00:00",
    "title": "Gero Performs Opening Theme for Welcome to Demon School! Iruma-kun: IruMafia Edition TV Anime",
@@ -4333,6 +4322,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Tech companies and US security agencies are sounding a warning about vulnerabilities in current encryption standards.",
+   "title_ar": ""
+  },
+  "engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony": {
+   "at": "2026-12-03T11:45:35.106667+00:00",
+   "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
+   "score": 0,
+   "sources": 1,
+   "summary": "NVIDIA lawyer's revelations will make Jensen Huang's televised testimony today extra spicy.",
    "title_ar": ""
   },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
@@ -7325,6 +7325,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The actor's credits spanned decades, and included franchises like The Muppets and Batman",
+   "title_ar": ""
+  },
+  "kotaku.com/nintendo-kirby-world-beyond-game-key-card-physical-media-costs-2001002789": {
+   "at": "2026-12-03T11:45:35.106667+00:00",
+   "title": "Why Even Nintendo Is Releasing Games On Game Key Cards",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/nintendo-kirby-world-beyond-game-key-card-physical-media-costs-2001002789",
+   "score": 0,
+   "sources": 1,
+   "summary": "We have new insight into costs thanks to Game File",
    "title_ar": ""
   },
   "kotaku.com/phantom-blade-zero-already-has-new-gameplay-content-in-development-the-stories-of-phantom-blade-will-continue-to-unfold-2001001970": {
@@ -10341,17 +10352,6 @@
    "summary": "Amazon is offering the Samsung Odyssey G9 G93SC at a price of $854, a new all-time low.",
    "title_ar": "انخفاض سعر شاشة الألعاب OLED مقاس 49 بوصة من Samsung إلى مستوى قياسي جديد يبلغ 854 دولاراً"
   },
-  "tomshardware.com/monitors/gaming-monitors/samsungs-giant-57-inch-ultra-sized-display-tumbles-to-usd1-349-curved-1000r-dual-4k-display-is-the-ultimate-desktop-monitor": {
-   "at": "2026-11-26T11:45:28.050490+00:00",
-   "title": "Samsung's giant 57-inch ultra-sized display tumbles to $1,349",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-giant-57-inch-ultra-sized-display-tumbles-to-usd1-349-curved-1000r-dual-4k-display-is-the-ultimate-desktop-monitor",
-   "score": 1,
-   "sources": 1,
-   "summary": "Two become one with this giant 57-inch dual-4K behemoth from Samsung.",
-   "title_ar": "شاشة Samsung العملاقة فائقة الحجم بقياس 57 بوصة تنخفض إلى 1349 دولاراً"
-  },
   "tomshardware.com/networking/network-switches/handy-tp-link-5-port-gigabit-ethernet-switch-returns-to-all-time-low-of-usd8-at-amazon-perfect-for-homelabbers-office-setups-and-iot-networking": {
    "at": "2026-11-27T13:15:32.631867+00:00",
    "title": "Handy TP-Link 5-port gigabit ethernet switch returns to all-time low of $8 at Amazon — perfect for homelabbers, office setups and IoT networking",
@@ -10691,6 +10691,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Data centers in Singapore, Malaysia, Thailand, and Indonesia are now required to obtain export licenses if they want to get their Nvidia AI GPUs delivered.",
+   "title_ar": ""
+  },
+  "tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court": {
+   "at": "2026-12-03T11:45:35.106667+00:00",
+   "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+   "score": 0,
+   "sources": 1,
+   "summary": "Epic Games has successfully tested EAC for Linux v2 and Fortnite on Bazzite, CachyOS, Fedora, Omarchy, and Ubuntu.",
    "title_ar": ""
   },
   "tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai": {
