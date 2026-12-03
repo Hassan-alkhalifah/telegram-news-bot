@@ -6986,17 +6986,6 @@
    "summary": "Epic Games announced Fortnite Infinite: Season 1 to come after Fortnite Chapter 7 ends during the upcoming Out of Time event.",
    "title_ar": "Fortnite Infinite: الموسم 1 قادم بعد الفصل 7"
   },
-  "insider-gaming.com/gta-6-biggest-physical-launch-uk": {
-   "at": "2026-11-26T16:30:43.376275+00:00",
-   "title": "GTA 6 is Reportedly the Biggest Physical Launch in the UK Since 2019",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://insider-gaming.com/gta-6-biggest-physical-launch-uk/",
-   "score": 2,
-   "sources": 1,
-   "summary": "A new report reveals that GTA 6 is the biggest physical launch in the UK since 2019, generating £32 million in revenue within three days.",
-   "title_ar": "تقارير تفيد بأن GTA 6 هي أكبر إطلاق لأقراص الألعاب في المملكة المتحدة منذ عام 2019"
-  },
   "insider-gaming.com/gta-6-game-awards-players-voice": {
    "at": "2026-11-30T22:00:45.063363+00:00",
    "title": "GTA 6 Highlights Game Awards Players’ Voice Category",
@@ -7204,17 +7193,6 @@
    "score": 0,
    "sources": 1,
    "summary": "A job listing has recently appeared from Supermassive Games, which is looking for a Design Director to lead the design team for an unannounced psychological horror adventure.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/the-witcher-3-update-5-02-patch-notes-photo-mode-improvements-bug-fixes-and-more": {
-   "at": "2026-11-26T16:30:43.376275+00:00",
-   "title": "The Witcher 3 Update 5.02 Patch Notes—Photo Mode Improvements, Bug Fixes, and More",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/the-witcher-3-update-5-02-patch-notes-photo-mode-improvements-bug-fixes-and-more/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Witcher 3's update 5.02 is live for all platforms, bringing a whole range of fixes to the game.",
    "title_ar": ""
   },
   "insider-gaming.com/the-witcher-4-teased-for-the-game-awards-2026": {
@@ -8216,6 +8194,17 @@
    "score": 0,
    "sources": 1,
    "summary": "See it in motion here.",
+   "title_ar": ""
+  },
+  "nintendolife.com/news/2026/12/broken-sword-reforged-sequel-will-miss-its-2026-release-window-but-not-by-much": {
+   "at": "2026-12-03T16:30:54.406853+00:00",
+   "title": "Broken Sword 'Reforged' Sequel Will Miss Its 2026 Release Window, But Not By Much",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/broken-sword-reforged-sequel-will-miss-its-2026-release-window-but-not-by-much",
+   "score": 0,
+   "sources": 1,
+   "summary": "Smoke and mirrors are coming soon.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/classic-snes-rpgs-lufia-i-and-ii-will-rise-on-switch-1-and-2-april-2027": {
@@ -10473,6 +10462,17 @@
    "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that…",
    "title_ar": "هاتف iPhone Duo قد يواجه المزيد من مشاكل المفصلات"
   },
+  "theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": {
+   "at": "2026-12-03T16:30:54.406853+00:00",
+   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "score": 1,
+   "sources": 1,
+   "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children.",
+   "title_ar": "أمازون تحظر ألعاب الذكاء الاصطناعي التي علمت الأطفال القيود والعثور على السكاكين"
+  },
   "tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off": {
    "at": "2026-11-28T12:15:27.862707+00:00",
    "title": "Thermaltake’s budget RTX 5060 Ti gaming desktops are as little as $1,299",
@@ -11146,7 +11146,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-03T14:15:40.447049+00:00",
+  "AI": "2026-12-03T16:30:54.406853+00:00",
   "Anime": "2026-12-03T16:00:48.326269+00:00",
   "Games": "2026-12-03T16:15:33.505411+00:00",
   "Tech": "2026-12-03T15:45:31.201986+00:00"
