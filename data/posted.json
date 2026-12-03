@@ -1871,17 +1871,6 @@
    "summary": "Series debuts on January 4",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-11-26/the-final-boss-prince-is-somehow-obsessed-with-the-chubby-villainess-tv-anime-reveals-january-1-/.244224": {
-   "at": "2026-11-26T10:45:36.053024+00:00",
-   "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess TV Anime Reveals January 1 Debut in Video",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-26/the-final-boss-prince-is-somehow-obsessed-with-the-chubby-villainess-tv-anime-reveals-january-1-/.244224",
-   "score": 0,
-   "sources": 1,
-   "summary": "New visual, more cast, theme song artists also revealed",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-11-27/gero-performs-opening-theme-for-welcome-to-demon-school-iruma-kun-irumafia-edition-tv-anime/.244256": {
    "at": "2026-11-27T13:30:37.366163+00:00",
    "title": "Gero Performs Opening Theme for Welcome to Demon School! Iruma-kun: IruMafia Edition TV Anime",
@@ -5853,6 +5842,17 @@
    "summary": "Yesterday, Nothing previewed the Ear (note) AI-powered buds.",
    "title_ar": ""
   },
+  "gsmarena.com/nubia_s3_features_price_sale_date-news-75750.php": {
+   "at": "2026-12-03T11:00:46.743316+00:00",
+   "title": "nubia S3 unveiled with a 120Hz screen and 50MP camera",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/nubia_s3_features_price_sale_date-news-75750.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "nubia has unveiled a new sub-$200 5G smartphone called the nubia S3.",
+   "title_ar": "الإعلان عن هاتف nubia S3 بشاشة معدل تحديثها 120Hz وكاميرا بدقة 50 ميجابكسل"
+  },
   "gsmarena.com/oneplus_nord_n7_pro_leaks_and_its_a_confusing_one-news-75660.php": {
    "at": "2026-11-27T06:45:26.790876+00:00",
    "title": "OnePlus Nord N7 Pro leaks and it's a confusing one",
@@ -7854,6 +7854,17 @@
    "sources": 1,
    "summary": "Production company Bandai Namco Filmworks opened an official website for a television anime adaptation of Houkou Tsuda and Nobuhide Takishita's Koudo ni Hattatsu shita Igaku wa Mahou to Kubetsu ga…",
    "title_ar": "إعلان تلفزيوني لأنمي مانا \"Koudo ni Hattatsu shita Igaku wa Mahou to Kubetsu ga Tsukanai\" في صيف 2027"
+  },
+  "myanimelist.net/news/75014098?_location=rss": {
+   "at": "2026-12-03T11:00:46.743316+00:00",
+   "title": "Madhouse Produces New 'Esper Mami' TV Anime for Fall 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75014098?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "Broadcast station NHK announced a new television anime adaptation of Fujio F.",
+   "title_ar": ""
   },
   "myanimelist.net/news/75014494?_location=rss": {
    "at": "2026-12-03T09:30:46.466264+00:00",
@@ -10726,17 +10737,6 @@
    "summary": "Data centers in Singapore, Malaysia, Thailand, and Indonesia are now required to obtain export licenses if they want to get their Nvidia AI GPUs delivered.",
    "title_ar": ""
   },
-  "tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031": {
-   "at": "2026-11-26T10:45:36.053024+00:00",
-   "title": "TSMC’s $22.6 billion Texas plan wouldn’t make 2nm-or-better chips until 2031",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-files-for-usd22-6-billion-texas-fab-campus-with-local-tax-breaks-just-one-county-over-from-musks-terafab-proposed-brazos-county-plant-wont-make-2nm-class-chips-until-2031",
-   "score": 1,
-   "sources": 1,
-   "summary": "TSMC’s Texas filing describes a $22.6 billion project in Brazos County for 2nm or more advanced chips, starting production in 2031.",
-   "title_ar": "خطة TSMC البالغة 22.6 مليار دولار في تكساس لن تنتج شرائح بدقة 2 نانومتر أو أفضل حتى عام 2031"
-  },
   "tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai": {
    "at": "2026-11-29T12:45:31.038371+00:00",
    "title": "Flood of AI-coded games cancels this year’s Atari Homebrew Awards",
@@ -11050,7 +11050,7 @@
   "AI": "2026-12-03T02:15:31.450734+00:00",
   "Anime": "2026-12-03T05:00:45.106483+00:00",
   "Games": "2026-12-03T01:15:33.262473+00:00",
-  "Tech": "2026-12-03T10:45:30.712892+00:00"
+  "Tech": "2026-12-03T11:00:46.743316+00:00"
  },
  "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
