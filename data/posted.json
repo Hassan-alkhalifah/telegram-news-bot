@@ -4621,6 +4621,17 @@
    "summary": "Phantom Blade Zero game director Qiwei Liang has thanked players after first-month sales of the action-RPG \"exceeded\" developer S-Game's expectations, promising \"new gameplay content\" and additional…",
    "title_ar": ""
   },
+  "eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00": {
+   "at": "2026-12-03T12:15:32.415287+00:00",
+   "title": "Another PlayStation 5 system update has just gone live as Sony continues its fight against jailbreaks",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00",
+   "score": 0,
+   "sources": 1,
+   "summary": "Sony has rolled out yet another system software update for the PS5.",
+   "title_ar": ""
+  },
   "eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6": {
    "at": "2026-11-30T09:30:46.548540+00:00",
    "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
@@ -6535,6 +6546,17 @@
    "summary": "Netflix has released a new trailer for The Take, a heist movie starring Robert Pattinson and Denzel Washington that feels like a perfect follow-up for GTA 6 fans.",
    "title_ar": "نتفليكس تطلق العرض الدعائي الأول لفيلم السرقة من بطولة Robert Pattinson و Denzel Washington والذي يبدو ملائماً تماماً بعد GTA 6"
   },
+  "ign.com/articles/new-call-of-duty-map-is-single-hallway": {
+   "at": "2026-12-03T12:15:32.415287+00:00",
+   "title": "New Call of Duty: Modern Warfare 4 Map is Just a Single Hallway of Quick-Scope Death",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/new-call-of-duty-map-is-single-hallway",
+   "score": 0,
+   "sources": 1,
+   "summary": "Modern Warfare 4 gets two of the smallest maps in Call of Duty history this week, both of which make Nuketown look roomy.",
+   "title_ar": ""
+  },
   "ign.com/articles/radical-entertainment-layoffs-simpsons-hit-run-remake-cancellation": {
    "at": "2026-11-28T12:45:28.051562+00:00",
    "title": "Concern for Rumored The Simpsons: Hit & Run Remake Amid Radical Game Cancelation",
@@ -6732,6 +6754,17 @@
    "sources": 1,
    "summary": "Steam Next Fest is a great way to discover indie games that would get buried otherwise, but after the last Next Fest was filled to the brim with AI slop, Valve is canceling the February 2027 edition…",
    "title_ar": ""
+  },
+  "ign.com/articles/yet-another-ps5-system-software-update-goes-live-as-sonys-war-on-jailbreaks-continues": {
+   "at": "2026-12-03T12:15:32.415287+00:00",
+   "title": "Yet Another PS5 System Software Update Goes Live as Sony's War on Jailbreaks Continues",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/yet-another-ps5-system-software-update-goes-live-as-sonys-war-on-jailbreaks-continues",
+   "score": 3,
+   "sources": 2,
+   "summary": "PS5 system software update 14.40 out now.",
+   "title_ar": "إطلاق تحديث جديد لنظام تشغيل PS5 مع استمرار حرب Sony ضد عمليات كسر الحماية"
   },
   "ign.com/articles/yooka-laylee-and-the-impossible-lair-no-xbox-release": {
    "at": "2026-11-27T23:00:42.366826+00:00",
@@ -10506,17 +10539,6 @@
    "summary": "Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy.",
    "title_ar": ""
   },
-  "tomshardware.com/tech-industry/artificial-intelligence/export-banned-nvidia-blackwell-b300-servers-are-openly-for-sale-in-china-for-up-to-usd3-4-million-a-5x-to-6x-markup-over-u-s-prices": {
-   "at": "2026-11-26T12:15:26.514939+00:00",
-   "title": "Export-banned Nvidia Blackwell B300 servers are openly for sale in China for up to $3.4 million",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/export-banned-nvidia-blackwell-b300-servers-are-openly-for-sale-in-china-for-up-to-usd3-4-million-a-5x-to-6x-markup-over-u-s-prices",
-   "score": 2,
-   "sources": 1,
-   "summary": "It's easy to find Blackwell chips for sale in China even today — uneven enforcement of export controls and gray market trading ensure continued availability",
-   "title_ar": "خوادم Nvidia Blackwell B300 المحظور تصديرها معروضة للبيع علناً في الصين بسعر يصل إلى 3.4 مليون دولار"
-  },
   "tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant": {
    "at": "2026-12-02T11:45:30.815045+00:00",
    "title": "Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race",
@@ -10994,7 +11016,7 @@
  "topic_last_posted": {
   "AI": "2026-12-03T02:15:31.450734+00:00",
   "Anime": "2026-12-03T05:00:45.106483+00:00",
-  "Games": "2026-12-03T01:15:33.262473+00:00",
+  "Games": "2026-12-03T12:15:32.415287+00:00",
   "Tech": "2026-12-03T11:00:46.743316+00:00"
  },
  "digest_day": "2026-12-02",
