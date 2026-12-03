@@ -562,17 +562,6 @@
    "summary": "The Pixel 11 might not be that different from last year’s phones, but one of the best additions is Camera Looks.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/11/25/apple-pulls-popular-chinese-ai-chatbot-from-the-app-store-amid-child-safety-concerns": {
-   "at": "2026-11-26T02:18:09.895230+00:00",
-   "title": "Apple pulls popular Chinese AI chatbot from the App Store amid child safety concerns",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/25/apple-pulls-popular-chinese-ai-chatbot-from-the-app-store-amid-child-safety-concerns/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Following reports that its characters sent inappropriate messages to minors, Apple has removed the popular Chinese AI companion app Talkie from the App Store.",
-   "title_ar": "أبل تسحب روبوت محادثة صينياً شهيراً للذكاء الاصطناعي من متجر التطبيقات وسط مخاوف تتعلق بسلامة الأطفال"
-  },
   "9to5mac.com/2026/11/25/festivitas-brings-holiday-cheer-to-your-mac-with-snow-you-can-shovel": {
    "at": "2026-11-26T03:00:51.675562+00:00",
    "title": "Festivitas brings holiday cheer to your Mac with snow you can shovel",
@@ -5215,6 +5204,17 @@
    "summary": "Publisher Free Lives and developer Cozy Lives will release a free update for dressmaking simulation …",
    "title_ar": ""
   },
+  "gematsu.com/2026/12/funghi-days-launches-april-22-2027-for-switch-2": {
+   "at": "2026-12-03T02:30:37.088060+00:00",
+   "title": "Funghi Days launches April 22, 2027 for Switch 2",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/funghi-days-launches-april-22-2027-for-switch-2",
+   "score": 0,
+   "sources": 1,
+   "summary": "Funghi Days, the newly announced console game celebrating the 15th anniversary of the Nameko / …",
+   "title_ar": ""
+  },
   "gematsu.com/2026/12/furyu-announces-soulslike-action-game-astercord-for-pc": {
    "at": "2026-12-01T12:00:46.976332+00:00",
    "title": "FuRyu announces Soulslike action game ASTERCORD for PC",
@@ -5852,17 +5852,6 @@
    "sources": 1,
    "summary": "Motorola's first wide-foldable smartphone, reportedly called the Razr Flex, is rumored to launch in the coming weeks.",
    "title_ar": ""
-  },
-  "gsmarena.com/realme_17_pro_design_fully_revealed_in_leaked_images-news-75636.php": {
-   "at": "2026-11-26T02:30:36.275276+00:00",
-   "title": "Realme 17 Pro design fully revealed in leaked images",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/realme_17_pro_design_fully_revealed_in_leaked_images-news-75636.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Last month, a report revealed the key specifications of the upcoming Realme 17 Pro.",
-   "title_ar": "الكشف الكامل عن تصميم Realme 17 Pro في صور مسربة"
   },
   "gsmarena.com/redmi_k100_ultra_camera_details_leak_big_upgrades_incoming-news-75644.php": {
    "at": "2026-11-26T06:45:27.379244+00:00",
@@ -10000,6 +9989,17 @@
    "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos.",
    "title_ar": ""
   },
+  "theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview": {
+   "at": "2026-12-03T02:30:37.088060+00:00",
+   "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+   "score": 1,
+   "sources": 1,
+   "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday.",
+   "title_ar": "رئيس الشؤون القانونية في Nvidia يجعل Jensen Huang يبدو أسوأ بكثير"
+  },
   "theverge.com/science/1045688/iran-starlink-war": {
    "at": "2026-11-29T16:15:27.693013+00:00",
    "title": "Iran reportedly used Starlink in war with US",
@@ -11006,7 +11006,7 @@
   "AI": "2026-12-03T02:15:31.450734+00:00",
   "Anime": "2026-12-03T01:45:33.202367+00:00",
   "Games": "2026-12-03T01:15:33.262473+00:00",
-  "Tech": "2026-12-03T02:00:47.875590+00:00"
+  "Tech": "2026-12-03T02:30:37.088060+00:00"
  },
  "digest_day": "2026-12-02",
  "weekly_day": "2026-11-27"
