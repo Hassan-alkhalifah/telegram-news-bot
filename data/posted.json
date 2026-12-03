@@ -2575,6 +2575,17 @@
    "summary": "Yusa plays Kyūsaku Tamamura in series premiering next year",
    "title_ar": "انضمام Kōji Yusa إلى طاقم تمثيل الموسم الثاني من Dark Gathering"
   },
+  "animenewsnetwork.com/news/2026-12-03/firefly-wedding-oreco-tachibana-new-manga-launches-in-december/.244422": {
+   "at": "2026-12-03T19:45:29.559533+00:00",
+   "title": "Firefly Wedding's Oreco Tachibana's New Manga Launches in December",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-03/firefly-wedding-oreco-tachibana-new-manga-launches-in-december/.244422",
+   "score": 1,
+   "sources": 1,
+   "summary": "Ikusaotome to Ryūtei debuts on Manga ONE on December 14",
+   "title_ar": "إطلاق المانجا الجديدة لـ Oreco Tachibana مؤلفة Firefly Wedding في ديسمبر"
+  },
   "animenewsnetwork.com/news/2026-12-03/fujiko-f-fujio-esper-mami-manga-gets-new-tv-anime-in-fall-2027/.244436": {
    "at": "2026-12-03T10:45:30.712892+00:00",
    "title": "Fujiko F. Fujio's ESPer Mami Manga Gets New TV Anime in Fall 2027",
@@ -9296,17 +9307,6 @@
    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years": {
-   "at": "2026-11-26T19:45:29.315478+00:00",
-   "title": "X finally gets parental controls after 20 years",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": {
    "at": "2026-11-28T20:45:29.183033+00:00",
    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -9999,17 +9999,6 @@
    "sources": 1,
    "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does.",
    "title_ar": ""
-  },
-  "the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it": {
-   "at": "2026-11-26T19:45:29.315478+00:00",
-   "title": "Former OpenAI researcher says the Riemann proof matters less than the fact that an AI system can produce it",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Complexity theorist and former OpenAI researcher Scott Aaronson argues that AI's recent math breakthroughs matter far beyond academia.",
-   "title_ar": "باحث OpenAI السابق يقول إن إثبات فرضية ريمان أقل أهمية من حقيقة أن نظام الذكاء الاصطناعي يستطيع إنتاجه"
   },
   "the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges": {
    "at": "2026-12-03T14:30:40.274556+00:00",
@@ -11334,7 +11323,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-03T19:30:40.388847+00:00",
-  "Anime": "2026-12-03T19:00:49.614990+00:00",
+  "Anime": "2026-12-03T19:45:29.559533+00:00",
   "Games": "2026-12-03T18:15:33.160606+00:00",
   "Tech": "2026-12-03T19:15:29.909578+00:00"
  },
