@@ -540,6 +540,17 @@
    "summary": "If you thought we could get to 2027 without another major streaming service raising its subscription rates, think again.",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/04/android-18-beta-1-pixel": {
+   "at": "2026-12-04T20:00:44.750840+00:00",
+   "title": "Google rolling out Android 18 Beta 1 for Pixel",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
+   "score": 1,
+   "sources": 1,
+   "summary": "With Android 17 QPR2 launching on Pixel last month and 17 QPR3 currently being tested, Google today is rolling out Android 18 Beta 1. more…",
+   "title_ar": "Google تطرح نسخة التجربة الأولى من Android 18 لأجهزة Pixel"
+  },
   "9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search": {
    "at": "2026-12-04T11:00:45.541492+00:00",
    "title": "Gemini 4 Neon now available for AI Mode in Google Search",
@@ -4148,28 +4159,6 @@
    "summary": "Wondering if your Fitbit or Apple Watch is giving you good sleep data?",
    "title_ar": "دقة أجهزة Fitbit وApple Watch وغيرها من أجهزة تتبع النوم قد تفاجئك"
   },
-  "engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets": {
-   "at": "2026-11-27T20:00:41.970560+00:00",
-   "title": "OpenAI countersues Apple and accuses it of stealing trade secrets",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The suit suggests that the iPhone maker is trying to \"compete unfairly by any means available.\"",
-   "title_ar": ""
-  },
-  "engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang": {
-   "at": "2026-11-27T20:00:41.970560+00:00",
-   "title": "Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Bloomberg traced the lineage of one GB300 server rack to Gigabyte Technology.",
-   "title_ar": ""
-  },
   "engadget.com/2329765/samsung-is-reportedly-giving-its-camera-app-an-ai-mode": {
    "at": "2026-11-27T20:30:37.486235+00:00",
    "title": "Samsung is reportedly giving its camera app an AI mode",
@@ -5180,6 +5169,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The recent Steam Next Fest was, to put it mildly, a bit of a disaster , with AI slop flooding the store and making it remarkably difficult to find games worth playing.",
+   "title_ar": ""
+  },
+  "gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault": {
+   "at": "2026-12-04T20:00:44.750840+00:00",
+   "title": "Game Informer Veterans Respond To GameStop’s Attempt To Auction Off Vault",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/",
+   "score": 0,
+   "sources": 1,
+   "summary": "GameStop announced its plans to auction off items from the Game Informer Vault on eBay on December 2 and was met with immediate backlash.",
    "title_ar": ""
   },
   "gamespot.com/articles/gta-6-console-launch-took-a-chunk-out-of-steams-november-revenue-analyst-says": {
@@ -7755,17 +7755,6 @@
    "sources": 1,
    "summary": "Call of Duty: Modern Warfare 4 is getting a mid-season update, Season 1 reloaded.",
    "title_ar": ""
-  },
-  "insider-gaming.com/call-of-duty-movie-director-says-to-expect-captain-price-in-the-film": {
-   "at": "2026-11-27T20:00:41.970560+00:00",
-   "title": "Call of Duty Movie Director Says To Expect Captain Price in the Film",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://insider-gaming.com/call-of-duty-movie-director-says-to-expect-captain-price-in-the-film/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Call of Duty movie director Peter Berg suggests Captain Price will appear in the film as casting for the Modern Warfare adaptation begins.",
-   "title_ar": "مخرج فيلم Call of Duty يقول إنه يجب توقع ظهور الشخصية Captain Price في الفيلم"
   },
   "insider-gaming.com/developers-of-star-wars-eclipse-reportedly-being-laid-off": {
    "at": "2026-11-30T19:30:41.319283+00:00",
@@ -12744,7 +12733,7 @@
   "AI": "2026-12-04T18:15:30.017181+00:00",
   "Anime": "2026-12-04T18:00:46.491715+00:00",
   "Games": "2026-12-04T17:30:43.629937+00:00",
-  "Tech": "2026-12-04T19:45:36.268043+00:00"
+  "Tech": "2026-12-04T20:00:44.750840+00:00"
  },
  "digest_day": "2026-12-04",
  "weekly_day": "2026-12-04"
