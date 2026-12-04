@@ -12112,6 +12112,17 @@
    "summary": "Eero Enterprise runs on a mix of existing Eero consumer Wi-Fi and new dedicated enterprise-grade switches.",
    "title_ar": "Amazon تطلق خدمة اشتراك الأجهزة Eero Enterprise"
   },
+  "tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call": {
+   "at": "2026-12-04T12:15:29.867771+00:00",
+   "title": "UALink adopters drop the technology as Marvell cancels native UALink switches — ‘as they say in the networking business, Ethernet always wins’ says CEO during earnings call",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/networking/ualink-adopters-drop-the-technology-as-marvell-cancels-native-ualink-switches-as-they-say-in-the-networking-business-ethernet-always-wins-says-ceo-during-earnings-call",
+   "score": 1,
+   "sources": 1,
+   "summary": "Marvell abandons development of native UALink switches, set to focus on UALink-over-Ethernet, Ethernet for scale-up Networking, other Ethernet-based solutions for scale-up connectivity.",
+   "title_ar": "شركات تعتمد تقنية UALink تتراجع عنها بعد إلغاء Marvell لمبدلات UALink الأصلية - الرئيس التنفيذي صرح خلال مكالمة الأرباح \"كما يقولون في قطاع الشبكات، إيثرنت تفوز دائماً\""
+  },
   "tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage": {
    "at": "2026-12-02T21:15:38.743060+00:00",
    "title": "AMD CTO says high RAM prices ‘will free up for memory for servers’ as desktop PC market declines",
@@ -12722,7 +12733,7 @@
   "AI": "2026-12-04T12:00:54.561659+00:00",
   "Anime": "2026-12-04T11:30:40.950072+00:00",
   "Games": "2026-12-04T08:45:33.063571+00:00",
-  "Tech": "2026-12-04T11:45:39.898763+00:00"
+  "Tech": "2026-12-04T12:15:29.867771+00:00"
  },
  "digest_day": "2026-12-03",
  "weekly_day": "2026-11-27"
