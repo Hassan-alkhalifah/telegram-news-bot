@@ -617,17 +617,6 @@
    "summary": "Chile’s national competition authority, Fiscalía Nacional Económica (FNE), has filed an antitrust lawsuit against Apple, accusing the company of abusing its dominant position in iOS app distribution…",
    "title_ar": "Apple تواجه غرامة محتملة بقيمة 80 مليون دولار وإعادة هيكلة لمتجر App Store في تشيلي"
   },
-  "9to5mac.com/2026/11/27/meross-ms605": {
-   "at": "2026-11-27T20:15:28.461726+00:00",
-   "title": "HomeKit Weekly: Meross’s new presence sensor splits a room into three zones for Apple Home",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/27/meross-ms605/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Presence sensors tell Apple Home when someone is in a particular room, which is awesome for running automations based on that.",
-   "title_ar": "أخبار HomeKit الأسبوعية: مستشعر الحضور الجديد من Meross يقسم الغرفة إلى ثلاث مناطق لنظام Apple Home"
-  },
   "9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement": {
    "at": "2026-11-28T03:22:51.501278+00:00",
    "title": "Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]",
@@ -1595,6 +1584,17 @@
    "sources": 1,
    "summary": "watchOS 27.2 debuted earlier this fall with a variety of Siri AI upgrades for Apple Watch, but it also introduced a convenient new trick for switching quickly between apps. more…",
    "title_ar": "تحديث watchOS 27.2 يضيف ميزة جديدة ومريحة للغاية لساعة Apple Watch"
+  },
+  "9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats": {
+   "at": "2026-12-04T20:15:30.506213+00:00",
+   "title": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Just days after Telegram CEO Pavel Durov urged iPhone users to update their devices, WhatsApp is now advising its users to make sure they’re running the latest version of iOS available for their…",
+   "title_ar": "واتساب يحث مستخدمي iPhone على تحديث نظام iOS وسط التهديدات الأمنية المستمرة"
   },
   "animecorner.me/blue-box-final-manga-volume-released-alongside-special-trailer-featuring-anime-voice-cast": {
    "at": "2026-12-04T09:30:38.052364+00:00",
@@ -8284,6 +8284,17 @@
    "summary": "Indie studio ends one-year anniversary celebrations with news of a sequel to the superhero adventure",
    "title_ar": ""
   },
+  "kotaku.com/eas-iron-man-trailer-was-supposed-to-be-in-the-game-awards-until-it-leaked-2001004231": {
+   "at": "2026-12-04T20:15:30.506213+00:00",
+   "title": "EA’s Iron Man Trailer Was Supposed To Be In The Game Awards, Until It Leaked",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/eas-iron-man-trailer-was-supposed-to-be-in-the-game-awards-until-it-leaked-2001004231",
+   "score": 0,
+   "sources": 1,
+   "summary": "World premiere",
+   "title_ar": ""
+  },
   "kotaku.com/ebay-caps-game-informer-vault-auction-at-100-million-as-former-staff-speak-up-donate-it-or-give-it-back-to-us-so-we-can-2001003272": {
    "at": "2026-12-03T14:30:40.274556+00:00",
    "title": "eBay Caps Game Informer Vault Auction At $100 Million As Former Staff Speak Up: ‘Donate It Or Give It Back To Us So We Can’",
@@ -8293,6 +8304,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The collection includes priceless artifacts from the video game industry's past",
+   "title_ar": ""
+  },
+  "kotaku.com/ebay-will-pull-gamestops-100-million-game-informer-vault-auction-over-policy-violation-2001004251": {
+   "at": "2026-12-04T20:15:30.506213+00:00",
+   "title": "eBay Will Pull GameStop’s $100 Million Game Informer Vault Auction Over Policy Violation",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/ebay-will-pull-gamestops-100-million-game-informer-vault-auction-over-policy-violation-2001004251",
+   "score": 0,
+   "sources": 1,
+   "summary": "The listing will be pulled after many have called for the collection to be donated",
    "title_ar": ""
   },
   "kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688": {
@@ -12733,7 +12755,7 @@
   "AI": "2026-12-04T18:15:30.017181+00:00",
   "Anime": "2026-12-04T18:00:46.491715+00:00",
   "Games": "2026-12-04T17:30:43.629937+00:00",
-  "Tech": "2026-12-04T20:00:44.750840+00:00"
+  "Tech": "2026-12-04T20:15:30.506213+00:00"
  },
  "digest_day": "2026-12-04",
  "weekly_day": "2026-12-04"
