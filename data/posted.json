@@ -7382,6 +7382,17 @@
    "summary": "Cary Rae Jepsen said she is ready to be a \"late-in-life gamer\" after GTA 6 helped her song, 'Run Away With Me,' find a new audience.",
    "title_ar": "\"سأصبح لاعبة في متأخر العمر!\" - Carly Rae Jepsen تتفاعل بعد أن أدى GTA 6 إلى إحياء أغنية \"Run Away With Me\""
   },
+  "ign.com/articles/infamous-red-carpet-gatecrasher-rushes-thor-actor-chris-hemsworth-at-avengers-doomsday-event": {
+   "at": "2026-12-04T17:30:43.629937+00:00",
+   "title": "Infamous Red Carpet Gatecrasher Rushes Thor Actor Chris Hemsworth at Avengers: Doomsday Event",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/infamous-red-carpet-gatecrasher-rushes-thor-actor-chris-hemsworth-at-avengers-doomsday-event",
+   "score": 2,
+   "sources": 2,
+   "summary": "An Avengers: Doomsday event was interrupted when an individual leapt over a security barrier and rushed Thor actor Chris Hemsworth.",
+   "title_ar": "مقتحم السجادة الحمراء السيئ الصيت يندفع نحو ممثل شخصية Thor الممثل Chris Hemsworth في فعالية Avengers: Doomsday"
+  },
   "ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size": {
    "at": "2026-12-03T01:45:33.202367+00:00",
    "title": "‘It Felt Like a Gut Punch’ — Former id Software Devs Say Devastating Xbox Layoffs Were Completely Unexpected Due to Team’s Small Size",
@@ -8227,6 +8238,17 @@
    "score": 0,
    "sources": 1,
    "summary": "My 'nobody's forcing anybody' t-shirt has people asking a lot of questions already answered by the shirt",
+   "title_ar": ""
+  },
+  "kotaku.com/chris-hemsworth-johnson-wen-avengers-doomsday-rush-barricade-wicked-2001004195": {
+   "at": "2026-12-04T17:30:43.629937+00:00",
+   "title": "Notorious Celebrity Gatecrasher Lunges At Chris Hemsworth During Avengers: Doomsday Interview",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/chris-hemsworth-johnson-wen-avengers-doomsday-rush-barricade-wicked-2001004195",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Thor actor was promoting the upcoming MCU crossover movie in Australia",
    "title_ar": ""
   },
   "kotaku.com/dan-clancy-steps-down-as-twitch-ceo-2001002686": {
@@ -11507,17 +11529,6 @@
    "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models.",
    "title_ar": "شركة الروبوتات الناشئة Embo تجمع 110 ملايين دولار كممويل تأسيسي لتطوير ذكاء اصطناعي يعتمد على نماذج العالم للروبوتات"
   },
-  "the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models": {
-   "at": "2026-11-27T17:30:36.235925+00:00",
-   "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Yann LeCun is pushing forward with his alternative to language models through his startup AMI Labs.",
-   "title_ar": "ثلاث دراسات من Meta و AMI Labs تدعم رهان Yann LeCun على نماذج العالم JEPA بدلاً من نماذج اللغات الكبيرة"
-  },
   "the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence": {
    "at": "2026-11-28T13:45:27.770673+00:00",
    "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
@@ -12699,7 +12710,7 @@
  "topic_last_posted": {
   "AI": "2026-12-04T17:15:32.168556+00:00",
   "Anime": "2026-12-04T15:00:44.637539+00:00",
-  "Games": "2026-12-04T16:45:30.402270+00:00",
+  "Games": "2026-12-04T17:30:43.629937+00:00",
   "Tech": "2026-12-04T17:00:47.441586+00:00"
  },
  "digest_day": "2026-12-03",
