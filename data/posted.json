@@ -672,17 +672,6 @@
    "summary": "Apple TV ( only $6.99/month for Black Friday ) is about to debut its next major sci-fi series: Neuromancer.",
    "title_ar": "Apple TV تكشف النقاب عن مسلسل خيال علمي رئيسي جديد قادم قريباً"
   },
-  "9to5mac.com/2026/11/27/ios-27-2-has-two-carplay-improvements-heres-whats-new": {
-   "at": "2026-11-27T17:00:47.320174+00:00",
-   "title": "iOS 27.2 has two CarPlay improvements, here’s what’s new",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/27/ios-27-2-has-two-carplay-improvements-heres-whats-new/",
-   "score": 1,
-   "sources": 1,
-   "summary": "iOS 27.2 introduced new features for Messages , Apple TV , and more, including two improvements for CarPlay.",
-   "title_ar": "iOS 27.2 يتضمن تحسينين لنظام CarPlay، إليك ما هو جديد"
-  },
   "9to5mac.com/2026/11/27/iphone-duo-diary-pros-cons-in-early-real-life-use": {
    "at": "2026-11-27T17:15:29.395180+00:00",
    "title": "iPhone Duo Diary: Pros & cons in early real-life use",
@@ -692,17 +681,6 @@
    "score": 0,
    "sources": 1,
    "summary": "I said back at the launch that I was experiencing extreme levels of technolust for the iPhone Duo despite feeling that it wasn’t the best match for me.",
-   "title_ar": ""
-  },
-  "9to5mac.com/2026/11/27/macos-27-3-adds-three-new-features-to-your-mac-heres-whats-coming": {
-   "at": "2026-11-27T17:00:47.320174+00:00",
-   "title": "macOS 27.3 adds three new Mac features, here’s what’s coming",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/11/27/macos-27-3-adds-three-new-features-to-your-mac-heres-whats-coming/",
-   "score": 0,
-   "sources": 1,
-   "summary": "macOS 27.3 is launching next month alongside iOS 27.3 and more, and it includes a variety of new features for Mac users.",
    "title_ar": ""
   },
   "9to5mac.com/2026/11/27/meross-ms605": {
@@ -3147,17 +3125,6 @@
    "summary": "The first installment is now available to watch on YouTube",
    "title_ar": "الإعلان عن أنمي Moru Morumotto القصير"
   },
-  "crunchyroll.com/news/latest/2026/11/27/pokemon-horizons-anime-new-season-october-2027-trailer": {
-   "at": "2026-11-27T17:00:47.320174+00:00",
-   "title": "Pokémon Horizons Anime Confirms New Season Starting October 2027 in Latest Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/11/27/pokemon-horizons-anime-new-season-october-2027-trailer",
-   "score": 0,
-   "sources": 1,
-   "summary": "The current arc ends in three episodes",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/11/28/black-clover-season-2-anime-yuno-visual": {
    "at": "2026-11-28T15:30:35.939036+00:00",
    "title": "Black Clover Season 2 Anime Visual Has Yuno Ready to Finish the Fight",
@@ -4752,6 +4719,17 @@
    "sources": 1,
    "summary": "Meta is allowing people to join WhatsApp multi-party chats from external apps for the first time.",
    "title_ar": "ميتا تفتح محادثات مجموعات واتساب أمام تطبيقات الرسائل التابعة لجهات خارجية في الاتحاد الأوروبي"
+  },
+  "engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes": {
+   "at": "2026-12-04T17:00:47.441586+00:00",
+   "title": "NYC bans the fastest class of e-bikes",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The law will take effect in December 2029 and there will be a trade-in program for food delivery workers who use those models.",
+   "title_ar": ""
   },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
    "at": "2026-11-30T18:00:56.961060+00:00",
@@ -12733,8 +12711,8 @@
   "AI": "2026-12-04T12:45:29.257297+00:00",
   "Anime": "2026-12-04T15:00:44.637539+00:00",
   "Games": "2026-12-04T16:45:30.402270+00:00",
-  "Tech": "2026-12-04T16:30:37.401061+00:00"
+  "Tech": "2026-12-04T17:00:47.441586+00:00"
  },
  "digest_day": "2026-12-03",
- "weekly_day": "2026-11-27"
+ "weekly_day": "2026-12-04"
 }
