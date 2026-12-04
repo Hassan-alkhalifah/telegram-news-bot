@@ -3125,17 +3125,6 @@
    "summary": "Official theme song performers revealed for ongoing adaptation of Angyaman's manga",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/11/27/the-cat-and-the-dragon-season-2-anime-january-2027-release-date-trailer-new-cast": {
-   "at": "2026-11-27T10:30:36.340854+00:00",
-   "title": "The Cat and the Dragon Season 2 Anime Reveals January 2027 Broadcast in New Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/11/27/the-cat-and-the-dragon-season-2-anime-january-2027-release-date-trailer-new-cast",
-   "score": 0,
-   "sources": 1,
-   "summary": "Crunchyroll will stream the new series when it airs",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/11/27/welcome-to-demon-school-iruma-kun-irumafia-edition-anime-opening-theme-song-performer": {
    "at": "2026-11-27T13:00:47.495510+00:00",
    "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition Anime Reveals Opening Theme Song Performer",
@@ -4817,6 +4806,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Dispatch Season 2 has officially been announced.",
+   "title_ar": ""
+  },
+  "eurogamer.net/divinity-baldurs-gate-3-choices-linear": {
+   "at": "2026-12-04T10:30:39.222195+00:00",
+   "title": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear",
+   "score": 0,
+   "sources": 1,
+   "summary": "Larian CEO Swen Vincke has given us some tantalising new information about the Baldur's Gate 3 studio's next game, Divinity.",
    "title_ar": ""
   },
   "eurogamer.net/dragon-age-mass-effect-bioware-closure-ea-new-merchandise": {
@@ -10077,6 +10077,17 @@
    "summary": "Iron Man showcase on 20th January 2027.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/dispatch-season-2-now-official-in-the-early-stages-of-development": {
+   "at": "2026-12-04T10:30:39.222195+00:00",
+   "title": "Dispatch Season 2 Now Official, in the Early Stages of Development",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/dispatch-season-2-now-official-in-the-early-stages-of-development",
+   "score": 0,
+   "sources": 1,
+   "summary": "The story continues, and your choices carry over.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/expansive-fateextra-record-demo-lets-you-try-the-long-awaited-ps5-rpg-for-yourself": {
    "at": "2026-12-04T01:15:29.204616+00:00",
    "title": "'Expansive' Fate/Extra Record Demo Lets You Try the Long-Awaited PS5 RPG for Yourself",
@@ -12046,6 +12057,17 @@
    "summary": "Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan": {
+   "at": "2026-12-04T10:30:39.222195+00:00",
+   "title": "Chinese satellite firm used 16 Nvidia A800 GPUs to train military-spotting AI before selling a satellite to Iran",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan",
+   "score": 1,
+   "sources": 1,
+   "summary": "Chinese satellite company trains AI on Nvidia GPUs, then sells satellite images to Iran's Revolutionary Guard.",
+   "title_ar": "شركة أقمار صناعية صينية استخدمت 16 وحدة معالجة رسوميات من طراز Nvidia A800 لتدريب ذكاء اصطناعي لرصد الأنشطة العسكرية قبل بيع قمر صناعي لإيران"
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant": {
    "at": "2026-12-02T11:45:30.815045+00:00",
    "title": "Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race",
@@ -12231,6 +12253,17 @@
    "score": 0,
    "sources": 1,
    "summary": "It's the game's first official re-release in 30 years",
+   "title_ar": ""
+  },
+  "videogameschronicle.com/news/dispatch-season-2-is-in-development-adhoc-studio-has-confirmed": {
+   "at": "2026-12-04T10:30:39.222195+00:00",
+   "title": "Dispatch season 2 is in development, AdHoc Studio has confirmed",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/dispatch-season-2-is-in-development-adhoc-studio-has-confirmed/",
+   "score": 0,
+   "sources": 1,
+   "summary": "\"Season 2 is possible because of you\", the studio told its players",
    "title_ar": ""
   },
   "videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of": {
@@ -12480,7 +12513,7 @@
   "AI": "2026-12-03T21:15:27.749895+00:00",
   "Anime": "2026-12-04T09:00:46.208045+00:00",
   "Games": "2026-12-04T08:45:33.063571+00:00",
-  "Tech": "2026-12-04T09:30:38.052364+00:00"
+  "Tech": "2026-12-04T10:30:39.222195+00:00"
  },
  "digest_day": "2026-12-03",
  "weekly_day": "2026-11-27"
