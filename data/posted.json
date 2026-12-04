@@ -9395,6 +9395,17 @@
    "summary": "Could it appear at The Game Awards?",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5": {
+   "at": "2026-12-04T16:22:57.504146+00:00",
+   "title": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5",
+   "score": 2,
+   "sources": 2,
+   "summary": "A true gentleman keeps his lips sealed, apparently.",
+   "title_ar": "Level-5 تشير إلى أن مشاركة أي حل لألغاز لعبة Layton الجديدة \"محظورة\" تماماً"
+  },
   "nintendolife.com/news/2026/12/something-big-is-on-the-horizon-epic-teases-fortnite-infinite": {
    "at": "2026-12-01T04:45:29.894306+00:00",
    "title": "\"Something Big Is On The Horizon\" - Epic Teases Fortnite Infinite",
@@ -10295,6 +10306,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Princess Kaguya of the Moon is official.",
+   "title_ar": ""
+  },
+  "pushsquare.com/news/2026/12/level-5-says-you-cant-post-professor-layton-puzzle-solutions-online": {
+   "at": "2026-12-04T16:22:57.504146+00:00",
+   "title": "Level-5 Says You Can't Post Professor Layton Puzzle Solutions Online",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/level-5-says-you-cant-post-professor-layton-puzzle-solutions-online",
+   "score": 0,
+   "sources": 1,
+   "summary": "It's prohibited, apparently.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/marvels-iron-man-ps5-reveal-coming-tomorrow-new-trailer-teased": {
@@ -12721,7 +12743,7 @@
  "topic_last_posted": {
   "AI": "2026-12-04T12:45:29.257297+00:00",
   "Anime": "2026-12-04T15:00:44.637539+00:00",
-  "Games": "2026-12-04T16:00:44.220994+00:00",
+  "Games": "2026-12-04T16:22:57.504146+00:00",
   "Tech": "2026-12-04T16:15:30.150918+00:00"
  },
  "digest_day": "2026-12-03",
