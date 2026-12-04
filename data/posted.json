@@ -606,17 +606,6 @@
    "summary": "Counterpoint Research says Apple led smartphone sales in China during this year’s Double 11 shopping festival (also known as Singles’ Day), despite a broader slump in smartphone demand.",
    "title_ar": "أبل تزعم الاستحواذ على ستة من الهواتف الذكية العشرة الأكثر مبيعاً في الصين خلال يوم العزاب"
   },
-  "9to5mac.com/2026/11/27/apple-faces-potential-80-million-fine-and-app-store-overhaul-in-chile": {
-   "at": "2026-11-27T21:00:47.985949+00:00",
-   "title": "Apple faces potential $80 million fine and App Store overhaul in Chile",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/27/apple-faces-potential-80-million-fine-and-app-store-overhaul-in-chile/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Chile’s national competition authority, Fiscalía Nacional Económica (FNE), has filed an antitrust lawsuit against Apple, accusing the company of abusing its dominant position in iOS app distribution…",
-   "title_ar": "Apple تواجه غرامة محتملة بقيمة 80 مليون دولار وإعادة هيكلة لمتجر App Store في تشيلي"
-  },
   "9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement": {
    "at": "2026-11-28T03:22:51.501278+00:00",
    "title": "Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]",
@@ -6259,6 +6248,17 @@
    "sources": 1,
    "summary": "A OnePlus phone with the model number PYN110 has appeared in the Geekbench online database today, and the device is being rumored to be the vanilla Turbo 7.",
    "title_ar": "هاتف OnePlus Turbo 7 المرتقب يظهر على منصة Geekbench كاشفاً عن معقده"
+  },
+  "gsmarena.com/amazons_next_ai_chip_is_set_to_use_samsung_and_sk_hynix_hbm_memory-news-75781.php": {
+   "at": "2026-12-04T21:00:52.995876+00:00",
+   "title": "Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/amazons_next_ai_chip_is_set_to_use_samsung_and_sk_hynix_hbm_memory-news-75781.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung has already been shipping HBM4 to customers since February, and it started sampling the faster, higher-capacity HBM4E in May.",
+   "title_ar": "شريحة الذكاء الاصطناعي القادمة من Amazon ستستخدم ذاكرة HBM من Samsung وSK Hynix"
   },
   "gsmarena.com/apple_accuses_openai_of_stealing_481_trade_secrets-news-75719.php": {
    "at": "2026-12-01T20:45:29.025420+00:00",
@@ -12722,7 +12722,7 @@
   "AI": "2026-12-04T18:15:30.017181+00:00",
   "Anime": "2026-12-04T18:00:46.491715+00:00",
   "Games": "2026-12-04T17:30:43.629937+00:00",
-  "Tech": "2026-12-04T20:15:30.506213+00:00"
+  "Tech": "2026-12-04T21:00:52.995876+00:00"
  },
  "digest_day": "2026-12-04",
  "weekly_day": "2026-12-04"
