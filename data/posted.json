@@ -2883,17 +2883,6 @@
    "summary": "Masaaki Yuasa is working on the Japanese-French co-production film",
    "title_ar": "الإعلان عن موعد عرض فيلم الأنمي Daisy’s Life في عام 2027، مع كشف صور من المشاهد واللقطات الأولى"
   },
-  "crunchyroll.com/news/latest/2026/11/27/darwins-game-live-action-film-main-trailer-visual-new-cast-members": {
-   "at": "2026-11-27T00:30:42.602495+00:00",
-   "title": "Darwin's Game Live-Action Film Unveils Main Trailer, Visual, New Cast Members",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/11/27/darwins-game-live-action-film-main-trailer-visual-new-cast-members",
-   "score": 0,
-   "sources": 1,
-   "summary": "The adaptation hits Japanese theaters on March 12, 2027",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/11/27/devils-crest-anime-opening-song-music-video-ado": {
    "at": "2026-11-27T01:45:29.059485+00:00",
    "title": "Ado Shares Devils’ Crest Anime Opening Song Music Video",
@@ -5556,6 +5545,17 @@
    "summary": "FuRyu has announced ASTERCORD, a Soulslike action game “where every fight brings a farewell closer.” …",
    "title_ar": ""
   },
+  "gematsu.com/2026/12/god-save-birmingham-launches-in-early-access-in-march-2027": {
+   "at": "2026-12-04T00:30:46.359277+00:00",
+   "title": "God Save Birmingham launches in Early Access in March 2027",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/god-save-birmingham-launches-in-early-access-in-march-2027",
+   "score": 0,
+   "sources": 1,
+   "summary": "Medieval Birmingham-set physics-driven zombie survival simulator God Save Birmingham will launch in Early Access for …",
+   "title_ar": ""
+  },
   "gematsu.com/2026/12/inferno-cafe-launches-in-february-2027-for-switch-pc": {
    "at": "2026-12-01T12:15:28.908089+00:00",
    "title": "Inferno Cafe launches in February 2027 for Switch, PC",
@@ -6699,6 +6699,17 @@
    "sources": 1,
    "summary": "Streetwear and sneaker company Sole Play is getting in on the Doomsday hype with its own limited-edition Dr.",
    "title_ar": "Dr. Doom يحصل على حذاء آخر من Adidas - إليكم نظرة أولى حصرية على إصدار Sole Play القادم"
+  },
+  "ign.com/articles/baldurs-gate-3-the-most-perfect-video-game-representation-of-dd-wizards-of-the-coast-boss-teases-announcements-in-the-not-too-distant-future": {
+   "at": "2026-12-04T00:30:46.359277+00:00",
+   "title": "Baldur's Gate 3 'The Most Perfect Video Game Representation' of D&D, Wizards of the Coast Boss Teases Announcements 'In the Not Too Distant Future'",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/baldurs-gate-3-the-most-perfect-video-game-representation-of-dd-wizards-of-the-coast-boss-teases-announcements-in-the-not-too-distant-future",
+   "score": 0,
+   "sources": 1,
+   "summary": "Baldur's Gate 3 may have come out all the way back in 2023, but Wizards of the Coast still looks at it as an excellent on-ramp to D&D, and even as a substitute when you can't get a table.",
+   "title_ar": ""
   },
   "ign.com/articles/bethesda-reveals-retro-new-logo-and-animation-for-40th-anniversary": {
    "at": "2026-11-30T20:30:36.597153+00:00",
@@ -11331,6 +11342,17 @@
    "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily.",
    "title_ar": ""
   },
+  "theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence": {
+   "at": "2026-12-04T00:30:46.359277+00:00",
+   "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+   "score": 1,
+   "sources": 1,
+   "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully…",
+   "title_ar": "مساهمو Tesla يغدقون بالمديح على Elon Musk وروبوتاته - ويتجنبون محادثات اندماج SpaceX"
+  },
   "tomshardware.com/desktops/gaming-pcs/thermaltakes-budget-rtx-5060-ti-gaming-desktops-are-as-little-as-usd1-299-choose-between-ddr4-and-ddr5-configurations-with-up-to-usd100-off": {
    "at": "2026-11-28T12:15:27.862707+00:00",
    "title": "Thermaltake’s budget RTX 5060 Ti gaming desktops are as little as $1,299",
@@ -11930,7 +11952,7 @@
   "AI": "2026-12-03T21:15:27.749895+00:00",
   "Anime": "2026-12-03T21:30:38.705170+00:00",
   "Games": "2026-12-04T00:15:28.232151+00:00",
-  "Tech": "2026-12-03T23:45:29.576562+00:00"
+  "Tech": "2026-12-04T00:30:46.359277+00:00"
  },
  "digest_day": "2026-12-03",
  "weekly_day": "2026-11-27"
