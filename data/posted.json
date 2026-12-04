@@ -6194,6 +6194,17 @@
    "summary": "Huawei launched the Pura X Max wide foldable smartphone in China in April, and released it in May.",
    "title_ar": "هواوي تحدد موعداً لحدث إطلاق عالمي لهاتف Pura X Max"
   },
+  "gsmarena.com/instagram_stops_recommending_unlabeled_realistic_ai_content-news-75757.php": {
+   "at": "2026-12-04T01:45:28.521750+00:00",
+   "title": "Instagram stops recommending unlabeled realistic AI content",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/instagram_stops_recommending_unlabeled_realistic_ai_content-news-75757.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Instagram has been labeling AI-generated posts since 2024, either when creators disclose that they used AI or when it detects industry-standard signals that it was involved.",
+   "title_ar": ""
+  },
   "gsmarena.com/ios_and_harmonyos_gain_ground_as_androids_q3_share_hits_a_record_low-news-75653.php": {
    "at": "2026-11-27T02:15:27.716497+00:00",
    "title": "iOS and HarmonyOS gain ground as Android's Q3 share hits a record low",
@@ -8713,17 +8724,6 @@
    "summary": "Update: Ubisoft explains absence of \"Mario and Luigi\" costumes. : Rayman Legends Retold arrives this December and you'll be able to dress him up in all sorts of costumes.",
    "title_ar": "لعبة Rayman Legends Retold تكشف عن زي Rabbids حصري لجهاز Switch 2"
   },
-  "nintendolife.com/news/2026/11/splatoon-3-version-12-0-1-update-out-now-here-are-the-patch-notes": {
-   "at": "2026-11-27T01:30:37.952402+00:00",
-   "title": "Splatoon 3 Version 12.0.1 Update Out Now, Here Are The Patch Notes",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/11/splatoon-3-version-12-0-1-update-out-now-here-are-the-patch-notes",
-   "score": 0,
-   "sources": 1,
-   "summary": "Includes a fix for Anarchy Battle.",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/11/team-cherry-special-presentation-will-share-hollow-knight-silksong-dlc-news-today": {
    "at": "2026-11-27T15:00:44.849061+00:00",
    "title": "Team Cherry 'Special Presentation' Will Share Hollow Knight: Silksong DLC News Today",
@@ -8811,6 +8811,17 @@
    "sources": 1,
    "summary": "A Sinistral Saga.",
    "title_ar": ""
+  },
+  "nintendolife.com/news/2026/12/four-zelda-books-inspired-by-the-live-action-film-have-surfaced-online": {
+   "at": "2026-12-04T01:45:28.521750+00:00",
+   "title": "Four Zelda Books \"Inspired By The Live-Action Film\" Have Surfaced Online",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.nintendolife.com/news/2026/12/four-zelda-books-inspired-by-the-live-action-film-have-surfaced-online",
+   "score": 2,
+   "sources": 1,
+   "summary": "Including a \"Little Golden Book\".",
+   "title_ar": "ظهور أربعة كتب لـ Zelda \"مستوحاة من الفيلم الواقعي\" على الإنترنت"
   },
   "nintendolife.com/news/2026/12/kirby-and-the-world-beyond-release-date-revealed-in-stunning-new-trailer": {
    "at": "2026-12-01T14:15:29.211784+00:00",
@@ -12061,7 +12072,7 @@
  "topic_last_posted": {
   "AI": "2026-12-03T21:15:27.749895+00:00",
   "Anime": "2026-12-03T21:30:38.705170+00:00",
-  "Games": "2026-12-04T01:15:29.204616+00:00",
+  "Games": "2026-12-04T01:45:28.521750+00:00",
   "Tech": "2026-12-04T01:30:36.911291+00:00"
  },
  "digest_day": "2026-12-03",
