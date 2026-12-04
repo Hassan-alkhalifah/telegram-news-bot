@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/27/new-google-messages-features": {
-   "at": "2026-11-27T18:45:31.189548+00:00",
-   "title": "What new Google Messages features are rolling out [November 2026]",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/27/new-google-messages-features/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Like other Google apps, Messages for Android A/B tests many features.",
-   "title_ar": "ما هي ميزات Google Messages الجديدة التي يتم طرحها في نوفمبر 2026"
-  },
   "9to5google.com/2026/11/27/the-oneplus-coloros-17-update-is-proving-to-be-a-disappointment-for-fans": {
    "at": "2026-11-27T19:45:29.398513+00:00",
    "title": "The OnePlus ColorOS 17 update is proving to be a disappointment for fans",
@@ -1606,6 +1595,17 @@
    "sources": 1,
    "summary": "iOS 27.3 is coming soon , and it’s a big update for all iPhone users, but especially iPhone Duo owners.",
    "title_ar": "تحديث iOS 27.3 يضيف إعداداً جديداً سيرغب الكثير من مستخدمي iPhone Duo في تفعيله"
+  },
+  "9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more": {
+   "at": "2026-12-04T18:45:33.261623+00:00",
+   "title": "iOS 27.3: New features, release date, more",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more/",
+   "score": 0,
+   "sources": 1,
+   "summary": "iOS 27.3 is currently in beta testing with developers and public beta users, with Apple releasing the third beta this week.",
+   "title_ar": ""
   },
   "animecorner.me/blue-box-final-manga-volume-released-alongside-special-trailer-featuring-anime-voice-cast": {
    "at": "2026-12-04T09:30:38.052364+00:00",
@@ -4697,6 +4697,17 @@
    "sources": 1,
    "summary": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
    "title_ar": "المراهقون في الولايات المتحدة، والمراهقون وحدهم، يمكنهم الآن إلغاء الاشتراك في خوارزمية Instagram"
+  },
+  "engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan": {
+   "at": "2026-12-04T18:45:33.261623+00:00",
+   "title": "Commodore (yes that one) just launched an old-school flip phone and a cellular service plan",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/",
+   "score": 1,
+   "sources": 1,
+   "summary": "This is the same company behind some of the most iconic, though ancient, PCs of all time.",
+   "title_ar": "Commodore (نعم تلك الشركة القديمة) أطلقت للتو هاتفاً قابلاً للطي بتصميم كلاسيكي مع باقة خدمة إنترنت خلوي"
   },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
    "at": "2026-11-30T18:00:56.961060+00:00",
@@ -12755,7 +12766,7 @@
   "AI": "2026-12-04T18:15:30.017181+00:00",
   "Anime": "2026-12-04T18:00:46.491715+00:00",
   "Games": "2026-12-04T17:30:43.629937+00:00",
-  "Tech": "2026-12-04T18:30:36.989834+00:00"
+  "Tech": "2026-12-04T18:45:33.261623+00:00"
  },
  "digest_day": "2026-12-04",
  "weekly_day": "2026-12-04"
