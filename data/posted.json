@@ -3180,17 +3180,6 @@
    "summary": "The current arc ends in three episodes",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/11/27/welcome-to-demon-school-iruma-kun-irumafia-edition-anime-opening-theme-song-performer": {
-   "at": "2026-11-27T13:00:47.495510+00:00",
-   "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition Anime Reveals Opening Theme Song Performer",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/latest/2026/11/27/welcome-to-demon-school-iruma-kun-irumafia-edition-anime-opening-theme-song-performer",
-   "score": 1,
-   "sources": 1,
-   "summary": "Adaptation of spin-off manga debuts in Japan on January 4",
-   "title_ar": "أنمي Welcome to Demon School! Iruma-kun: IruMafia Edition يكشف عن مؤدي أغنية شارة البداية"
-  },
   "crunchyroll.com/news/latest/2026/11/28/black-clover-season-2-anime-yuno-visual": {
    "at": "2026-11-28T15:30:35.939036+00:00",
    "title": "Black Clover Season 2 Anime Visual Has Yuno Ready to Finish the Fight",
@@ -6621,6 +6610,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Apple is expected to launch three iPhone models come springtime with the iPhone 18, iPhone 18e and iPhone Air.",
+   "title_ar": ""
+  },
+  "gsmarena.com/iphone_20_pro_may_get_a_3dprinted_titanium_midframe-news-75768.php": {
+   "at": "2026-12-04T13:00:47.676421+00:00",
+   "title": "iPhone 20 Pro may get a 3D-printed titanium mid-frame",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/iphone_20_pro_may_get_a_3dprinted_titanium_midframe-news-75768.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "We've already heard that Apple may be bringing titanium back for its 20th-anniversary iPhone 20 Pro models, after switching to aluminum for the iPhone 17 Pro and iPhone 18 Pro.",
    "title_ar": ""
   },
   "gsmarena.com/iphone_duo_outsells_galaxy_z_fold8_series_by_37_in_third_week_says_report-news-75729.php": {
@@ -12755,7 +12755,7 @@
   "AI": "2026-12-04T12:45:29.257297+00:00",
   "Anime": "2026-12-04T12:30:38.439106+00:00",
   "Games": "2026-12-04T08:45:33.063571+00:00",
-  "Tech": "2026-12-04T12:15:29.867771+00:00"
+  "Tech": "2026-12-04T13:00:47.676421+00:00"
  },
  "digest_day": "2026-12-03",
  "weekly_day": "2026-11-27"
