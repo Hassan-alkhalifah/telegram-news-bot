@@ -4742,6 +4742,17 @@
    "summary": "Jensen Huang was reportedly granted a highly restricted security clearance that gave him access to US nuclear secrets.",
    "title_ar": ""
   },
+  "engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps": {
+   "at": "2026-12-04T11:45:39.898763+00:00",
+   "title": "Meta opens up WhatsApp group chats to third-party EU message apps",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Meta is allowing people to join WhatsApp multi-party chats from external apps for the first time.",
+   "title_ar": "ميتا تفتح محادثات مجموعات واتساب أمام تطبيقات الرسائل التابعة لجهات خارجية في الاتحاد الأوروبي"
+  },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
    "at": "2026-11-30T18:00:56.961060+00:00",
    "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
@@ -11331,6 +11342,17 @@
    "summary": "Hackers breached the US Air Force's flagship cloud platform.",
    "title_ar": "تقرير يفيد بأن قراصنة اخترقوا منصة Cloud One الرائدة التابعة للقوات الجوية الأمريكية"
   },
+  "the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform": {
+   "at": "2026-12-04T11:45:39.898763+00:00",
+   "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images.",
+   "title_ar": ""
+  },
   "the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout": {
    "at": "2026-12-02T13:45:41.522597+00:00",
    "title": "Meta puts its Muse AI agent into a $299 pocket gadget for US buyers as EU users wait beyond the UK rollout",
@@ -12321,6 +12343,17 @@
    "summary": "GameStop is auctioning off the Game Informer Vault, an archive of 14,000 items from video gaming history and culture built by previous staff from the magazine it used to own.",
    "title_ar": ""
   },
+  "tomshardware.com/video-games/gamestops-usd100-million-game-informer-vault-auction-hits-a-wall-as-ebay-reportedly-halts-bidding-relaunched-magazine-steps-in-with-offer-to-turn-35-year-archive-into-a-museum-following-controversial-sale-attempt": {
+   "at": "2026-12-04T11:45:39.898763+00:00",
+   "title": "GameStop’s $100 million Game Informer Vault auction hits a wall as eBay reportedly halts bidding",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/video-games/gamestops-usd100-million-game-informer-vault-auction-hits-a-wall-as-ebay-reportedly-halts-bidding-relaunched-magazine-steps-in-with-offer-to-turn-35-year-archive-into-a-museum-following-controversial-sale-attempt",
+   "score": 0,
+   "sources": 1,
+   "summary": "GameStop's controversial sale of over 14,000 pieces of memorabilia, built up over 30 years by Game Informer magazine staff, has reportedly been halted by eBay at the $100 million mark.",
+   "title_ar": ""
+  },
   "tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court": {
    "at": "2026-12-03T11:45:35.106667+00:00",
    "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out",
@@ -12656,7 +12689,7 @@
   "AI": "2026-12-04T11:30:40.950072+00:00",
   "Anime": "2026-12-04T11:30:40.950072+00:00",
   "Games": "2026-12-04T08:45:33.063571+00:00",
-  "Tech": "2026-12-04T11:00:45.541492+00:00"
+  "Tech": "2026-12-04T11:45:39.898763+00:00"
  },
  "digest_day": "2026-12-03",
  "weekly_day": "2026-11-27"
