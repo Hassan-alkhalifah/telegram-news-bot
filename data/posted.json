@@ -606,17 +606,6 @@
    "summary": "After being announced at Google IO earlier this year , it looks like YouTube for Android Auto is finally rolling out. more…",
    "title_ar": "يوتيوب يبدأ أخيرًا في التوفر على نظام Android Auto"
   },
-  "9to5mac.com/2026/11/27/apple-claims-six-of-chinas-10-bestselling-smartphones-during-singles-day": {
-   "at": "2026-11-27T22:00:41.579258+00:00",
-   "title": "Apple claims six of China’s 10 bestselling smartphones during Singles’ Day",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/27/apple-claims-six-of-chinas-10-bestselling-smartphones-during-singles-day/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Counterpoint Research says Apple led smartphone sales in China during this year’s Double 11 shopping festival (also known as Singles’ Day), despite a broader slump in smartphone demand.",
-   "title_ar": "أبل تزعم الاستحواذ على ستة من الهواتف الذكية العشرة الأكثر مبيعاً في الصين خلال يوم العزاب"
-  },
   "9to5mac.com/2026/11/27/productred-homepod-mini-2-seemingly-surfaces-ahead-of-rumored-announcement": {
    "at": "2026-11-28T03:22:51.501278+00:00",
    "title": "Product(RED) HomePod mini 2 seemingly surfaces ahead of rumored announcement [U]",
@@ -7558,6 +7547,17 @@
    "summary": "Rockstar Games will use the foundation it created for GTA 6 to make games faster, even comparing its future aspirations to the fast development cycles of GTA's PS2 era.",
    "title_ar": ""
   },
+  "ign.com/articles/sean-murray-working-on-light-no-fire-every-day": {
+   "at": "2026-12-04T22:01:04.535908+00:00",
+   "title": "Sean Murray Reassures Fans He's Been Working on Light No Fire 'Every Day for Like 7 Years Now,' and There Will Be More To See Soon",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/sean-murray-working-on-light-no-fire-every-day",
+   "score": 2,
+   "sources": 2,
+   "summary": "Sean Murray says that Light No Fire is still happening, and it's the \"most ambitious\" game Hello Games has ever done.",
+   "title_ar": "Sean Murray يؤكد للمعجبين أنه يعمل على لعبة Light No Fire \"كل يوم منذ نحو 7 سنوات حتى الآن\"، وسيكون هناك المزيد لإظهاره قريباً"
+  },
   "ign.com/articles/select-star-wars-eclipse-developers-laid-off-following-planned-quantic-dream-redundancies": {
    "at": "2026-11-30T23:00:42.216875+00:00",
    "title": "Select Star Wars Eclipse Developers Laid Off Following Planned Quantic Dream Redundancies",
@@ -7855,6 +7855,17 @@
    "summary": "Epic Games announced Fortnite Infinite: Season 1 to come after Fortnite Chapter 7 ends during the upcoming Out of Time event.",
    "title_ar": "Fortnite Infinite: الموسم 1 قادم بعد الفصل 7"
   },
+  "insider-gaming.com/geoff-keighley-game-awards-new-technology-premiere": {
+   "at": "2026-12-04T22:01:04.535908+00:00",
+   "title": "Geoff Keighley Promises ‘Future-Changing’ New Tech Premiere at The Game Awards",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/geoff-keighley-game-awards-new-technology-premiere/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Geoff Keighley says The Game Awards will premiere new technology live on stage next Thursday—technology he says will change your future.",
+   "title_ar": ""
+  },
   "insider-gaming.com/gta-6-famitsu-japan-sales-second-week": {
    "at": "2026-12-04T00:45:36.877723+00:00",
    "title": "GTA 6 Tops Famitsu Japan Sales Chart for a Second Week",
@@ -7952,6 +7963,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The release date for Kirby and the World Beyond has been revealed by Nintendo and pre-orders for the game are live now.",
+   "title_ar": ""
+  },
+  "insider-gaming.com/light-no-fire-most-ambitious-game-yet": {
+   "at": "2026-12-04T22:01:04.535908+00:00",
+   "title": "Sean Murray Says Light No Fire Their Most Ambitious Game Yet",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/light-no-fire-most-ambitious-game-yet/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Hello Games' next project, Light No Fire, is the teams \"most ambitious\" game ever, according to co-founder Sean Murray.",
    "title_ar": ""
   },
   "insider-gaming.com/marvel-rivals-ateez-collab-season-11": {
@@ -8062,17 +8084,6 @@
    "score": 0,
    "sources": 1,
    "summary": "A new set called Legend of the Silver Ocean has been announced for Pokémon TCG Pocket, focusing on Diving Pokémon.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/pokemon-winds-and-waves-plushies": {
-   "at": "2026-11-27T21:45:35.405722+00:00",
-   "title": "Official Pokémon Winds and Waves Plushies Revealed",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/pokemon-winds-and-waves-plushies/",
-   "score": 0,
-   "sources": 1,
-   "summary": "It's been almost a year since Pokémon Winds and Waves was announced, with little news since.",
    "title_ar": ""
   },
   "insider-gaming.com/pokemon-winds-and-waves-starters-appear-in-evergreen-new-pokemon-music-video": {
@@ -12765,7 +12776,7 @@
  "topic_last_posted": {
   "AI": "2026-12-04T21:15:29.808871+00:00",
   "Anime": "2026-12-04T18:00:46.491715+00:00",
-  "Games": "2026-12-04T21:15:29.808871+00:00",
+  "Games": "2026-12-04T22:01:04.535908+00:00",
   "Tech": "2026-12-04T21:45:28.605491+00:00"
  },
  "digest_day": "2026-12-04",
