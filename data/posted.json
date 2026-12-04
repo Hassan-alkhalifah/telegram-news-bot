@@ -1706,6 +1706,17 @@
    "summary": "The previously announced Girl Crush anime revealed a teaser visual and staff.",
    "title_ar": ""
   },
+  "animecorner.me/hoyoverses-petit-planet-launches-worldwide-on-pc-and-mobile-nintendo-switch-2-release-set-for-2027": {
+   "at": "2026-12-04T04:00:46.241954+00:00",
+   "title": "HoYoverse's Petit Planet Launches Worldwide on PC and Mobile, Nintendo Switch 2 Release Set for 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/hoyoverses-petit-planet-launches-worldwide-on-pc-and-mobile-nintendo-switch-2-release-set-for-2027/",
+   "score": 0,
+   "sources": 1,
+   "summary": "HoYoverse has officially launched Petit Planet, its first galactic life simulation game, worldwide on…",
+   "title_ar": ""
+  },
   "animecorner.me/koe-ga-dasenai-shojo-wa-kanojo-ga-yasashisugiru-to-omotte-iru-gets-anime": {
    "at": "2026-12-01T10:45:29.906208+00:00",
    "title": "Koe ga Dasenai Shojo wa \"Kanojo ga Yasashisugiru\" to Omotte Iru Gets Anime",
@@ -6512,17 +6523,6 @@
    "sources": 1,
    "summary": "Samsung launched the Galaxy A18 4G back in September, and its 5G sibling has been in the works for a while now.",
    "title_ar": ""
-  },
-  "gsmarena.com/samsung_galaxy_a38_runs_geekbench_confirms_its_chipset-news-75662.php": {
-   "at": "2026-11-27T03:45:33.904053+00:00",
-   "title": "Samsung Galaxy A38 runs Geekbench, confirms its chipset",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a38_runs_geekbench_confirms_its_chipset-news-75662.php",
-   "score": 2,
-   "sources": 1,
-   "summary": "Samsung launched the Galaxy A37 in March and released it in April, so the company is now almost wrapping up the development of its successor, the A38, for a plausible early 2027 launch.",
-   "title_ar": "هاتف Samsung Galaxy A38 يظهر على منصة Geekbench مؤكداً معالجه"
   },
   "gsmarena.com/samsung_galaxy_a58s_chipset_leaks-news-75680.php": {
    "at": "2026-11-29T12:15:34.785713+00:00",
@@ -11738,6 +11738,17 @@
    "summary": "A developer has uncovered various new overclocking features for AMD's upcoming Zen 6 desktop CPUs, including per-chiplet control.",
    "title_ar": "تسريبات ميزات كسر السرعة لمعالجات AMD Zen 6 القادمة تحمل اسم Olympic Ridge تكشف عن تحكم لكل شريحة وحدود تردد فردية للأذرع - وهي ميزات قد تكون مهمة للاستقرار وحدود كسر السرعة الأعلى"
   },
+  "tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks": {
+   "at": "2026-12-04T04:00:46.241954+00:00",
+   "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks",
+   "score": 1,
+   "sources": 1,
+   "summary": "Democrat Gregory Meeks questions how the U.S. government circumvented the law to get fees from AI accelerators sold to China as Nvidia donated $25 billion to Trump's White House ballroom project…",
+   "title_ar": "عضو بالكونغرس يتهم Nvidia وترامب انتهاك القيود الدستورية على رسوم تصدير وحدات معالجة الرسوميات إلى الصين: غريغوري ميكس يقول \"كانوا يحاولون فعل شيء غير قانوني\""
+  },
   "tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust": {
    "at": "2026-12-03T10:45:30.712892+00:00",
    "title": "New open-source Linux Nvidia GPU driver unlocks hidden performance and features",
@@ -12227,7 +12238,7 @@
   "AI": "2026-12-03T21:15:27.749895+00:00",
   "Anime": "2026-12-04T03:00:45.049283+00:00",
   "Games": "2026-12-04T02:45:29.398176+00:00",
-  "Tech": "2026-12-04T03:45:27.090044+00:00"
+  "Tech": "2026-12-04T04:00:46.241954+00:00"
  },
  "digest_day": "2026-12-03",
  "weekly_day": "2026-11-27"
