@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/27/the-oneplus-coloros-17-update-is-proving-to-be-a-disappointment-for-fans": {
-   "at": "2026-11-27T19:45:29.398513+00:00",
-   "title": "The OnePlus ColorOS 17 update is proving to be a disappointment for fans",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/27/the-oneplus-coloros-17-update-is-proving-to-be-a-disappointment-for-fans/",
-   "score": 1,
-   "sources": 1,
-   "summary": "As OxygenOS is slowly being replaced by ColorOS on OnePlus devices, long-time OnePlus fans are expressing their disappointment with several missing OnePlus features. more…",
-   "title_ar": "تحديث OnePlus ColorOS 17 يثبت أنه مخيب للآمال بالنسبة للمعجبين"
-  },
   "9to5google.com/2026/11/28/samsung-galaxy-tab-s11-black-friday-deal-2026": {
    "at": "2026-11-28T15:00:40.153110+00:00",
    "title": "With the way things are going, you’ll probably never get this $699 Samsung Tab S11 deal again",
@@ -616,17 +605,6 @@
    "sources": 1,
    "summary": "Chile’s national competition authority, Fiscalía Nacional Económica (FNE), has filed an antitrust lawsuit against Apple, accusing the company of abusing its dominant position in iOS app distribution…",
    "title_ar": "Apple تواجه غرامة محتملة بقيمة 80 مليون دولار وإعادة هيكلة لمتجر App Store في تشيلي"
-  },
-  "9to5mac.com/2026/11/27/apple-tv-unveils-major-new-sci-fi-series-thats-coming-soon": {
-   "at": "2026-11-27T19:30:41.623221+00:00",
-   "title": "Apple TV unveils major new sci-fi series that’s coming soon",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/27/apple-tv-unveils-major-new-sci-fi-series-thats-coming-soon/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Apple TV ( only $6.99/month for Black Friday ) is about to debut its next major sci-fi series: Neuromancer.",
-   "title_ar": "Apple TV تكشف النقاب عن مسلسل خيال علمي رئيسي جديد قادم قريباً"
   },
   "9to5mac.com/2026/11/27/meross-ms605": {
    "at": "2026-11-27T20:15:28.461726+00:00",
@@ -1595,6 +1573,17 @@
    "sources": 1,
    "summary": "iOS 27.3 is currently in beta testing with developers and public beta users, with Apple releasing the third beta this week.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient": {
+   "at": "2026-12-04T19:45:36.268043+00:00",
+   "title": "watchOS 27.2 adds new Apple Watch trick that’s very convenient",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient/",
+   "score": 1,
+   "sources": 1,
+   "summary": "watchOS 27.2 debuted earlier this fall with a variety of Siri AI upgrades for Apple Watch, but it also introduced a convenient new trick for switching quickly between apps. more…",
+   "title_ar": "تحديث watchOS 27.2 يضيف ميزة جديدة ومريحة للغاية لساعة Apple Watch"
   },
   "animecorner.me/blue-box-final-manga-volume-released-alongside-special-trailer-featuring-anime-voice-cast": {
    "at": "2026-12-04T09:30:38.052364+00:00",
@@ -4830,17 +4819,6 @@
    "summary": "Larian CEO Swen Vincke has given us some tantalising new information about the Baldur's Gate 3 studio's next game, Divinity.",
    "title_ar": ""
   },
-  "eurogamer.net/dragon-age-mass-effect-bioware-closure-ea-new-merchandise": {
-   "at": "2026-11-27T19:45:29.398513+00:00",
-   "title": "After drawing ire for selling new Mass Effect merch following BioWare closure, EA is now flogging new Dragon Age tat too",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/dragon-age-mass-effect-bioware-closure-ea-new-merchandise",
-   "score": 0,
-   "sources": 1,
-   "summary": "Seemingly unperturbed by the criticism it faced after selling new Mass Effect merchandise following the shock closure of developer BioWare, EA is now flogging new merchandise for the studio's other…",
-   "title_ar": ""
-  },
   "eurogamer.net/ea-first-look-marvels-iron-man": {
    "at": "2026-12-02T19:15:32.845943+00:00",
    "title": "EA is finally giving us a proper look at Marvel's Iron Man tomorrow, \"for real,\" four years after it was first announced",
@@ -7160,17 +7138,6 @@
    "score": 0,
    "sources": 1,
    "summary": "While next week's Game Awards and our own IGN awards are where we're going to see the biggest games of the year get their due, Apple holds its own App Store awards every year, and the company has…",
-   "title_ar": ""
-  },
-  "ign.com/articles/bioware-fans-hit-out-at-ea-for-selling-new-dragon-age-merch-after-killing-the-studio": {
-   "at": "2026-11-27T19:30:41.623221+00:00",
-   "title": "BioWare Fans Hit Out at EA for Selling New Dragon Age Merch After Killing the Studio",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/bioware-fans-hit-out-at-ea-for-selling-new-dragon-age-merch-after-killing-the-studio",
-   "score": 0,
-   "sources": 1,
-   "summary": "A new Dragon Age hoodie is available on the BioWare Gear store, as EA continues to sell merch based on BioWare's now dead franchises.",
    "title_ar": ""
   },
   "ign.com/articles/blizzard-announces-holly-longdale-to-lead-new-development-team-teasing-world-of-warcraft-expanding-universe": {
@@ -11507,17 +11474,6 @@
    "summary": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year.",
    "title_ar": ""
   },
-  "the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers": {
-   "at": "2026-11-27T19:45:29.398513+00:00",
-   "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-   "score": 0,
-   "sources": 1,
-   "summary": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers.",
-   "title_ar": ""
-  },
   "the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says": {
    "at": "2026-12-04T11:30:40.950072+00:00",
    "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
@@ -12788,7 +12744,7 @@
   "AI": "2026-12-04T18:15:30.017181+00:00",
   "Anime": "2026-12-04T18:00:46.491715+00:00",
   "Games": "2026-12-04T17:30:43.629937+00:00",
-  "Tech": "2026-12-04T19:00:51.579606+00:00"
+  "Tech": "2026-12-04T19:45:36.268043+00:00"
  },
  "digest_day": "2026-12-04",
  "weekly_day": "2026-12-04"
