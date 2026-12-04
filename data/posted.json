@@ -5457,6 +5457,17 @@
    "summary": "While everyone was full of turkey after the Thanksgiving holiday, developer Jagex was working to contain a data breach that exposed the emails and (potentially) passwords of RuneScape players.",
    "title_ar": ""
   },
+  "gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell": {
+   "at": "2026-12-04T12:45:29.257297+00:00",
+   "title": "Sony Selling Preorders For Refurbished PS5 Consoles Is Proof We Live In Hell",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/sony-selling-preorders-for-refurbished-ps5-consoles-is-proof-we-live-in-hell/",
+   "score": 0,
+   "sources": 1,
+   "summary": "If you're looking for a PlayStation 5 this holiday season, your best bet might be to preorder a refurbished console directly through Sony.",
+   "title_ar": ""
+  },
   "gamespot.com/articles/state-of-decay-3-launches-in-early-access-this-march-but-ps5-players-will-have-to-wait": {
    "at": "2026-12-02T18:15:30.823860+00:00",
    "title": "State Of Decay 3 Launches In Early Access This March, But PS5 Players Will Have To Wait",
@@ -11342,6 +11353,17 @@
    "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode.",
    "title_ar": ""
   },
+  "the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings": {
+   "at": "2026-12-04T12:45:29.257297+00:00",
+   "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate.",
+   "title_ar": "جوجل تجبر مواقع الويب على تحديث تشفيرها بحلول مارس 2027 وإلا ستواجه تحذيرات ملء الشاشة في متصفح Chrome"
+  },
   "the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate": {
    "at": "2026-12-02T19:45:31.691207+00:00",
    "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
@@ -12299,17 +12321,6 @@
    "summary": "Today, Jensen Huang appeared before the White House select committee to discuss the ongoing saga regarding alleged chip smuggling, the Alice Huang affair.",
    "title_ar": ""
   },
-  "tomshardware.com/tech-industry/cyber-security/amd-and-winbond-vulnerabilities-let-attackers-brute-force-bitlocker-pins-on-millions-of-pcs-cracking-a-six-digit-pin-drops-from-19-years-to-20-days": {
-   "at": "2026-11-27T12:45:27.998721+00:00",
-   "title": "AMD and Winbond vulnerabilities let attackers brute-force BitLocker PINs on millions of PCs",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/amd-and-winbond-vulnerabilities-let-attackers-brute-force-bitlocker-pins-on-millions-of-pcs-cracking-a-six-digit-pin-drops-from-19-years-to-20-days",
-   "score": 1,
-   "sources": 1,
-   "summary": "AMD and Winbond vulnerabilities let hacks let malfeasants guess Bitlocker PINs on millions of machines — brute-forcing a six-digit PIN takes 20 days instead of 19 years, at most",
-   "title_ar": "ثغرات AMD و Winbond تتيح للمهاجمين تخمين رموز PIN لخاصية BitLocker على ملايين أجهزة الحواسيب الشخصية"
-  },
   "tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain": {
    "at": "2026-11-29T13:00:44.245044+00:00",
    "title": "AI data centers are moving into downtown skyscrapers",
@@ -12741,7 +12752,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-04T12:00:54.561659+00:00",
+  "AI": "2026-12-04T12:45:29.257297+00:00",
   "Anime": "2026-12-04T12:30:38.439106+00:00",
   "Games": "2026-12-04T08:45:33.063571+00:00",
   "Tech": "2026-12-04T12:15:29.867771+00:00"
