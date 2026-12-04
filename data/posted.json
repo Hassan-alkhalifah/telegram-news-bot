@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/27/google-docs-microsoft-word-compare-documents": {
-   "at": "2026-11-27T16:00:54.876879+00:00",
-   "title": "Google Docs can now do more with Microsoft Word documents without converting the file",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/27/google-docs-microsoft-word-compare-documents/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google Docs is getting an update in how it handles Microsoft Word documents, adding the ability to compare revisions without converting the file. more…",
-   "title_ar": "Google Docs يمكنه الآن فعل المزيد مع مستندات Microsoft Word دون تحويل الملف"
-  },
   "9to5google.com/2026/11/27/google-pixel-prepares-new-priority-notifications-feature-heres-what-it-will-do": {
    "at": "2026-11-27T18:15:27.522869+00:00",
    "title": "Google Pixel prepares new ‘Priority Notifications’ feature – here’s what it will do",
@@ -615,6 +604,17 @@
    "score": 0,
    "sources": 1,
    "summary": "As Gemini 4 Neon proves its power, Google Search users can now leverage the model in AI Mode. more…",
+   "title_ar": ""
+  },
+  "9to5google.com/2026/12/04/phone-calls-on-my-meta-glasses-havent-been-working-and-apparently-its-a-known-bug": {
+   "at": "2026-12-04T16:15:30.150918+00:00",
+   "title": "Phone calls on my Meta glasses haven’t been working, and apparently, it’s a known bug",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/04/phone-calls-on-my-meta-glasses-havent-been-working-and-apparently-its-a-known-bug/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Meta AI Glasses are usually great for taking phone calls, but an Android 17 Bluetooth bug is breaking that for some users. more…",
    "title_ar": ""
   },
   "9to5google.com/2026/12/04/samsung-galaxy-s27-price-leak": {
@@ -7943,17 +7943,6 @@
    "summary": "Activision has officially announced Methodical Games will be the dedicated studio to lead the future of Halo.",
    "title_ar": ""
   },
-  "insider-gaming.com/hollow-knights-free-sea-of-sorrow-dlc-releases-in-december": {
-   "at": "2026-11-27T16:00:54.876879+00:00",
-   "title": "Hollow Knight: Silksong’s Free Sea of Sorrow DLC Releases in December",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/hollow-knights-free-sea-of-sorrow-dlc-releases-in-december/",
-   "score": 0,
-   "sources": 1,
-   "summary": "You don't have to wait long for Hollow Knight: Silksong's Sea of Sorrow DLC, as it's coming out this year in December 2026.",
-   "title_ar": ""
-  },
   "insider-gaming.com/iron-man-gameplay-showcase-announced-for-next-year": {
    "at": "2026-12-03T16:45:29.802989+00:00",
    "title": "Iron Man Gameplay Showcase Announced For Next Year",
@@ -11375,17 +11364,6 @@
    "summary": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper.",
    "title_ar": "تقارير تفيد بأن جوجل تخطط لتحويل محرك البحث إلى وكيل ذكاء اصطناعي شخصي يقوم بإرسال الإيميلات، والتسوق، والاتصال بالشركات"
   },
-  "the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says": {
-   "at": "2026-11-27T16:15:28.291398+00:00",
-   "title": "Hackers breached the US Air Force's flagship Cloud One platform, report says",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Hackers breached the US Air Force's flagship cloud platform.",
-   "title_ar": "تقرير يفيد بأن قراصنة اخترقوا منصة Cloud One الرائدة التابعة للقوات الجوية الأمريكية"
-  },
   "the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform": {
    "at": "2026-12-04T11:45:39.898763+00:00",
    "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
@@ -12574,17 +12552,6 @@
    "summary": "The Death Stranding creator joked that he wanted to include diapers with a special edition",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/hollow-knight-silksongs-first-expansion-sea-of-sorrow-is-officially-out-next-month": {
-   "at": "2026-11-27T16:15:28.291398+00:00",
-   "title": "Hollow Knight: Silksong’s first expansion, Sea of Sorrow, is officially out next month",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/hollow-knight-silksongs-first-expansion-sea-of-sorrow-is-officially-out-next-month/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Sea of Sorrow will add new areas and bosses to Silksong",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo": {
    "at": "2026-12-01T14:15:29.211784+00:00",
    "title": "Kirby and the World Beyond release date and special Joy-Con controllers confirmed by Nintendo",
@@ -12755,7 +12722,7 @@
   "AI": "2026-12-04T12:45:29.257297+00:00",
   "Anime": "2026-12-04T15:00:44.637539+00:00",
   "Games": "2026-12-04T16:00:44.220994+00:00",
-  "Tech": "2026-12-04T15:45:31.467172+00:00"
+  "Tech": "2026-12-04T16:15:30.150918+00:00"
  },
  "digest_day": "2026-12-03",
  "weekly_day": "2026-11-27"
