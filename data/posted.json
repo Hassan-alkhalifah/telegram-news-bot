@@ -7195,6 +7195,17 @@
    "summary": "All three BioShock games are coming to Xbox Game Pass later this month, and the timing may be more than coincidence.",
    "title_ar": ""
   },
+  "ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end": {
+   "at": "2026-12-04T21:15:29.808871+00:00",
+   "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
+   "score": 2,
+   "sources": 1,
+   "summary": "Epic Games has officially confirmed Extended Treasure Hours after Fortnite players begged for higher drop rates for the elusive Pirate Token.",
+   "title_ar": "لعبة Fortnite تؤكد تمديد ساعات الكنز بعد حملة من المعجبين للحصول على Pirate Token في نهاية الموسم"
+  },
   "ign.com/articles/fortnite-teases-new-map-free-skins-and-maybe-even-drake-ahead-of-infinite-reveal": {
    "at": "2026-11-30T19:00:50.025204+00:00",
    "title": "Fortnite Teases New Map, Free Skins, and Maybe Even Drake Ahead of 'Infinite' Reveal",
@@ -11144,6 +11155,17 @@
    "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
    "title_ar": "لا، أمازون لم تقم بتسريح كامل فريق الهندسة في Goodreads (بل بعضهم فقط)"
   },
+  "techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says": {
+   "at": "2026-12-04T21:15:29.808871+00:00",
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+   "title_ar": "OpenAI تقيد مسؤولي التقييم المستقلين لديها، حسبما يقول مسؤول تنفيذي في Apollo Research"
+  },
   "technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually": {
    "at": "2026-12-01T10:45:29.906208+00:00",
    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
@@ -12090,17 +12112,6 @@
    "summary": "As Valve struggles to stock its Steam Deck due to ongoing supply chain problems, AMD has rereleased its APU as the Ryzen 5 7525U for budget laptops.",
    "title_ar": "رقاقة Steam Deck المعادة تسميتها من AMD تبدأ بالظهور في حواسيب محمولة صينية اقتصادية"
   },
-  "tomshardware.com/monitors/gaming-monitors/samsungs-49-inch-oled-gaming-monitor-returns-to-its-lowest-price-ever-at-amazon-take-your-gpu-on-an-ultrawide-odyssey-for-usd854": {
-   "at": "2026-11-27T21:09:45.021721+00:00",
-   "title": "Samsung's 49-inch OLED gaming monitor drops to a new low price of $854",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-49-inch-oled-gaming-monitor-returns-to-its-lowest-price-ever-at-amazon-take-your-gpu-on-an-ultrawide-odyssey-for-usd854",
-   "score": 1,
-   "sources": 1,
-   "summary": "Amazon is offering the Samsung Odyssey G9 G93SC at a price of $854, a new all-time low.",
-   "title_ar": "انخفاض سعر شاشة الألعاب OLED مقاس 49 بوصة من Samsung إلى مستوى قياسي جديد يبلغ 854 دولاراً"
-  },
   "tomshardware.com/networking/routers/amazon-launches-eero-enterprise-hardware-subscription-service-brings-consumer-centric-simplicity-to-enterprise-wi-fi-networks": {
    "at": "2026-12-01T16:45:33.590564+00:00",
    "title": "Amazon launches Eero Enterprise hardware subscription service",
@@ -12719,9 +12730,9 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-04T18:15:30.017181+00:00",
+  "AI": "2026-12-04T21:15:29.808871+00:00",
   "Anime": "2026-12-04T18:00:46.491715+00:00",
-  "Games": "2026-12-04T17:30:43.629937+00:00",
+  "Games": "2026-12-04T21:15:29.808871+00:00",
   "Tech": "2026-12-04T21:00:52.995876+00:00"
  },
  "digest_day": "2026-12-04",
