@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/27/android-app-developers-will-have-to-publicly-post-address-phone-number-in-2027": {
-   "at": "2026-11-27T15:45:36.163861+00:00",
-   "title": "Android app developers will have to publicly post address, phone number in 2027",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/11/27/android-app-developers-will-have-to-publicly-post-address-phone-number-in-2027/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Following new regulations, Google Play will require Android app developers to publicly post a business address starting in 2027 and, while there are workarounds, it’s not going to be the easiest…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/11/27/google-docs-microsoft-word-compare-documents": {
    "at": "2026-11-27T16:00:54.876879+00:00",
    "title": "Google Docs can now do more with Microsoft Word documents without converting the file",
@@ -4819,6 +4808,17 @@
    "summary": "Following mass layoffs and significant restructuring across Xbox studios - which saw Obsidian Entertainment become part of Bethesda amid reports its Avowed sequel had been shelved in favour of a new…",
    "title_ar": ""
   },
+  "eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy": {
+   "at": "2026-12-04T16:00:44.220994+00:00",
+   "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
+   "score": 2,
+   "sources": 2,
+   "summary": "The dream of remaking the internet appears to be over: PUBG creator Brendan Greene's studio PlayerUnknown Productions has declared bankruptcy.",
+   "title_ar": "استوديو PlayerUnknown Productions التابع لمبتكر لعبة PUBG برندان غرين يشهر إفلاسه"
+  },
   "eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit": {
    "at": "2026-12-03T14:30:40.274556+00:00",
    "title": "Amid on-going legal troubles, Build a Rocket Boy quietly removes controversial influencer-hunting mission from MindsEye",
@@ -6436,17 +6436,6 @@
    "summary": "The current 11-inch and 13-inch iPad Air still use LCD panels, even though the latest 11-inch and 13-inch iPad Pro and the iPad mini have already moved to OLED.",
    "title_ar": ""
   },
-  "gsmarena.com/chatgpt_for_android_could_soon_make_calls_and_send_texts-news-75677.php": {
-   "at": "2026-11-27T15:45:36.163861+00:00",
-   "title": "ChatGPT for Android could soon make calls and send texts",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/chatgpt_for_android_could_soon_make_calls_and_send_texts-news-75677.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "You can already set ChatGPT as your default digital assistant on Android, but so far it's been limited to voice conversations and text replies.",
-   "title_ar": "تطبيق ChatGPT لنظام أandroid قد يتيح قريباً إجراء المكالمات وإرسال الرسائل"
-  },
   "gsmarena.com/fairphone_5_will_get_android_updates_through_android_19-news-75723.php": {
    "at": "2026-12-02T04:15:29.593055+00:00",
    "title": "Fairphone 5 will get Android updates through Android 19",
@@ -8062,6 +8051,17 @@
    "score": 0,
    "sources": 1,
    "summary": "HoYoverse's latest marvel, Petit Planet, is out now for free on mobile and PC, and it's coming later to Nintendo Switch 2.",
+   "title_ar": ""
+  },
+  "insider-gaming.com/playerunknown-productions-has-filed-for-bankruptcy": {
+   "at": "2026-12-04T16:00:44.220994+00:00",
+   "title": "PlayerUnknown Productions has Filed for Bankruptcy",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/playerunknown-productions-has-filed-for-bankruptcy/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A new report reveals that PlayerUnknown Productions filed for bankruptcy this summer.",
    "title_ar": ""
   },
   "insider-gaming.com/pokemon-pokopia-expansion-pass-dazzling-decorations-comes-december-9": {
@@ -12079,6 +12079,17 @@
    "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
    "title_ar": ""
   },
+  "theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets": {
+   "at": "2026-12-04T16:00:44.220994+00:00",
+   "title": "Sonos adds iPhone home screen widgets to its iOS app",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+   "score": 0,
+   "sources": 1,
+   "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and…",
+   "title_ar": ""
+  },
   "theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence": {
    "at": "2026-12-04T00:30:46.359277+00:00",
    "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
@@ -12743,7 +12754,7 @@
  "topic_last_posted": {
   "AI": "2026-12-04T12:45:29.257297+00:00",
   "Anime": "2026-12-04T15:00:44.637539+00:00",
-  "Games": "2026-12-04T13:30:42.758666+00:00",
+  "Games": "2026-12-04T16:00:44.220994+00:00",
   "Tech": "2026-12-04T15:45:31.467172+00:00"
  },
  "digest_day": "2026-12-03",
