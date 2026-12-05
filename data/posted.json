@@ -3114,17 +3114,6 @@
    "summary": "The latest Gundam Seed movie opens in Japan on January 15, 2027",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/11/28/the-eminence-in-shadow-phantom-echoes-game-release-date-trailer": {
-   "at": "2026-11-28T16:15:25.967966+00:00",
-   "title": "The Eminence in Shadow: Phantom Echoes Game Release Date Announced",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/11/28/the-eminence-in-shadow-phantom-echoes-game-release-date-trailer",
-   "score": 0,
-   "sources": 1,
-   "summary": "New trailer showcased ahead of May 13, 2027 launch",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/11/29/bride-of-the-barrier-master-anime-nozomu-ichinomiya-character-trailer": {
    "at": "2026-11-29T13:45:30.843617+00:00",
    "title": "Bride of the Barrier Master Anime Shares Nozomu Ichinomiya Character Trailer",
@@ -11518,6 +11507,17 @@
    "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds.",
    "title_ar": "Black Forest Labs تطلق نموذج FLUX 3.1 Image مع ميزة التعديل بدقة 1 ميجابكسل في 3 ثوانٍ بدءاً من 0.015 دولار"
   },
+  "the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models": {
+   "at": "2026-12-05T16:15:28.080077+00:00",
+   "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The…",
+   "title_ar": "مطورو الذكاء الاصطناعي في الصين يستهدفون نموذج Gemini 4 من جوجل لعملية التقطير بعد أن فرضت Anthropic وOpenAI قيوداً على نماذجهما"
+  },
   "the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography": {
    "at": "2026-12-04T12:00:54.561659+00:00",
    "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
@@ -12013,17 +12013,6 @@
    "summary": "YouTube is increasing the cost of YouTube TV's base plan by $7 per month, meaning the price of the subscription is going up from $82.99 to $89.99 per month, Variety reports.",
    "title_ar": "الاشتراك الأساسي في YouTube TV يكلف الآن 89.99 دولاراً شهرياً بعد زيادة الأسعار"
   },
-  "theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices": {
-   "at": "2026-11-28T16:15:25.967966+00:00",
-   "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-   "score": 1,
-   "sources": 1,
-   "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters.",
-   "title_ar": "الشرطة تطلق خراطيم المياه على المتظاهرين خارج مكاتب Meta في الهند بحسب تقارير"
-  },
   "theverge.com/tech/1045337/samsung-recompose-ai-camera": {
    "at": "2026-11-28T19:00:42.766583+00:00",
    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
@@ -12331,6 +12320,17 @@
    "sources": 1,
    "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
    "title_ar": ""
+  },
+  "theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview": {
+   "at": "2026-12-05T16:15:28.080077+00:00",
+   "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+   "score": 1,
+   "sources": 1,
+   "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker.",
+   "title_ar": "Charl Laubscher، الشريك المؤسس لشركة Telepathic Instruments، يشعر بالانزعاج من اعتماده الكبير على Google"
   },
   "theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets": {
    "at": "2026-12-04T16:00:44.220994+00:00",
@@ -13005,10 +13005,10 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-05T13:45:25.991503+00:00",
+  "AI": "2026-12-05T16:15:28.080077+00:00",
   "Anime": "2026-12-05T13:30:32.681109+00:00",
   "Games": "2026-12-05T16:00:45.817311+00:00",
-  "Tech": "2026-12-05T15:00:42.105042+00:00"
+  "Tech": "2026-12-05T16:15:28.080077+00:00"
  },
  "digest_day": "2026-12-04",
  "weekly_day": "2026-12-04"
