@@ -1618,6 +1618,17 @@
    "summary": "Just days after Telegram CEO Pavel Durov urged iPhone users to update their devices, WhatsApp is now advising its users to make sure they’re running the latest version of iOS available for their…",
    "title_ar": "واتساب يحث مستخدمي iPhone على تحديث نظام iOS وسط التهديدات الأمنية المستمرة"
   },
+  "9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone": {
+   "at": "2026-12-05T21:00:41.941403+00:00",
+   "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Welcome to Indie App Spotlight .",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained": {
    "at": "2026-12-05T18:00:43.381881+00:00",
    "title": "Security Bite Podcast: Mac’s biggest privacy change in years, explained",
@@ -3829,6 +3840,17 @@
    "summary": "Adaptation based on isekai fantasy light novel series premieres on January 10",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/5/murcielago-anime-january-9-2027-premiere-main-trailer-key-art-cast": {
+   "at": "2026-12-05T21:00:41.941403+00:00",
+   "title": "MURCIÉLAGO Anime Reveals January 9, 2027 Premiere in New Trailer",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/5/murcielago-anime-january-9-2027-premiere-main-trailer-key-art-cast",
+   "score": 0,
+   "sources": 1,
+   "summary": "New key art, cast and opening theme song info were also announced",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/12/5/onegai-aipri-season-2-anime-announced": {
    "at": "2026-12-05T17:30:35.130690+00:00",
    "title": "Onegai AiPri Season 2 Anime Announced",
@@ -4312,6 +4334,17 @@
    "sources": 1,
    "summary": "NVIDIA CEO Jensen Huang arrived Tuesday on Capitol Hill to testify before two House Committees.",
    "title_ar": ""
+  },
+  "engadget.com/2332116/raspberry-pi-5-price-increase": {
+   "at": "2026-12-05T21:00:41.941403+00:00",
+   "title": "Why the Raspberry Pi 5 now costs three times its launch price",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.",
+   "title_ar": "لماذا أصبح جهاز Raspberry Pi 5 يكلف الآن ثلاثة أضعاف سعر إطلاقه"
   },
   "engadget.com/2332328/family-link-is-the-latest-app-google-has-bolted-a-chatbot-to": {
    "at": "2026-12-01T18:45:27.229544+00:00",
@@ -8251,6 +8284,17 @@
    "summary": "Resident Evil Requiem’s story DLC is progressing smoothly, producer Masato Kumazawa said, as Capcom promises more updates on the expansion.",
    "title_ar": ""
   },
+  "insider-gaming.com/resident-evil-veronica-game-awards-tease": {
+   "at": "2026-12-05T21:00:41.941403+00:00",
+   "title": "Resident Evil: Veronica to Appear At The Game Awards",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/resident-evil-veronica-game-awards-tease/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Geoff Keighley teased Resident Evil: Veronica for The Game Awards on December 10, inviting fans to Rockfort Island.",
+   "title_ar": ""
+  },
   "insider-gaming.com/rockstar-games-addresses-weather-related-issues-in-new-gta-6-update": {
    "at": "2026-11-30T13:00:49.994486+00:00",
    "title": "Rockstar Games Addresses ‘Weather-Related Issues’ in New GTA 6 Update",
@@ -10792,17 +10836,6 @@
    "summary": "\"Keep an eye on The Game Awards\".",
    "title_ar": "تلميح حول ظهور The Witcher 4 في حفل The Game Awards الأسبوع القادم"
   },
-  "techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work": {
-   "at": "2026-11-28T20:45:29.183033+00:00",
-   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-   "title_ar": "Anthropic تنفي تدريب Claude على \"تخريب العمل\""
-  },
   "techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s": {
    "at": "2026-11-28T22:30:37.849916+00:00",
    "title": "Iran reportedly used Starlink in military operations against U.S.",
@@ -13151,7 +13184,7 @@
   "AI": "2026-12-05T16:45:26.754479+00:00",
   "Anime": "2026-12-05T20:45:28.538940+00:00",
   "Games": "2026-12-05T19:00:38.687682+00:00",
-  "Tech": "2026-12-05T20:00:44.604090+00:00"
+  "Tech": "2026-12-05T21:00:41.941403+00:00"
  },
  "digest_day": "2026-12-05",
  "weekly_day": "2026-12-04"
