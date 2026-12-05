@@ -2091,17 +2091,6 @@
    "summary": "Ayaka Ōhashi stars in series about high schooler with unremarkable face reincarnated as villainess in otome game",
    "title_ar": "مانغا Mobgao Reijō للكاتب Shirokuro تحصل على أنمي خفيف تلفزيوني بدءاً من 7 يناير"
   },
-  "animenewsnetwork.com/news/2026-11-28/texas-anime-frontier-to-screen-world-premiere-of-maiden-blood-anime/.244258": {
-   "at": "2026-11-28T15:15:28.105396+00:00",
-   "title": "Texas' Anime Frontier to Screen World Premiere of Maiden Blood Anime",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-28/texas-anime-frontier-to-screen-world-premiere-of-maiden-blood-anime/.244258",
-   "score": 0,
-   "sources": 1,
-   "summary": "Director Seiji Kishi, producer Toshiya Kitabayashi attend screening as guests on December 5 in Fort Worth, Texas",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-11-28/the-eminence-in-shadow-phantom-echoes-game-to-launch-on-may-13/.244274": {
    "at": "2026-11-29T01:30:36.450120+00:00",
    "title": "The Eminence in Shadow: Phantom Echoes Game to Launch on May 13",
@@ -8031,6 +8020,17 @@
    "summary": "In a new interview, Rockstar Games has confirmed just how many unique NPCs make up the wider world in Grand Theft Auto 6.",
    "title_ar": "Rockstar تؤكد أن GTA 6 تحتوي على 33 ألف شخصية غير قابلة للعب فريدة من نوعها بشكل جنوني"
   },
+  "insider-gaming.com/gta-6-walking-dead-actor-cameo-reveal": {
+   "at": "2026-12-05T15:30:32.753955+00:00",
+   "title": "The Walking Dead Star Reveals GTA 6 Cameo",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://insider-gaming.com/gta-6-walking-dead-actor-cameo-reveal/",
+   "score": 2,
+   "sources": 1,
+   "summary": "One of the most beloved actors from The Walking Dead has confirmed they provided days of voice work for GTA 6.",
+   "title_ar": "نجم مسلسل The Walking Dead يكشف عن ظهور ضيف شرف في لعبة GTA 6"
+  },
   "insider-gaming.com/halo-to-be-led-by-methodical-games-after-xbox-acquisition": {
    "at": "2026-12-03T18:00:48.932635+00:00",
    "title": "Halo to be Led by Methodical Games After XBOX Acquisition",
@@ -11408,6 +11408,17 @@
    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
    "title_ar": "تشير التقارير إلى أن الإيرادات السنوية لشركة OpenAI تحوم حول 50 مليار دولار"
   },
+  "techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use": {
+   "at": "2026-12-05T15:30:32.753955+00:00",
+   "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+   "score": 0,
+   "sources": 1,
+   "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+   "title_ar": ""
+  },
   "technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually": {
    "at": "2026-12-01T10:45:29.906208+00:00",
    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
@@ -13018,7 +13029,7 @@
  "topic_last_posted": {
   "AI": "2026-12-05T13:45:25.991503+00:00",
   "Anime": "2026-12-05T13:30:32.681109+00:00",
-  "Games": "2026-12-05T01:45:28.465482+00:00",
+  "Games": "2026-12-05T15:30:32.753955+00:00",
   "Tech": "2026-12-05T15:00:42.105042+00:00"
  },
  "digest_day": "2026-12-04",
