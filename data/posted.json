@@ -4643,6 +4643,17 @@
    "summary": "The Vault is a trove of gaming history curated by Game Informer editors over three decades.",
    "title_ar": ""
   },
+  "engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption": {
+   "at": "2026-12-05T20:00:44.604090+00:00",
+   "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+   "score": 2,
+   "sources": 1,
+   "summary": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
+   "title_ar": "OpenAI و Anthropic تؤكد أن نماذجها اكتشفت نقاط ضعف في تشفير الإنترنت"
+  },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
    "at": "2026-11-30T18:00:56.961060+00:00",
    "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
@@ -10495,6 +10506,17 @@
    "summary": "Extended gameplay trailer released.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents": {
+   "at": "2026-12-05T20:00:44.604090+00:00",
+   "title": "Gran Turismo 7's Free PS5 Update Adds Family Mode for Parents",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/gran-turismo-7s-free-ps5-update-adds-family-mode-for-parents",
+   "score": 0,
+   "sources": 1,
+   "summary": "Fun racing missions for kids.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch": {
    "at": "2026-12-02T01:15:27.571462+00:00",
    "title": "GTA 6 Graphics 'Downgrade' Put to the Test After Patch",
@@ -12002,6 +12024,17 @@
    "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council…",
    "title_ar": ""
   },
+  "theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": {
+   "at": "2026-12-05T20:00:44.604090+00:00",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "score": 0,
+   "sources": 1,
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
+   "title_ar": ""
+  },
   "theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm": {
    "at": "2026-12-04T23:00:46.656835+00:00",
    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
@@ -13074,7 +13107,7 @@
   "AI": "2026-12-05T16:45:26.754479+00:00",
   "Anime": "2026-12-05T13:30:32.681109+00:00",
   "Games": "2026-12-05T19:00:38.687682+00:00",
-  "Tech": "2026-12-05T19:00:38.687682+00:00"
+  "Tech": "2026-12-05T20:00:44.604090+00:00"
  },
  "digest_day": "2026-12-05",
  "weekly_day": "2026-12-04"
