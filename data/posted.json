@@ -8977,17 +8977,6 @@
    "summary": "Blaming the failure of their open world 2025 game on 'saboteurs,' the studio is seeking to cover its mounting debts through litigious vengeance-seeking",
    "title_ar": ""
   },
-  "myanimelist.net/news/74991767?_location=rss": {
-   "at": "2026-11-28T10:15:26.496471+00:00",
-   "title": "'Kidou Senshi Gundam SEED Freedom Zero' Reveals Production Staff, Theme Song, Main Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/74991767?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "The official website for the Kidou Senshi Gundam SEED Freedom Zero (Mobile Suit Gundam SEED Freedom Zero) revealed production staff, theme songs, a main visual (pictured), and the main promotional…",
-   "title_ar": ""
-  },
   "myanimelist.net/news/74991843?_location=rss": {
    "at": "2026-11-28T11:15:33.596332+00:00",
    "title": "'LONA' Announces Additional Cast",
@@ -11595,6 +11584,17 @@
    "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams.",
    "title_ar": ""
   },
+  "the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report": {
+   "at": "2026-12-05T10:15:31.768571+00:00",
+   "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors.",
+   "title_ar": "Anthropic ترفض تسليم البرلمان البريطاني تقرير سلامة METR غير المحجوب"
+  },
   "the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development": {
    "at": "2026-11-29T12:45:31.038371+00:00",
    "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
@@ -13104,7 +13104,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-05T01:30:36.971871+00:00",
+  "AI": "2026-12-05T10:15:31.768571+00:00",
   "Anime": "2026-12-05T10:00:42.529250+00:00",
   "Games": "2026-12-05T01:45:28.465482+00:00",
   "Tech": "2026-12-05T02:45:29.012684+00:00"
