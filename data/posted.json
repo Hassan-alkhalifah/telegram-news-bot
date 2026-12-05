@@ -2949,6 +2949,17 @@
    "summary": "Publisher to release 2 anthologies, Rei Kyouso's Pairing Gear manga in spring 2027",
    "title_ar": "Prism Shell، دار النشر الجديدة ليوري المانجا ومقرها أمريكا الشمالية، تعلن عن تراخيصها الـ 3 الأولى"
   },
+  "animenewsnetwork.com/news/2026-12-05/onegai-aipri-tv-anime-gets-2nd-season/.244495": {
+   "at": "2026-12-05T13:30:32.681109+00:00",
+   "title": "Onegai AiPri TV Anime Gets 2nd Season",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/onegai-aipri-tv-anime-gets-2nd-season/.244495",
+   "score": 1,
+   "sources": 1,
+   "summary": "New characters hinted in teaser",
+   "title_ar": "الإعلان عن موسم ثانٍ لأنمي Onegai AiPri TV"
+  },
   "arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns": {
    "at": "2026-11-30T17:30:42.409275+00:00",
    "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
@@ -3894,6 +3905,28 @@
    "sources": 1,
    "summary": "Theme song performer announced for 46th film in the series",
    "title_ar": "الكشف عن الملصق الرسمي لفيلم Doraemon the Movie: Nobita's Steam-Powered Time Machine"
+  },
+  "crunchyroll.com/news/latest/2026/12/5/doraemon-the-movie-nobitas-steam-powered-time-machine-poster-theme-song": {
+   "at": "2026-12-05T13:30:32.681109+00:00",
+   "title": "Doraemon the Movie: Nobita's Steam-Powered Time Machine Reveals Poster, Theme Song Artist",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/5/doraemon-the-movie-nobitas-steam-powered-time-machine-poster-theme-song",
+   "score": 0,
+   "sources": 1,
+   "summary": "back number performs song for 46th film in the series",
+   "title_ar": ""
+  },
+  "crunchyroll.com/news/latest/2026/12/5/red-riding-hood-a-detective-story-anime-premiere-date-trailer-theme-songs-cast": {
+   "at": "2026-12-05T13:30:32.681109+00:00",
+   "title": "Red Riding Hood: A Detective Story Anime Reveals January 11 Premiere Date in New Trailer",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/5/red-riding-hood-a-detective-story-anime-premiere-date-trailer-theme-songs-cast",
+   "score": 0,
+   "sources": 1,
+   "summary": "New key visual, cast members and theme song info unveiled for fantasy mystery adaptation",
+   "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/5/the-apothecary-diaries-the-late-ladys-treasure-anime-film-final-trailer": {
    "at": "2026-12-05T03:15:28.877305+00:00",
@@ -12541,17 +12574,6 @@
    "summary": "Samsung will present a 500-plus-layer, 1.5Tb TLC 3D NAND die at ISSCC 2027 with 42 Gb/mm² density and 6.8 Gb/s per-pin I/O.",
    "title_ar": "Samsung ستكشف عن ذواكر NAND بأكثر من 500 طبقة وسعة 1.5 تيرابت لكل شريحة في شهر فبراير"
   },
-  "tomshardware.com/pc-components/ssds/samsungs-speedy-9100-pro-gen-5-2tb-ssd-is-half-price-get-super-fast-ssd-storage-back-to-lowest-price-this-year": {
-   "at": "2026-11-28T13:15:27.729338+00:00",
-   "title": "Score a huge 49% saving on a 2TB Samsung 9100 Pro SSD while you can",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/ssds/samsungs-speedy-9100-pro-gen-5-2tb-ssd-is-half-price-get-super-fast-ssd-storage-back-to-lowest-price-this-year",
-   "score": 1,
-   "sources": 1,
-   "summary": "The Samsung 9100 Pro 2TB SSD is half price this Black Friday weekend.",
-   "title_ar": "احصل على خصم ضخم بنسبة 49% على وحدة التخزين Samsung 9100 Pro SSD بسعة 2 تيرابايت طالما الفرصة متاحة"
-  },
   "tomshardware.com/service-providers/network-providers/iran-reportedly-used-starlink-to-attack-u-s-forces-with-drones-in-the-middle-east-analysts-say-washington-hesitant-on-geo-blocking-country-due-to-dissident-use": {
    "at": "2026-11-29T13:45:30.843617+00:00",
    "title": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East",
@@ -13039,7 +13061,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-05T11:00:53.479265+00:00",
-  "Anime": "2026-12-05T13:15:26.871905+00:00",
+  "Anime": "2026-12-05T13:30:32.681109+00:00",
   "Games": "2026-12-05T01:45:28.465482+00:00",
   "Tech": "2026-12-05T02:45:29.012684+00:00"
  },
