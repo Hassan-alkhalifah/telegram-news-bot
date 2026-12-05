@@ -1585,6 +1585,17 @@
    "summary": "The BBC iPlayer app for Apple TV is getting a long-awaited update today that finally brings support for 4K playback.",
    "title_ar": "تطبيق BBC iPlayer على Apple TV يدعم أخيرًا جودة 4K"
   },
+  "9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update": {
+   "at": "2026-12-05T02:45:29.012684+00:00",
+   "title": "Grok Bot adding Apple Health integration in latest update",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Grok Bot is gaining the ability to connect to Apple Health on iPhone, letting its AI agents answer questions using health and fitness data you allow it to read. more…",
+   "title_ar": "بوت Grok يضيف تكاملاً مع Apple Health في التحديث الأخير"
+  },
   "9to5mac.com/2026/12/04/ios-27-3-adds-new-setting-that-lots-of-iphone-duo-users-will-want-to-turn-on": {
    "at": "2026-12-04T15:15:31.105487+00:00",
    "title": "iOS 27.3 adds new setting that lots of iPhone Duo users will want to turn on",
@@ -13129,7 +13140,7 @@
   "AI": "2026-12-05T01:30:36.971871+00:00",
   "Anime": "2026-12-05T01:00:42.385194+00:00",
   "Games": "2026-12-05T01:45:28.465482+00:00",
-  "Tech": "2026-12-05T02:30:35.635178+00:00"
+  "Tech": "2026-12-05T02:45:29.012684+00:00"
  },
  "digest_day": "2026-12-04",
  "weekly_day": "2026-12-04"
