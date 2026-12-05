@@ -3246,17 +3246,6 @@
    "summary": "Adaptation based on Enma Akiyama's manga will broadcast in 2027",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/11/28/suikoden-the-anime-opening-song-music-video-amazarashi": {
-   "at": "2026-11-28T02:30:33.650812+00:00",
-   "title": "Amazarashi Drops Suikoden: The Anime Opening Theme Song Music Video",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/11/28/suikoden-the-anime-opening-song-music-video-amazarashi",
-   "score": 0,
-   "sources": 1,
-   "summary": "Crunchyroll streams the adaptation of Suikoden II",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/11/28/the-eminence-in-shadow-lost-echoes-anime-film-may-2027-cast-addition-visual-trailer": {
    "at": "2026-11-28T15:00:40.153110+00:00",
    "title": "The Eminence in Shadow: Lost Echoes Anime Film Confirms May 2027 Premiere and Cast Addition in New Visual and Trailer",
@@ -12519,6 +12508,17 @@
    "summary": "Marvell abandons development of native UALink switches, set to focus on UALink-over-Ethernet, Ethernet for scale-up Networking, other Ethernet-based solutions for scale-up connectivity.",
    "title_ar": "شركات تعتمد تقنية UALink تتراجع عنها بعد إلغاء Marvell لمبدلات UALink الأصلية - الرئيس التنفيذي صرح خلال مكالمة الأرباح \"كما يقولون في قطاع الشبكات، إيثرنت تفوز دائماً\""
   },
+  "tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support": {
+   "at": "2026-12-05T02:30:35.635178+00:00",
+   "title": "Intel’s Nova Lake processors will not require new CPU cooler",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
+   "score": 1,
+   "sources": 1,
+   "summary": "Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that existing LGA 1851-compatible coolers will support Nova Lake.",
+   "title_ar": "معالجات Nova Lake من Intel لن تتطلب مبرد وحدة تبريد جديد"
+  },
   "tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage": {
    "at": "2026-12-02T21:15:38.743060+00:00",
    "title": "AMD CTO says high RAM prices ‘will free up for memory for servers’ as desktop PC market declines",
@@ -13129,7 +13129,7 @@
   "AI": "2026-12-05T01:30:36.971871+00:00",
   "Anime": "2026-12-05T01:00:42.385194+00:00",
   "Games": "2026-12-05T01:45:28.465482+00:00",
-  "Tech": "2026-12-05T02:15:39.699943+00:00"
+  "Tech": "2026-12-05T02:30:35.635178+00:00"
  },
  "digest_day": "2026-12-04",
  "weekly_day": "2026-12-04"
