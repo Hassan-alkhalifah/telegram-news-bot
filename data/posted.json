@@ -2960,6 +2960,17 @@
    "summary": "New characters hinted in teaser",
    "title_ar": "الإعلان عن موسم ثانٍ لأنمي Onegai AiPri TV"
   },
+  "animenewsnetwork.com/news/2026-12-05/red-riding-hood-a-detective-story-anime-2nd-video-unveils-more-cast-songs-january-11-debut/.244496": {
+   "at": "2026-12-05T14:15:28.345546+00:00",
+   "title": "Red Riding Hood: A Detective Story Anime's 2nd Video Unveils More Cast, Songs, January 11 Debut",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-05/red-riding-hood-a-detective-story-anime-2nd-video-unveils-more-cast-songs-january-11-debut/.244496",
+   "score": 0,
+   "sources": 1,
+   "summary": "Sumire Morohoshi, Hiromi Igarashi, Yōko Hikasa, more join cast",
+   "title_ar": ""
+  },
   "arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns": {
    "at": "2026-11-30T17:30:42.409275+00:00",
    "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
@@ -11859,6 +11870,17 @@
    "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve.",
    "title_ar": "تتعاون شركتا الذكاء الاصطناعي المنافستان Anthropic و OpenAI لمعرفة متى تصبح النماذج الجديدة قوية للغاية وبسرعة كبيرة"
   },
+  "the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists": {
+   "at": "2026-12-05T14:15:28.345546+00:00",
+   "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+   "score": 0,
+   "sources": 1,
+   "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists.",
+   "title_ar": ""
+  },
   "theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": {
    "at": "2026-11-30T19:30:41.319283+00:00",
    "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
@@ -12684,6 +12706,17 @@
    "summary": "Intel is set to tangibly increase CapEx spending on new production capacity as some customers are mulling to make equity investments in the company to secure production capacity in the future.",
    "title_ar": "المدير المالي لشركة Intel يکشف عن تفكير عملاء قطاع المسابك في الاستثمار برأس المال"
   },
+  "tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets": {
+   "at": "2026-12-05T14:15:28.345546+00:00",
+   "title": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+   "score": 1,
+   "sources": 1,
+   "summary": "Beijing claims that the Shiyan-33 is for \"scientific experiments related to space environment exploration.\"",
+   "title_ar": "تقارير تفيد بأن قمر صناعي \"علمي\" صيني حاول اسقاط صاروخ أُطلق من الأرض بواسطة قذيفة أُطلقت من الفضاء"
+  },
   "tomshardware.com/video-games/gamestops-14-000-item-ebay-auction-of-gaming-memorabilia-reaches-usd100-million-game-informer-vault-collection-built-over-three-decades-by-former-magazine-staff-sparking-anger-from-ex-editors-who-wanted-it-donated-instead": {
    "at": "2026-12-03T15:15:32.134146+00:00",
    "title": "GameStop’s 14,000-item eBay auction of gaming memorabilia reaches $100 million",
@@ -13030,7 +13063,7 @@
   "AI": "2026-12-05T13:45:25.991503+00:00",
   "Anime": "2026-12-05T13:30:32.681109+00:00",
   "Games": "2026-12-05T01:45:28.465482+00:00",
-  "Tech": "2026-12-05T14:00:44.650611+00:00"
+  "Tech": "2026-12-05T14:15:28.345546+00:00"
  },
  "digest_day": "2026-12-04",
  "weekly_day": "2026-12-04"
