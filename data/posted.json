@@ -2014,17 +2014,6 @@
    "summary": "The January issue of Shogakukan's Shonen Sunday magazine reported on Wednesday that Kanehito Yamada and Tsukasa Abe \"are planning to resume serialization\"...",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-11-27/new-live-action-hana-kimi-series-unveils-more-cast-new-trailer/.244263": {
-   "at": "2026-11-28T00:30:35.253331+00:00",
-   "title": "New Live-Action Hana-Kimi Series Unveils More Cast, New Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-27/new-live-action-hana-kimi-series-unveils-more-cast-new-trailer/.244263",
-   "score": 0,
-   "sources": 1,
-   "summary": "Kei Hosogai, Miu Arai, Ryōko Yūi, Yūto Adachi joi series debuting next Saturday",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-11-27/texas-anime-frontier-to-screen-world-premiere-of-maiden-blood-anime/.244258": {
    "at": "2026-11-28T14:30:36.230588+00:00",
    "title": "Texas' Anime Frontier to Screen World Premiere of Maiden Blood Anime",
@@ -4698,6 +4687,17 @@
    "summary": "This is the same company behind some of the most iconic, though ancient, PCs of all time.",
    "title_ar": "Commodore (نعم تلك الشركة القديمة) أطلقت للتو هاتفاً قابلاً للطي بتصميم كلاسيكي مع باقة خدمة إنترنت خلوي"
   },
+  "engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue": {
+   "at": "2026-12-05T00:30:40.282826+00:00",
+   "title": "YouTube is cutting off AI music from subscription revenue",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+   "score": 1,
+   "sources": 1,
+   "summary": "YouTube isn't banning AI music, but it is taking a step down that path.",
+   "title_ar": "يوتيوب تحرم الموسيقى المُولّدة بالذكاء الاصطناعي من عائدات الاشتراكات"
+  },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
    "at": "2026-11-30T18:00:56.961060+00:00",
    "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
@@ -6512,17 +6512,6 @@
    "sources": 1,
    "summary": "Over the past few days, new details about the camera setup on Samsung's upcoming flagship, the Galaxy S27 Ultra, have leaked.",
    "title_ar": "Galaxy S27 Ultra قد يستخدم التقريب داخل المستشعر لتكبير 3x"
-  },
-  "gsmarena.com/galaxy_s27_ultra_tipped_to_improve_night_photography_and_video-news-75678.php": {
-   "at": "2026-11-28T00:30:35.253331+00:00",
-   "title": "Galaxy S27 Ultra tipped to improve night photography and video",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/galaxy_s27_ultra_tipped_to_improve_night_photography_and_video-news-75678.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "We've already heard that the upcoming Samsung Galaxy S27 Ultra may drop both its 3x telephoto camera and its laser autofocus module.",
-   "title_ar": "توقعات بتحسين التصوير الليلي والفيديو في هاتف Galaxy S27 Ultra"
   },
   "gsmarena.com/global_oppo_reno17_and_oneplus_pad_go_2r_appear_on_geekbench-news-75728.php": {
    "at": "2026-12-02T09:00:43.694963+00:00",
@@ -13008,7 +12997,7 @@
   "AI": "2026-12-05T00:15:32.087432+00:00",
   "Anime": "2026-12-05T00:00:46.655395+00:00",
   "Games": "2026-12-04T23:45:26.191148+00:00",
-  "Tech": "2026-12-04T23:30:14.278909+00:00"
+  "Tech": "2026-12-05T00:30:40.282826+00:00"
  },
  "digest_day": "2026-12-04",
  "weekly_day": "2026-12-04"
