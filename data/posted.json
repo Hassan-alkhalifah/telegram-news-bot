@@ -3246,17 +3246,6 @@
    "summary": "New trailer showcased ahead of May 13, 2027 launch",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/11/28/the-vermilion-mask-anime-new-voice-cast-members": {
-   "at": "2026-11-28T01:15:25.969159+00:00",
-   "title": "The Vermilion Mask Anime Reveals 5 New Voice Cast Members",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/11/28/the-vermilion-mask-anime-new-voice-cast-members",
-   "score": 0,
-   "sources": 1,
-   "summary": "The action fantasy series is available on Crunchyroll",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/11/29/bride-of-the-barrier-master-anime-nozomu-ichinomiya-character-trailer": {
    "at": "2026-11-29T13:45:30.843617+00:00",
    "title": "Bride of the Barrier Master Anime Shares Nozomu Ichinomiya Character Trailer",
@@ -4719,6 +4708,17 @@
    "sources": 1,
    "summary": "This is the same company behind some of the most iconic, though ancient, PCs of all time.",
    "title_ar": "Commodore (نعم تلك الشركة القديمة) أطلقت للتو هاتفاً قابلاً للطي بتصميم كلاسيكي مع باقة خدمة إنترنت خلوي"
+  },
+  "engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach": {
+   "at": "2026-12-05T01:15:27.454291+00:00",
+   "title": "Paramount sued for allegedly failing to protect employees from a data breach",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/",
+   "score": 1,
+   "sources": 1,
+   "summary": "A new class-action lawsuit claims a group called Inception stole 5.9 terabytes of the company's employee data.",
+   "title_ar": "مقاومة باراماونت بدعوى الفشل في حماية الموظفين من اختراق البيانات"
   },
   "engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue": {
    "at": "2026-12-05T00:30:40.282826+00:00",
@@ -9406,17 +9406,6 @@
    "summary": "Update: Reina arrives 17th December, Season Pass 4 announced. : SNK has already expanded the roster in Fatal Fury: City of the Wolves with characters like Ken and Chun-Li from Street Fighter , and…",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/11/pokemon-winds-and-waves-starter-pokemon-plush-revealed": {
-   "at": "2026-11-28T01:15:25.969159+00:00",
-   "title": "Pokémon Winds & Waves Starter Pokémon Plush Revealed",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/11/pokemon-winds-and-waves-starter-pokemon-plush-revealed",
-   "score": 0,
-   "sources": 1,
-   "summary": "Arriving in Japan next month.",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/11/rayman-legends-retold-reveals-rabbids-outfit-exclusive-to-switch-2": {
    "at": "2026-11-29T05:45:28.153973+00:00",
    "title": "Rayman Legends Retold Reveals Rabbids Outfit Exclusive To Switch 2",
@@ -13074,7 +13063,7 @@
   "AI": "2026-12-05T00:15:32.087432+00:00",
   "Anime": "2026-12-05T01:00:42.385194+00:00",
   "Games": "2026-12-05T00:45:36.670138+00:00",
-  "Tech": "2026-12-05T00:30:40.282826+00:00"
+  "Tech": "2026-12-05T01:15:27.454291+00:00"
  },
  "digest_day": "2026-12-04",
  "weekly_day": "2026-12-04"
