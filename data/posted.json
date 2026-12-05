@@ -3972,17 +3972,6 @@
    "summary": "iOS 27 turns on automatic subtitles but you can switch them off in seconds.",
    "title_ar": ""
   },
-  "engadget.com/2325008/free-samsung-galaxy-watch-apps-every-owner-should-know-about": {
-   "at": "2026-11-28T13:30:36.333228+00:00",
-   "title": "5 free Samsung Galaxy Watch apps every owner should know about",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2325008/free-samsung-galaxy-watch-apps-every-owner-should-know-about/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Samsung's Galaxy Watches offer lots of features for free via apps in the Play Store.",
-   "title_ar": "5 تطبيقات مجانية لساعة Samsung Galaxy Watch يجب على كل مالك معرفتها"
-  },
   "engadget.com/2325087/acer-googlebooks-boot-loop-issue-fixed-by-google": {
    "at": "2026-11-28T14:00:43.201471+00:00",
    "title": "Google has finally fixed the boot loop issue for Acer Googlebooks",
@@ -11881,6 +11870,17 @@
    "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet.",
    "title_ar": "نماذج الذكاء الاصطناعي الأحدث من OpenAI قادرة الآن على اختراق شبكة محاكاة معقدة دون أي تدخل بشري"
   },
+  "the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast": {
+   "at": "2026-12-05T13:45:25.991503+00:00",
+   "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+   "score": 1,
+   "sources": 1,
+   "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve.",
+   "title_ar": "تتعاون شركتا الذكاء الاصطناعي المنافستان Anthropic و OpenAI لمعرفة متى تصبح النماذج الجديدة قوية للغاية وبسرعة كبيرة"
+  },
   "the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence": {
    "at": "2026-11-28T13:45:27.770673+00:00",
    "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
@@ -13060,7 +13060,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-05T11:00:53.479265+00:00",
+  "AI": "2026-12-05T13:45:25.991503+00:00",
   "Anime": "2026-12-05T13:30:32.681109+00:00",
   "Games": "2026-12-05T01:45:28.465482+00:00",
   "Tech": "2026-12-05T02:45:29.012684+00:00"
