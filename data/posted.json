@@ -3158,17 +3158,6 @@
    "summary": "New character joins official artwork and opening / ending animation sequences",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/11/28/living-it-up-in-another-world-until-i-get-bored-anime-key-visual-ending-song": {
-   "at": "2026-11-28T14:00:43.201471+00:00",
-   "title": "Living It Up in Another World Until I Get Bored Anime Key Visual, Ending Song Performer Revealed",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/11/28/living-it-up-in-another-world-until-i-get-bored-anime-key-visual-ending-song",
-   "score": 0,
-   "sources": 1,
-   "summary": "Sumina Maruyama performs the ending theme song for the adaptation",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/11/28/lona-wit-studio-original-anime-april-2027-premiere": {
    "at": "2026-11-28T17:45:26.983183+00:00",
    "title": "WIT Studio's Original Anime LONA Premieres in April 2027",
@@ -3178,17 +3167,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Seven new cast members were also announced",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/11/28/medaka-kuroiwa-is-impervious-to-my-charms-season-2-anime-premieres-on-january-5": {
-   "at": "2026-11-28T14:00:43.201471+00:00",
-   "title": "Medaka Kuroiwa is Impervious to My Charms Season 2 Anime Premieres on January 5",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/11/28/medaka-kuroiwa-is-impervious-to-my-charms-season-2-anime-premieres-on-january-5",
-   "score": 0,
-   "sources": 1,
-   "summary": "Key art and trailer revealed for ongoing adaptation based on Ran Kuze's manga",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/11/28/mobile-suit-gundam-seed-freedom-zero-anime-film-main-trailer-visual": {
@@ -3972,17 +3950,6 @@
    "summary": "iOS 27 turns on automatic subtitles but you can switch them off in seconds.",
    "title_ar": ""
   },
-  "engadget.com/2325087/acer-googlebooks-boot-loop-issue-fixed-by-google": {
-   "at": "2026-11-28T14:00:43.201471+00:00",
-   "title": "Google has finally fixed the boot loop issue for Acer Googlebooks",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2325087/acer-googlebooks-boot-loop-issue-fixed-by-google/",
-   "score": 1,
-   "sources": 1,
-   "summary": "This annoying bug made for a rough first impression for new Googlebook buyers.",
-   "title_ar": "جوجل تصلح أخيراً مشكلة حلقة التمهيد لأجهزة Acer Googlebooks"
-  },
   "engadget.com/2325353/ios-27-carplay-google-maps-waze-issues": {
    "at": "2026-11-28T14:45:26.584423+00:00",
    "title": "iOS 27 could be messing up your CarPlay experience with Google Maps and Waze",
@@ -4730,6 +4697,17 @@
    "sources": 1,
    "summary": "This is the same company behind some of the most iconic, though ancient, PCs of all time.",
    "title_ar": "Commodore (نعم تلك الشركة القديمة) أطلقت للتو هاتفاً قابلاً للطي بتصميم كلاسيكي مع باقة خدمة إنترنت خلوي"
+  },
+  "engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature": {
+   "at": "2026-12-05T14:00:44.650611+00:00",
+   "title": "Samsung Galaxy S25 faces US import ban over a single camera feature",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Samsung could be barred from importing some Galaxy S25 phones after a patent ruling.",
+   "title_ar": "Samsung Galaxy S25 يواجه حظر استيراد في الولايات المتحدة بسبب ميزة كاميرا واحدة"
   },
   "engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach": {
    "at": "2026-12-05T01:15:27.454291+00:00",
@@ -13052,7 +13030,7 @@
   "AI": "2026-12-05T13:45:25.991503+00:00",
   "Anime": "2026-12-05T13:30:32.681109+00:00",
   "Games": "2026-12-05T01:45:28.465482+00:00",
-  "Tech": "2026-12-05T02:45:29.012684+00:00"
+  "Tech": "2026-12-05T14:00:44.650611+00:00"
  },
  "digest_day": "2026-12-04",
  "weekly_day": "2026-12-04"
