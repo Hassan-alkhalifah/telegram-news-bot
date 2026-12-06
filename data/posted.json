@@ -11705,6 +11705,17 @@
    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes": {
+   "at": "2026-12-06T20:30:32.490903+00:00",
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "title_ar": "المدعي العام Todd Blanche لا يعتقد أن Nvidia ارتكبت أي جرائم"
+  },
   "techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible": {
    "at": "2026-12-06T16:45:27.058606+00:00",
    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
@@ -13379,7 +13390,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-06T16:45:27.058606+00:00",
+  "AI": "2026-12-06T20:30:32.490903+00:00",
   "Anime": "2026-12-06T18:00:40.351012+00:00",
   "Games": "2026-12-06T19:45:27.529145+00:00",
   "Tech": "2026-12-06T20:00:40.515484+00:00"
