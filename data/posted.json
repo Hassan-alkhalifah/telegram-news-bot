@@ -12761,6 +12761,17 @@
    "summary": "A developer has uncovered various new overclocking features for AMD's upcoming Zen 6 desktop CPUs, including per-chiplet control.",
    "title_ar": "تسريبات ميزات كسر السرعة لمعالجات AMD Zen 6 القادمة تحمل اسم Olympic Ridge تكشف عن تحكم لكل شريحة وحدود تردد فردية للأذرع - وهي ميزات قد تكون مهمة للاستقرار وحدود كسر السرعة الأعلى"
   },
+  "tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations": {
+   "at": "2026-12-06T12:15:28.623865+00:00",
+   "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+   "score": 1,
+   "sources": 1,
+   "summary": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
+   "title_ar": "نظام Windows يحصل على تعريف Nvidia الرسومي مفتوح المصدر الذي يطلق العنان لتحسينات هائلة في الأداء وميزات مقفلة في Linux."
+  },
   "tomshardware.com/pc-components/gpus/congressman-accuses-nvidia-trump-of-violating-constitutional-restrictions-on-gpu-export-fees-to-china-they-were-trying-to-do-something-illegal-says-gregory-meeks": {
    "at": "2026-12-04T04:00:46.241954+00:00",
    "title": "Congressman accuses Nvidia, Trump of violating constitutional restrictions on GPU export fees to China — ‘They were trying to do something illegal,’ says Gregory Meeks",
@@ -13327,7 +13338,7 @@
   "AI": "2026-12-06T10:00:38.639838+00:00",
   "Anime": "2026-12-06T10:30:44.175193+00:00",
   "Games": "2026-12-06T01:00:51.675794+00:00",
-  "Tech": "2026-12-06T11:44:21.603169+00:00"
+  "Tech": "2026-12-06T12:15:28.623865+00:00"
  },
  "digest_day": "2026-12-05",
  "weekly_day": "2026-12-04"
