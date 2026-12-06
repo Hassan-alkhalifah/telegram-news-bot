@@ -9109,17 +9109,6 @@
    "summary": "Blaming the failure of their open world 2025 game on 'saboteurs,' the studio is seeking to cover its mounting debts through litigious vengeance-seeking",
    "title_ar": ""
   },
-  "myanimelist.net/news/74996119?_location=rss": {
-   "at": "2026-11-29T09:45:29.100289+00:00",
-   "title": "'Yozakura-san Chi no Daisakusen 2nd Season Part 2' Reveals Supporting Cast Pair, Character Promo",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://myanimelist.net/news/74996119?_location=rss",
-   "score": 1,
-   "sources": 1,
-   "summary": "The official website of the Yozakura-san Chi no Daisakusen (Mission: Yozakura Family) television anime revealed a supporting cast pair, and character promo for the season two part two on Sunday.",
-   "title_ar": "الإعلان عن ثنائي طاقم التمثيل الداعم والعرض الترويجي للشخصيات للموسم الثاني الجزء الثاني من Yozakura-san Chi no Daisakusen 2nd Season Part 2"
-  },
   "myanimelist.net/news/74996152?_location=rss": {
    "at": "2026-11-29T10:00:51.116502+00:00",
    "title": "'Dengeki Daisy' Reveals Additional Cast, Theme Songs, Second Promo",
@@ -11705,17 +11694,6 @@
    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.",
    "title_ar": "اختراق Anthropic الهائل في مجال التشفير ليس سيئاً في الواقع"
   },
-  "the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data": {
-   "at": "2026-11-29T09:45:29.100289+00:00",
-   "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets.",
-   "title_ar": "فلكيون هواة يستخدمون OpenAI Codex لاكتشاف كواكب خارجية محتملة جديدة في بيانات قديمة لـ NASA"
-  },
   "the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028": {
    "at": "2026-12-02T19:00:58.865046+00:00",
    "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
@@ -11748,6 +11726,17 @@
    "sources": 1,
    "summary": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google.",
    "title_ar": ""
+  },
+  "the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up": {
+   "at": "2026-12-06T10:00:38.639838+00:00",
+   "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+   "score": 1,
+   "sources": 1,
+   "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem.",
+   "title_ar": "نموذج من OpenAI قد يطوي صفحة في الرياضيات امتدت لأكثر من قرن إذا صمد إثباته المُعلن"
   },
   "the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment": {
    "at": "2026-12-02T14:15:30.452333+00:00",
@@ -13335,7 +13324,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-05T16:45:26.754479+00:00",
+  "AI": "2026-12-06T10:00:38.639838+00:00",
   "Anime": "2026-12-06T02:00:45.601552+00:00",
   "Games": "2026-12-06T01:00:51.675794+00:00",
   "Tech": "2026-12-06T03:15:26.607448+00:00"
