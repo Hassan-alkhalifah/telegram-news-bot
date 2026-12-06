@@ -4104,17 +4104,6 @@
    "summary": "Find a Google Chrome alternative with better privacy, fewer distractions or more customization.",
    "title_ar": "5 متصفحات بديلة لإنترنت لمستخدمي Google Chrome الراغبين في الاستغناء عنه"
   },
-  "engadget.com/2326749/important-apple-mail-security-setting-harder-to-track": {
-   "at": "2026-11-29T22:15:29.202427+00:00",
-   "title": "This important Apple Mail security setting makes you harder to track",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track/",
-   "score": 1,
-   "sources": 1,
-   "summary": "It hides your IP address and privately accesses remote content.",
-   "title_ar": "هذا الإعداد المهم لأمان Apple Mail يجعل تعقبك أكثر صعوبة"
-  },
   "engadget.com/2326970/what-apple-threat-notifications-look-like": {
    "at": "2026-11-30T01:00:49.105651+00:00",
    "title": "Don't fall for a scam — Here's what Apple's Threat Notifications actually look like",
@@ -4697,6 +4686,17 @@
    "sources": 1,
    "summary": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit.",
    "title_ar": "عيوب الانتقال من Fitbit إلى Apple Watch"
+  },
+  "engadget.com/2334468/google-pixel-best-take-camera-feature": {
+   "at": "2026-12-06T22:30:40.395023+00:00",
+   "title": "This Pixel Camera feature will make sure you look your best in every photo",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Getting you or your friends to look your best in a photo can require a ton of retakes, but Google's Pixel phones have a clever AI-powered solution.",
+   "title_ar": "هذه الميزة في كاميرا Pixel ستضمن لك الظهور بأفضل مظهر في كل صورة"
   },
   "engadget.com/2334483/how-google-maps-uses-ai-for-traffic": {
    "at": "2026-12-06T21:30:32.982196+00:00",
@@ -13360,7 +13360,7 @@
   "AI": "2026-12-06T21:45:37.677353+00:00",
   "Anime": "2026-12-06T18:00:40.351012+00:00",
   "Games": "2026-12-06T19:45:27.529145+00:00",
-  "Tech": "2026-12-06T22:00:43.842132+00:00"
+  "Tech": "2026-12-06T22:30:40.395023+00:00"
  },
  "digest_day": "2026-12-06",
  "weekly_day": "2026-12-04"
