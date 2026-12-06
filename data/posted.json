@@ -4104,17 +4104,6 @@
    "summary": "Find a Google Chrome alternative with better privacy, fewer distractions or more customization.",
    "title_ar": "5 متصفحات بديلة لإنترنت لمستخدمي Google Chrome الراغبين في الاستغناء عنه"
   },
-  "engadget.com/2326748/ios-27-miniplayer-carplay-game-changer": {
-   "at": "2026-11-29T22:00:42.136829+00:00",
-   "title": "Why the iOS 27 MiniPlayer is a game changer for CarPlay users",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2326748/ios-27-miniplayer-carplay-game-changer/",
-   "score": 0,
-   "sources": 1,
-   "summary": "CarPlay's Now Playing screen has never been the most elegant solution, and iOS 27 has thankfully brought improvements to it.",
-   "title_ar": ""
-  },
   "engadget.com/2326749/important-apple-mail-security-setting-harder-to-track": {
    "at": "2026-11-29T22:15:29.202427+00:00",
    "title": "This important Apple Mail security setting makes you harder to track",
@@ -4697,6 +4686,17 @@
    "sources": 1,
    "summary": "Apple doesn't do a great job of explaining what all the cloud icons mean in Finder, but they give you important clues about the cloud status of your files.",
    "title_ar": "ماذا تعني أيقونات السحابة المختلفة على ملفات جهاز Mac الخاص بك"
+  },
+  "engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch": {
+   "at": "2026-12-06T22:00:43.842132+00:00",
+   "title": "The downsides of switching from Fitbit to Apple Watch",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit.",
+   "title_ar": "عيوب الانتقال من Fitbit إلى Apple Watch"
   },
   "engadget.com/2334483/how-google-maps-uses-ai-for-traffic": {
    "at": "2026-12-06T21:30:32.982196+00:00",
@@ -13360,7 +13360,7 @@
   "AI": "2026-12-06T21:45:37.677353+00:00",
   "Anime": "2026-12-06T18:00:40.351012+00:00",
   "Games": "2026-12-06T19:45:27.529145+00:00",
-  "Tech": "2026-12-06T21:30:32.982196+00:00"
+  "Tech": "2026-12-06T22:00:43.842132+00:00"
  },
  "digest_day": "2026-12-06",
  "weekly_day": "2026-12-04"
