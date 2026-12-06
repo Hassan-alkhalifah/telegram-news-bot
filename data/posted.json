@@ -4192,17 +4192,6 @@
    "summary": "Wondering if your Fitbit or Apple Watch is giving you good sleep data?",
    "title_ar": "دقة أجهزة Fitbit وApple Watch وغيرها من أجهزة تتبع النوم قد تفاجئك"
   },
-  "engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces": {
-   "at": "2026-11-29T18:00:43.999483+00:00",
-   "title": "Samsung will reportedly reveal its first humanoid robot at CES",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
-   "score": 2,
-   "sources": 1,
-   "summary": "The debut will follow up on the company's recently-created robotics division.",
-   "title_ar": "تقارير تفيد بأن Samsung ستكشف عن أول روبوت بشري لها في معرض CES"
-  },
   "engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us": {
    "at": "2026-11-29T19:45:38.875122+00:00",
    "title": "Starlink was reportedly used in Iran's drone attacks against the US",
@@ -4642,6 +4631,17 @@
    "sources": 1,
    "summary": "AISI expected its test to hold \"for a lot longer.\"",
    "title_ar": "نموذج GPT-6.2 Astra من OpenAI يجتاز أصعب اختبار للأمن السيبراني في بريطانيا خلال خمس ساعات"
+  },
+  "engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer": {
+   "at": "2026-12-06T18:15:37.389229+00:00",
+   "title": "The reasons why you shouldn't set your video doorbell to record longer",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/",
+   "score": 1,
+   "sources": 1,
+   "summary": "It's all about the storage (and other things.)",
+   "title_ar": "الأسباب التي تجعل جرس الباب المرئي الخاص بك لا يجب أن يسجل لفترة أطول"
   },
   "engadget.com/2334256/amazon-will-pay-20-million-to-settle-california-lawsuit-over-trash": {
    "at": "2026-12-02T22:15:33.307280+00:00",
@@ -7734,6 +7734,17 @@
    "summary": "Modern Warfare 4 gets two of the smallest maps in Call of Duty history this week, both of which make Nuketown look roomy.",
    "title_ar": ""
   },
+  "ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms": {
+   "at": "2026-12-06T18:15:37.389229+00:00",
+   "title": "Power Rangers: Battle for the Grid Suddenly Delisting Across All Platforms",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
+   "score": 0,
+   "sources": 1,
+   "summary": "Developer nWay has announced its 2019 fighting game, Power Rangers: Battle for the Grid, will be delisted across all platforms, with online support set to end later this month.",
+   "title_ar": ""
+  },
   "ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port": {
    "at": "2026-11-29T21:45:29.950819+00:00",
    "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
@@ -8689,17 +8700,6 @@
    "score": 0,
    "sources": 1,
    "summary": "GTAFits has everything: cute matching date-night outfits and freakishly accurate Heisenberg cosplays",
-   "title_ar": ""
-  },
-  "kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688": {
-   "at": "2026-11-29T18:15:29.188136+00:00",
-   "title": "Footage Of EA’s Cancelled Open World Star Wars Game, Project ‘Orca,’ Appears To Leak Online",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688",
-   "score": 0,
-   "sources": 1,
-   "summary": "The three minute video, which appears to be early in development, is reminiscent of the Uncharted games for good reason",
    "title_ar": ""
   },
   "kotaku.com/game-informer-has-approached-gamestop-to-get-its-priceless-game-vault-back-the-concept-of-selling-its-contents-was-and-is-sacrilege-2001004207": {
@@ -13371,7 +13371,7 @@
   "AI": "2026-12-06T16:45:27.058606+00:00",
   "Anime": "2026-12-06T18:00:40.351012+00:00",
   "Games": "2026-12-06T14:30:34.769350+00:00",
-  "Tech": "2026-12-06T17:00:41.757454+00:00"
+  "Tech": "2026-12-06T18:15:37.389229+00:00"
  },
  "digest_day": "2026-12-06",
  "weekly_day": "2026-12-04"
