@@ -617,6 +617,17 @@
    "summary": "After being announced at Google IO earlier this year , it looks like YouTube for Android Auto is finally rolling out. more…",
    "title_ar": "يوتيوب يبدأ أخيرًا في التوفر على نظام Android Auto"
   },
+  "9to5google.com/2026/12/05/google-antigravity-5-million-users": {
+   "at": "2026-12-06T01:45:36.041000+00:00",
+   "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+   "score": 1,
+   "sources": 1,
+   "summary": "After sharing the latest Gemini 4 Neon metrics yesterday , Google on Saturday touted that Antigravity has reached 5 million weekly active users. more…",
+   "title_ar": "Google Antigravity يعيد ضبط حصة Gemini ويحدث الوكلاء عن بعد، ويصل الآن إلى 5 ملايين مستخدم"
+  },
   "9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses": {
    "at": "2026-11-29T16:30:36.503705+00:00",
    "title": "These US states recently said ‘no’ to Apple Wallet driver’s licenses",
@@ -13283,7 +13294,7 @@
   "AI": "2026-12-05T16:45:26.754479+00:00",
   "Anime": "2026-12-06T01:15:29.571457+00:00",
   "Games": "2026-12-06T01:00:51.675794+00:00",
-  "Tech": "2026-12-05T22:45:29.595422+00:00"
+  "Tech": "2026-12-06T01:45:36.041000+00:00"
  },
  "digest_day": "2026-12-05",
  "weekly_day": "2026-12-04"
