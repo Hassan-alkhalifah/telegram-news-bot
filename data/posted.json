@@ -4082,17 +4082,6 @@
    "summary": "Test your anime knowledge with our latest puzzle collection!",
    "title_ar": "أخبار Crunchyroll: ألغاز الجزء 83: صوت مضطرب و Big Tech"
   },
-  "engadget.com/2326245/apple-tv-4k-movies-look-worse-setting-fix": {
-   "at": "2026-11-29T20:00:41.697464+00:00",
-   "title": "Your Apple TV 4K may be making your movies look worse, but this setting helps",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2326245/apple-tv-4k-movies-look-worse-setting-fix/",
-   "score": 1,
-   "sources": 1,
-   "summary": "If movies just don't look right on your Apple TV 4K, don't worry; you're not imagining it.",
-   "title_ar": "جهاز Apple TV 4K قد يجعل أفلامك تبدو أسوأ، ولكن هذا الإعداد يساعد"
-  },
   "engadget.com/2326537/ditch-google-chrome-web-browser-alternatives": {
    "at": "2026-11-30T14:30:40.740080+00:00",
    "title": "5 web browser alternatives for those looking to ditch Google Chrome",
@@ -5269,17 +5258,6 @@
    "sources": 1,
    "summary": "Absurd Ventures, the company founded by Rockstar Games co-founder Dan Houser - a key creator in the Grand Theft Auto and Red Dead Redemption series - has announced a second triple-A game project…",
    "title_ar": ""
-  },
-  "eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap": {
-   "at": "2026-11-29T20:15:32.669283+00:00",
-   "title": "RuneScape developer Jagex confirms data breach, urges players to change their passwords ASAP",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
-   "score": 3,
-   "sources": 2,
-   "summary": "RuneScape developer Jagex has confirmed a data breach that exposed players' email addresses and may also have exposed hashed passwords and authenticator information, and is advising everyone to…",
-   "title_ar": "مطور لعبة RuneScape، شركة Jagex، تؤكد وقوع خرق بيانات وتحث اللاعبين على تغيير كلمات مرورهم في أسرع وقت ممكن"
   },
   "eurogamer.net/state-of-decay-3-new-publisher-early-access": {
    "at": "2026-12-02T18:00:45.432527+00:00",
@@ -8251,6 +8229,17 @@
    "summary": "Developers reveal that GTA 6’s quiet, nonviolent missions were the hardest to build.",
    "title_ar": ""
   },
+  "insider-gaming.com/gta-6-still-gta-higher-stakes": {
+   "at": "2026-12-06T20:15:36.580591+00:00",
+   "title": "GTA 6 Is Still GTA, With Higher Stakes, Rockstar Says",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/gta-6-still-gta-higher-stakes/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Writer Elizabeth Gauvey-Kern says GTA 6 is still very much GTA but built around persistent stakes.",
+   "title_ar": ""
+  },
   "insider-gaming.com/gta-6-walking-dead-actor-cameo-reveal": {
    "at": "2026-12-05T15:30:32.753955+00:00",
    "title": "The Walking Dead Star Reveals GTA 6 Cameo",
@@ -11045,17 +11034,6 @@
    "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
    "title_ar": "شركة Astrobase الهندية تجمع 75 مليون دولار لبناء صواريخ قابلة لإعادة الاستخدام على غرار SpaceX"
   },
-  "techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s": {
-   "at": "2026-11-29T20:00:41.697464+00:00",
-   "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates": {
    "at": "2026-11-29T21:30:41.998238+00:00",
    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
@@ -12397,17 +12375,6 @@
    "sources": 2,
    "summary": "YouTube is increasing the cost of YouTube TV's base plan by $7 per month, meaning the price of the subscription is going up from $82.99 to $89.99 per month, Variety reports.",
    "title_ar": "الاشتراك الأساسي في YouTube TV يكلف الآن 89.99 دولاراً شهرياً بعد زيادة الأسعار"
-  },
-  "theverge.com/tech/1045947/runescape-breach": {
-   "at": "2026-11-29T20:15:32.669283+00:00",
-   "title": "RuneScape breached, dev says change your password ASAP",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1045947/runescape-breach",
-   "score": 0,
-   "sources": 1,
-   "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems.",
-   "title_ar": ""
   },
   "theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides": {
    "at": "2026-11-30T13:15:39.733764+00:00",
