@@ -7767,17 +7767,6 @@
    "summary": "Developer nWay has announced its 2019 fighting game, Power Rangers: Battle for the Grid, will be delisted across all platforms, with online support set to end later this month.",
    "title_ar": ""
   },
-  "ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port": {
-   "at": "2026-11-29T21:45:29.950819+00:00",
-   "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
-   "score": 3,
-   "sources": 2,
-   "summary": "Red Dead Redemption 2 has reached a new player peak on Steam as fans await the announcement of a GTA 6 PC port from Rockstar Games.",
-   "title_ar": "لعبة Red Dead Redemption 2 تسجل رقماً قياسياً جديداً للاعبين على متجر Steam مع ترقب عشاق Rockstar لإصدار GTA 6 على الحاسب الشخصي"
-  },
   "ign.com/articles/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satirical-action-adventure": {
    "at": "2026-12-02T15:30:37.950455+00:00",
    "title": "Rockstar Games Co-Founder and Former GTA Head Writer Dan Houser Signs Deal for AAA Open-World 'Satirical' Action Adventure",
@@ -9989,17 +9978,6 @@
    "summary": "The Fifth Gate adds three new missions and VIP Escort to Void Interactive's tactical FPS.",
    "title_ar": "الإضافة القادمة لـ Ready or Not تقدم لمحة عن حي Chinatown ونوع أهداف جديد - وهي متوفرة لاقتحام Steam الآن"
   },
-  "pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever": {
-   "at": "2026-11-29T21:45:29.950819+00:00",
-   "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
-   "title_ar": ""
-  },
   "pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026": {
    "at": "2026-12-06T19:45:27.529145+00:00",
    "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
@@ -11023,17 +11001,6 @@
    "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
    "title_ar": "شركة Astrobase الهندية تجمع 75 مليون دولار لبناء صواريخ قابلة لإعادة الاستخدام على غرار SpaceX"
   },
-  "techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates": {
-   "at": "2026-11-29T21:30:41.998238+00:00",
-   "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-   "title_ar": "مهما تفعل بالذكاء الاصطناعي، لا تستخدمه لتسجيل مواعيدك الغرامية سراً"
-  },
   "techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google": {
    "at": "2026-11-30T14:00:46.354834+00:00",
    "title": "Amazon launches AI-native Docs, Sheets and Slides to challenge Microsoft and Google",
@@ -11715,6 +11682,17 @@
    "sources": 2,
    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
    "title_ar": "الرئيس التنفيذي لشركة Pangram يقول إنه يجب ألا نتظاهر بأن كشف الذكاء الاصطناعي الخاص بها معصوم عن الخطأ"
+  },
+  "techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation": {
+   "at": "2026-12-06T21:45:37.677353+00:00",
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "title_ar": "شركة Anything الناشئة المتخصصة في الـ Vibe-coding تغلق أداة بناء التطبيقات المدعومة بالذكاء الاصطناعي الخاصة بها بعد عام من وصول تقييمها إلى 100 مليون دولار"
   },
   "technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually": {
    "at": "2026-12-01T10:45:29.906208+00:00",
@@ -13379,7 +13357,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-06T20:30:32.490903+00:00",
+  "AI": "2026-12-06T21:45:37.677353+00:00",
   "Anime": "2026-12-06T18:00:40.351012+00:00",
   "Games": "2026-12-06T19:45:27.529145+00:00",
   "Tech": "2026-12-06T21:30:32.982196+00:00"
