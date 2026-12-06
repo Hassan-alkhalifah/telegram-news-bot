@@ -1651,6 +1651,17 @@
    "summary": "Apple delivered a jam-packed product lineup this year.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/06/techwoven-apple-cases-iphone": {
+   "at": "2026-12-06T15:45:38.670263+00:00",
+   "title": "Apple developing new fake leather material to replace TechWoven: report",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Bloomberg’s Mark Gurman today reports that Apple is developing a new material to potentially replace its current lineup of TechWoven iPhone cases and other accessories.",
+   "title_ar": "تقرير: شركة Apple تطور مادة جلدية مزيفة جديدة لاستبدال TechWoven"
+  },
   "animecorner.me/black-clover-season-2-brings-back-black-catcher-by-vicke-blanka-in-episode-10-releases-special-video": {
    "at": "2026-12-05T19:45:28.796629+00:00",
    "title": "Black Clover Season 2 Brings Back “Black Catcher” by Vicke Blanka in Episode 10, Releases Special Video",
@@ -1969,6 +1980,17 @@
    "sources": 1,
    "summary": "The Dangers in My Heart Season 3 will stream exclusively on HIDIVE starting in April 2027, with an English sub trailer and visual revealed.",
    "title_ar": "عرض الموسم الثالث من The Dangers in My Heart على منصة HIDIVE في أبريل 2027، مع الكشف عن عرض دعائي مترجم للإنجليزية وملصق ترويجي"
+  },
+  "animecorner.me/the-fledgling-demon-lords-starter-shop-reveals-main-trailer-theme-songs-and-january-4-premiere": {
+   "at": "2026-12-06T15:45:38.670263+00:00",
+   "title": "The Fledgling Demon Lord’s Starter Shop Reveals Main Trailer, Theme Songs and January 4 Premiere",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/the-fledgling-demon-lords-starter-shop-reveals-main-trailer-theme-songs-and-january-4-premiere/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Fledgling Demon Lord’s Starter Shop anime has revealed its main trailer, additional voice cast, and theme songs ahead of its January 4, 2027 premiere",
+   "title_ar": ""
   },
   "animecorner.me/the-guy-she-was-interested-in-wasnt-a-guy-at-all-reveals-new-anime-preview-images-and-illustrations": {
    "at": "2026-12-04T06:15:29.141205+00:00",
@@ -5170,17 +5192,6 @@
    "sources": 2,
    "summary": "RuneScape developer Jagex has confirmed a data breach that exposed players' email addresses and may also have exposed hashed passwords and authenticator information, and is advising everyone to…",
    "title_ar": "مطور لعبة RuneScape، شركة Jagex، تؤكد وقوع خرق بيانات وتحث اللاعبين على تغيير كلمات مرورهم في أسرع وقت ممكن"
-  },
-  "eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag": {
-   "at": "2026-11-29T15:45:31.915285+00:00",
-   "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
-   "score": 0,
-   "sources": 1,
-   "summary": "Footage that appears to show Orca, a cancelled open-world Star Wars game from EA, has surfaced online.",
-   "title_ar": ""
   },
   "eurogamer.net/state-of-decay-3-new-publisher-early-access": {
    "at": "2026-12-02T18:00:45.432527+00:00",
@@ -10979,17 +10990,6 @@
    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down": {
-   "at": "2026-11-29T15:45:31.915285+00:00",
-   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-   "title_ar": "شركة Rocket، المنافس الهندي لـ Lovable و Replit، تغلق أبوابها"
-  },
   "techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates": {
    "at": "2026-11-29T21:30:41.998238+00:00",
    "title": "Whatever you do with AI, don’t use it to secretly record your dates",
@@ -13305,7 +13305,7 @@
   "AI": "2026-12-06T14:15:27.305578+00:00",
   "Anime": "2026-12-06T15:15:25.742277+00:00",
   "Games": "2026-12-06T14:30:34.769350+00:00",
-  "Tech": "2026-12-06T15:30:35.667618+00:00"
+  "Tech": "2026-12-06T15:45:38.670263+00:00"
  },
  "digest_day": "2026-12-05",
  "weekly_day": "2026-12-04"
