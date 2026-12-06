@@ -4027,17 +4027,6 @@
    "summary": "If movies just don't look right on your Apple TV 4K, don't worry; you're not imagining it.",
    "title_ar": "جهاز Apple TV 4K قد يجعل أفلامك تبدو أسوأ، ولكن هذا الإعداد يساعد"
   },
-  "engadget.com/2326367/overlooked-samsung-one-ui-setting-cleans-up-screenshots": {
-   "at": "2026-11-29T17:00:40.765006+00:00",
-   "title": "The overlooked Samsung One UI setting that cleans up your screenshots",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2326367/overlooked-samsung-one-ui-setting-cleans-up-screenshots/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Learn how to hide the status and navigation bars in One UI screenshots on your Samsung Galaxy phone for cleaner images without manually cropping.",
-   "title_ar": "إعداد مهمل في واجهة Samsung One UI لتنظيف لقطات الشاشة الخاصة بك"
-  },
   "engadget.com/2326537/ditch-google-chrome-web-browser-alternatives": {
    "at": "2026-11-30T14:30:40.740080+00:00",
    "title": "5 web browser alternatives for those looking to ditch Google Chrome",
@@ -4598,6 +4587,17 @@
    "sources": 1,
    "summary": "Getting your computer offline is the best way to start dealing with the issue.",
    "title_ar": "هل تعتقد أن جهاز Mac الخاص بك تعرض للاختراق؟ اتخذ هذه الخطوات فوراً"
+  },
+  "engadget.com/2333688/hide-private-pictures-with-google-photos-locked-folder": {
+   "at": "2026-12-06T17:00:41.757454+00:00",
+   "title": "You can keep your private pictures hidden with Google Photos' Locked Folder",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2333688/hide-private-pictures-with-google-photos-locked-folder/",
+   "score": 1,
+   "sources": 1,
+   "summary": "This folder is protected by your phone's login passcode or Google password.",
+   "title_ar": "يمكنك الاحتفاظ بصورك الخاصة مخفية باستخدام مجلد Locked Folder في Google Photos"
   },
   "engadget.com/2333701/android-phone-how-much-its-worth-where-to-sell": {
    "at": "2026-12-06T16:30:39.842365+00:00",
@@ -5247,17 +5247,6 @@
    "sources": 1,
    "summary": "Steam's revenue dropped in November 2026 compared to the same period the year before - the first time Valve has ever recorded a loss for the year-to-year window, Alinea Analytics has reported .",
    "title_ar": ""
-  },
-  "eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing": {
-   "at": "2026-11-29T16:45:29.779727+00:00",
-   "title": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
-   "score": 3,
-   "sources": 2,
-   "summary": "A new job listing suggests Supermassive Games has another psychological horror adventure in the works.",
-   "title_ar": "Supermassive لم تتخلى عن ألعاب الرعب، حيث يكشف إعلان وظيفة عن لعبة \"مغامرة رعب نفسي\" غير معلنة"
   },
   "eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest": {
    "at": "2026-12-01T12:00:46.976332+00:00",
@@ -8492,17 +8481,6 @@
    "sources": 4,
    "summary": "In a surprising move, Steam just announced they're cancelling their forthcoming Next Fest, previously scheduled for February 2027.",
    "title_ar": "متجر Steam يلغي فعالية Next Fest لفربراير 2027"
-  },
-  "insider-gaming.com/supermassive-games-unannounced-horror-adventure": {
-   "at": "2026-11-29T16:45:29.779727+00:00",
-   "title": "Supermassive Games Is Working On An Unannounced “Psychological Horror Adventure” Game",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/supermassive-games-unannounced-horror-adventure/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A job listing has recently appeared from Supermassive Games, which is looking for a Design Director to lead the design team for an unannounced psychological horror adventure.",
-   "title_ar": ""
   },
   "insider-gaming.com/the-witcher-4-teased-for-the-game-awards-2026": {
    "at": "2026-12-03T15:15:32.134146+00:00",
@@ -13371,7 +13349,7 @@
   "AI": "2026-12-06T16:45:27.058606+00:00",
   "Anime": "2026-12-06T15:15:25.742277+00:00",
   "Games": "2026-12-06T14:30:34.769350+00:00",
-  "Tech": "2026-12-06T16:30:39.842365+00:00"
+  "Tech": "2026-12-06T17:00:41.757454+00:00"
  },
  "digest_day": "2026-12-05",
  "weekly_day": "2026-12-04"
