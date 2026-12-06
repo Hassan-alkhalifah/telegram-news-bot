@@ -4698,6 +4698,17 @@
    "summary": "Apple doesn't do a great job of explaining what all the cloud icons mean in Finder, but they give you important clues about the cloud status of your files.",
    "title_ar": "ماذا تعني أيقونات السحابة المختلفة على ملفات جهاز Mac الخاص بك"
   },
+  "engadget.com/2334483/how-google-maps-uses-ai-for-traffic": {
+   "at": "2026-12-06T21:30:32.982196+00:00",
+   "title": "How Google Maps uses AI to forecast traffic",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts.",
+   "title_ar": "كيف تستخدم Google Maps الذكاء الاصطناعي للتنبؤ بحركة المرور"
+  },
   "engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat": {
    "at": "2026-12-03T08:45:30.433199+00:00",
    "title": "Tech giants advise shift to new encryption methods over impending AI threat",
@@ -13371,7 +13382,7 @@
   "AI": "2026-12-06T20:30:32.490903+00:00",
   "Anime": "2026-12-06T18:00:40.351012+00:00",
   "Games": "2026-12-06T19:45:27.529145+00:00",
-  "Tech": "2026-12-06T20:00:40.515484+00:00"
+  "Tech": "2026-12-06T21:30:32.982196+00:00"
  },
  "digest_day": "2026-12-06",
  "weekly_day": "2026-12-04"
