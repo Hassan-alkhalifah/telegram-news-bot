@@ -4676,6 +4676,17 @@
    "summary": "Apple doesn't do a great job of explaining what all the cloud icons mean in Finder, but they give you important clues about the cloud status of your files.",
    "title_ar": "ماذا تعني أيقونات السحابة المختلفة على ملفات جهاز Mac الخاص بك"
   },
+  "engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute": {
+   "at": "2026-12-07T00:15:28.978903+00:00",
+   "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+   "score": 1,
+   "sources": 1,
+   "summary": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.",
+   "title_ar": "هذا البديل مفتوح المصدر قد يمثل منافسة قوية لتقنية DLSS من NVIDIA"
+  },
   "engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch": {
    "at": "2026-12-06T22:00:43.842132+00:00",
    "title": "The downsides of switching from Fitbit to Apple Watch",
@@ -7073,17 +7084,6 @@
    "sources": 1,
    "summary": "The Samsung Galaxy Fit4, the successor to the Galaxy Fit3 launched in 2024, is rumored to arrive this year.",
    "title_ar": ""
-  },
-  "gsmarena.com/samsung_galaxy_s25_series_faces_a_sales_ban_in_the_us-news-75689.php": {
-   "at": "2026-11-30T00:15:27.823762+00:00",
-   "title": "Samsung Galaxy S25 series faces a sales ban in the US",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/samsung_galaxy_s25_series_faces_a_sales_ban_in_the_us-news-75689.php",
-   "score": 2,
-   "sources": 1,
-   "summary": "According to a recent ruling by the International Trade Commission (ITC), Samsung's Galaxy S25 series could potentially face a sales ban.",
-   "title_ar": "سلسلة Samsung Galaxy S25 تواجه حظراً للبيع في الولايات المتحدة"
   },
   "gsmarena.com/samsung_galaxy_s26_series_one_ui_9_5_beta_2_update-news-75731.php": {
    "at": "2026-12-02T14:15:30.452333+00:00",
@@ -13382,7 +13382,7 @@
   "AI": "2026-12-06T21:45:37.677353+00:00",
   "Anime": "2026-12-06T18:00:40.351012+00:00",
   "Games": "2026-12-06T23:00:44.398139+00:00",
-  "Tech": "2026-12-06T23:15:30.790088+00:00"
+  "Tech": "2026-12-07T00:15:28.978903+00:00"
  },
  "digest_day": "2026-12-06",
  "weekly_day": "2026-12-04"
