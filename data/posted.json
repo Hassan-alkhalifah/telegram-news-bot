@@ -8603,6 +8603,17 @@
    "summary": "GTAFits has everything: cute matching date-night outfits and freakishly accurate Heisenberg cosplays",
    "title_ar": ""
   },
+  "kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514": {
+   "at": "2026-12-07T14:45:26.766607+00:00",
+   "title": "As New Fortnite Skins Slammed With AI Accusations, Tim Sweeney Says Tough Sh*t",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514",
+   "score": 0,
+   "sources": 1,
+   "summary": "'Epic is all in on AI' said the boss in response to the suggestion it might not be helping",
+   "title_ar": ""
+  },
   "kotaku.com/game-informer-has-approached-gamestop-to-get-its-priceless-game-vault-back-the-concept-of-selling-its-contents-was-and-is-sacrilege-2001004207": {
    "at": "2026-12-04T16:45:30.402270+00:00",
    "title": "Game Informer Has Approached GameStop To Get Its Priceless Game Vault Back: ‘The Concept Of Selling Its Contents Was And Is Sacrilege’",
@@ -11595,6 +11606,17 @@
    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
    "title_ar": "شركة Anything الناشئة المتخصصة في الـ Vibe-coding تغلق أداة بناء التطبيقات المدعومة بالذكاء الاصطناعي الخاصة بها بعد عام من وصول تقييمها إلى 100 مليون دولار"
   },
+  "techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version": {
+   "at": "2026-12-07T14:45:26.766607+00:00",
+   "title": "Cohere updates its open-source transcription model, launches a nano version",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+   "title_ar": "Cohere تحدث نموذج التنسوخ مفتوح المصدر الخاص بها وتطلق نسخة nano"
+  },
   "techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety": {
    "at": "2026-12-07T13:00:45.141682+00:00",
    "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
@@ -13269,7 +13291,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-07T12:00:50.295883+00:00",
+  "AI": "2026-12-07T14:45:26.766607+00:00",
   "Anime": "2026-12-07T13:15:28.319590+00:00",
   "Games": "2026-12-07T14:30:41.141865+00:00",
   "Tech": "2026-12-07T14:15:31.348989+00:00"
