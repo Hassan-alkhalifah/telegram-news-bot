@@ -1574,6 +1574,28 @@
    "summary": "After three betas , Apple is now rolling out the first release candidate for macOS 27.3.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/07/apple-tv-has-best-drama-golden-globe-nominee-two-in-best-comedy": {
+   "at": "2026-12-07T21:00:43.357970+00:00",
+   "title": "Apple TV has ‘Best Drama’ Golden Globe nominee, two in ‘Best Comedy’",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/07/apple-tv-has-best-drama-golden-globe-nominee-two-in-best-comedy/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The 84th Annual Golden Globe Awards announced nominees today, and Apple TV scored 16 nominations total —including three series competing for the top awards of Best Drama and Best Musical or Comedy…",
+   "title_ar": ""
+  },
+  "9to5mac.com/2026/12/07/apple-watch-keeps-getting-smarter-with-six-popular-app-launches": {
+   "at": "2026-12-07T21:00:43.357970+00:00",
+   "title": "Apple Watch keeps getting smarter with six popular app launches",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/07/apple-watch-keeps-getting-smarter-with-six-popular-app-launches/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Since summer, Apple Watch ( currently on sale from $199) has picked up new ways to talk to AI assistants, capture meeting notes, and keep up with connections.",
+   "title_ar": "Apple Watch يزداد ذكاءً مع إطلاق 6 تطبيقات شهيرة"
+  },
   "9to5mac.com/2026/12/07/fourth-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out": {
    "at": "2026-12-07T19:45:31.440628+00:00",
    "title": "Fourth RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out",
@@ -8735,6 +8757,17 @@
    "summary": "However, there will also be a mode for those who can't handle horror",
    "title_ar": ""
   },
+  "kotaku.com/iron-mans-steam-page-has-nuked-its-gen-ai-disclosure-2001005584": {
+   "at": "2026-12-07T21:00:43.357970+00:00",
+   "title": "Iron Man’s Steam Page Has Nuked Its Gen-AI Disclosure",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/iron-mans-steam-page-has-nuked-its-gen-ai-disclosure-2001005584",
+   "score": 0,
+   "sources": 1,
+   "summary": "Jarvis, what the hell is going on?",
+   "title_ar": ""
+  },
   "kotaku.com/kirby-and-the-world-beyond-game-key-card-nintendo-games-preservation-2001002077": {
    "at": "2026-12-01T16:00:52.203733+00:00",
    "title": "Nintendo Once Again Lets Down Fans Of Physical Media With Kirby’s Game Key Card",
@@ -12145,17 +12178,6 @@
    "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee.",
    "title_ar": "OpenAI ترد بدعوى قضائية ضد Apple بتهمة سرقة أسرار تجارية زعمًا"
   },
-  "theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach": {
-   "at": "2026-11-30T20:45:29.239556+00:00",
-   "title": "The College Board says SAT test taker data was breached with help from AI",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-   "score": 1,
-   "sources": 1,
-   "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported…",
-   "title_ar": "منظمة The College Board تقرر أن بيانات المتقدمين لاختبار SAT تم اختراقها بمساعدة الذكاء الاصطناعي"
-  },
   "theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world": {
    "at": "2026-12-01T00:45:28.246606+00:00",
    "title": "Anthropic says its AI hasn’t broken current encryption standards",
@@ -13338,7 +13360,7 @@
   "AI": "2026-12-07T19:34:31.041131+00:00",
   "Anime": "2026-12-07T19:34:31.041131+00:00",
   "Games": "2026-12-07T20:45:27.640878+00:00",
-  "Tech": "2026-12-07T20:30:37.223571+00:00"
+  "Tech": "2026-12-07T21:00:43.357970+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
