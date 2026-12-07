@@ -4071,17 +4071,6 @@
    "summary": "Fanworks-animated series will premiere on January 6, 2027",
    "title_ar": ""
   },
-  "crunchyroll.com/news/quizzes/2026/11/30/anime-crosswords-puzzles-vol-83": {
-   "at": "2026-11-30T15:30:41.665697+00:00",
-   "title": "Crunchyroll News Puzzles Vol. 83: Wavering Voice and Big Tech",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/quizzes/2026/11/30/anime-crosswords-puzzles-vol-83",
-   "score": 1,
-   "sources": 1,
-   "summary": "Test your anime knowledge with our latest puzzle collection!",
-   "title_ar": "أخبار Crunchyroll: ألغاز الجزء 83: صوت مضطرب و Big Tech"
-  },
   "crunchyroll.com/news/quizzes/2026/12/7/anime-crosswords-puzzles-vol-84": {
    "at": "2026-12-07T15:00:49.823025+00:00",
    "title": "Crunchyroll News Puzzles Vol. 84: Deceit Receipts and Double Triple Stacks",
@@ -6006,6 +5995,17 @@
    "sources": 1,
    "summary": "Medieval Birmingham-set physics-driven zombie survival simulator God Save Birmingham will launch in Early Access for …",
    "title_ar": ""
+  },
+  "gematsu.com/2026/12/inazuma-eleven-victory-road-content-packed-demo-launches-december-14": {
+   "at": "2026-12-07T15:30:42.891910+00:00",
+   "title": "Inazuma Eleven: Victory Road ‘Content-Packed Demo’ launches December 14",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gematsu.com/2026/12/inazuma-eleven-victory-road-content-packed-demo-launches-december-14",
+   "score": 3,
+   "sources": 2,
+   "summary": "LEVEL-5 will release a “content-packed demo” for soccer RPG Inazuma Eleven: Victory Road on December …",
+   "title_ar": "إطلاق \"Content-Packed Demo\" من لعبة Inazuma Eleven: Victory Road في 14 ديسمبر"
   },
   "gematsu.com/2026/12/inferno-cafe-launches-in-february-2027-for-switch-pc": {
    "at": "2026-12-01T12:15:28.908089+00:00",
@@ -9494,6 +9494,17 @@
    "summary": "Including a \"Little Golden Book\".",
    "title_ar": "ظهور أربعة كتب لـ Zelda \"مستوحاة من الفيلم الواقعي\" على الإنترنت"
   },
+  "nintendolife.com/news/2026/12/inazuma-eleven-victory-road-finally-scores-a-free-demo-over-a-year-after-release": {
+   "at": "2026-12-07T15:30:42.891910+00:00",
+   "title": "Inazuma Eleven Victory Road Finally Scores A Free Demo, Over A Year After Release",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/inazuma-eleven-victory-road-finally-scores-a-free-demo-over-a-year-after-release",
+   "score": 0,
+   "sources": 1,
+   "summary": "Team try outs.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/kirby-and-the-world-beyond-release-date-revealed-in-stunning-new-trailer": {
    "at": "2026-12-01T14:15:29.211784+00:00",
    "title": "Kirby And The World Beyond Release Date Revealed In Stunning New Trailer",
@@ -10923,17 +10934,6 @@
    "sources": 2,
    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
    "title_ar": "Anthropic تؤؤجل نموذج الذكاء الاصطناعي القادم الخاص بها بينما يدعو Amodei إلى سن قوانين لإبطاء النماذج المتطورة"
-  },
-  "techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard": {
-   "at": "2026-11-30T15:30:41.665697+00:00",
-   "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
-   "title_ar": ""
   },
   "techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say": {
    "at": "2026-12-01T04:00:42.393929+00:00",
@@ -13260,7 +13260,7 @@
  "topic_last_posted": {
   "AI": "2026-12-07T14:45:26.766607+00:00",
   "Anime": "2026-12-07T15:00:49.823025+00:00",
-  "Games": "2026-12-07T14:30:41.141865+00:00",
+  "Games": "2026-12-07T15:30:42.891910+00:00",
   "Tech": "2026-12-07T15:15:30.068412+00:00"
  },
  "digest_day": "2026-12-06",
