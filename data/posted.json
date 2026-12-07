@@ -1607,6 +1607,17 @@
    "summary": "Apple has explored a new App Store strategy in the world of AI, according to a new report.",
    "title_ar": "تقرير جديد: أبل ناقشت إنشاء (متجر تطبيقات لوكلاء الذكاء الاصطناعي)"
   },
+  "9to5mac.com/2026/12/07/iphone-duo-apple-watch-unlock-more-iphones": {
+   "at": "2026-12-07T15:15:30.068412+00:00",
+   "title": "Apple might add this iPhone Duo feature to more devices, leak says",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/07/iphone-duo-apple-watch-unlock-more-iphones/",
+   "score": 2,
+   "sources": 1,
+   "summary": "One of the many unique things about iPhone Duo is that you can instantly unlock it with your Apple Watch.",
+   "title_ar": "التسريبات تشير إلى أن Apple قد تضيف ميزة iPhone Duo إلى المزيد من الأجهزة"
+  },
   "9to5mac.com/2026/12/07/new-apple-products-launching-early-next-year": {
    "at": "2026-12-07T14:15:31.348989+00:00",
    "title": "Apple to launch eight new products in the first half of 2027, report says",
@@ -10440,6 +10451,17 @@
    "summary": "Sentinel shaping up nicely.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/a-dream-come-true-bethesda-gives-terminally-ill-fan-a-chance-to-play-the-elder-scrolls-6-sentinel": {
+   "at": "2026-12-07T15:15:30.068412+00:00",
+   "title": "'A Dream Come True': Bethesda Gives Terminally Ill Fan a Chance to Play The Elder Scrolls 6: Sentinel",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/a-dream-come-true-bethesda-gives-terminally-ill-fan-a-chance-to-play-the-elder-scrolls-6-sentinel",
+   "score": 0,
+   "sources": 1,
+   "summary": "\"It was amazing\".",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/arc-raiders-makes-pve-a-permanent-alternative-after-most-players-ask-for-it-to-return": {
    "at": "2026-12-01T12:15:28.908089+00:00",
    "title": "ARC Raiders Makes PvE a Permanent Alternative After Most Players Ask for It to Return",
@@ -12068,17 +12090,6 @@
    "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most…",
    "title_ar": "الآن جينسن هوانغ يقول إن Nvidia ستتخذ موقفاً صارماً بشأن ضوابط تصدير الذكاء الاصطناعي"
   },
-  "theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown": {
-   "at": "2026-11-30T15:15:28.409028+00:00",
-   "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-   "score": 1,
-   "sources": 1,
-   "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace.",
-   "title_ar": "الرئيس التنفيذي لشركة Anthropic لا يزال يدعو إلى إيقاف الذكاء الاصطناعي مؤقتاً"
-  },
   "theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit": {
    "at": "2026-11-30T22:45:36.003548+00:00",
    "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
@@ -13250,7 +13261,7 @@
   "AI": "2026-12-07T14:45:26.766607+00:00",
   "Anime": "2026-12-07T15:00:49.823025+00:00",
   "Games": "2026-12-07T14:30:41.141865+00:00",
-  "Tech": "2026-12-07T14:15:31.348989+00:00"
+  "Tech": "2026-12-07T15:15:30.068412+00:00"
  },
  "digest_day": "2026-12-06",
  "weekly_day": "2026-12-04"
