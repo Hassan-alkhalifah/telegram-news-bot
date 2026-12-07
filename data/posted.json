@@ -617,17 +617,6 @@
    "summary": "Apple is escalating its legal battle against OpenAI, filing a proposed amended complaint on Monday.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/11/30/apple-podcasts-launches-replay-2026-its-first-ever-listening-recap": {
-   "at": "2026-11-30T16:30:41.375376+00:00",
-   "title": "Apple Podcasts launches Replay 2026, its first-ever listening recap",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/11/30/apple-podcasts-launches-replay-2026-its-first-ever-listening-recap/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Today Apple Music Replay debuted , and for the first time, Apple Podcasts has launched its own Replay feature too.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/11/30/apple-releases-beta-3-for-ipados-27-3-watchos-27-3-and-more": {
    "at": "2026-11-30T22:00:45.063363+00:00",
    "title": "Apple releases beta 3 for iPadOS 27.3, watchOS 27.3, and more",
@@ -6491,6 +6480,17 @@
    "summary": "Apple introduced its new Product (Red) collection today, which includes versions of the Watch Series 12, AirPods Max 2, AirPods Pro 3, HomePod mini 2 and AirTag FineWoven Key Ring.",
    "title_ar": ""
   },
+  "gsmarena.com/apple_is_exploring_a_leatherlike_replacement_for_techwoven_cases-news-75803.php": {
+   "at": "2026-12-07T16:45:28.772298+00:00",
+   "title": "Apple is exploring a leather-like replacement for TechWoven cases",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/apple_is_exploring_a_leatherlike_replacement_for_techwoven_cases-news-75803.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple stopped offering leather accessories in 2023 as part of a wider environmental push, replacing them with FineWoven, a material that scratched easily and didn't hold up well over time.",
+   "title_ar": ""
+  },
   "gsmarena.com/apple_responds_to_uks_authorities_over_opening_its_nfc_payments_to_other_competitors-news-75703.php": {
    "at": "2026-12-01T02:45:36.881758+00:00",
    "title": "Apple responds to UK's authorities over opening its NFC payments to other competitors",
@@ -8306,17 +8306,6 @@
    "summary": "A new set called Legend of the Silver Ocean has been announced for Pokémon TCG Pocket, focusing on Diving Pokémon.",
    "title_ar": ""
   },
-  "insider-gaming.com/pokemon-winds-and-waves-starters-appear-in-evergreen-new-pokemon-music-video": {
-   "at": "2026-11-30T16:30:41.375376+00:00",
-   "title": "Pokémon Winds and Waves Starters Appear in “Evergreen” New Pokémon Music Video",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/pokemon-winds-and-waves-starters-appear-in-evergreen-new-pokemon-music-video/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Pokémon debuted a special music video, \"Evergreen\" on November 30, 2026 with a special feature of the Winds & Waves starters.",
-   "title_ar": ""
-  },
   "insider-gaming.com/power-rangers-battle-for-the-grid-delisted": {
    "at": "2026-12-06T19:45:27.529145+00:00",
    "title": "Power Rangers: Battle for the Grid Delisted After 7 Years",
@@ -8568,6 +8557,17 @@
    "score": 0,
    "sources": 1,
    "summary": "'Epic is all in on AI' said the boss in response to the suggestion it might not be helping",
+   "title_ar": ""
+  },
+  "kotaku.com/free-update-for-star-wars-galactic-racer-adds-a-ton-of-new-podracing-content-2001005552": {
+   "at": "2026-12-07T16:45:28.772298+00:00",
+   "title": "Free Update For Star Wars: Galactic Racer Adds A Ton Of New Podracing Content",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/free-update-for-star-wars-galactic-racer-adds-a-ton-of-new-podracing-content-2001005552",
+   "score": 0,
+   "sources": 1,
+   "summary": "Plus today's update adds private lobbies and remappable controls",
    "title_ar": ""
   },
   "kotaku.com/game-informer-has-approached-gamestop-to-get-its-priceless-game-vault-back-the-concept-of-selling-its-contents-was-and-is-sacrilege-2001004207": {
@@ -10946,17 +10946,6 @@
    "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements": {
-   "at": "2026-11-30T16:30:41.375376+00:00",
-   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-   "score": 1,
-   "sources": 1,
-   "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-   "title_ar": "Nvidia تشدد قيود الرقاقات بتعيينات جديدة ومتطلبات تتبع"
-  },
   "techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details": {
    "at": "2026-11-30T21:45:30.749887+00:00",
    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
@@ -11572,6 +11561,17 @@
    "sources": 1,
    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
    "title_ar": "Cohere تحدث نموذج التنسوخ مفتوح المصدر الخاص بها وتطلق نسخة nano"
+  },
+  "techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations": {
+   "at": "2026-12-07T16:45:28.772298+00:00",
+   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "score": 2,
+   "sources": 1,
+   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "title_ar": ""
   },
   "techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety": {
    "at": "2026-12-07T13:00:45.141682+00:00",
@@ -13236,7 +13236,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-07T15:45:31.225938+00:00",
+  "AI": "2026-12-07T16:45:28.772298+00:00",
   "Anime": "2026-12-07T16:00:49.477513+00:00",
   "Games": "2026-12-07T16:30:37.531703+00:00",
   "Tech": "2026-12-07T16:15:28.653327+00:00"
