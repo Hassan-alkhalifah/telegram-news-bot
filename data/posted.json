@@ -1563,6 +1563,17 @@
    "summary": "Apple has explored a new App Store strategy in the world of AI, according to a new report.",
    "title_ar": "تقرير جديد: أبل ناقشت إنشاء (متجر تطبيقات لوكلاء الذكاء الاصطناعي)"
   },
+  "9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak": {
+   "at": "2026-12-07T19:00:43.053455+00:00",
+   "title": "iOS 27.3 to add ChatGPT, Claude, more to Apple HomeView per leak",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/",
+   "score": 2,
+   "sources": 1,
+   "summary": "The iOS 27.3 RC is here , and leaker pdfu discovered that it enables support for third-party AI chatbots like ChatGPT and Claude on Apple’s HomeView—when paired with HomeView 27.3 software. more…",
+   "title_ar": "تسريبات تشير إلى إضافة ChatGPT و Claude وغيرها إلى Apple HomeView في تحديث iOS 27.3"
+  },
   "9to5mac.com/2026/12/07/iphone-duo-apple-watch-unlock-more-iphones": {
    "at": "2026-12-07T15:15:30.068412+00:00",
    "title": "Apple might add this iPhone Duo feature to more devices, leak says",
@@ -11749,6 +11760,17 @@
    "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The…",
    "title_ar": "مطورو الذكاء الاصطناعي في الصين يستهدفون نموذج Gemini 4 من جوجل لعملية التقطير بعد أن فرضت Anthropic وOpenAI قيوداً على نماذجهما"
   },
+  "the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks": {
+   "at": "2026-12-07T19:00:43.053455+00:00",
+   "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+   "score": 0,
+   "sources": 1,
+   "summary": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR).",
+   "title_ar": ""
+  },
   "the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography": {
    "at": "2026-12-04T12:00:54.561659+00:00",
    "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
@@ -13272,7 +13294,7 @@
   "AI": "2026-12-07T18:30:52.261433+00:00",
   "Anime": "2026-12-07T18:00:55.675037+00:00",
   "Games": "2026-12-07T18:45:38.668130+00:00",
-  "Tech": "2026-12-07T18:15:30.952890+00:00"
+  "Tech": "2026-12-07T19:00:43.053455+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
