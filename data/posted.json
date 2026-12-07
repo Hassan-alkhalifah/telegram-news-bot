@@ -8383,17 +8383,6 @@
    "summary": "Geoff Keighley announced The Music of Grand Theft Auto 6, a one-night-only live performance at The Game Awards on Thursday, December 10.",
    "title_ar": ""
   },
-  "insider-gaming.com/new-gta-6-update-rolling-out-today-in-phases": {
-   "at": "2026-11-30T12:45:50.162325+00:00",
-   "title": "Huge New GTA 6 Update Rolling Out Today in Phases",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/new-gta-6-update-rolling-out-today-in-phases/",
-   "score": 0,
-   "sources": 1,
-   "summary": "There's a new Grand Theft Auto 6 update coming out today in phases, and it could address some of the issues and glitches we've seen.",
-   "title_ar": ""
-  },
   "insider-gaming.com/perfect-hosts-reveal-last-of-us-norway-trailer": {
    "at": "2026-12-03T23:00:48.531341+00:00",
    "title": "Bambaa Reveals ‘Perfect Hosts’, with Last of Us Vibes in an Alien-Infested Norway",
@@ -9592,6 +9581,17 @@
    "sources": 1,
    "summary": "Gotta channel 'em all.",
    "title_ar": "الجزء الثاني من لعبة Cassette Beasts على Switch 2 يحدد موعد إصداره في مارس 2027"
+  },
+  "nintendolife.com/news/2026/12/cast-n-chill-sequel-is-venturing-onto-switch-1-and-2-in-2027": {
+   "at": "2026-12-07T13:00:45.141682+00:00",
+   "title": "Cast N Chill Sequel Is Venturing Onto Switch 1 & 2 In 2027",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/cast-n-chill-sequel-is-venturing-onto-switch-1-and-2-in-2027",
+   "score": 0,
+   "sources": 1,
+   "summary": "Time to go wild.",
+   "title_ar": ""
   },
   "nintendolife.com/news/2026/12/classic-snes-rpgs-lufia-i-and-ii-will-rise-on-switch-1-and-2-april-2027": {
    "at": "2026-12-01T15:45:30.546261+00:00",
@@ -11749,6 +11749,17 @@
    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
    "title_ar": "شركة Anything الناشئة المتخصصة في الـ Vibe-coding تغلق أداة بناء التطبيقات المدعومة بالذكاء الاصطناعي الخاصة بها بعد عام من وصول تقييمها إلى 100 مليون دولار"
   },
+  "techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety": {
+   "at": "2026-12-07T13:00:45.141682+00:00",
+   "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "score": 1,
+   "sources": 1,
+   "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "title_ar": ""
+  },
   "technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually": {
    "at": "2026-12-01T10:45:29.906208+00:00",
    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
@@ -12937,17 +12948,6 @@
    "summary": "The laptop owner claims the Best Buy repair center replaced their 4TB Samsung SSD with an OEM 1TB drive, when it was submitted for repairs.",
    "title_ar": "Best Buy تُتهم بأخذ قرص تخزين Samsung SSD سعة 4 تيرابايت أثناء إصلاح حاسوب محمول تحت الضمان"
   },
-  "tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design": {
-   "at": "2026-11-30T12:45:50.162325+00:00",
-   "title": "Samsung to reveal 500-plus-layer NAND with 1.5Tb per die in February",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/ssds/samsung-to-reveal-500-plus-layer-nand-with-1-5tb-per-die-in-february-50-percent-more-capacity-per-chip-and-21-percent-faster-i-o-than-its-400-plus-layer-design",
-   "score": 2,
-   "sources": 1,
-   "summary": "Samsung will present a 500-plus-layer, 1.5Tb TLC 3D NAND die at ISSCC 2027 with 42 Gb/mm² density and 6.8 Gb/s per-pin I/O.",
-   "title_ar": "Samsung ستكشف عن ذواكر NAND بأكثر من 500 طبقة وسعة 1.5 تيرابت لكل شريحة في شهر فبراير"
-  },
   "tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen": {
    "at": "2026-12-06T11:44:21.603169+00:00",
    "title": "Researcher exposes how Hisense smart TVs fingerprint what you watch every 2.7 seconds, from PS5 games to Google TV",
@@ -13470,7 +13470,7 @@
   "AI": "2026-12-07T12:00:50.295883+00:00",
   "Anime": "2026-12-07T11:45:37.740797+00:00",
   "Games": "2026-12-07T12:45:28.512480+00:00",
-  "Tech": "2026-12-07T12:30:42.396331+00:00"
+  "Tech": "2026-12-07T13:00:45.141682+00:00"
  },
  "digest_day": "2026-12-06",
  "weekly_day": "2026-12-04"
