@@ -584,6 +584,28 @@
    "summary": "After sharing the latest Gemini 4 Neon metrics yesterday , Google on Saturday touted that Antigravity has reached 5 million weekly active users. more…",
    "title_ar": "Google Antigravity يعيد ضبط حصة Gemini ويحدث الوكلاء عن بعد، ويصل الآن إلى 5 ملايين مستخدم"
   },
+  "9to5google.com/2026/12/07/fitbit-edge-december-update": {
+   "at": "2026-12-07T18:15:30.952890+00:00",
+   "title": "Google rolling out big Fitbit Edge December 2026 update",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/07/fitbit-edge-december-update/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Following the October launch, Google is rolling out a big first update for the Fitbit Edge. more…",
+   "title_ar": ""
+  },
+  "9to5google.com/2026/12/07/galaxy-s27-prices-might-increase-less-than-expected": {
+   "at": "2026-12-07T18:15:30.952890+00:00",
+   "title": "Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/07/galaxy-s27-prices-might-increase-less-than-expected/",
+   "score": 4,
+   "sources": 2,
+   "summary": "New leaks closer to the source claim that Samsung plans to increase the price of its Galaxy S27 Pro and Ultra models, but only minimally. more…",
+   "title_ar": "تسريبات Galaxy S27 تشير إلى زيادة طفيفة في سعر نسخة Ultra مع إبقاء الإصدارات الأساسية دون تغيير"
+  },
   "9to5google.com/2026/12/07/google-photos-recap-2026": {
    "at": "2026-12-07T14:00:45.079719+00:00",
    "title": "Google Photos Recap 2026 rolling out on Android & iOS",
@@ -4808,17 +4830,6 @@
    "summary": "\"The parties were unable to reach agreement on price and other terms.\"",
    "title_ar": ""
   },
-  "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
-   "at": "2026-11-30T18:00:56.961060+00:00",
-   "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map",
-   "score": 0,
-   "sources": 1,
-   "summary": "Embark Studios' famously PvPvE extraction shooter Arc Raiders is adding a permanent PvE map condition next month, after the vast majority of surveyed players asked for a less aggressive way to play…",
-   "title_ar": ""
-  },
   "eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade": {
    "at": "2026-12-02T11:45:30.815045+00:00",
    "title": "Xbox reportedly decides on buyer for Dishonored studio Arkane, and Marvel's Blade game will go ahead",
@@ -5092,6 +5103,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Nintendo is currently facing an ongoing battle with how it chooses to distribute games.",
+   "title_ar": ""
+  },
+  "eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard": {
+   "at": "2026-12-07T18:15:30.952890+00:00",
+   "title": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
+   "score": 0,
+   "sources": 1,
+   "summary": "There'll be no BlizzCon event in 2027, Blizzard has revealed.",
    "title_ar": ""
   },
   "eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming": {
@@ -6854,6 +6876,17 @@
    "summary": "nubia has unveiled a new sub-$200 5G smartphone called the nubia S3.",
    "title_ar": "الإعلان عن هاتف nubia S3 بشاشة معدل تحديثها 120Hz وكاميرا بدقة 50 ميجابكسل"
   },
+  "gsmarena.com/only_two_galaxy_s27_models_are_now_rumored_to_get_a_price_hike-news-75802.php": {
+   "at": "2026-12-07T18:15:30.952890+00:00",
+   "title": "Only two Galaxy S27 models are now rumored to get a price hike",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/only_two_galaxy_s27_models_are_now_rumored_to_get_a_price_hike-news-75802.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Galaxy S26, Galaxy S26+, and Galaxy S26 Ultra already got mid-cycle price increases in several markets back in early October.",
+   "title_ar": ""
+  },
   "gsmarena.com/openai_expands_its_dots_agents_to_chatgpt_plus_users_worldwide-news-75744.php": {
    "at": "2026-12-02T20:45:30.346727+00:00",
    "title": "OpenAI expands its Dots agents to ChatGPT Plus users worldwide",
@@ -7855,6 +7888,17 @@
    "summary": "How do other game developers feel about GTA 6?",
    "title_ar": ""
   },
+  "ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify": {
+   "at": "2026-12-07T18:15:30.952890+00:00",
+   "title": "Tim Sweeney Says Epic Is 'All in on AI' as Accusations Over Its Use in Fortnite Intensify",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
+   "score": 0,
+   "sources": 1,
+   "summary": "Epic Games boss Tim Sweeney has said the developer is \"all in on AI\" after accusations over its use in Fortnite intensified over the weekend.",
+   "title_ar": ""
+  },
   "ign.com/articles/valve-cancels-february-next-fest-to-make-improvements": {
    "at": "2026-12-01T00:15:27.870344+00:00",
    "title": "Valve Cancels February Next Fest to 'Make Improvements'",
@@ -7986,17 +8030,6 @@
    "sources": 1,
    "summary": "Dan Houser, one of the most influential figures on the GTA franchise, is working on a new open-world game of a similar nature.",
    "title_ar": ""
-  },
-  "insider-gaming.com/fortnite-infinite-season-1-to-come-after-chapter-7": {
-   "at": "2026-11-30T18:15:29.333466+00:00",
-   "title": "Fortnite Infinite: Season 1 to Come After Chapter 7",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://insider-gaming.com/fortnite-infinite-season-1-to-come-after-chapter-7/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Epic Games announced Fortnite Infinite: Season 1 to come after Fortnite Chapter 7 ends during the upcoming Out of Time event.",
-   "title_ar": "Fortnite Infinite: الموسم 1 قادم بعد الفصل 7"
   },
   "insider-gaming.com/fortnite-infinite-trailer-released-match-invasion-mechanic": {
    "at": "2026-12-05T16:00:45.817311+00:00",
@@ -8426,6 +8459,17 @@
    "sources": 1,
    "summary": "Methodical Games consists of veterans who worked on Call of Duty , Destiny , and more",
    "title_ar": ""
+  },
+  "kotaku.com/blizzard-sets-date-for-its-next-blizzcon-2001005577": {
+   "at": "2026-12-07T18:15:30.952890+00:00",
+   "title": "BlizzCon Skips 2027 As Blizzard Confirms Next Date",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://kotaku.com/blizzard-sets-date-for-its-next-blizzcon-2001005577",
+   "score": 6,
+   "sources": 3,
+   "summary": "A Blizzard showcase in early 2027 will share some updates in the meantime",
+   "title_ar": "BlizzCon تتخطى عام 2027 وBlizzard تؤكد الموعد القادم"
   },
   "kotaku.com/chris-hemsworth-johnson-wen-avengers-doomsday-rush-barricade-wicked-2001004195": {
    "at": "2026-12-04T17:30:43.629937+00:00",
@@ -10935,17 +10979,6 @@
    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
    "title_ar": "أحدث نموذج من OpenAI يحل لغزاً تاريخياً.. وهذا تحذير للمستقبل."
   },
-  "techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia": {
-   "at": "2026-11-30T18:00:56.961060+00:00",
-   "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-   "title_ar": "غيغابايت التايوانية تقول إن خوادم إنفيديا التي قيل إنها في الصين تم شحنها إلى ماليزيا"
-  },
   "techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation": {
    "at": "2026-12-02T03:45:25.490250+00:00",
    "title": "AI data startup Eon raises $250M at $7B valuation",
@@ -12937,6 +12970,17 @@
    "summary": "The Call of Duty development giant will lead the next era of Halo",
    "title_ar": ""
   },
+  "videogameschronicle.com/news/blizzard-confirms-blizzcon-will-return-to-california-in-2028": {
+   "at": "2026-12-07T18:15:30.952890+00:00",
+   "title": "Blizzard confirms BlizzCon will return to California in 2028",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/blizzard-confirms-blizzcon-will-return-to-california-in-2028/",
+   "score": 0,
+   "sources": 1,
+   "summary": "BlizzCon is skipping 2027; Two major games were announced during the 2026 event",
+   "title_ar": ""
+  },
   "videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios": {
    "at": "2026-12-04T09:45:33.400326+00:00",
    "title": "Classic PS1 shooter Alien Trilogy is getting a remaster by Nightdive Studios",
@@ -13205,8 +13249,8 @@
  "topic_last_posted": {
   "AI": "2026-12-07T17:45:41.382605+00:00",
   "Anime": "2026-12-07T18:00:55.675037+00:00",
-  "Games": "2026-12-07T17:30:37.187514+00:00",
-  "Tech": "2026-12-07T17:15:31.924463+00:00"
+  "Games": "2026-12-07T18:15:30.952890+00:00",
+  "Tech": "2026-12-07T18:15:30.952890+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
