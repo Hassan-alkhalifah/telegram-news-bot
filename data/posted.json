@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/30/fairphone-android-17-update": {
-   "at": "2026-11-30T19:15:35.190772+00:00",
-   "title": "Fairphone starts rolling out Android 17 today, its ‘fastest’ rollout to date",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/30/fairphone-android-17-update/",
-   "score": 3,
-   "sources": 2,
-   "summary": "Fairphone has officially launched its Android 17 update for the latest Fairphone 6 and Fairphone 6+ devices. more…",
-   "title_ar": "Fairphone تبدأ طرح تحديث Android 17 اليوم، وهو الإطلاق الأسرع لها حتى الآن"
-  },
   "9to5google.com/2026/11/30/google-antigravity-terms-account-bans": {
    "at": "2026-12-01T04:30:41.959875+00:00",
    "title": "Google updates Antigravity terms to prevent account bans, allow ‘supported interfaces’",
@@ -1563,6 +1552,17 @@
    "summary": "Apple has explored a new App Store strategy in the world of AI, according to a new report.",
    "title_ar": "تقرير جديد: أبل ناقشت إنشاء (متجر تطبيقات لوكلاء الذكاء الاصطناعي)"
   },
+  "9to5mac.com/2026/12/07/apple-releases-ios-27-3-rc-for-iphone": {
+   "at": "2026-12-07T19:34:31.041131+00:00",
+   "title": "Apple releases iOS 27.3 RC for iPhone",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/07/apple-releases-ios-27-3-rc-for-iphone/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple has released the first iOS 27.3 release candidate for iPhone.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak": {
    "at": "2026-12-07T19:00:43.053455+00:00",
    "title": "iOS 27.3 to add ChatGPT, Claude, more to Apple HomeView per leak",
@@ -3103,6 +3103,17 @@
    "summary": "Kana Ichinose, Karin Nanao, Seiichiro Yamashita star in April 2027 anime",
    "title_ar": ""
   },
+  "animenewsnetwork.com/news/2026-12-07/godzilla-minus-zero-all-of-a-sudden-films-receive-golden-globes-nominations/.244558": {
+   "at": "2026-12-07T19:34:31.041131+00:00",
+   "title": "Godzilla Minus Zero, All of a Sudden Films Receive Golden Globes Nominations",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-07/godzilla-minus-zero-all-of-a-sudden-films-receive-golden-globes-nominations/.244558",
+   "score": 2,
+   "sources": 2,
+   "summary": "No anime nominated for Golden Globes this year",
+   "title_ar": "فيلم Godzilla Minus Zero وعدد من الأفلام الأخرى يحصلون على ترشيحات لجائزة Golden Globes بشكل مفاجئ"
+  },
   "animenewsnetwork.com/news/2026-12-07/toho-international-acquires-strangely-compelling-multimedia-localization-company/.244538": {
    "at": "2026-12-07T18:00:55.675037+00:00",
    "title": "Toho International Acquires Strangely Compelling Multimedia Localization Company",
@@ -4027,6 +4038,17 @@
    "summary": "46th film in series based on Fujiko F.",
    "title_ar": "الإعلان الرسمي الكامل لفيلم Doraemon the Movie: Nobita's Steam-Powered Time Machine"
   },
+  "crunchyroll.com/news/latest/2026/12/7/godzilla-minus-zero-golden-globe-nomination": {
+   "at": "2026-12-07T19:34:31.041131+00:00",
+   "title": "Godzilla Minus Zero Receives Golden Globe Nomination for Cinematic and Box Office Achievement",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/7/godzilla-minus-zero-golden-globe-nomination",
+   "score": 0,
+   "sources": 1,
+   "summary": "The film will be up against Spider-Man: Brand New Day, The Odyssey and others",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/12/7/hirayasumi-anime-january-9-2027-premiere-main-trailer": {
    "at": "2026-12-07T00:45:38.492532+00:00",
    "title": "Hirayasumi Anime Unveils January 9, 2027 Premiere, Gen Hoshino Opening Song in Main Trailer",
@@ -4158,39 +4180,6 @@
    "sources": 1,
    "summary": "Wondering if your Fitbit or Apple Watch is giving you good sleep data?",
    "title_ar": "دقة أجهزة Fitbit وApple Watch وغيرها من أجهزة تتبع النوم قد تفاجئك"
-  },
-  "engadget.com/2330953/nvidias-new-chief-compliance-officer-will-report-directly-to-jensen-huang": {
-   "at": "2026-11-30T19:30:41.319283+00:00",
-   "title": "NVIDIA's new chief compliance officer will report directly to Jensen Huang",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2330953/nvidias-new-chief-compliance-officer-will-report-directly-to-jensen-huang/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The role was originally intended to answer to a board committee.",
-   "title_ar": ""
-  },
-  "engadget.com/2331213/we-finally-have-a-trailer-for-the-mysterious-star-wars-starfighter": {
-   "at": "2026-11-30T19:00:50.025204+00:00",
-   "title": "We finally have a trailer for the mysterious Star Wars: Starfighter",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2331213/we-finally-have-a-trailer-for-the-mysterious-star-wars-starfighter/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Ryan Gosling plays a guy named Kade Auberon, who may or may not be a Jedi.",
-   "title_ar": ""
-  },
-  "engadget.com/2331303/runescrape-developer-tells-players-to-change-their-passwords-after-a-data-breach": {
-   "at": "2026-11-30T19:15:35.190772+00:00",
-   "title": "RuneScape developer tells players to change their passwords after a data breach",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2331303/runescrape-developer-tells-players-to-change-their-passwords-after-a-data-breach/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Jagex temporarily took login servers offline after it detected unauthorized access to some systems.",
-   "title_ar": ""
   },
   "engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs": {
    "at": "2026-12-01T03:30:41.003495+00:00",
@@ -5378,17 +5367,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards.",
-   "title_ar": ""
-  },
-  "gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick": {
-   "at": "2026-11-30T19:15:35.190772+00:00",
-   "title": "GTA 6’s New Patch May Have Killed An Xbox 60fps Trick",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Grand Theft Auto 6 runs smoothly most of the time, but like any game with so many moving parts, it does have a few issues.",
    "title_ar": ""
   },
   "gamespot.com/articles/gta-6s-first-person-glitch-has-returned-and-its-easier-to-activate": {
@@ -6590,17 +6568,6 @@
    "summary": "Yesterday Fairphone started a staged rollout of Android 17 to the Fairphone 6 and the Fairphone 6+, and said the Fairphone 5 would skip Android 16 and go straight to Android 17 in the first half of…",
    "title_ar": ""
   },
-  "gsmarena.com/fairphone_starts_rolling_out_android_17_fairphone_5_will_skip_android_16-news-75698.php": {
-   "at": "2026-11-30T19:15:35.190772+00:00",
-   "title": "Fairphone 6 and 6+ Android 17 rollout starts, Fairphone 5 will skip Android 16",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/fairphone_starts_rolling_out_android_17_fairphone_5_will_skip_android_16-news-75698.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Today Fairphone has started a staged rollout of Android 17 to the Fairphone 6 and Fairphone 6+.",
-   "title_ar": ""
-  },
   "gsmarena.com/fully_bezelless_design_unlikely_for_the_20thanniversary_iphone_new_rumor_says-news-75746.php": {
    "at": "2026-12-03T07:45:29.009789+00:00",
    "title": "Fully bezel-less design unlikely for the 20th-anniversary iPhone, new rumor says",
@@ -7338,6 +7305,17 @@
    "summary": "Just a little under a month after WoW Forever launched, former executive producer and vice president of World of Warcraft Holly Longdale has started a new role, leading \"Franchise Development &…",
    "title_ar": "Blizzard تعين Holly Longdale لرقابة فريق تطوير جديد وتلمح لتوسع عالم World of Warcraft"
   },
+  "ign.com/articles/blizzcon-is-skipping-2027-will-return-in-2028": {
+   "at": "2026-12-07T19:34:31.041131+00:00",
+   "title": "Blizzcon Is Skipping 2027, Will Return in 2028",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/blizzcon-is-skipping-2027-will-return-in-2028",
+   "score": 0,
+   "sources": 1,
+   "summary": "Blizzard has just announced that Blizzcon is returning in 2028, but 2027 isn't getting skipped; rather than an in-person event, the company will have an online Blizzard Showcase in the first half of…",
+   "title_ar": ""
+  },
   "ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions": {
    "at": "2026-12-04T22:30:37.144146+00:00",
    "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
@@ -7369,17 +7347,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Dan Clancy has left his post as CEO of Twitch after four years in the role, saying he hopes to focus on other issues he “cares deeply about.”",
-   "title_ar": ""
-  },
-  "ign.com/articles/disney-debuts-first-star-wars-starfighter-trailer": {
-   "at": "2026-11-30T19:00:50.025204+00:00",
-   "title": "Disney Debuts First Actual Star Wars Starfighter Trailer, Shows Matt Smith With a Computer Stapled to His Face",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/disney-debuts-first-star-wars-starfighter-trailer",
-   "score": 0,
-   "sources": 1,
-   "summary": "Star Wars: Starfighter is coming May 28, 2027, and Disney just dropped the second teaser, and the first one with actual footage from the upcoming movie.",
    "title_ar": ""
   },
   "ign.com/articles/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-video": {
@@ -7458,17 +7425,6 @@
    "sources": 1,
    "summary": "Epic Games has revealed Fortnite Infinite, a new era for its massively popular multiplayer game that will bring some of the biggest gameplay changes it's seen in years later today.",
    "title_ar": "Fortnite Infinite يبدأ عهدًا جديدًا مع تغييرات ضخمة في طريقة اللعب في عرض الإطلاق"
-  },
-  "ign.com/articles/fortnite-teases-new-map-free-skins-and-maybe-even-drake-ahead-of-infinite-reveal": {
-   "at": "2026-11-30T19:00:50.025204+00:00",
-   "title": "Fortnite Teases New Map, Free Skins, and Maybe Even Drake Ahead of 'Infinite' Reveal",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/fortnite-teases-new-map-free-skins-and-maybe-even-drake-ahead-of-infinite-reveal",
-   "score": 0,
-   "sources": 1,
-   "summary": "Epic Games has shared first details for its Out of Time event and Fortnite Infinite reveals, teasing a new map, free skins, and maybe even Drake himself.",
-   "title_ar": ""
   },
   "ign.com/articles/fourteen-years-of-flames-new-far-east-wwii-era-fps-revealed": {
    "at": "2026-12-04T02:30:37.714070+00:00",
@@ -7734,28 +7690,6 @@
    "summary": "GTA 6 has been designed with longevity in mind, according to Rockstar Games.",
    "title_ar": "Rockstar Games تؤكد أن تصميم GTA 6 وُضع مع أخذ التحديثات المستقبلية بعين الاعتبار"
   },
-  "ign.com/articles/rockstar-gta-6-first-person-glitch-patch-update": {
-   "at": "2026-11-30T19:15:35.190772+00:00",
-   "title": "Rockstar Just Killed the GTA 6 First-Person Glitch, Sparking Community Debate",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/rockstar-gta-6-first-person-glitch-patch-update",
-   "score": 0,
-   "sources": 1,
-   "summary": "The latest GTA 6 patch made a big change to the game: it killed the first-person glitch people had been using ever since the game came out.",
-   "title_ar": ""
-  },
-  "ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch": {
-   "at": "2026-11-30T19:00:50.025204+00:00",
-   "title": "Rockstar Kills GTA 6 Xbox 60fps Glitch With Latest Patch",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch",
-   "score": 0,
-   "sources": 1,
-   "summary": "Shortly after launch, GTA 6 players found a glitch that unlocks the game's framerate on Xbox Series X, but Rockstar has now patched it out of the game.",
-   "title_ar": ""
-  },
   "ign.com/articles/rockstar-plans-to-use-gta-6s-foundation-to-make-games-much-faster-compares-future-to-gtas-fast-ps2-dev-cycle": {
    "at": "2026-12-01T10:15:28.635562+00:00",
    "title": "Rockstar Plans to Use GTA 6's Foundation to Make Games Much Faster, Compares Future to GTA's Fast PS2 Dev Cycle",
@@ -8007,17 +7941,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Call of Duty: Modern Warfare 4 is getting a mid-season update, Season 1 reloaded.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/developers-of-star-wars-eclipse-reportedly-being-laid-off": {
-   "at": "2026-11-30T19:30:41.319283+00:00",
-   "title": "Developers of Star Wars Eclipse Reportedly Being Laid Off",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/developers-of-star-wars-eclipse-reportedly-being-laid-off/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Star Wars Eclipse developers impacted by the layoffs happening at Quanitc Dream following the discontinuation of Spellcaster Chronicles.",
    "title_ar": ""
   },
   "insider-gaming.com/dispatch-season-2-is-officially-in-development": {
@@ -8889,17 +8812,6 @@
    "summary": "All I want for Christmas is a used PS5 (pre-order)",
    "title_ar": "أجهزة PS5 المجددة صعبة المنال لدرجة أن شركة Sony تطلب من الناس حجزها مسبقاً"
   },
-  "kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904": {
-   "at": "2026-11-30T19:15:35.190772+00:00",
-   "title": "Some GTA 6 Players Are Sad After Rockstar Patches Out First-Person Bug: ‘Why Would They Do That?’",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904",
-   "score": 0,
-   "sources": 1,
-   "summary": "The studio also patched out a less-useful glitch that removed the framerate limit on Xbox as part of a massive update",
-   "title_ar": ""
-  },
   "kotaku.com/spider-man-beyond-the-spider-verse-trailer-miles-prowler-2001005518": {
    "at": "2026-12-07T17:30:37.187514+00:00",
    "title": "Spider-Man: Beyond The Spider-Verse Looks Stunning In New Trailer",
@@ -9009,17 +8921,6 @@
    "sources": 1,
    "summary": "The flood of new games is only getting worse",
    "title_ar": ""
-  },
-  "kotaku.com/we-finally-have-a-trailer-for-star-wars-starfighter-and-it-looks-like-a-blast-2001001951": {
-   "at": "2026-11-30T19:00:50.025204+00:00",
-   "title": "We Finally Have A Trailer For Star Wars: Starfighter And It Looks Like A Blast",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://kotaku.com/we-finally-have-a-trailer-for-star-wars-starfighter-and-it-looks-like-a-blast-2001001951",
-   "score": 5,
-   "sources": 3,
-   "summary": "Fast-paced starship combat seems to be a big part of Star Wars: Starfighter starring Ryan Gosling",
-   "title_ar": "أخيراً لدينا عرض دعائي لـ Star Wars: Starfighter ويبدو ممتعاً للغاية"
   },
   "kotaku.com/wolverine-free-december-update-permadeath-boss-rush-2001004226": {
    "at": "2026-12-04T18:15:30.017181+00:00",
@@ -10394,6 +10295,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Yes, I counted them.",
+   "title_ar": ""
+  },
+  "pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did": {
+   "at": "2026-12-07T19:34:31.041131+00:00",
+   "title": "EA says its Iron Man game 'may have' used generative AI, and I'm pretty sure that means it did",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The AI disclosure on Steam is vague to the point of uselessness, but that's probably the point.",
    "title_ar": ""
   },
   "pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony": {
@@ -11958,6 +11870,17 @@
    "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space.",
    "title_ar": "Mistral تطلق أول نموذج تضمين متعدد الوسائط مفتوح ينافس أنظمة تفوقه بستة أضعاف"
   },
+  "the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver": {
+   "at": "2026-12-07T19:34:31.041131+00:00",
+   "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+   "score": 1,
+   "sources": 1,
+   "summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray & Christmas.",
+   "title_ar": "المزيد من الشركات الأمريكية تلقي باللوم على الذكاء الاصطناعي في عمليات تسريح العمال، رغم أن الظروف الاقتصادية تظل العامل الرئيسي"
+  },
   "the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models": {
    "at": "2026-12-01T17:15:31.664936+00:00",
    "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
@@ -12111,17 +12034,6 @@
    "sources": 1,
    "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists.",
    "title_ar": ""
-  },
-  "theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance": {
-   "at": "2026-11-30T19:30:41.319283+00:00",
-   "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-   "score": 3,
-   "sources": 2,
-   "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most…",
-   "title_ar": "الآن جينسن هوانغ يقول إن Nvidia ستتخذ موقفاً صارماً بشأن ضوابط تصدير الذكاء الاصطناعي"
   },
   "theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit": {
    "at": "2026-11-30T22:45:36.003548+00:00",
@@ -13291,8 +13203,8 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-07T18:30:52.261433+00:00",
-  "Anime": "2026-12-07T18:00:55.675037+00:00",
+  "AI": "2026-12-07T19:34:31.041131+00:00",
+  "Anime": "2026-12-07T19:34:31.041131+00:00",
   "Games": "2026-12-07T18:45:38.668130+00:00",
   "Tech": "2026-12-07T19:00:43.053455+00:00"
  },
