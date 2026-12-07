@@ -4885,6 +4885,17 @@
    "summary": "\"The parties were unable to reach agreement on price and other terms.\"",
    "title_ar": ""
   },
+  "engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people": {
+   "at": "2026-12-07T20:00:40.447437+00:00",
+   "title": "Last week's DoorDash data breach reportedly impacted more than 273 million people",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+   "score": 3,
+   "sources": 2,
+   "summary": "It's time to change some passwords.",
+   "title_ar": "تشير التقارير إلى أن خرق بيانات DoorDash في الأسبوع الماضي أثر على أكثر من 273 مليون شخص"
+  },
   "eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade": {
    "at": "2026-12-02T11:45:30.815045+00:00",
    "title": "Xbox reportedly decides on buyer for Dishonored studio Arkane, and Marvel's Blade game will go ahead",
@@ -5698,17 +5709,6 @@
    "sources": 2,
    "summary": "A demo for publisher Koei Tecmo and developer Omega Force’s Attack on Titan 3 will …",
    "title_ar": "إطلاق ديمو Attack on Titan 3 في 1 ديسمبر"
-  },
-  "gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development": {
-   "at": "2026-11-30T19:45:32.330790+00:00",
-   "title": "Phantom Blade Zero “new gameplay content” in development",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development",
-   "score": 2,
-   "sources": 2,
-   "summary": "“New gameplay content” for Phantom Blade Zero is currently in development, S-GAME announced in a …",
-   "title_ar": "الWork على محتوى لعب جديد لـ Phantom Blade Zero"
   },
   "gematsu.com/2026/12/acornia-mirror-worlds-launches-march-4-2027": {
    "at": "2026-12-03T21:30:38.705170+00:00",
@@ -10462,17 +10462,6 @@
    "summary": "Will it be Genshin Impact or Wuthering Waves this year?",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/11/new-phantom-blade-zero-content-on-the-way-just-the-start-of-a-series": {
-   "at": "2026-11-30T19:45:32.330790+00:00",
-   "title": "New Phantom Blade Zero Content on the Way, Just the Start of a Series",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/11/new-phantom-blade-zero-content-on-the-way-just-the-start-of-a-series",
-   "score": 0,
-   "sources": 1,
-   "summary": "Selling well above S-Game's expectations.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/a-dream-come-true-bethesda-gives-terminally-ill-fan-a-chance-to-play-the-elder-scrolls-6-sentinel": {
    "at": "2026-12-07T15:15:30.068412+00:00",
    "title": "'A Dream Come True': Bethesda Gives Terminally Ill Fan a Chance to Play The Elder Scrolls 6: Sentinel",
@@ -11583,6 +11572,17 @@
    "sources": 1,
    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
    "title_ar": "Cohere تحدث نموذج التنسوخ مفتوح المصدر الخاص بها وتطلق نسخة nano"
+  },
+  "techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses": {
+   "at": "2026-12-07T20:00:40.447437+00:00",
+   "title": "DoorDash data breach leaks over 273M users’ addresses",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+   "title_ar": ""
   },
   "techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations": {
    "at": "2026-12-07T16:45:28.772298+00:00",
@@ -13294,7 +13294,7 @@
   "AI": "2026-12-07T19:34:31.041131+00:00",
   "Anime": "2026-12-07T19:34:31.041131+00:00",
   "Games": "2026-12-07T19:45:31.440628+00:00",
-  "Tech": "2026-12-07T19:00:43.053455+00:00"
+  "Tech": "2026-12-07T20:00:40.447437+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
