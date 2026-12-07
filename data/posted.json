@@ -639,17 +639,6 @@
    "summary": "Apple has released iOS 27.3 beta 3 for developers.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays": {
-   "at": "2026-11-30T20:00:44.560100+00:00",
-   "title": "Apple reportedly moves away from unit replacements for cracked iPhone Duo displays",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays/",
-   "score": 1,
-   "sources": 1,
-   "summary": "With replacement parts now available to service providers, Apple is reportedly prioritizing repairs over whole-unit replacements for iPhone Duo devices affected by the inner display cracking issue.",
-   "title_ar": "تقرير: آبل تتخلل عن استبدال الوحدات بالكامل للشاشات المكسورة في أجهزة iPhone Duo"
-  },
   "9to5mac.com/2026/11/30/apple-tv-comedy-from-ted-lasso-creator-hailed-as-tvs-funniest-show-in-return": {
    "at": "2026-12-01T05:00:48.263219+00:00",
    "title": "Apple TV comedy from Ted Lasso creator hailed as ‘TV’s funniest show’ in return",
@@ -6568,6 +6557,17 @@
    "summary": "According to a new report by Bloomberg's Mark Gurman, Apple retail stores are facing shortages of repair parts for the iPhone Duo, including replacement screens.",
    "title_ar": ""
   },
+  "gsmarena.com/apple_is_considering_an_app_store_for_ai_agents-news-75805.php": {
+   "at": "2026-12-07T20:15:32.695234+00:00",
+   "title": "Apple is considering an App Store for AI agents",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/apple_is_considering_an_app_store_for_ai_agents-news-75805.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "A few weeks ago, Bloomberg's Mark Gurman reported that Apple is building its own AI agent, meant to compete with Meta's Muse and OpenAI's Dots.",
+   "title_ar": ""
+  },
   "gsmarena.com/apple_is_exploring_a_leatherlike_replacement_for_techwoven_cases-news-75803.php": {
    "at": "2026-12-07T16:45:28.772298+00:00",
    "title": "Apple is exploring a leather-like replacement for TechWoven cases",
@@ -8833,6 +8833,17 @@
    "sources": 1,
    "summary": "We have new insight into costs thanks to Game File",
    "title_ar": ""
+  },
+  "kotaku.com/nobody-got-permission-from-sega-to-put-ugly-sonic-in-the-chip-n-dale-movie-every-single-sentence-he-says-has-to-be-something-the-real-sonic-would-never-say-2001005587": {
+   "at": "2026-12-07T20:15:32.695234+00:00",
+   "title": "Nobody Got Permission From Sega To Put Ugly Sonic In The Chip ‘N Dale Movie: ‘Every Single Sentence He Says Has To Be Something The Real Sonic Would Never Say’",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://kotaku.com/nobody-got-permission-from-sega-to-put-ugly-sonic-in-the-chip-n-dale-movie-every-single-sentence-he-says-has-to-be-something-the-real-sonic-would-never-say-2001005587",
+   "score": 3,
+   "sources": 2,
+   "summary": "Disney's lawyers helped one of the movie's best jokes happen",
+   "title_ar": "لا أحد حصل على إذن من Sega لوضع شخصية Ugly Sonic في فيلم Chip 'N Dale: \"كل جملة ينطق بها يجب أن تكون شيئاً لا يمكن للوضع الحقيقي لـ Sonic أن يقوله أبداً\""
   },
   "kotaku.com/phantom-blade-zero-already-has-new-gameplay-content-in-development-the-stories-of-phantom-blade-will-continue-to-unfold-2001001970": {
    "at": "2026-11-30T20:30:36.597153+00:00",
@@ -11606,6 +11617,17 @@
    "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label": {
+   "at": "2026-12-07T20:15:32.695234+00:00",
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation": {
    "at": "2026-12-07T14:15:31.348989+00:00",
    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
@@ -13190,6 +13212,17 @@
    "summary": "Professor Layton and Moon Princess Kaguya will be the second title in a planned trilogy",
    "title_ar": ""
   },
+  "videogameschronicle.com/news/the-ugly-sonic-cameo-in-the-chip-n-dale-movie-was-added-without-permission-from-sega-or-paramount-director-says": {
+   "at": "2026-12-07T20:15:32.695234+00:00",
+   "title": "The ‘Ugly Sonic’ cameo in the Chip ‘n Dale movie was added without permission from Sega or Paramount, director says",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/the-ugly-sonic-cameo-in-the-chip-n-dale-movie-was-added-without-permission-from-sega-or-paramount-director-says/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Disney's lawyers \"worked overtime\" to make sure parody laws protected the joke",
+   "title_ar": ""
+  },
   "videogameschronicle.com/news/valve-has-cancelled-its-february-2027-steam-next-fest-so-it-can-take-time-to-improve-how-it-works": {
    "at": "2026-12-01T10:00:40.799913+00:00",
    "title": "Valve has cancelled its February 2027 Steam Next Fest so it can take time to improve how it works",
@@ -13293,7 +13326,7 @@
  "topic_last_posted": {
   "AI": "2026-12-07T19:34:31.041131+00:00",
   "Anime": "2026-12-07T19:34:31.041131+00:00",
-  "Games": "2026-12-07T19:45:31.440628+00:00",
+  "Games": "2026-12-07T20:15:32.695234+00:00",
   "Tech": "2026-12-07T20:00:40.447437+00:00"
  },
  "digest_day": "2026-12-07",
