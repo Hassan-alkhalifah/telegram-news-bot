@@ -4841,6 +4841,17 @@
    "summary": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
    "title_ar": "OpenAI و Anthropic تؤكد أن نماذجها اكتشفت نقاط ضعف في تشفير الإنترنت"
   },
+  "engadget.com/2338102/spacex-and-tesla-have-ended-those-merger-talks": {
+   "at": "2026-12-07T17:30:37.187514+00:00",
+   "title": "SpaceX and Tesla have ended those merger talks",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2338102/spacex-and-tesla-have-ended-those-merger-talks/",
+   "score": 0,
+   "sources": 1,
+   "summary": "\"The parties were unable to reach agreement on price and other terms.\"",
+   "title_ar": ""
+  },
   "eurogamer.net/arc-raiders-pve-returns-permanent-map": {
    "at": "2026-11-30T18:00:56.961060+00:00",
    "title": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
@@ -7789,6 +7800,17 @@
    "summary": "A new teaser trailer for Spider-Man: Beyond the Spider-Verse suggests that Spider-Man: Brand New Day's Spidey Tracker post-credits scene was pointing at Miles Morales all along — and has sparked…",
    "title_ar": ""
   },
+  "ign.com/articles/spider-man-beyond-the-spider-verse-trailer-promises-emotional-send-off-for-the-trilogy": {
+   "at": "2026-12-07T17:30:37.187514+00:00",
+   "title": "Spider-Man: Beyond the Spider-Verse Trailer Promises Emotional Send-Off for the Trilogy",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-trailer-promises-emotional-send-off-for-the-trilogy",
+   "score": 3,
+   "sources": 2,
+   "summary": "After years of waiting, the first official Spider-Man: Beyond the Spider-Verse trailer is here.",
+   "title_ar": "إعلان فيلم Spider-Man: Beyond the Spider-Verse يَعِد بنهاية عاطفية للثلاثية"
+  },
   "ign.com/articles/state-of-decay-3-devs-discuss-xbox-divorce-finding-a-new-publisher-and-surviving-with-their-community": {
    "at": "2026-12-02T17:30:39.202399+00:00",
    "title": "State of Decay 3 Devs Discuss Xbox Divorce, Finding a New Publisher, and Surviving With Their Community",
@@ -8854,6 +8876,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The studio also patched out a less-useful glitch that removed the framerate limit on Xbox as part of a massive update",
+   "title_ar": ""
+  },
+  "kotaku.com/spider-man-beyond-the-spider-verse-trailer-miles-prowler-2001005518": {
+   "at": "2026-12-07T17:30:37.187514+00:00",
+   "title": "Spider-Man: Beyond The Spider-Verse Looks Stunning In New Trailer",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/spider-man-beyond-the-spider-verse-trailer-miles-prowler-2001005518",
+   "score": 0,
+   "sources": 1,
+   "summary": "Miles’ greatest foe will be himself in the third Spider-Verse movie",
    "title_ar": ""
   },
   "kotaku.com/spider-man-brand-new-day-post-credits-scene-re-release-doctor-strange-2001002649": {
@@ -13227,7 +13260,7 @@
  "topic_last_posted": {
   "AI": "2026-12-07T16:45:28.772298+00:00",
   "Anime": "2026-12-07T17:00:47.965186+00:00",
-  "Games": "2026-12-07T16:30:37.531703+00:00",
+  "Games": "2026-12-07T17:30:37.187514+00:00",
   "Tech": "2026-12-07T17:15:31.924463+00:00"
  },
  "digest_day": "2026-12-06",
