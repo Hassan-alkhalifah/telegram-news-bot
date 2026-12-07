@@ -6667,17 +6667,6 @@
    "summary": "Apple has long been rumored to be planning a major redesign for its 20th-anniversary iPhone next year, with the iPhone 20 Pro models expected to get a four-sided curved display and a nearly…",
    "title_ar": "شائعة جديدة: تصميم بدون حواف تماماً مستبعد لهاتف iPhone الخاص بالذكرى العشرين"
   },
-  "gsmarena.com/galaxy_s27_ultra_and_s27_pro_could_get_upgraded_front_camera_open_gate_video_recording-news-75690.php": {
-   "at": "2026-11-30T09:00:48.781726+00:00",
-   "title": "Galaxy S27 Ultra and S27 Pro could get upgraded front camera, Open Gate video recording",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/galaxy_s27_ultra_and_s27_pro_could_get_upgraded_front_camera_open_gate_video_recording-news-75690.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "More details about the camera setup on the Samsung Galaxy S27 lineup have surfaced online.",
-   "title_ar": "هاتفا Galaxy S27 Ultra و S27 Pro قد يحصلان على كاميرا أمامية مطورة وتسجيل فيديو بخاصية Open Gate"
-  },
   "gsmarena.com/galaxy_s27_ultra_could_use_insensor_crop_for_3x_zoom-news-75749.php": {
    "at": "2026-12-03T13:00:47.920712+00:00",
    "title": "Galaxy S27 Ultra could use in-sensor crop for 3x zoom",
@@ -6765,6 +6754,17 @@
    "sources": 1,
    "summary": "Back in late November, a tipster on Weibo said mass production of the iPhone 18 and iPhone 18e had been pushed back to around New Year's Day.",
    "title_ar": "إليك سبب استمرار تأخر إنتاج iPhone 18"
+  },
+  "gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php": {
+   "at": "2026-12-07T09:15:38.209045+00:00",
+   "title": "Here's your first look at the upcoming vivo S70 lineup",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Last week, vivo confirmed that it would unveil the S70 series in China on December 14, but didn't show the phones' designs.",
+   "title_ar": "إليك نظرتك الأولى على تشكيلة vivo S70 القادمة"
   },
   "gsmarena.com/huawei_schedules_a_global_launch_event_for_the_pura_x_max-news-75709.php": {
    "at": "2026-12-01T08:15:30.571270+00:00",
@@ -13360,7 +13360,7 @@
   "AI": "2026-12-06T21:45:37.677353+00:00",
   "Anime": "2026-12-07T03:15:27.831680+00:00",
   "Games": "2026-12-07T04:15:27.682250+00:00",
-  "Tech": "2026-12-07T05:00:43.896198+00:00"
+  "Tech": "2026-12-07T09:15:38.209045+00:00"
  },
  "digest_day": "2026-12-06",
  "weekly_day": "2026-12-04"
