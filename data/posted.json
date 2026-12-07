@@ -4951,6 +4951,17 @@
    "summary": "In a new post over on its dedicated website, Nintendo has announced the release date for Wave 2 of the Fire Emblem: Fortune's Weave Expansion Pass.",
    "title_ar": ""
   },
+  "eurogamer.net/gen-ai-may-have-been-used-ea-iron-man": {
+   "at": "2026-12-07T18:45:38.668130+00:00",
+   "title": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
+   "score": 0,
+   "sources": 1,
+   "summary": "UPDATE 07/12/2026 18:40pm: EA has seemingly scrubbed any mention of generative AI from Iron Man's Steam page.",
+   "title_ar": ""
+  },
   "eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s": {
    "at": "2026-12-01T13:45:36.924491+00:00",
    "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
@@ -5280,6 +5291,17 @@
    "sources": 2,
    "summary": "Grand Theft Auto 6 has been out for almost two weeks, and it's selling like hotcakes.",
    "title_ar": "على الرغم من كونها مجرد رمز داخل علبة، إلا أن GTA 6 باعت للتو أكثر مما باعتته ألعاب قرصية أخرى خلال سنوات"
+  },
+  "gamespot.com/articles/eas-iron-man-may-have-used-generative-ai": {
+   "at": "2026-12-07T18:45:38.668130+00:00",
+   "title": "EA’s Iron Man “May Have” Used Generative AI",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/",
+   "score": 3,
+   "sources": 2,
+   "summary": "EA's upcoming Iron Man game from Motive Studio \"may have\" been developed in part using generative AI technologies.",
+   "title_ar": "لعبة Iron Man من EA \"قد تكون\" استخدمت الذكاء الاصطناعي التوليدي"
   },
   "gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers": {
    "at": "2026-12-07T14:30:41.141865+00:00",
@@ -8570,6 +8592,17 @@
    "summary": "The listing will be pulled after many have called for the collection to be donated",
    "title_ar": ""
   },
+  "kotaku.com/elder-scrolls-6-cancer-patient-play-early-bethesda-todd-howard-2001005571": {
+   "at": "2026-12-07T18:45:38.668130+00:00",
+   "title": "Cancer Patient Worries He Won’t Get To Play Elder Scrolls VI: Sentinel, So Bethesda Lets Him Play It Early",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/elder-scrolls-6-cancer-patient-play-early-bethesda-todd-howard-2001005571",
+   "score": 0,
+   "sources": 1,
+   "summary": "‘I just want to live as happily as I can and video gaming is how I do that’",
+   "title_ar": ""
+  },
   "kotaku.com/fans-are-playing-gta-6-like-a-dress-up-game-thanks-to-a-new-website-2001002738": {
    "at": "2026-12-04T23:45:26.191148+00:00",
    "title": "Fans Are Playing GTA 6 Like A Dress-Up Game Thanks To A New Website",
@@ -8645,17 +8678,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Busted",
-   "title_ar": ""
-  },
-  "kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934": {
-   "at": "2026-11-30T18:45:28.556205+00:00",
-   "title": "Grand Theft Auto 6 Is Likely To Only Get Bigger In The Future",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
-   "score": 0,
-   "sources": 1,
-   "summary": "Rockstar isn't going to make you wait a decade to play new GTA content",
    "title_ar": ""
   },
   "kotaku.com/grand-theft-auto-vi-gta6-first-person-exploit-mode-bug-patch-2001002056": {
@@ -10460,17 +10482,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Selling well above S-Game's expectations.",
-   "title_ar": ""
-  },
-  "pushsquare.com/news/2026/11/were-very-happy-with-how-its-looking-bethesda-full-steam-ahead-on-elder-scrolls-6": {
-   "at": "2026-11-30T18:45:28.556205+00:00",
-   "title": "'We're Very Happy with How It's Looking': Bethesda Full Steam Ahead on Elder Scrolls 6",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/11/were-very-happy-with-how-its-looking-bethesda-full-steam-ahead-on-elder-scrolls-6",
-   "score": 0,
-   "sources": 1,
-   "summary": "Sentinel shaping up nicely.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/a-dream-come-true-bethesda-gives-terminally-ill-fan-a-chance-to-play-the-elder-scrolls-6-sentinel": {
@@ -13201,17 +13212,6 @@
    "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
    "title_ar": ""
   },
-  "wired.com/story/anthropic-lattice-post-quantum-encryption-research": {
-   "at": "2026-11-30T18:45:28.556205+00:00",
-   "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
-   "title_ar": "اطمئن، Anthropic لم تقسر التشفير على الأرجح. لكنها قد تشكل تهديداً بعد حقبة الحوسبة الكمومية"
-  },
   "wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race": {
    "at": "2026-12-01T23:15:26.977258+00:00",
    "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
@@ -13271,7 +13271,7 @@
  "topic_last_posted": {
   "AI": "2026-12-07T18:30:52.261433+00:00",
   "Anime": "2026-12-07T18:00:55.675037+00:00",
-  "Games": "2026-12-07T18:15:30.952890+00:00",
+  "Games": "2026-12-07T18:45:38.668130+00:00",
   "Tech": "2026-12-07T18:15:30.952890+00:00"
  },
  "digest_day": "2026-12-07",
