@@ -9802,6 +9802,17 @@
    "summary": "Get your best look yet.",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/resident-evil-requiem-feedback-reportedly-pushed-veronicas-release-date": {
+   "at": "2026-12-07T12:00:50.295883+00:00",
+   "title": "Resident Evil Requiem Feedback Reportedly Pushed Veronica's Release Date",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/resident-evil-requiem-feedback-reportedly-pushed-veronicas-release-date",
+   "score": 0,
+   "sources": 1,
+   "summary": "Remake will appear at The Game Awards.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/resident-evil-requiems-dlc-expansion-is-progressing-smoothly": {
    "at": "2026-12-04T12:00:54.561659+00:00",
    "title": "Resident Evil Requiem's DLC Expansion Is \"Progressing Smoothly\"",
@@ -11738,6 +11749,17 @@
    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.",
    "title_ar": "اختراق Anthropic الهائل في مجال التشفير ليس سيئاً في الواقع"
   },
+  "technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": {
+   "at": "2026-12-07T12:00:50.295883+00:00",
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before.",
+   "title_ar": "المدير العلمي لشركة OpenAI: \"يجب أن نحدد نقطة توقف\""
+  },
   "the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028": {
    "at": "2026-12-02T19:00:58.865046+00:00",
    "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
@@ -13423,7 +13445,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-06T21:45:37.677353+00:00",
+  "AI": "2026-12-07T12:00:50.295883+00:00",
   "Anime": "2026-12-07T11:45:37.740797+00:00",
   "Games": "2026-12-07T10:30:01.780085+00:00",
   "Tech": "2026-12-07T11:15:27.490348+00:00"
