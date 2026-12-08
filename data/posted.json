@@ -3202,6 +3202,17 @@
    "summary": "Company has worked on localization for numerous media companies in both Japan, U.S.",
    "title_ar": "Toho International تستحوذ على شركة توطين وسائط متعددة جذابة بشكل غريب"
   },
+  "animenewsnetwork.com/news/2026-12-07/voice-actor-jun-hazumi-dies-at-92/.244573": {
+   "at": "2026-12-08T22:10:47.219653+00:00",
+   "title": "Voice Actor Jun Hazumi Dies at 92",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-07/voice-actor-jun-hazumi-dies-at-92/.244573",
+   "score": 1,
+   "sources": 1,
+   "summary": "Played Hārī in Jungle Emperor Leo , Jesus in The Flying House , Kiyoteru Kai in Patlabor",
+   "title_ar": "وفاة مؤدي الأصوات Jun Hazumi عن عمر 92 عاماً"
+  },
   "animenewsnetwork.com/news/2026-12-08/ghost-of-tsushima-legends-anime-reveals-teaser-trailer-new-cast-member/.244584": {
    "at": "2026-12-08T21:00:42.914894+00:00",
    "title": "Ghost of Tsushima: Legends Anime Reveals Teaser Trailer, New Cast Member",
@@ -7129,6 +7140,17 @@
    "summary": "The vivo V80 FE, which debuted in the Philippines recently, is also expected to launch in India soon.",
    "title_ar": "تسريبات تشير إلى إطلاق هاتف vivo V80 FE في الهند بلون Canyon Red الجديد"
   },
+  "gsmarena.com/whatsapp_introduces_a_new_feature_to_warn_users_about_scams-news-75817.php": {
+   "at": "2026-12-08T22:10:47.219653+00:00",
+   "title": "WhatsApp introduces a new feature to warn users about scams",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/whatsapp_introduces_a_new_feature_to_warn_users_about_scams-news-75817.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "WhatsApp has announced a new feature designed to warn users about potential scams involving messages from unknown contacts.",
+   "title_ar": ""
+  },
   "gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php": {
    "at": "2026-12-05T15:15:26.334578+00:00",
    "title": "WhatsApp third-party group chats announced in Europe by Meta",
@@ -9547,6 +9569,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Select games have also been discounted.",
+   "title_ar": ""
+  },
+  "nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist": {
+   "at": "2026-12-08T22:10:47.219653+00:00",
+   "title": "Nintendo Misses Out On BAFTA 2027 Best Game Longlist",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist",
+   "score": 0,
+   "sources": 1,
+   "summary": "Ocarina of Time, Pokopia, and Nintendo Switch Sports Resort get noms elsewhere.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/nintendo-provides-statement-on-why-kirby-and-the-world-beyond-is-a-game-key-card": {
@@ -13314,7 +13347,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-08T21:45:26.936823+00:00",
-  "Anime": "2026-12-08T19:45:30.284802+00:00",
+  "Anime": "2026-12-08T22:10:47.219653+00:00",
   "Games": "2026-12-08T21:30:38.019551+00:00",
   "Tech": "2026-12-08T22:00:56.601506+00:00"
  },
