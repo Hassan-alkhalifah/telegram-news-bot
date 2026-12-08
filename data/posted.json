@@ -639,17 +639,6 @@
    "summary": "Just over two years after wrapping up its acclaimed first season, Bad Monkey , starring Vince Vaughn ( The Internship , The Break-Up ), is back on Apple TV.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/01/car-keys-in-apple-wallet-coming-to-major-new-vehicle-brand-soon": {
-   "at": "2026-12-01T23:00:58.246701+00:00",
-   "title": "Car Keys in Apple Wallet coming to major new vehicle brand soon",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/01/car-keys-in-apple-wallet-coming-to-major-new-vehicle-brand-soon/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple Wallet car keys keep expanding to new vehicle brands, and per evidence discovered by leaker Aaron Perris , Honda looks set to launch support soon. more…",
-   "title_ar": "مفاتيح السيارات في Apple Wallet قريباً لتكون متاحة لعلامة تجارية كبرى جديدة للسيارات"
-  },
   "9to5mac.com/2026/12/01/carplay-gets-a-boost-from-five-recent-app-launches": {
    "at": "2026-12-02T01:00:43.429167+00:00",
    "title": "CarPlay gets a boost from five recent app launches",
@@ -3323,6 +3312,17 @@
    "summary": "Novel about boy with missing limbs who turns to a powerful mage launched in 2021",
    "title_ar": ""
   },
+  "animenewsnetwork.com/news/2026-12-08/voice-actor-jun-hazumi-dies-at-92/.244573": {
+   "at": "2026-12-08T23:15:28.095705+00:00",
+   "title": "Voice Actor Jun Hazumi Dies at 92",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-08/voice-actor-jun-hazumi-dies-at-92/.244573",
+   "score": 0,
+   "sources": 1,
+   "summary": "Played Hārī in Jungle Emperor Leo , Jesus in The Flying House , Kiyoteru Kai in Patlabor",
+   "title_ar": ""
+  },
   "arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers": {
    "at": "2026-12-08T20:00:46.517955+00:00",
    "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
@@ -5061,6 +5061,17 @@
    "summary": "Charles O'Rear captured the famous image of Northern California in 1996.",
    "title_ar": "وفاة مصور خلفية Windows XP الشهيرة Bliss"
   },
+  "engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography": {
+   "at": "2026-12-08T23:15:28.095705+00:00",
+   "title": "Anthropic bans using Claude to break widely used cryptography",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The new rules follow a joint statement urging the adoption of post-quantum cryptography.",
+   "title_ar": ""
+  },
   "eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade": {
    "at": "2026-12-02T11:45:30.815045+00:00",
    "title": "Xbox reportedly decides on buyer for Dishonored studio Arkane, and Marvel's Blade game will go ahead",
@@ -5620,17 +5631,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The first few times I took out my cell phone while driving in Grand Theft Auto 6 gave me minor jump scares.",
-   "title_ar": ""
-  },
-  "gamespot.com/articles/looking-for-game-is-picking-up-what-steam-next-fest-dropped": {
-   "at": "2026-12-01T23:15:26.977258+00:00",
-   "title": "Looking For Game Is Picking Up What Steam Next Fest Dropped",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/looking-for-game-is-picking-up-what-steam-next-fest-dropped/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Valve's unexpected and abrupt cancellation of Steam Next Fest has left a significant number of indie developers without an important opportunity to showcase their games .",
    "title_ar": ""
   },
   "gamespot.com/articles/marvel-iron-man-trailer": {
@@ -7305,6 +7305,17 @@
    "summary": "While next week's Game Awards and our own IGN awards are where we're going to see the biggest games of the year get their due, Apple holds its own App Store awards every year, and the company has…",
    "title_ar": ""
   },
+  "ign.com/articles/blizzard-is-rolling-back-everyones-wow-ui-after-a-buggy-midnight-patch-wiped-some-players-settings": {
+   "at": "2026-12-08T23:15:28.095705+00:00",
+   "title": "Blizzard Is Rolling Back Everyone's WoW UI After a Buggy Midnight Patch Wiped Some Players' Settings",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/blizzard-is-rolling-back-everyones-wow-ui-after-a-buggy-midnight-patch-wiped-some-players-settings",
+   "score": 3,
+   "sources": 2,
+   "summary": "Blizzard is addressing a World of Warcraft 12.1.7 bug by rolling back everyone's UI to where it was before the patch launched.",
+   "title_ar": "Blizzard تتراجع عن واجهة المستخدم لجميع لاعبي WoW بعد أن أدى تحديث Midnight المليء بالأخطاء إلى مسح إعدادات بعض اللاعبين"
+  },
   "ign.com/articles/blizzcon-is-skipping-2027-will-return-in-2028": {
    "at": "2026-12-07T19:34:31.041131+00:00",
    "title": "Blizzcon Is Skipping 2027, Will Return in 2028",
@@ -7512,17 +7523,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The GTA 6 Missions app, built by developer Jess Yin, lets you send your partner on real-life errands, with a Miami map and pink hearts.",
-   "title_ar": ""
-  },
-  "ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations": {
-   "at": "2026-12-01T23:00:58.246701+00:00",
-   "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
-   "score": 0,
-   "sources": 1,
-   "summary": "GTA 6 is so realistic that it’s stunning real-life experts across numerous different fields, including geologists and tower technicians.",
    "title_ar": ""
   },
   "ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc": {
@@ -9890,6 +9890,17 @@
    "summary": "First Arc Raiders and now this.",
    "title_ar": ""
   },
+  "pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming": {
+   "at": "2026-12-08T23:15:28.095705+00:00",
+   "title": "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming/",
+   "score": 0,
+   "sources": 1,
+   "summary": "\"I tap Tatooine and play High Ground on Biddy Blas.\"",
+   "title_ar": ""
+  },
   "pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month": {
    "at": "2026-12-05T17:30:35.130690+00:00",
    "title": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
@@ -10240,6 +10251,17 @@
    "score": 0,
    "sources": 1,
    "summary": "But which?",
+   "title_ar": ""
+  },
+  "pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players": {
+   "at": "2026-12-08T23:15:28.095705+00:00",
+   "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
+   "score": 0,
+   "sources": 1,
+   "summary": "UIs will be reset to their December 1 state.",
    "title_ar": ""
   },
   "pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley": {
@@ -13289,17 +13311,6 @@
    "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing.",
    "title_ar": "باحث سابق في Anthropic يريد إصلاح اختبارات الأمان المعطلة في الذكاء الاصطناعي"
   },
-  "wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race": {
-   "at": "2026-12-01T23:15:26.977258+00:00",
-   "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-   "title_ar": "Neuralink المملوك لـ Elon Musk يوسع تقدمه في سباق زراعة الدماغ"
-  },
   "wired.com/story/new-human-rights-complaint-targets-openais-emissions": {
    "at": "2026-12-03T00:15:29.751282+00:00",
    "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
@@ -13337,7 +13348,7 @@
  "topic_last_posted": {
   "AI": "2026-12-08T22:30:39.665928+00:00",
   "Anime": "2026-12-08T23:00:55.839501+00:00",
-  "Games": "2026-12-08T22:15:29.184260+00:00",
+  "Games": "2026-12-08T23:15:28.095705+00:00",
   "Tech": "2026-12-08T22:45:26.172373+00:00"
  },
  "digest_day": "2026-12-08",
