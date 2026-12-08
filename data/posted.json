@@ -2256,17 +2256,6 @@
    "summary": "The January issue of Shogakukan's Shonen Sunday magazine reported on Wednesday that Kanehito Yamada and Tsukasa Abe \"are planning to resume serialization\"...",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-11-30/neko-neko-sangokushi-manga-by-meow-meow-japanese-history-kenji-sonishi-gets-tv-anime/.244350": {
-   "at": "2026-12-01T05:30:36.598230+00:00",
-   "title": "Neko Neko Sangokushi Manga by Meow Meow Japanese History's Kenji Sonishi Gets TV Anime",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-11-30/neko-neko-sangokushi-manga-by-meow-meow-japanese-history-kenji-sonishi-gets-tv-anime/.244350",
-   "score": 1,
-   "sources": 1,
-   "summary": "Anime with cats as characters of Romance of the Three Kingdoms debuts on January 18",
-   "title_ar": "مانغا Neko Neko Sangokushi للمؤلف Kenji Sonishi مبتكر Meow Meow Japanese History تحظى بمسلسل أنمي تلفزيوني"
-  },
   "animenewsnetwork.com/news/2026-12-01/30th-detective-conan-film-reveals-title-april-16-opening/.244373": {
    "at": "2026-12-02T01:00:43.429167+00:00",
    "title": "30th Detective Conan Film Reveals Title, April 16 Opening",
@@ -3245,6 +3234,17 @@
    "sources": 1,
    "summary": "Company has worked on localization for numerous media companies in both Japan, U.S.",
    "title_ar": "Toho International تستحوذ على شركة توطين وسائط متعددة جذابة بشكل غريب"
+  },
+  "animenewsnetwork.com/news/2026-12-08/suzusuke-the-one-eyed-one-armed-one-legged-sorcerer-novels-has-anime-in-the-works/.244578": {
+   "at": "2026-12-08T05:45:36.394305+00:00",
+   "title": "Suzusuke's The One-Eyed, One-Armed, One-Legged Sorcerer Novels Has Anime in the Works",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-08/suzusuke-the-one-eyed-one-armed-one-legged-sorcerer-novels-has-anime-in-the-works/.244578",
+   "score": 0,
+   "sources": 1,
+   "summary": "Novel about boy with missing limbs who turns to a powerful mage launched in 2021",
+   "title_ar": ""
   },
   "arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost": {
    "at": "2026-12-02T19:30:36.975805+00:00",
@@ -11595,6 +11595,17 @@
    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
    "title_ar": "شركة Anything الناشئة المتخصصة في الـ Vibe-coding تغلق أداة بناء التطبيقات المدعومة بالذكاء الاصطناعي الخاصة بها بعد عام من وصول تقييمها إلى 100 مليون دولار"
   },
+  "techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street": {
+   "at": "2026-12-08T05:45:36.394305+00:00",
+   "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+   "score": 1,
+   "sources": 1,
+   "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+   "title_ar": "شركة Blue Origin التابعة لـ Bezos تجمع 10 مليارات دولار من نخبة شركات وادي السيلكون وول ستريت"
+  },
   "techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version": {
    "at": "2026-12-07T14:45:26.766607+00:00",
    "title": "Cohere updates its open-source transcription model, launches a nano version",
@@ -13393,7 +13404,7 @@
   "AI": "2026-12-07T21:30:37.631305+00:00",
   "Anime": "2026-12-08T04:15:41.756741+00:00",
   "Games": "2026-12-08T03:45:36.281745+00:00",
-  "Tech": "2026-12-08T05:30:35.135020+00:00"
+  "Tech": "2026-12-08T05:45:36.394305+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
