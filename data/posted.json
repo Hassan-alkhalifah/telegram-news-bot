@@ -639,17 +639,6 @@
    "summary": "SpaceX is renaming Cursor to Grok Build as it brings its AI coding tools under one brand.",
    "title_ar": "SpaceX تمنح Cursor اسمًا جديدًا واجهة أسرع"
   },
-  "9to5mac.com/2026/11/30/whatsapp-drops-support-for-older-ios-and-ipados-versions-starting-today": {
-   "at": "2026-12-01T01:45:30.501520+00:00",
-   "title": "WhatsApp drops support for older iOS and iPadOS versions starting today",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/30/whatsapp-drops-support-for-older-ios-and-ipados-versions-starting-today/",
-   "score": 1,
-   "sources": 1,
-   "summary": "As WhatsApp announced in June , it is raising its minimum system requirements for iPhone and iPad users starting today.",
-   "title_ar": "واتساب ينهي الدعم للإصدارات القديمة من نظامي iOS و iPadOS بدءاً من اليوم"
-  },
   "9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch": {
    "at": "2026-12-01T23:45:30.239651+00:00",
    "title": "Anthropic just released the first Claude app for Apple Watch",
@@ -1529,6 +1518,17 @@
    "sources": 1,
    "summary": "In addition to launching in the EU today, Meta’s Muse AI assistant now works with Apple CarPlay.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation": {
+   "at": "2026-12-08T02:00:47.539422+00:00",
+   "title": "Former Apple executive named CEO of Laurene Powell Jobs’s climate foundation",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The New York Times reports (via Daring Fireball ) that Lisa Jackson, Apple’s former vice president of Environment, Policy and Social Initiatives, will take over as CEO of the Waverley Street…",
+   "title_ar": "تعيين تنفيذي سابق في Apple في منصب الرئيس التنفيذي لمؤسسة المناخ التابعة لـ Laurene Powell Jobs"
   },
   "9to5mac.com/2026/12/07/fourth-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out": {
    "at": "2026-12-07T19:45:31.440628+00:00",
@@ -7745,17 +7745,6 @@
    "summary": "Rockstar Games co-founder Dan Houser has signed a publishing deal for an untitled AAA open-world “satirical” action adventure.",
    "title_ar": "مؤسس Rockstar Games المشارك وكاتب GTA السابق Dan Houser يوقع صفقة لتقديم لعبة مغامرات أكشن ساخرة وضخمة \"AAA\" بفتحات عالم مفتوح"
   },
-  "ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind": {
-   "at": "2026-12-01T02:00:43.847343+00:00",
-   "title": "Rockstar Games Confirms GTA 6 Was Designed With Future Updates in Mind",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind",
-   "score": 2,
-   "sources": 1,
-   "summary": "GTA 6 has been designed with longevity in mind, according to Rockstar Games.",
-   "title_ar": "Rockstar Games تؤكد أن تصميم GTA 6 وُضع مع أخذ التحديثات المستقبلية بعين الاعتبار"
-  },
   "ign.com/articles/rockstar-plans-to-use-gta-6s-foundation-to-make-games-much-faster-compares-future-to-gtas-fast-ps2-dev-cycle": {
    "at": "2026-12-01T10:15:28.635562+00:00",
    "title": "Rockstar Plans to Use GTA 6's Foundation to Make Games Much Faster, Compares Future to GTA's Fast PS2 Dev Cycle",
@@ -13360,7 +13349,7 @@
   "AI": "2026-12-07T21:30:37.631305+00:00",
   "Anime": "2026-12-08T01:45:28.693668+00:00",
   "Games": "2026-12-08T01:30:41.058825+00:00",
-  "Tech": "2026-12-08T01:15:27.220408+00:00"
+  "Tech": "2026-12-08T02:00:47.539422+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
