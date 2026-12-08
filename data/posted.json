@@ -23,17 +23,6 @@
    "summary": "Google is rolling out Android 17 QPR3 Beta 5 for Pixel devices today. more…",
    "title_ar": ""
   },
-  "9to5google.com/2026/12/01/december-android-drop-2026": {
-   "at": "2026-12-01T19:15:28.976935+00:00",
-   "title": "December Android Drop: Tap to Share expands (with Google Photos), Gmail comes to Gemini on Auto, more",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/01/december-android-drop-2026/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google today announced the December Android Drop with a handful of new features and updates.",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/01/glasses-app-from-google": {
    "at": "2026-12-02T02:30:33.411568+00:00",
    "title": "‘Glasses app from Google’ companion released on Android and iOS",
@@ -604,6 +593,17 @@
    "score": 0,
    "sources": 1,
    "summary": "After launching frontier and audio models in recent weeks, Google is now rolling out Gemini Nano Banana 3.",
+   "title_ar": ""
+  },
+  "9to5google.com/2026/12/08/samsung-galaxy-2027-plans-report": {
+   "at": "2026-12-08T19:30:36.617839+00:00",
+   "title": "Samsung’s smartphone plans for 2027 include wide Galaxy Z Fold 9 focus, ‘aggressive’ targets",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/08/samsung-galaxy-2027-plans-report/",
+   "score": 0,
+   "sources": 1,
+   "summary": "New reports out of Korea lay out Samsung’s plans for 2027 around Galaxy smartphones, with “aggressive” targets and a focus on the wide Galaxy Z Fold 9. more…",
    "title_ar": ""
   },
   "9to5google.com/2026/12/08/samsungs-dynamic-island-clone-gets-a-hands-on-leak-video": {
@@ -4412,17 +4412,6 @@
    "summary": "There's a lot to like about One UI, including its sleek interface and exclusive features, but there are still some pain points Samsung should address.",
    "title_ar": "إليك الجوانب التي لا تزال تحتاج إلى تحسين في واجهة One UI من Samsung"
   },
-  "engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices": {
-   "at": "2026-12-01T19:15:28.976935+00:00",
-   "title": "December's Android Drop brings Tap to Share and ASL transcription to more devices",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The latest Android 17 updates include lock-screen and Gemini controls for hearing aids.",
-   "title_ar": ""
-  },
   "engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles": {
    "at": "2026-12-01T20:00:45.471958+00:00",
    "title": "Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles",
@@ -7745,6 +7734,17 @@
    "summary": "PS5 system software update 14.40 out now.",
    "title_ar": "إطلاق تحديث جديد لنظام تشغيل PS5 مع استمرار حرب Sony ضد عمليات كسر الحماية"
   },
+  "insider-gaming.com/2027-bafta-games-awards-full-longlist": {
+   "at": "2026-12-08T19:30:36.617839+00:00",
+   "title": "2027 BAFTA Games Awards Full Longlist",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://insider-gaming.com/2027-bafta-games-awards-full-longlist/",
+   "score": 4,
+   "sources": 2,
+   "summary": "The 2027 BAFTA Games Awards longlist has been released.",
+   "title_ar": "القائمة الأولية الكاملة لحفل توزيع جوائز BAFTA Games Awards لعام 2027"
+  },
   "insider-gaming.com/back-4-blood-2-beta-test-found-on-steam": {
    "at": "2026-12-08T11:15:31.028420+00:00",
    "title": "Back 4 Blood 2 Beta Test Found On Steam",
@@ -7974,6 +7974,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Developers reveal that GTA 6’s quiet, nonviolent missions were the hardest to build.",
+   "title_ar": ""
+  },
+  "insider-gaming.com/gta-6-samsung-smart-tvs-xbox-cloud-gaming": {
+   "at": "2026-12-08T19:30:36.617839+00:00",
+   "title": "Xbox Brings GTA 6 to Samsung Smart TVs Without a Console",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/gta-6-samsung-smart-tvs-xbox-cloud-gaming/",
+   "score": 0,
+   "sources": 1,
+   "summary": "GTA 6 is now playable on supported Samsung Smart TVs through Xbox Cloud Gaming, giving players another way to experience Rockstar's blockbuster",
    "title_ar": ""
   },
   "insider-gaming.com/gta-6-still-gta-higher-stakes": {
@@ -11782,6 +11793,17 @@
    "summary": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper.",
    "title_ar": "تقارير تفيد بأن جوجل تخطط لتحويل محرك البحث إلى وكيل ذكاء اصطناعي شخصي يقوم بإرسال الإيميلات، والتسوق، والاتصال بالشركات"
   },
+  "the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model": {
+   "at": "2026-12-08T19:30:36.617839+00:00",
+   "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files.",
+   "title_ar": ""
+  },
   "the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance": {
    "at": "2026-12-06T14:15:27.305578+00:00",
    "title": "Less news coverage pushed Claude users to seek more voting guidance",
@@ -12144,17 +12166,6 @@
    "sources": 2,
    "summary": "Mercedes-Benz announced a \"strategic collaboration\" with Meta today with the goal of improving how smart glasses integrate and work with a vehicle's infotainment system.",
    "title_ar": "مرسيدس-بنز تتعاون مع Meta لتحسين تكامل النظارات الذكية مع سيارتك"
-  },
-  "theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl": {
-   "at": "2026-12-01T19:15:28.976935+00:00",
-   "title": "Android’s December update can tap to share Google Photos and turn ASL into text",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl",
-   "score": 5,
-   "sources": 3,
-   "summary": "When Google announced the Pixel 11 series in August, it also introduced a new accessibility feature called sign-to-text that uses the phone's camera to translate American Sign Language into text in…",
-   "title_ar": "تحديث أندرويد لشهر ديسمبر يتيح مشاركة Google Photos بلمسة وتحويل لغة الإشارة ASL إلى نصوص"
   },
   "theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps": {
    "at": "2026-12-01T19:30:39.631848+00:00",
@@ -12926,6 +12937,17 @@
    "summary": "The Call of Duty development giant will lead the next era of Halo",
    "title_ar": ""
   },
+  "videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution": {
+   "at": "2026-12-08T19:30:36.617839+00:00",
+   "title": "BAFTA Awards says games that use AI won’t be banned, but ‘the emphasis really is on the human contribution’",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
+   "score": 0,
+   "sources": 1,
+   "summary": "\"BAFTA’s criteria is excellence,\" it tells VGC",
+   "title_ar": ""
+  },
   "videogameschronicle.com/news/blizzard-confirms-blizzcon-will-return-to-california-in-2028": {
    "at": "2026-12-07T18:15:30.952890+00:00",
    "title": "Blizzard confirms BlizzCon will return to California in 2028",
@@ -13002,6 +13024,17 @@
    "sources": 2,
    "summary": "The version 930.087.001 patch is available now",
    "title_ar": "لعبة GTA 6 تحصل على تحديث جديد يحل المزيد من مشاكل الحفظ التلقائي وأخطاء المهام الأخرى"
+  },
+  "videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations": {
+   "at": "2026-12-08T19:30:36.617839+00:00",
+   "title": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The winners will be announced in April",
+   "title_ar": ""
   },
   "videogameschronicle.com/news/gta-6-tops-japans-physical-charts-for-the-second-week-in-a-row-as-switch-2-replaces-ps5-in-the-hardware-chart": {
    "at": "2026-12-04T00:45:36.877723+00:00",
@@ -13172,7 +13205,7 @@
  "topic_last_posted": {
   "AI": "2026-12-08T19:00:44.047452+00:00",
   "Anime": "2026-12-08T18:45:29.653299+00:00",
-  "Games": "2026-12-08T18:45:29.653299+00:00",
+  "Games": "2026-12-08T19:30:36.617839+00:00",
   "Tech": "2026-12-08T19:15:28.611461+00:00"
  },
  "digest_day": "2026-12-08",
