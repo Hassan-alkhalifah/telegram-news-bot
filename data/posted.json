@@ -727,17 +727,6 @@
    "summary": "Apple TV is about to bring back a beloved comedy from Ted Lasso and Shrinking’s creator, plus a new holiday special, documentary event series, and more.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/01/metas-latest-iphone-app-experiment-wants-to-get-you-out-of-the-house": {
-   "at": "2026-12-01T20:45:29.025420+00:00",
-   "title": "Meta’s latest iPhone app experiment wants to get you out of the house",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/01/metas-latest-iphone-app-experiment-wants-to-get-you-out-of-the-house/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Meta is testing a new iPhone app called IRL that’s designed to help you find nearby events and make plans with friends. more…",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/01/report-iphone-duo-outsold-samsungs-flagship-foldables-by-37-in-its-third-week": {
    "at": "2026-12-02T02:00:47.643658+00:00",
    "title": "Report: iPhone Duo outsold Samsung’s flagship foldables by 37% in its third week",
@@ -5490,6 +5479,17 @@
    "summary": "Epic Games CEO Tim Sweeney has responded to a rumor that the Fortnite studio is planning to change its pro-AI stance for game development, saying that's not true whatsoever.",
    "title_ar": "رئيس Epic Games يُضاعف الاعتماد على الذكاء الاصطناعي في لعبة Fortnite وسط ردود فعل غاضبة متزايدة وأرقام قياسية للاعبين"
   },
+  "gamespot.com/articles/first-trailer-for-fallout-reality-show-has-30-people-competing-to-win-1-million": {
+   "at": "2026-12-08T20:45:30.811799+00:00",
+   "title": "First Trailer For Fallout Reality Show Has 30 People Competing To Win $1 Million",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/first-trailer-for-fallout-reality-show-has-30-people-competing-to-win-1-million/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Prime Video has released the first trailer for Fallout Shelter: The Experiment, an upcoming reality competition series where 30 people take part in various post-apocalyptic drills until one person…",
+   "title_ar": ""
+  },
   "gamespot.com/articles/former-blizzard-executives-new-game-arkheron-is-shutting-down-after-just-35-days": {
    "at": "2026-12-08T16:15:35.580773+00:00",
    "title": "Former Blizzard Executive’s New Game Arkheron Is Shutting Down After Just 35 Days",
@@ -6468,17 +6468,6 @@
    "sources": 1,
    "summary": "Samsung has already been shipping HBM4 to customers since February, and it started sampling the faster, higher-capacity HBM4E in May.",
    "title_ar": "شريحة الذكاء الاصطناعي القادمة من Amazon ستستخدم ذاكرة HBM من Samsung وSK Hynix"
-  },
-  "gsmarena.com/apple_accuses_openai_of_stealing_481_trade_secrets-news-75719.php": {
-   "at": "2026-12-01T20:45:29.025420+00:00",
-   "title": "Apple accuses OpenAI of stealing 481 trade secrets",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/apple_accuses_openai_of_stealing_481_trade_secrets-news-75719.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple recently filed a lawsuit against OpenAI, accusing the company of stealing trade secrets.",
-   "title_ar": ""
   },
   "gsmarena.com/apple_announces_its_2026_app_store_award_winners-news-75770.php": {
    "at": "2026-12-04T06:15:29.141205+00:00",
@@ -10352,6 +10341,17 @@
    "summary": "Pre-order packs available on PS Store today.",
    "title_ar": "بعد لعبة GTA 6، استوديو Ananta يكشف عن عالم مفتوح ضخم في عرض لأسلوب اللعب على PS5 مدته 8 دقائق"
   },
+  "pushsquare.com/news/2026/12/amazons-new-fallout-show-is-the-most-un-fallout-the-franchise-has-ever-been": {
+   "at": "2026-12-08T20:45:30.811799+00:00",
+   "title": "Amazon's New Fallout Show Is the Most Un-Fallout the Franchise Has Ever Been",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/amazons-new-fallout-show-is-the-most-un-fallout-the-franchise-has-ever-been",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Experiment is an experiment.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/ananta-will-be-a-ps5-console-exclusive-for-at-least-6-months": {
    "at": "2026-12-08T19:15:28.611461+00:00",
    "title": "Ananta Will Be a PS5 Console Exclusive for at Least 6 Months",
@@ -11518,6 +11518,17 @@
    "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption": {
+   "at": "2026-12-08T20:45:30.811799+00:00",
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+   "title_ar": "شركة Anthropic تحظر استخدام Claude للبحث عن الثغرات في التشفير واسع الانتشار"
+  },
   "techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth": {
    "at": "2026-12-08T18:30:36.544996+00:00",
    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
@@ -11616,17 +11627,6 @@
    "sources": 1,
    "summary": "AWS unveils its new Trainium3SR inference system at re:Invent 2026 while announcing plans for 2 million more Nvidia GPUs by the end of 2028.",
    "title_ar": "أمازون تبني رقاقات ذكاء اصطناعي خاصة بها وأسرع، بينما تخطط لإضافة مليوني معالج من Nvidia بحلول أواخر عام 2028"
-  },
-  "the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million": {
-   "at": "2026-12-01T20:45:29.025420+00:00",
-   "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro.",
-   "title_ar": ""
   },
   "the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up": {
    "at": "2026-12-06T10:00:38.639838+00:00",
@@ -11804,17 +11804,6 @@
    "summary": "Google Deepmind has released Cellgemma, an open AI model designed to predict how human cells will react to specific drugs without running physical experiments.",
    "title_ar": "الذكاء الاصطناعي الجديد من Google Deepmind يرسم خريطة للجينات البشرية النشطة للتنبؤ بكيفية تأثير الأدوية وإشارات المناعة على سلوك الخلايا"
   },
-  "the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them": {
-   "at": "2026-12-01T20:45:29.025420+00:00",
-   "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode.",
-   "title_ar": ""
-  },
   "the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings": {
    "at": "2026-12-04T12:45:29.257297+00:00",
    "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
@@ -11847,17 +11836,6 @@
    "sources": 1,
    "summary": "Google is releasing MedGemma 2, an open AI model for healthcare.",
    "title_ar": "جوجل تطلق MedGemma 2 كذكاء اصطناعي مفتوح للرعاية الصحية يعمل بدون إنترنت على الهواتف والأجهزة المحلية"
-  },
-  "the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses": {
-   "at": "2026-12-01T20:30:41.079232+00:00",
-   "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper.",
-   "title_ar": "تقارير تفيد بأن جوجل تخطط لتحويل محرك البحث إلى وكيل ذكاء اصطناعي شخصي يقوم بإرسال الإيميلات، والتسوق، والاتصال بالشركات"
   },
   "the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model": {
    "at": "2026-12-08T19:30:36.617839+00:00",
@@ -12243,28 +12221,6 @@
    "sources": 2,
    "summary": "Four years after the debut of the photography-focused X-T5, Fujifilm announced the X-T6 today with a newly developed 40.2-megapixel sensor that uses a color filter featuring white pixels.",
    "title_ar": "كاميرا Fujifilm الجديدة X-T6 تأتي بمستشعر مُحدث يحتوي على بكسل بيضاء تحسن التركيز التلقائي"
-  },
-  "theverge.com/tech/1048365/meta-irl-local-events-app": {
-   "at": "2026-12-01T20:45:29.025420+00:00",
-   "title": "Meta is launching a new app to help you find local events",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
-   "score": 4,
-   "sources": 2,
-   "summary": "Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra.",
-   "title_ar": "Meta تطلق تطبيقاً جديداً لمساعدتك في العثور على الفعاليات المحلية"
-  },
-  "theverge.com/tech/1048395/google-ai-search-roadmap-report": {
-   "at": "2026-12-01T20:45:29.025420+00:00",
-   "title": "Google reportedly plans to ‘fundamentally shift’ Google Search with AI",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider.",
-   "title_ar": ""
   },
   "theverge.com/tech/1048416/google-ai-training-settings-search-history": {
    "at": "2026-12-01T22:30:38.391441+00:00",
@@ -13269,7 +13225,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-08T20:00:46.517955+00:00",
+  "AI": "2026-12-08T20:45:30.811799+00:00",
   "Anime": "2026-12-08T19:45:30.284802+00:00",
   "Games": "2026-12-08T20:30:40.681327+00:00",
   "Tech": "2026-12-08T20:15:30.308287+00:00"
