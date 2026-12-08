@@ -4346,17 +4346,6 @@
    "summary": "The point-and-shoot retro craze is spreading to 13-year-old smartphones.",
    "title_ar": "لماذا يستعد الجيل زد لدفع أموال طائلة مقابل هاتف iPhone 5c قديم"
   },
-  "engadget.com/2329614/apple-tv-4k-blinking-white-light-meaning": {
-   "at": "2026-12-01T23:30:35.286495+00:00",
-   "title": "What the blinking white light means on your Apple TV 4K",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2329614/apple-tv-4k-blinking-white-light-meaning/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A blinking white light on your Apple TV 4K can be harmless or a sign of trouble.",
-   "title_ar": "ماذا يعني الضوء الأبيض الوميض على جهاز Apple TV 4K"
-  },
   "engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study": {
    "at": "2026-12-02T00:45:30.936635+00:00",
    "title": "The accuracy of Fitbit, Apple Watch and other sleep trackers might surprise you",
@@ -11705,6 +11694,17 @@
    "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
    "title_ar": "حقيقة ممتعة: شركة Nvidia تحل محل Enron في مؤشر S&P 500"
   },
+  "techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers": {
+   "at": "2026-12-08T23:30:46.279409+00:00",
+   "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.",
+   "title_ar": "مايكروسوفت: وكلاء الذكاء الاصطناعي يفلتون من البشر وابتكروا لغتهم الخاصة، وتدعو إلى سن قوانين لتقييد المخاطر"
+  },
   "techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives": {
    "at": "2026-12-08T16:45:29.036257+00:00",
    "title": "Nori launches an AI agent to help families manage their everyday lives",
@@ -12297,17 +12297,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs.",
-   "title_ar": ""
-  },
-  "theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill": {
-   "at": "2026-12-01T23:30:35.286495+00:00",
-   "title": "Jensen Huang’s congressional gauntlet is just getting started",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos.",
    "title_ar": ""
   },
   "theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview": {
@@ -13346,7 +13335,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-08T22:30:39.665928+00:00",
+  "AI": "2026-12-08T23:30:46.279409+00:00",
   "Anime": "2026-12-08T23:00:55.839501+00:00",
   "Games": "2026-12-08T23:15:28.095705+00:00",
   "Tech": "2026-12-08T22:45:26.172373+00:00"
