@@ -2344,17 +2344,6 @@
    "summary": "Akimoto's numerous other shōjo, josei titles include Ultra Cute , Miyo",
    "title_ar": "وفاة مؤلفة مانغا Miracle Girls، نامي أقيموتو، عن عمر يناهز 58 عاماً"
   },
-  "animenewsnetwork.com/news/2026-12-01/one-punch-man-season-3-part-2-reveals-2nd-video-more-cast-january-9-debut/.244362": {
-   "at": "2026-12-01T11:30:41.779528+00:00",
-   "title": "One-Punch Man Season 3's Part 2 Reveals 2nd Video, More Cast, January 9 Debut",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-01/one-punch-man-season-3-part-2-reveals-2nd-video-more-cast-january-9-debut/.244362",
-   "score": 0,
-   "sources": 1,
-   "summary": "Yōko Hikasa, Mitsuo Iwata join cast",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-12-01/sato-kanae-romance-manga-make-it-an-eternity-gets-tv-anime/.244363": {
    "at": "2026-12-01T12:30:36.488572+00:00",
    "title": "Sato Kanae's Romance Manga Make It an Eternity Gets TV Anime",
@@ -3245,6 +3234,17 @@
    "sources": 1,
    "summary": "Company has worked on localization for numerous media companies in both Japan, U.S.",
    "title_ar": "Toho International تستحوذ على شركة توطين وسائط متعددة جذابة بشكل غريب"
+  },
+  "animenewsnetwork.com/news/2026-12-08/josemaru-short-anime-new-video-reveals-theme-song/.244587": {
+   "at": "2026-12-08T11:45:31.918967+00:00",
+   "title": "Josemaru Short Anime's New Video Reveals Theme Song",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-08/josemaru-short-anime-new-video-reveals-theme-song/.244587",
+   "score": 0,
+   "sources": 1,
+   "summary": "Title character Josemaru performs theme song \"Hatarakitakunai\"",
+   "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-12-08/kanon-air-clannad-heaven-burns-red-jun-maeda-dies-at-51/.244586": {
    "at": "2026-12-08T10:45:38.530070+00:00",
@@ -7239,17 +7239,6 @@
    "summary": "After opening blind reservations for the Xiaomi 18 last month, the Chinese smartphone maker has now revealed the phone's design, camera features, and launch timeline.",
    "title_ar": "الكشف عن تصميم ومواصفات كاميرا وموعد إطلاق Xiaomi 18"
   },
-  "gsmarena.com/xiaomi_18_pro_india_launch_2027-news-75713.php": {
-   "at": "2026-12-01T11:30:41.779528+00:00",
-   "title": "Xiaomi 18 Pro is coming to India, but not this year",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/xiaomi_18_pro_india_launch_2027-news-75713.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "The Xiaomi 18 Pro and Xiaomi 18 Pro Max began their international rollout last month, following their unveiling in China in September.",
-   "title_ar": "هاتف Xiaomi 18 Pro قادم إلى الهند، ولكن ليس هذا العام"
-  },
   "gsmarena.com/xiaomi_18_reportedly_isnt_coming_to_india-news-75769.php": {
    "at": "2026-12-04T07:15:30.800892+00:00",
    "title": "Xiaomi 18 reportedly isn't coming to India",
@@ -9813,6 +9802,17 @@
    "summary": "A true gentleman keeps his lips sealed, apparently.",
    "title_ar": "Level-5 تشير إلى أن مشاركة أي حل لألغاز لعبة Layton الجديدة \"محظورة\" تماماً"
   },
+  "nintendolife.com/news/2026/12/upcoming-pokemon-tcg-movie-continues-to-look-weird-and-wonderful-in-new-teaser": {
+   "at": "2026-12-08T11:45:31.918967+00:00",
+   "title": "Upcoming Pokémon TCG Movie Continues To Look Weird And Wonderful In New Teaser",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/upcoming-pokemon-tcg-movie-continues-to-look-weird-and-wonderful-in-new-teaser",
+   "score": 0,
+   "sources": 1,
+   "summary": "Mimikyute!",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/wahoo-the-mario-galaxy-movie-tops-netflixs-us-movie-charts-on-arrival": {
    "at": "2026-12-02T04:45:31.818194+00:00",
    "title": "Wahoo! The Mario Galaxy Movie Tops Netflix's US Movie Charts On Arrival",
@@ -12233,6 +12233,17 @@
    "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg.",
    "title_ar": "Nvidia و Microsoft و OpenAI يتعاونون لربط وكلاء الذكاء الاصطناعي"
   },
+  "theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": {
+   "at": "2026-12-08T11:45:31.918967+00:00",
+   "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "score": 2,
+   "sources": 1,
+   "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok.",
+   "title_ar": ""
+  },
   "theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm": {
    "at": "2026-12-04T23:00:46.656835+00:00",
    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
@@ -13393,7 +13404,7 @@
   "AI": "2026-12-08T09:00:43.808837+00:00",
   "Anime": "2026-12-08T09:30:38.898284+00:00",
   "Games": "2026-12-08T11:15:31.028420+00:00",
-  "Tech": "2026-12-08T11:30:38.185882+00:00"
+  "Tech": "2026-12-08T11:45:31.918967+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
