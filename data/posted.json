@@ -4170,17 +4170,6 @@
    "summary": "One of Apple's biggest strengths is how well all its products work with each other.",
    "title_ar": "5 ميزات مفيدة ستجدها حصرياً على أجهزة Apple"
   },
-  "engadget.com/2328187/apple-spotlight-search-capabilities": {
-   "at": "2026-12-01T00:00:49.109391+00:00",
-   "title": "Apple's Spotlight can do a lot more than just search for apps",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2328187/apple-spotlight-search-capabilities/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Spotlight can search the corners of your Apple devices quickly and fetch information online, all in one place.",
-   "title_ar": "ميزة Spotlight من Apple قادرة على فعل أكثر بكثير من مجرد البحث عن التطبيقات"
-  },
   "engadget.com/2329302/samsung-galaxy-phones-software-support-until-2033": {
    "at": "2026-12-02T05:00:42.110572+00:00",
    "title": "These Samsung Galaxy phones will get software support until 2033",
@@ -10275,6 +10264,17 @@
    "summary": "Dare I say I'm a little excited to see what Intel's been cooking up?",
    "title_ar": ""
   },
+  "pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety": {
+   "at": "2026-12-08T00:01:20.821099+00:00",
+   "title": "Intel 13th Gen and 14th Gen CPUs confirmed to have yet more issues, this time thankfully not of the chip-killing variety",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
+   "score": 3,
+   "sources": 2,
+   "summary": "It's a problem with Hyper-Threading, apparently, and there is currently no fix.",
+   "title_ar": "تأكيد وجود المزيد من المشاكل في معالجات Intel من الجيل الثالث عشر والرابع عشر، وهذه المرة لا تتعلق بتلف الرقاقات، ولحسن الحظ."
+  },
   "pcgamer.com/hardware/streaming/twitch-ceo-dan-clancy-is-stepping-down": {
    "at": "2026-12-02T19:15:32.845943+00:00",
    "title": "Twitch CEO Dan Clancy is stepping down",
@@ -12640,6 +12640,17 @@
    "summary": "AMD is expanding its Ryzen 8000 lineup with several new APU models that add an NPU to socketed, desktop processors.",
    "title_ar": "AMD تطلق معالجات Ryzen 8000 APUs الجديدة لمقبس AM5"
   },
+  "tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it": {
+   "at": "2026-12-08T00:01:20.821099+00:00",
+   "title": "Intel lists Hyper-Threading bug as 'No Fix' for 12th, 13th, and 14th Gen Core CPUs",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it",
+   "score": 0,
+   "sources": 1,
+   "summary": "Intel marks a Hyper-Threading erratum on 12th, 13th and 14th Gen Core and some Core Ultra CPUs as “No Fix.”",
+   "title_ar": ""
+  },
   "tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january": {
    "at": "2026-12-01T22:30:38.391441+00:00",
    "title": "Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4",
@@ -13271,7 +13282,7 @@
  "topic_last_posted": {
   "AI": "2026-12-07T21:30:37.631305+00:00",
   "Anime": "2026-12-07T22:15:26.290077+00:00",
-  "Games": "2026-12-07T23:45:29.206093+00:00",
+  "Games": "2026-12-08T00:01:20.821099+00:00",
   "Tech": "2026-12-08T00:00:43.793573+00:00"
  },
  "digest_day": "2026-12-07",
