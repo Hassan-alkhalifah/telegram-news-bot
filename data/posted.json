@@ -1574,6 +1574,17 @@
    "summary": "Just before the end of the year, Apple is adding new screensaver features to the Apple TV.",
    "title_ar": "Apple TV يضيف أخيراً شاشات توقف تم التشويق لها لأول مرة منذ أكثر من عامين"
   },
+  "9to5mac.com/2026/12/08/apple-watchs-latest-app-is-designed-for-kids-who-dont-have-an-iphone": {
+   "at": "2026-12-08T15:15:28.705729+00:00",
+   "title": "Apple Watch’s latest app is designed for kids who don’t have an iPhone",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/08/apple-watchs-latest-app-is-designed-for-kids-who-dont-have-an-iphone/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Life360 is now available on Apple Watch ( currently on sale from $249 , reg. $299) with a new app for families with kids who aren’t ready for their first smartphone.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/08/apple-work-podcast-hexnodes-apu-pavithran-on-trusting-ai-agents-to-run-it": {
    "at": "2026-12-08T11:30:38.185882+00:00",
    "title": "Apple @ Work Podcast: Hexnode’s Apu Pavithran on trusting AI agents to run IT",
@@ -4312,17 +4323,6 @@
    "sources": 1,
    "summary": "There's more here than just a bigger battery.",
    "title_ar": "5 ميزات في iPhone 18 Pro Max قد تكون مفيدة أثناء السفر"
-  },
-  "engadget.com/2331771/meta-threads-app-is-going-all-in-on-communities": {
-   "at": "2026-12-01T15:15:27.774550+00:00",
-   "title": "Meta's Threads app is going all-in on communities",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2331771/meta-threads-app-is-going-all-in-on-communities/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Now anyone can nominate their weirdly specific niche interest to have its own space on the service.",
-   "title_ar": "تطبيق Threads من Meta يتجه بكقوة نحو المجتمعات"
   },
   "engadget.com/2332041/nvidia-jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang": {
    "at": "2026-12-01T15:30:34.055503+00:00",
@@ -10044,17 +10044,6 @@
    "summary": "This belongs in a museum.",
    "title_ar": "GameStop تطرح في مزاد \"Game Informer Vault\" الذي يحتوي على 14,889 قطعة من مقتنيات ألعاب الفيديو والأجهزة والألعاب التي جمعتها المجلة التي استمرت طويلاً، والموظفون السابقون غير راضين: \"تبرعوا بها، أو أعيدوها إلينا لكي نفعل ذلك\""
   },
-  "pcgamer.com/hardware/graphics-cards/jensen-huang-lays-out-argument-as-he-arrives-at-us-congress-i-do-not-believe-that-i-ever-provided-sensitive-or-confidential-information-about-nvidia-or-anything-else-to-alice-huang": {
-   "at": "2026-12-01T15:15:27.774550+00:00",
-   "title": "Jensen Huang lays out argument as he arrives at US Congress: 'I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-lays-out-argument-as-he-arrives-at-us-congress-i-do-not-believe-that-i-ever-provided-sensitive-or-confidential-information-about-nvidia-or-anything-else-to-alice-huang/",
-   "score": 0,
-   "sources": 1,
-   "summary": "We are due a closed-door Congress hearing today, then a public one on December 3.",
-   "title_ar": ""
-  },
   "pcgamer.com/hardware/graphics-cards/jensen-huang-very-naive-about-the-challenge-we-face-from-china-says-us-congressman-ranking-democrats-target-nvidia-ceos-relationship-with-white-house": {
    "at": "2026-12-02T11:45:30.815045+00:00",
    "title": "Jensen Huang 'very naive about the challenge we face from China' says US congressman – democrats target Nvidia CEO's relationship with White House",
@@ -11408,6 +11397,17 @@
    "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on…",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work": {
+   "at": "2026-12-08T15:15:28.705729+00:00",
+   "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+   "title_ar": ""
+  },
   "technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": {
    "at": "2026-12-07T12:00:50.295883+00:00",
    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
@@ -12332,6 +12332,17 @@
    "summary": "Instagram already warns teen users when they're interacting with accounts that could belong to sextortion scammers, and now it will begin informing parents too.",
    "title_ar": "تطبيق Instagram سيقوم تنبيه أولياء الأمور عندما يتفاعل المراهقون مع محتالين محتملين لابتزازهم صورياً"
   },
+  "theverge.com/tech/1051859/life360-apple-watch-app-launch": {
+   "at": "2026-12-08T15:15:28.705729+00:00",
+   "title": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
+   "score": 3,
+   "sources": 2,
+   "summary": "Life360 is launching an Apple Watch app in the US, allowing parents to track their kids if they don't have a smartphone.",
+   "title_ar": "تطبيق Life360 الجديد لساعة Apple Watch يتتبع الأطفال الذين لا يملكون هاتفا ذكيا"
+  },
   "theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence": {
    "at": "2026-12-04T00:30:46.359277+00:00",
    "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
@@ -13052,7 +13063,7 @@
   "AI": "2026-12-08T14:30:38.405854+00:00",
   "Anime": "2026-12-08T15:00:50.339567+00:00",
   "Games": "2026-12-08T14:45:31.016249+00:00",
-  "Tech": "2026-12-08T14:15:31.150285+00:00"
+  "Tech": "2026-12-08T15:15:28.705729+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
