@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/30/google-antigravity-terms-account-bans": {
-   "at": "2026-12-01T04:30:41.959875+00:00",
-   "title": "Google updates Antigravity terms to prevent account bans, allow ‘supported interfaces’",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/11/30/google-antigravity-terms-account-bans/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Following a viral case where a user’s account was banned, Google has updated the terms of service for Antigravity to explicitly decouple account bans and allow more flexibility in how Antigravity…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/11/30/google-pixel-watch-5-lte-cyber-monday-deal-2026": {
    "at": "2026-12-01T05:15:28.397570+00:00",
    "title": "The LTE Pixel Watch 5 just dropped another $100, and it still comes with 2 years of free data",
@@ -1452,6 +1441,17 @@
    "sources": 1,
    "summary": "After three betas , Apple is now rolling out the first release candidate for macOS 27.3.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints": {
+   "at": "2026-12-08T04:45:26.813751+00:00",
+   "title": "Apple reportedly looking into touchscreen MacBook Pro eye discomfort complaints",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple is reportedly reaching out to owners of the new MacBook Pro with PROLED XDR Display following complaints of eye strain and other symptoms experienced while using the device.",
+   "title_ar": "تقرير: شركة Apple تبحث شكاوى عدم الراحة في العين بسبب حواسيب MacBook Pro المزودة بشاشات تعمل باللمس"
   },
   "9to5mac.com/2026/12/07/apple-tv-has-best-drama-golden-globe-nominee-two-in-best-comedy": {
    "at": "2026-12-07T21:00:43.357970+00:00",
@@ -4257,17 +4257,6 @@
    "sources": 1,
    "summary": "Test your anime knowledge with our latest puzzle collection!",
    "title_ar": "أخبار Crunchyroll: لغز الإصدار 84 - إيصالات الخداع ومكدسات الثلاثية المزدوجة"
-  },
-  "engadget.com/2328000/apple-devices-exclusive-features": {
-   "at": "2026-12-01T04:30:41.959875+00:00",
-   "title": "Five useful features you will only find on Apple devices",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2328000/apple-devices-exclusive-features/",
-   "score": 1,
-   "sources": 1,
-   "summary": "One of Apple's biggest strengths is how well all its products work with each other.",
-   "title_ar": "5 ميزات مفيدة ستجدها حصرياً على أجهزة Apple"
   },
   "engadget.com/2329302/samsung-galaxy-phones-software-support-until-2033": {
    "at": "2026-12-02T05:00:42.110572+00:00",
@@ -13404,7 +13393,7 @@
   "AI": "2026-12-07T21:30:37.631305+00:00",
   "Anime": "2026-12-08T04:15:41.756741+00:00",
   "Games": "2026-12-08T03:45:36.281745+00:00",
-  "Tech": "2026-12-08T04:30:39.397630+00:00"
+  "Tech": "2026-12-08T04:45:26.813751+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
