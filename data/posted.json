@@ -1497,6 +1497,17 @@
    "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/08/apples-experimental-ai-model-lets-users-interact-with-video-as-it-is-generated": {
+   "at": "2026-12-08T23:45:28.525123+00:00",
+   "title": "Apple’s experimental AI model lets users interact with video as it is generated",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/08/apples-experimental-ai-model-lets-users-interact-with-video-as-it-is-generated/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple researchers have developed a new family of AI video generation models called FastFrames, designed to allow real-time interaction with AI-generated video.",
+   "title_ar": "نموذج الذكاء الاصطناعي التجريبي من Apple يتيح للمستخدمين التفاعل مع الفيديو أثناء توليده"
+  },
   "9to5mac.com/2026/12/08/canva-introduces-cora-its-next-generation-ai-design-agent": {
    "at": "2026-12-08T18:15:32.590619+00:00",
    "title": "Canva introduces Cora, its next-generation AI design agent",
@@ -1836,6 +1847,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The previously announced Girl Crush anime revealed a teaser visual and staff.",
+   "title_ar": ""
+  },
+  "animecorner.me/gkids-licenses-shingo-natsume-and-madhouses-original-anime-movie-ghost-for-2027-release-in-north-america": {
+   "at": "2026-12-08T23:45:28.525123+00:00",
+   "title": "GKIDS Licenses Shingo Natsume and MADHOUSE’s Original Anime Movie ghost for 2027 Release in North America",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/gkids-licenses-shingo-natsume-and-madhouses-original-anime-movie-ghost-for-2027-release-in-north-america/",
+   "score": 0,
+   "sources": 1,
+   "summary": "GKIDS acquired the North American distribution rights to ghost, the first original feature-length anime movie directed by Shingo Natsume",
    "title_ar": ""
   },
   "animecorner.me/hidive-acquires-wit-studios-original-sci-fi-anime-lona-to-exclusively-stream-in-spring-2027": {
@@ -3399,6 +3421,17 @@
    "sources": 1,
    "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
    "title_ar": "مهمات الروبوتات الأوكرانية وخسائر الحرب الروسية تصلان إلى مستويات قياسية غير مسبوقة"
+  },
+  "arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand": {
+   "at": "2026-12-08T23:45:28.525123+00:00",
+   "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+   "title_ar": ""
   },
   "arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing": {
    "at": "2026-12-03T18:45:28.386238+00:00",
@@ -13338,7 +13371,7 @@
   "AI": "2026-12-08T23:30:46.279409+00:00",
   "Anime": "2026-12-08T23:00:55.839501+00:00",
   "Games": "2026-12-08T23:15:28.095705+00:00",
-  "Tech": "2026-12-08T22:45:26.172373+00:00"
+  "Tech": "2026-12-08T23:45:28.525123+00:00"
  },
  "digest_day": "2026-12-08",
  "weekly_day": "2026-12-04"
