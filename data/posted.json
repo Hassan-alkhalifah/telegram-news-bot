@@ -551,6 +551,17 @@
    "summary": "After sharing the latest Gemini 4 Neon metrics yesterday , Google on Saturday touted that Antigravity has reached 5 million weekly active users. more…",
    "title_ar": "Google Antigravity يعيد ضبط حصة Gemini ويحدث الوكلاء عن بعد، ويصل الآن إلى 5 ملايين مستخدم"
   },
+  "9to5google.com/2026/12/07/december-2026-google-system-updates": {
+   "at": "2026-12-08T00:00:43.793573+00:00",
+   "title": "What’s new in Android’s December 2026 Google System Updates",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/07/december-2026-google-system-updates/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
+   "title_ar": ""
+  },
   "9to5google.com/2026/12/07/fitbit-edge-december-update": {
    "at": "2026-12-07T18:15:30.952890+00:00",
    "title": "Google rolling out big Fitbit Edge December 2026 update",
@@ -594,17 +605,6 @@
    "sources": 1,
    "summary": "Apple TV ( now only $6.99 for Cyber Monday ) debuts a new season of Bad Monkey this week from the co-creator of Ted Lasso and Shrinking, and critics call it a “must-see.” Here a roundup of the first…",
    "title_ar": "مسلسل كوميدي من Apple TV لمبتكر Ted Lasso يُشادة به كأضحك برنامج تلفزيوني عند عودته"
-  },
-  "9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion": {
-   "at": "2026-11-30T23:45:37.344327+00:00",
-   "title": "Apple TV kicks off 18-day ‘Holiday Deal of the Day’ promotion",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Users in the US looking to expand their digital movie and TV show collections can now take advantage of this year’s holiday promotion in the Apple TV app, with a different deal every day for the…",
-   "title_ar": "Apple TV تطلق عروض \"صفقة العطلات اليومية\" التي تستمر لمدة 18 يوماً"
   },
   "9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update": {
    "at": "2026-12-01T03:15:31.790793+00:00",
@@ -4686,6 +4686,17 @@
    "sources": 1,
    "summary": "Windows uses all kinds of icons in File Explorer, with one indicating that your cloud files might not be working like you think.",
    "title_ar": ""
+  },
+  "engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot": {
+   "at": "2026-12-08T00:00:43.793573+00:00",
+   "title": "You no longer need to brace yourself for a reboot after a Windows 11 update",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Why does Windows 11 still force a reboot after major updates?",
+   "title_ar": "لم تعد بحاجة للاستعداد لإعادة التشغيل بعد تحديث لنظام Windows 11"
   },
   "engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony": {
    "at": "2026-12-03T20:30:39.834513+00:00",
@@ -13261,7 +13272,7 @@
   "AI": "2026-12-07T21:30:37.631305+00:00",
   "Anime": "2026-12-07T22:15:26.290077+00:00",
   "Games": "2026-12-07T23:45:29.206093+00:00",
-  "Tech": "2026-12-07T23:30:33.365753+00:00"
+  "Tech": "2026-12-08T00:00:43.793573+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
