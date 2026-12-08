@@ -628,17 +628,6 @@
    "summary": "Google Authenticator version 5.2.2, released earlier today (November 30, 2026), crashes on launch for many iPhone and iPad, leaving them unable to access their two-factor authentication codes.",
    "title_ar": "إذا كنت تستخدم Google Authenticator على iPhone أو iPad، فتخطي التحديث الأخير"
   },
-  "9to5mac.com/2026/11/30/openais-dots-are-everything-siri-ai-should-and-could-be": {
-   "at": "2026-12-01T00:30:39.189083+00:00",
-   "title": "OpenAI’s dots are everything Siri AI should (and could) be",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/30/openais-dots-are-everything-siri-ai-should-and-could-be/",
-   "score": 1,
-   "sources": 1,
-   "summary": "9to5Mac is brought to you by Memoket : Memoket Gem is a 0.4 oz AI wearable that slots beside your Apple Watch.",
-   "title_ar": "نقاط OpenAI هي كل ما يجب (ويمكن) أن تكونه Siri AI"
-  },
   "9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface": {
    "at": "2026-12-01T04:45:29.894306+00:00",
    "title": "SpaceX gives Cursor a new name and faster interface",
@@ -5149,6 +5138,17 @@
    "summary": "It's been close to three years since No Man's Sky follow-up Light No Fire made its intriguing Game Awards debut, and we've seen nothing more of the promising planet simulator since then.",
    "title_ar": ""
   },
+  "eurogamer.net/overwatch-bethesda-fallout-collaboration": {
+   "at": "2026-12-08T00:45:28.096528+00:00",
+   "title": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
+   "score": 0,
+   "sources": 1,
+   "summary": "Overwatch is continuing its hot streak of unexpected collaborations, this time with an upcoming Fallout crossover that should be landing during the shooter's Season 6: Chasing Shadows.",
+   "title_ar": ""
+  },
   "eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date": {
    "at": "2026-12-04T16:30:37.401061+00:00",
    "title": "Two years after losing its developer and being indefinitely delayed, Prison Architect 2 resurfaces with a new release window - and yet another developer",
@@ -7040,6 +7040,17 @@
    "sources": 1,
    "summary": "Samsung has released the Android 17-based stable One UI 9 update for the Galaxy Tab S9 FE and Galaxy Tab S9 FE+.",
    "title_ar": ""
+  },
+  "gsmarena.com/samsung_now_has_to_pay_more_to_make_its_own_memory_chips-news-75806.php": {
+   "at": "2026-12-08T00:45:28.096528+00:00",
+   "title": "Samsung now has to pay more to make its own memory chips",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/samsung_now_has_to_pay_more_to_make_its_own_memory_chips-news-75806.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Surging memory prices have already made phones more expensive, and they've put smartphone shipments on course for a record drop this year.",
+   "title_ar": "سامسونغ باتت مجبرة على دفع تكاليف أعلى لإنتاج شرائح الذاكرة الخاصة بها"
   },
   "gsmarena.com/samsung_sets_the_date_for_its_next_big_tv_reveal_the_first_looks_starts_two_days_before_ces-news-75754.php": {
    "at": "2026-12-03T13:45:29.038373+00:00",
@@ -9637,6 +9648,17 @@
    "summary": "Get your best look yet.",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/rayman-legends-retold-cheat-code-unlocks-hidden-anti-ai-message": {
+   "at": "2026-12-08T00:45:28.096528+00:00",
+   "title": "Rayman Legends Retold Cheat Code Unlocks \"Hidden Anti-AI\" Message",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-cheat-code-unlocks-hidden-anti-ai-message",
+   "score": 0,
+   "sources": 1,
+   "summary": "\"Devs are people, and without devs, there are no games\".",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/resident-evil-requiem-feedback-reportedly-pushed-veronicas-release-date": {
    "at": "2026-12-07T12:00:50.295883+00:00",
    "title": "Resident Evil Requiem Feedback Reportedly Pushed Veronica's Release Date",
@@ -10317,6 +10339,17 @@
    "score": 0,
    "sources": 1,
    "summary": "That's 138 times he did not know something and 122 he did not recall.",
+   "title_ar": ""
+  },
+  "pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game": {
+   "at": "2026-12-08T00:45:28.096528+00:00",
+   "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The hidden message is unlocked with a complex cheat code and delivered via the text-to-speech accessibility feature.",
    "title_ar": ""
   },
   "pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos": {
@@ -13272,7 +13305,7 @@
   "AI": "2026-12-07T21:30:37.631305+00:00",
   "Anime": "2026-12-07T22:15:26.290077+00:00",
   "Games": "2026-12-08T00:30:34.553439+00:00",
-  "Tech": "2026-12-08T00:15:31.902111+00:00"
+  "Tech": "2026-12-08T00:45:28.096528+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
