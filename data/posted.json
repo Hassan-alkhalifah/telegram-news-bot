@@ -67,17 +67,6 @@
    "summary": "Everything is more expensive these days, and it looks like it’s going to cost you 50% more Play Points to redeem rewards, too. more…",
    "title_ar": "يبدو أن التضخم يؤثر على نقاط Google Play أيضاً"
   },
-  "9to5google.com/2026/12/01/one-ui-9-5-hands-on-samsung-video": {
-   "at": "2026-12-01T22:00:44.577064+00:00",
-   "title": "One UI 9.5 hands-on: Samsung is cooking right now [Video]",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/01/one-ui-9-5-hands-on-samsung-video/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The One UI 9.5 beta is in full swing, and while it’s much later than Google in bringing some enhancements on top of Android 17, it’s still adding an extensive volume of changes to Galaxy phones. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/01/pixel-11-hilight-priority-notifications": {
    "at": "2026-12-01T22:30:38.391441+00:00",
    "title": "Pixel 11 Pro HiLight getting ‘Priority notifications’ with Android 17 QPR3",
@@ -660,17 +649,6 @@
    "sources": 1,
    "summary": "As announced during this year’s WWDC, Apple will soon let developers offer subscriptions to groups of up to 100 people through the App Store, as well as volume subscriptions for businesses and…",
    "title_ar": "أبل تستعد لتوسع اشتراكات App Store لتشمل المجموعات والمنظمات"
-  },
-  "9to5mac.com/2026/12/01/apple-tv-just-added-lots-of-free-classic-movies-heres-everything-new": {
-   "at": "2026-12-01T22:00:44.577064+00:00",
-   "title": "Apple TV just added lots of free classic movies, here’s everything new",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/01/apple-tv-just-added-lots-of-free-classic-movies-heres-everything-new/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple TV has a fresh batch of classic movies now available for subscribers to stream for free, including popular titles like The Great Gatsby, Friends with Benefits, Titanic, and a lot more.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/01/bad-monkey-season-2-premiere-is-now-streaming-on-apple-tv": {
    "at": "2026-12-02T02:00:47.643658+00:00",
@@ -11034,17 +11012,6 @@
    "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
    "title_ar": "شركة البيانات الناشئة في مجال الذكاء الاصطناعي Eon تجمع 250 مليون دولار بقيمة سوقية تبلغ 7 مليارات دولار"
   },
-  "techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year": {
-   "at": "2026-12-01T22:00:44.577064+00:00",
-   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-   "score": 1,
-   "sources": 1,
-   "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-   "title_ar": "SpaceX تخطط لإطلاق رقائق بقيمة 19 مليار دولار إلى الفضاء كل عام"
-  },
   "techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch": {
    "at": "2026-12-01T23:45:30.239651+00:00",
    "title": "You can now use Claude by talking to your Apple Watch",
@@ -12970,6 +12937,17 @@
    "summary": "The House Select Committee on China accuses Nvidia of systematic negligence of U.S. national security concerns.",
    "title_ar": "لجنة في الكونغرس تدعي أن Nvidia أبرمت اتفاقاً سرياً مع الحزب الشيوعي الصيني"
   },
+  "tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues": {
+   "at": "2026-12-08T22:00:56.601506+00:00",
+   "title": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues",
+   "score": 2,
+   "sources": 1,
+   "summary": "Despite catching 56 B300 AI servers, 74 units worth hundreds of millions of dollars were successfully smuggled into China.",
+   "title_ar": "لائحة اتهام في تايوان تكشف عن توجيه 64 خادم Nvidia B300 عبر اليابان لتهريبها إلى الصين"
+  },
   "tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered": {
    "at": "2026-12-04T15:45:31.467172+00:00",
    "title": "Intel Foundry customers mulling equity investments, CFO reveals",
@@ -13338,7 +13316,7 @@
   "AI": "2026-12-08T21:45:26.936823+00:00",
   "Anime": "2026-12-08T19:45:30.284802+00:00",
   "Games": "2026-12-08T21:30:38.019551+00:00",
-  "Tech": "2026-12-08T21:00:42.914894+00:00"
+  "Tech": "2026-12-08T22:00:56.601506+00:00"
  },
  "digest_day": "2026-12-08",
  "weekly_day": "2026-12-04"
