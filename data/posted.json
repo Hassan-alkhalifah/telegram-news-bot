@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/11/30/google-pixel-watch-5-lte-cyber-monday-deal-2026": {
-   "at": "2026-12-01T05:15:28.397570+00:00",
-   "title": "The LTE Pixel Watch 5 just dropped another $100, and it still comes with 2 years of free data",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/11/30/google-pixel-watch-5-lte-cyber-monday-deal-2026/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Grab this Google Pixel Watch 5 LTE Cyber Monday deal for just $299 and get 2 years of free Google Fi data included with it. more…",
-   "title_ar": "ساعة Pixel Watch 5 المزودة بتقنية LTE تنخفض بمقدار 100 دولار إضافية، وما زالت تأتي مع عامين من البيانات المجانية"
-  },
   "9to5google.com/2026/12/01/android-17-qpr3-beta-5-everything-new": {
    "at": "2026-12-01T22:30:38.391441+00:00",
    "title": "Here’s everything new in Android 17 QPR3 Beta 5 [Gallery]",
@@ -573,6 +562,17 @@
    "summary": "Google Voice is gearing up for a long-overdue update, with the service picking up support for RCS based on recent code findings, and the latest updates only continue to build on that. more…",
    "title_ar": "Google Voice يواصل إضافة دعم تقنية RCS في التحديثات الأخيرة"
   },
+  "9to5google.com/2026/12/07/samsungs-galaxy-watch-9-deal": {
+   "at": "2026-12-08T05:15:32.594467+00:00",
+   "title": "Samsung’s Galaxy Watch 9 down to $254 before holidays, plus extras",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/07/samsungs-galaxy-watch-9-deal/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung’s newest Galaxy Watch normally sits at $379, but the current Galaxy Watch 9 deal brings it down to $254 with an additional $50 Samsung credit – a genuine steal. more…",
+   "title_ar": "ساعة Samsung من طراز Galaxy Watch 9 بسعر 254 دولاراً قبل العطلات مع إضافات أخرى"
+  },
   "9to5google.com/2026/12/07/xreal-auras-included-travel-case-is-a-perfect-cherry-on-top-for-the-android-xr-glasses": {
    "at": "2026-12-08T00:15:31.902111+00:00",
    "title": "Xreal Aura’s included travel case is a perfect cherry on top for the Android XR glasses",
@@ -583,17 +583,6 @@
    "sources": 1,
    "summary": "One handy travel case is included with every pair of Xreal Aura glasses, and it sells the purpose of the device absurdly well. more…",
    "title_ar": "حقيبة السفر المرفقة مع نظارات Xreal Aura هي اللمسة الأخيرة المثالية لنظارات Android XR"
-  },
-  "9to5mac.com/2026/11/30/apple-tv-comedy-from-ted-lasso-creator-hailed-as-tvs-funniest-show-in-return": {
-   "at": "2026-12-01T05:00:48.263219+00:00",
-   "title": "Apple TV comedy from Ted Lasso creator hailed as ‘TV’s funniest show’ in return",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/11/30/apple-tv-comedy-from-ted-lasso-creator-hailed-as-tvs-funniest-show-in-return/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple TV ( now only $6.99 for Cyber Monday ) debuts a new season of Bad Monkey this week from the co-creator of Ted Lasso and Shrinking, and critics call it a “must-see.” Here a roundup of the first…",
-   "title_ar": "مسلسل كوميدي من Apple TV لمبتكر Ted Lasso يُشادة به كأضحك برنامج تلفزيوني عند عودته"
   },
   "9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch": {
    "at": "2026-12-01T23:45:30.239651+00:00",
@@ -13382,7 +13371,7 @@
   "AI": "2026-12-07T21:30:37.631305+00:00",
   "Anime": "2026-12-08T04:15:41.756741+00:00",
   "Games": "2026-12-08T03:45:36.281745+00:00",
-  "Tech": "2026-12-08T05:00:47.475780+00:00"
+  "Tech": "2026-12-08T05:15:32.594467+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
