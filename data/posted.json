@@ -3224,6 +3224,17 @@
    "summary": "Film opens on March 26, 2027",
    "title_ar": ""
   },
+  "animenewsnetwork.com/news/2026-12-08/good-smile-company-partially-restores-account-logins-following-data-breach-of-online-store/.244566": {
+   "at": "2026-12-08T23:00:55.839501+00:00",
+   "title": "Good Smile Company Partially Restores Account Logins Following Data Breach of Online Store",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-08/good-smile-company-partially-restores-account-logins-following-data-breach-of-online-store/.244566",
+   "score": 1,
+   "sources": 1,
+   "summary": "Store reopens logins after unauthorized 3rd party gained access to users' information on October 23",
+   "title_ar": "شركة Good Smile Company تستعيد جزئياً عمليات تسجيل الدخول إلى الحسابات في أعقاب خرق بيانات متجرها الإلكتروني"
+  },
   "animenewsnetwork.com/news/2026-12-08/josemaru-short-anime-new-video-reveals-theme-song/.244587": {
    "at": "2026-12-08T11:45:31.918967+00:00",
    "title": "Josemaru Short Anime's New Video Reveals Theme Song",
@@ -8966,17 +8977,6 @@
    "summary": "Why wasn’t this in the original movie?",
    "title_ar": ""
   },
-  "kotaku.com/star-wars-starfighter-trailer-sparks-tons-of-questions-and-fan-theories-2001002175": {
-   "at": "2026-12-01T22:45:39.296946+00:00",
-   "title": "Star Wars: Starfighter Trailer Sparks Tons Of Questions And Fan Theories",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/star-wars-starfighter-trailer-sparks-tons-of-questions-and-fan-theories-2001002175",
-   "score": 0,
-   "sources": 1,
-   "summary": "Is Matt Smith a clone?",
-   "title_ar": ""
-  },
   "kotaku.com/state-of-decay-3-finally-has-an-early-access-release-date-six-years-after-being-announced-but-not-on-xbox-2001002654": {
    "at": "2026-12-02T17:00:47.862978+00:00",
    "title": "State Of Decay 3 Finally Has An Early Access Release Date Six Years After Being Announced, But Not On Xbox",
@@ -12024,17 +12024,6 @@
    "summary": "Mistral AI is applying the transformer architecture to vehicle physics.",
    "title_ar": "Mistral AI تطبق هندسة نماذج اللغات على فيزياء تصادم المركبات"
   },
-  "the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size": {
-   "at": "2026-12-01T22:45:39.296946+00:00",
-   "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Mistral Multimodal Embed, internally called Clipstral, is a new open embedding model from the French AI company that maps images, videos, and text into a shared vector space.",
-   "title_ar": "Mistral تطلق أول نموذج تضمين متعدد الوسائط مفتوح ينافس أنظمة تفوقه بستة أضعاف"
-  },
   "the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver": {
    "at": "2026-12-07T19:34:31.041131+00:00",
    "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
@@ -13347,7 +13336,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-08T22:30:39.665928+00:00",
-  "Anime": "2026-12-08T22:10:47.219653+00:00",
+  "Anime": "2026-12-08T23:00:55.839501+00:00",
   "Games": "2026-12-08T22:15:29.184260+00:00",
   "Tech": "2026-12-08T22:45:26.172373+00:00"
  },
