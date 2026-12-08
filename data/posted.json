@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/01/android-17-qpr3-beta-5-everything-new": {
-   "at": "2026-12-01T22:30:38.391441+00:00",
-   "title": "Here’s everything new in Android 17 QPR3 Beta 5 [Gallery]",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/01/android-17-qpr3-beta-5-everything-new/",
-   "score": 0,
-   "sources": 1,
-   "summary": "After a quiet release last month, Android 17 QPR3 Beta 5 is here as a slightly more substantial update. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/01/glasses-app-from-google": {
    "at": "2026-12-02T02:30:33.411568+00:00",
    "title": "‘Glasses app from Google’ companion released on Android and iOS",
@@ -66,17 +55,6 @@
    "sources": 1,
    "summary": "Everything is more expensive these days, and it looks like it’s going to cost you 50% more Play Points to redeem rewards, too. more…",
    "title_ar": "يبدو أن التضخم يؤثر على نقاط Google Play أيضاً"
-  },
-  "9to5google.com/2026/12/01/pixel-11-hilight-priority-notifications": {
-   "at": "2026-12-01T22:30:38.391441+00:00",
-   "title": "Pixel 11 Pro HiLight getting ‘Priority notifications’ with Android 17 QPR3",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/01/pixel-11-hilight-priority-notifications/",
-   "score": 0,
-   "sources": 1,
-   "summary": "After QPR2 added Google Messages and WhatsApp support, Android 17 QPR3 Beta 5 today introduced “Priority notifications.” more…",
-   "title_ar": ""
   },
   "9to5google.com/2026/12/02/android-17-december-pixel-update": {
    "at": "2026-12-02T19:30:36.975805+00:00",
@@ -7052,17 +7030,6 @@
    "summary": "Today a new leak has detailed the rumored specs and Greek prices for Samsung's upcoming Galaxy S27 series.",
    "title_ar": ""
   },
-  "gsmarena.com/samsung_galaxy_tab_s9_fe_tab_s9_fe_plus_one_ui_9_update-news-75712.php": {
-   "at": "2026-12-01T22:15:30.340070+00:00",
-   "title": "Samsung Galaxy Tab S9 FE and Tab S9 FE+ receive One UI 9 update",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/samsung_galaxy_tab_s9_fe_tab_s9_fe_plus_one_ui_9_update-news-75712.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Samsung has released the Android 17-based stable One UI 9 update for the Galaxy Tab S9 FE and Galaxy Tab S9 FE+.",
-   "title_ar": ""
-  },
   "gsmarena.com/samsung_now_has_to_pay_more_to_make_its_own_memory_chips-news-75806.php": {
    "at": "2026-12-08T00:45:28.096528+00:00",
    "title": "Samsung now has to pay more to make its own memory chips",
@@ -7712,6 +7679,17 @@
    "summary": "Inde Navarrette revealed that she played GTA 6 to help herself “calm down” in the lead-up to the Golden Globes nominees getting revealed.",
    "title_ar": "النجمة Inde Navarrette تكشف أنها لعبت GTA 6 لـ \"تهدئة أعصابها\" قبل ترشيحها لجوائز Golden Globes"
   },
+  "ign.com/articles/playstation-gives-publishers-until-december-1-2027-to-submit-orders-for-physical-game-discs": {
+   "at": "2026-12-08T22:30:39.665928+00:00",
+   "title": "PlayStation Gives Publishers Until December 1, 2027 to Submit Orders for Physical Game Discs",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/playstation-gives-publishers-until-december-1-2027-to-submit-orders-for-physical-game-discs",
+   "score": 0,
+   "sources": 1,
+   "summary": "Sony has reportedly given game developers until December 1, 2027 to submit their orders for physical discs before ending production in early 2028.",
+   "title_ar": ""
+  },
   "ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms": {
    "at": "2026-12-06T18:15:37.389229+00:00",
    "title": "Power Rangers: Battle for the Grid Suddenly Delisting Across All Platforms",
@@ -8085,17 +8063,6 @@
    "sources": 1,
    "summary": "Music makes a huge difference in the ambiance of a game.",
    "title_ar": ""
-  },
-  "insider-gaming.com/gta-6-nonlethal-run-confirmed": {
-   "at": "2026-12-01T22:30:38.391441+00:00",
-   "title": "GTA 6 Nonlethal Run Confirmed to Be Possible",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://insider-gaming.com/gta-6-nonlethal-run-confirmed/",
-   "score": 2,
-   "sources": 1,
-   "summary": "GTA 6 has plenty of violent action, but a player just proved you can finish everything completely nonlethal along the way.",
-   "title_ar": "تأكيد إمكانية إنهاء GTA 6 دون أي قتلى"
   },
   "insider-gaming.com/gta-6-npc-depth-rockstar-confirms": {
    "at": "2026-12-03T12:45:34.099510+00:00",
@@ -11672,6 +11639,17 @@
    "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on…",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500": {
+   "at": "2026-12-08T22:30:39.665928+00:00",
+   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+   "score": 1,
+   "sources": 1,
+   "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+   "title_ar": "حقيقة ممتعة: شركة Nvidia تحل محل Enron في مؤشر S&P 500"
+  },
   "techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives": {
    "at": "2026-12-08T16:45:29.036257+00:00",
    "title": "Nori launches an AI agent to help families manage their everyday lives",
@@ -12343,17 +12321,6 @@
    "summary": "Four years after the debut of the photography-focused X-T5, Fujifilm announced the X-T6 today with a newly developed 40.2-megapixel sensor that uses a color filter featuring white pixels.",
    "title_ar": "كاميرا Fujifilm الجديدة X-T6 تأتي بمستشعر مُحدث يحتوي على بكسل بيضاء تحسن التركيز التلقائي"
   },
-  "theverge.com/tech/1048416/google-ai-training-settings-search-history": {
-   "at": "2026-12-01T22:30:38.391441+00:00",
-   "title": "Google will allow you to opt out of AI training without losing your search history",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch.",
-   "title_ar": ""
-  },
   "theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries": {
    "at": "2026-12-02T12:30:37.059348+00:00",
    "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
@@ -12739,17 +12706,6 @@
    "summary": "Intel marks a Hyper-Threading erratum on 12th, 13th and 14th Gen Core and some Core Ultra CPUs as “No Fix.”",
    "title_ar": ""
   },
-  "tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january": {
-   "at": "2026-12-01T22:30:38.391441+00:00",
-   "title": "Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/pc-components/cpus/intel-teases-next-gen-nova-lake-cpus-as-intel-core-ultra-series-4-chips-are-arriving-soon-expected-to-be-revealed-in-january",
-   "score": 0,
-   "sources": 1,
-   "summary": "Intel teased its next-gen Nova Lake CPUs, branding them Core Ultra Series 4 and saying that they'll be \"arriving soon.\"",
-   "title_ar": ""
-  },
   "tomshardware.com/pc-components/cpus/intel-upgrades-bundle-cpu-coolers-for-14th-gen-cpus-new-rh3-and-rm3-stock-coolers-surface-ahead-of-expected-raptor-lake-next-reveal-next-year": {
    "at": "2026-12-02T01:15:27.571462+00:00",
    "title": "Intel upgrades bundled CPU coolers for 14th-Gen CPUs",
@@ -12815,17 +12771,6 @@
    "sources": 1,
    "summary": "New open-source Linux Nvidia driver unlocks hidden performance and features, including a 26% VRAM bandwidth boost on Tesla V100 cards, inter-card comms, and full telemetry",
    "title_ar": "برنامج تشغيل Nvidia لبطاقات الرسوميات على Linux مفتوح المصدر الجديد يطلق العنان لأداء وميزات مخفية"
-  },
-  "tomshardware.com/pc-components/motherboards/msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-reveal-confirming-lga-1954-branding-motherboard-showcases-2l-ilm-double-cpu-retention-arm-design": {
-   "at": "2026-12-01T22:15:30.340070+00:00",
-   "title": "MSI teases new Z990 motherboard ahead of Intel Nova Lake CPU reveal, confirming LGA 1954 branding",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/motherboards/msi-teases-new-z990-motherboard-ahead-of-intel-nova-lake-cpu-reveal-confirming-lga-1954-branding-motherboard-showcases-2l-ilm-double-cpu-retention-arm-design",
-   "score": 2,
-   "sources": 1,
-   "summary": "MSI teased its MAG Z990 TOMAHAWK WIFI7, with a bonus teaser within the video of a TOMAHAWK TI in white.",
-   "title_ar": "شركة MSI تشوق للوحة أم جديدة من طراز Z990 قبل الكشف عن معגלات Intel Nova Lake، مؤكدة تسمية LGA 1954"
   },
   "tomshardware.com/pc-components/ssds/best-buy-accused-of-taking-4tb-samsung-ssd-during-laptop-warranty-repair-customer-files-police-report-over-missing-hardware": {
    "at": "2026-12-05T21:45:30.500122+00:00",
@@ -13368,7 +13313,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-08T21:45:26.936823+00:00",
+  "AI": "2026-12-08T22:30:39.665928+00:00",
   "Anime": "2026-12-08T22:10:47.219653+00:00",
   "Games": "2026-12-08T22:15:29.184260+00:00",
   "Tech": "2026-12-08T22:00:56.601506+00:00"
