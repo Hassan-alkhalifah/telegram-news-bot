@@ -573,6 +573,17 @@
    "summary": "Google surprised everyone last year by adding support for Apple’s AirDrop to Quick Share on select Android devices, opening the door to wireless iPhone and Mac sharing.",
    "title_ar": "Google توسع نطاق دعم AirDrop على Android، وهو متاح الآن على أكثر من 70 جهازاً"
   },
+  "9to5google.com/2026/12/08/gemini-notebook-redesign": {
+   "at": "2026-12-08T19:00:44.047452+00:00",
+   "title": "Gemini Notebook for Android gets Neural Expressive redesign & ‘Comics’ generation",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Gemini Notebook on Android has been redesigned with Neural Expressive to match the Gemini app, while Nano Banana 3 today brings a comics generator. more…",
+   "title_ar": ""
+  },
   "9to5google.com/2026/12/08/motorola-razr-flex-gets-leaked-again-with-fast-charging-and-a-stylus-support": {
    "at": "2026-12-08T16:30:37.362345+00:00",
    "title": "Motorola Razr Flex gets leaked again with fast charging and stylus support",
@@ -12090,6 +12101,17 @@
    "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House…",
    "title_ar": "تقارير تفيد بأن ترامب استخدم تسوية TikTok لتمويل مشاريع القوس وقاعة الاحتفالات في واشنطن"
   },
+  "theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": {
+   "at": "2026-12-08T19:00:44.047452+00:00",
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "score": 1,
+   "sources": 1,
+   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he…",
+   "title_ar": "مايكروسوفت تقول إن \"البشرية فقدت السيطرة\" على الذكاء الاصطناعي، وقد حان الوقت لفعل حيال ذلك"
+  },
   "theverge.com/streaming/1049530/youtube-tv-price-increase": {
    "at": "2026-12-03T17:45:31.391723+00:00",
    "title": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
@@ -13137,7 +13159,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-08T18:15:32.590619+00:00",
+  "AI": "2026-12-08T19:00:44.047452+00:00",
   "Anime": "2026-12-08T18:45:29.653299+00:00",
   "Games": "2026-12-08T18:45:29.653299+00:00",
   "Tech": "2026-12-08T18:30:36.544996+00:00"
