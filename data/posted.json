@@ -4918,6 +4918,17 @@
    "summary": "\"The parties were unable to reach agreement on price and other terms.\"",
    "title_ar": ""
   },
+  "engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd": {
+   "at": "2026-12-08T05:30:35.135020+00:00",
+   "title": "Intel's rumored 52-core CPU could beat AMD at its own game",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2338132/intel-new-rumored-52-core-cpu-beat-amd/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Rumors about Intel's Nova Lake desktop chips are heating up ahead of CES, and the leaked specs have PC gamers wondering what AMD will do next.",
+   "title_ar": "معالجات Intel المزعومة ذات الـ 52 نواة قد تتفوق على AMD في ملعبها الخاص"
+  },
   "engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people": {
    "at": "2026-12-07T20:00:40.447437+00:00",
    "title": "Last week's DoorDash data breach reportedly impacted more than 273 million people",
@@ -6742,6 +6753,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Google has announced its latest December Android Drop, bringing seven new features to Android devices.",
+   "title_ar": ""
+  },
+  "gsmarena.com/heres_a_look_at_samsungs_upcoming_dynamic_island-news-75807.php": {
+   "at": "2026-12-08T05:30:35.135020+00:00",
+   "title": "Here's a look at Samsung's upcoming Dynamic Island",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/heres_a_look_at_samsungs_upcoming_dynamic_island-news-75807.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Back in November, Samsung was spotted testing a redesigned version of Live Notifications in One UI 9.5 that looks a lot like Apple's Dynamic Island.",
    "title_ar": ""
   },
   "gsmarena.com/heres_the_coloros_17_december_rollout_schedule_for_oppo_oneplus_and_realme-news-75777.php": {
@@ -13371,7 +13393,7 @@
   "AI": "2026-12-07T21:30:37.631305+00:00",
   "Anime": "2026-12-08T04:15:41.756741+00:00",
   "Games": "2026-12-08T03:45:36.281745+00:00",
-  "Tech": "2026-12-08T05:15:32.594467+00:00"
+  "Tech": "2026-12-08T05:30:35.135020+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
