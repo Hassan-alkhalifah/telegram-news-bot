@@ -4203,6 +4203,17 @@
    "summary": "Onee-chan no Midori-kun live-action film debuts in fifth",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/8/magical-buffs-the-support-caster-is-stronger-than-he-realized-anime-mori-calliope-ending-theme-song-trailer": {
+   "at": "2026-12-08T03:00:46.739302+00:00",
+   "title": "Magical Buffs: The Support Caster is Stronger Than He Realized! Anime Previews Mori Calliope Ending Theme Song in New Trailer",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/8/magical-buffs-the-support-caster-is-stronger-than-he-realized-anime-mori-calliope-ending-theme-song-trailer",
+   "score": 0,
+   "sources": 1,
+   "summary": "Crunchyroll will stream the fantasy series as it airs",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/quizzes/2026/12/7/anime-crosswords-puzzles-vol-84": {
    "at": "2026-12-07T15:00:49.823025+00:00",
    "title": "Crunchyroll News Puzzles Vol. 84: Deceit Receipts and Double Triple Stacks",
@@ -6579,17 +6590,6 @@
    "summary": "Apple stopped offering leather accessories in 2023 as part of a wider environmental push, replacing them with FineWoven, a material that scratched easily and didn't hold up well over time.",
    "title_ar": ""
   },
-  "gsmarena.com/apple_responds_to_uks_authorities_over_opening_its_nfc_payments_to_other_competitors-news-75703.php": {
-   "at": "2026-12-01T02:45:36.881758+00:00",
-   "title": "Apple responds to UK's authorities over opening its NFC payments to other competitors",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/apple_responds_to_uks_authorities_over_opening_its_nfc_payments_to_other_competitors-news-75703.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "After the EU forced Apple to open up its NFC payment system to third-party banking apps, the UK's Competition and Markets Authority (CMA) is trying to do the same.",
-   "title_ar": "Apple ترد على السلطات البريطانية بشأن فتح مدفوعات NFC أمام المنافسين الآخرين"
-  },
   "gsmarena.com/apple_revamps_music_replay_for_2026_apple_podcasts_starts_its_own_replay-news-75718.php": {
    "at": "2026-12-01T15:30:34.055503+00:00",
    "title": "Apple revamps Music Replay for 2026, Apple Podcasts starts its own Replay",
@@ -7359,17 +7359,6 @@
    "sources": 1,
    "summary": "While next week's Game Awards and our own IGN awards are where we're going to see the biggest games of the year get their due, Apple holds its own App Store awards every year, and the company has…",
    "title_ar": ""
-  },
-  "ign.com/articles/blizzard-announces-holly-longdale-to-lead-new-development-team-teasing-world-of-warcraft-expanding-universe": {
-   "at": "2026-12-01T03:00:45.396338+00:00",
-   "title": "Blizzard Announces Holly Longdale to Lead New Development Team, Teasing World of Warcraft Expanding Universe",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/blizzard-announces-holly-longdale-to-lead-new-development-team-teasing-world-of-warcraft-expanding-universe",
-   "score": 2,
-   "sources": 1,
-   "summary": "Just a little under a month after WoW Forever launched, former executive producer and vice president of World of Warcraft Holly Longdale has started a new role, leading \"Franchise Development &…",
-   "title_ar": "Blizzard تعين Holly Longdale لرقابة فريق تطوير جديد وتلمح لتوسع عالم World of Warcraft"
   },
   "ign.com/articles/blizzcon-is-skipping-2027-will-return-in-2028": {
    "at": "2026-12-07T19:34:31.041131+00:00",
@@ -8954,6 +8943,17 @@
    "sources": 1,
    "summary": "Stephen Gillett was the CEO at Verily Health and a Discord board member",
    "title_ar": ""
+  },
+  "kotaku.com/valve-has-shut-down-portal-2-co-op-matchmaking-2001005522": {
+   "at": "2026-12-08T03:00:46.739302+00:00",
+   "title": "Valve Has Mysteriously Shut Down Portal 2 Matchmaking",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://kotaku.com/valve-has-shut-down-portal-2-co-op-matchmaking-2001005522",
+   "score": 2,
+   "sources": 1,
+   "summary": "'Find a Partner' has been taken offline for the moment possibly because of a rumored remote code execution exploit",
+   "title_ar": "شركة Valve تعطل نظام المطابقة للعبة Portal 2 بشكل غامض"
   },
   "kotaku.com/wolverine-free-december-update-permadeath-boss-rush-2001004226": {
    "at": "2026-12-04T18:15:30.017181+00:00",
@@ -13348,7 +13348,7 @@
  "topic_last_posted": {
   "AI": "2026-12-07T21:30:37.631305+00:00",
   "Anime": "2026-12-08T02:30:38.755727+00:00",
-  "Games": "2026-12-08T02:15:26.557429+00:00",
+  "Games": "2026-12-08T03:00:46.739302+00:00",
   "Tech": "2026-12-08T02:45:29.578970+00:00"
  },
  "digest_day": "2026-12-07",
