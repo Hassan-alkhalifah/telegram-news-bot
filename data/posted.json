@@ -12123,6 +12123,17 @@
    "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve.",
    "title_ar": "تتعاون شركتا الذكاء الاصطناعي المنافستان Anthropic و OpenAI لمعرفة متى تصبح النماذج الجديدة قوية للغاية وبسرعة كبيرة"
   },
+  "the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity": {
+   "at": "2026-12-08T09:00:43.808837+00:00",
+   "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Suno is rolling out new transparency features over the coming weeks.",
+   "title_ar": ""
+  },
   "the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists": {
    "at": "2026-12-05T14:15:28.345546+00:00",
    "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
@@ -13300,6 +13311,17 @@
    "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
    "title_ar": ""
   },
+  "wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing": {
+   "at": "2026-12-08T09:00:43.808837+00:00",
+   "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing.",
+   "title_ar": "باحث سابق في Anthropic يريد إصلاح اختبارات الأمان المعطلة في الذكاء الاصطناعي"
+  },
   "wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race": {
    "at": "2026-12-01T23:15:26.977258+00:00",
    "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
@@ -13357,7 +13379,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-07T21:30:37.631305+00:00",
+  "AI": "2026-12-08T09:00:43.808837+00:00",
   "Anime": "2026-12-08T04:15:41.756741+00:00",
   "Games": "2026-12-08T06:30:37.376476+00:00",
   "Tech": "2026-12-08T06:00:56.204591+00:00"
