@@ -7228,17 +7228,6 @@
    "summary": "The vivo V80 FE, which debuted in the Philippines recently, is also expected to launch in India soon.",
    "title_ar": "تسريبات تشير إلى إطلاق هاتف vivo V80 FE في الهند بلون Canyon Red الجديد"
   },
-  "gsmarena.com/vivo_x500_e_listed_online_complete_specs_and_design_revealed-news-75708.php": {
-   "at": "2026-12-01T06:15:32.273043+00:00",
-   "title": "vivo X500 E listed online, complete specs and design revealed",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/vivo_x500_e_listed_online_complete_specs_and_design_revealed-news-75708.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Recently, third-party cases for the rumored vivo X500 E appeared on Amazon Italy, suggesting that the phone could be a rebranded vivo V80.",
-   "title_ar": "رصد هاتف vivo X500 E على الإنترنت مع الكشف عن المواصفات الكاملة والتصميم"
-  },
   "gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php": {
    "at": "2026-12-05T15:15:26.334578+00:00",
    "title": "WhatsApp third-party group chats announced in Europe by Meta",
@@ -8613,6 +8602,17 @@
    "sources": 1,
    "summary": "‘I just want to live as happily as I can and video gaming is how I do that’",
    "title_ar": ""
+  },
+  "kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709": {
+   "at": "2026-12-08T06:30:37.376476+00:00",
+   "title": "Ex-Blizzard Veteran’s Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709",
+   "score": 2,
+   "sources": 1,
+   "summary": "Arkheron bids early fans an early goodbye",
+   "title_ar": "لعبة باتل رويال متساوي القياسات لمخضرم سابق في Blizzard تُغلق أبوابها بعد 35 يوماً فقط من إطلاقها، إثر جمع 80 مليون دولار وست سنوات من التطوير"
   },
   "kotaku.com/fans-are-playing-gta-6-like-a-dress-up-game-thanks-to-a-new-website-2001002738": {
    "at": "2026-12-04T23:45:26.191148+00:00",
@@ -13414,7 +13414,7 @@
  "topic_last_posted": {
   "AI": "2026-12-07T21:30:37.631305+00:00",
   "Anime": "2026-12-08T04:15:41.756741+00:00",
-  "Games": "2026-12-08T03:45:36.281745+00:00",
+  "Games": "2026-12-08T06:30:37.376476+00:00",
   "Tech": "2026-12-08T06:00:56.204591+00:00"
  },
  "digest_day": "2026-12-07",
