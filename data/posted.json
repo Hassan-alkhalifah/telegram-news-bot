@@ -1541,6 +1541,17 @@
    "summary": "Xbox confirmed today that it is rolling out support for Apple and Google accounts, giving new users two additional ways to create an Xbox profile.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more": {
+   "at": "2026-12-08T15:45:27.520191+00:00",
+   "title": "Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple updated its Self Service Repair Store today with parts and tools for multiple products, including peripherals such as the Magic Keyboard and Magic Trackpad, as well as the A20 iPad mini, the…",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/08/apple-opens-first-european-developer-center-with-research-facility-to-follow": {
    "at": "2026-12-08T13:00:45.778607+00:00",
    "title": "Apple opens first European Developer Center, with research facility to follow",
@@ -5610,6 +5621,17 @@
    "sources": 3,
    "summary": "Twitch CEO Dan Clancy is stepping down after almost four years leading the streaming platform, bringing an end to his seven-year tenure at the company.",
    "title_ar": "الCEO لـ Twitch، Dan Clancy، يعلن عن مغادرة مفاجئة"
+  },
+  "gamespot.com/articles/unexpected-sequel-inspired-by-left-4-dead-leaks-ahead-of-the-game-awards": {
+   "at": "2026-12-08T15:45:27.520191+00:00",
+   "title": "This Left 4 Dead Spiritual Successor Might Be Back For More Blood",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/unexpected-sequel-inspired-by-left-4-dead-leaks-ahead-of-the-game-awards/",
+   "score": 0,
+   "sources": 1,
+   "summary": "It appears Back 4 Blood --a spiritual successor of sorts to Left 4 Dead--is getting a sequel, as evidence for the unannounced game has arrived just before The Game Awards .",
+   "title_ar": ""
   },
   "gamespot.com/articles/why-this-totally-unrealistic-gta-6-feature-is-in-the-game": {
    "at": "2026-12-07T17:15:31.924463+00:00",
@@ -12266,6 +12288,17 @@
    "summary": "Life360 is launching an Apple Watch app in the US, allowing parents to track their kids if they don't have a smartphone.",
    "title_ar": "تطبيق Life360 الجديد لساعة Apple Watch يتتبع الأطفال الذين لا يملكون هاتفا ذكيا"
   },
+  "theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr": {
+   "at": "2026-12-08T15:45:27.520191+00:00",
+   "title": "Amazon’s testing delivery robots that will carry packages to your door",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+   "score": 3,
+   "sources": 2,
+   "summary": "Amazon already uses drones to deliver packages to customers' yards, but the company is now field testing a four-legged robot that brings packages from a vehicle parked on the curb to a home's front…",
+   "title_ar": "أمازون تختبر روبوتات توصيل لنقل الطرود إلى باب منزلك"
+  },
   "theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence": {
    "at": "2026-12-04T00:30:46.359277+00:00",
    "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
@@ -12496,6 +12529,17 @@
    "sources": 1,
    "summary": "It only needs a few seconds of audio to figure out what's on your screen.",
    "title_ar": "باحث يكشف كيف تقوم تلفزيونات Hisense الذكية برصد بصمات ما تشاهده كل 2.7 ثانية، بدءاً من ألعاب PS5 وحتى Google TV"
+  },
+  "tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire": {
+   "at": "2026-12-08T15:45:27.520191+00:00",
+   "title": "AI delivery robots with guns shoot a door-blocking protester in 21 of 30 simulated delivery runs",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire",
+   "score": 0,
+   "sources": 1,
+   "summary": "Recent research indicates that some AIs refuse to let things like human life get in the way of being able to complete their set tasks.",
+   "title_ar": ""
   },
   "tomshardware.com/tech-industry/artificial-intelligence/chinese-satellite-firm-used-16-nvidia-a800-gpus-to-train-military-spotting-ai-before-selling-a-satellite-to-iran-tehran-used-it-to-target-u-s-bases-in-saudi-arabia-and-jordan": {
    "at": "2026-12-04T10:30:39.222195+00:00",
@@ -12986,7 +13030,7 @@
   "AI": "2026-12-08T14:30:38.405854+00:00",
   "Anime": "2026-12-08T15:00:50.339567+00:00",
   "Games": "2026-12-08T15:30:36.680598+00:00",
-  "Tech": "2026-12-08T15:15:28.705729+00:00"
+  "Tech": "2026-12-08T15:45:27.520191+00:00"
  },
  "digest_day": "2026-12-07",
  "weekly_day": "2026-12-04"
