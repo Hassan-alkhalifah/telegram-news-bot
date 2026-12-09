@@ -529,6 +529,17 @@
    "summary": "As rumored, Samsung is preparing to bring its own take on Apple’s Dynamic Island feature in One UI 9.5 and, now, a hands-on leak shows off how it works. more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/09/gemini-agent-google-workspace": {
+   "at": "2026-12-09T14:45:27.596538+00:00",
+   "title": "‘Gemini agent’ and ‘minis’ for business are coming to Google Workspace",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google Cloud in October announced “Gemini agent” as a universal enterprise agent.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance": {
    "at": "2026-12-03T04:15:41.840970+00:00",
    "title": "Apple and other tech giants back US government’s new encryption guidance",
@@ -4214,6 +4225,17 @@
    "summary": "Sequel now set to launch on July 22, 2027",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/9/golden-kamuy-anime-runaway-train-arc-theatrical-run-tv-special": {
+   "at": "2026-12-09T14:45:27.596538+00:00",
+   "title": "Golden Kamuy Anime Runaway Train Arc Confirms Theatrical Run, TV Special",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://crunchyroll.com/news/latest/2026/12/9/golden-kamuy-anime-runaway-train-arc-theatrical-run-tv-special",
+   "score": 1,
+   "sources": 1,
+   "summary": "Plus, two key visuals and a teaser trailer",
+   "title_ar": "أنمي Golden Kamuy وقوس القطار الهارب يؤكد عرضاً سينمائياً وحلقة خاصة تلفزيونية"
+  },
   "crunchyroll.com/news/latest/2026/12/9/rascal-does-not-dream-of-a-dear-friend-anime-film-franchise-highest-box-office-gross": {
    "at": "2026-12-09T01:30:34.561967+00:00",
    "title": "Rascal Does Not Dream of a Dear Friend Anime Film Scores Franchise's Highest Box Office Gross",
@@ -4355,17 +4377,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Creators who don't disclose AI use will have their reach reduced on Facebook and Instagram.",
-   "title_ar": ""
-  },
-  "engadget.com/2333368/facebook-adds-messenger-support-to-carplay": {
-   "at": "2026-12-02T14:30:37.476544+00:00",
-   "title": "Facebook adds Messenger support to CarPlay",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2333368/facebook-adds-messenger-support-to-carplay/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Meta just boosted your CarPlay communications options with the addition of Facebook Messenger.",
    "title_ar": ""
   },
   "engadget.com/2333660/think-mac-hacked-take-these-steps-immediately": {
@@ -6226,17 +6237,6 @@
    "sources": 1,
    "summary": "Sony Interactive Entertainment Japan Asia has announced the winners of PlayStation Partner Awards 2026 Japan …",
    "title_ar": "الإعلان عن الفائزين بجوائز PlayStation Partner Awards 2026 في اليابان وآسيا"
-  },
-  "gematsu.com/2026/12/pokemon-pokopia-dlc-expansion-pass-part-2-dazzling-decorations-details-new-features-version-3-0-0-update": {
-   "at": "2026-12-02T14:30:37.476544+00:00",
-   "title": "Pokemon Pokopia DLC ‘Expansion Pass Part 2: Dazzling Decorations’ details new features, version 3.0.0 update",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gematsu.com/2026/12/pokemon-pokopia-dlc-expansion-pass-part-2-dazzling-decorations-details-new-features-version-3-0-0-update",
-   "score": 4,
-   "sources": 2,
-   "summary": "Publisher The Pokemon Company and developers Game Freak and Koei Tecmo have released a new …",
-   "title_ar": "تفاصيل الميزات الجديدة وتحديث الإصدار 3.0.0 لإضافة لعبة Pokemon Pokopia المحملة Expansion Pass Part 2: Dazzling Decorations"
   },
   "gematsu.com/2026/12/post-apocalyptic-action-adventure-game-perfect-hosts-announced-for-consoles-pc": {
    "at": "2026-12-03T23:15:30.856039+00:00",
@@ -9687,17 +9687,6 @@
    "topic": "Games",
    "status": "duplicate",
    "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-dazzling-decoration-dlc-introduces-galcremie",
-   "score": 0,
-   "sources": 1,
-   "summary": "Another newbie.",
-   "title_ar": ""
-  },
-  "nintendolife.com/news/2026/12/pokemon-pokopia-dazzling-decoration-dlc-trailer-introduces-galcremie": {
-   "at": "2026-12-02T14:30:37.476544+00:00",
-   "title": "Pokémon Pokopia 'Dazzling Decoration' DLC Trailer Introduces 'Galcremie'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-dazzling-decoration-dlc-trailer-introduces-galcremie",
    "score": 0,
    "sources": 1,
    "summary": "Another newbie.",
@@ -13479,7 +13468,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-09T13:15:32.654173+00:00",
-  "Anime": "2026-12-09T11:15:27.103074+00:00",
+  "Anime": "2026-12-09T14:45:27.596538+00:00",
   "Games": "2026-12-09T12:45:31.027025+00:00",
   "Tech": "2026-12-09T14:30:37.085635+00:00"
  },
