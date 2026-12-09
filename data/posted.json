@@ -1,28 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/01/google-translate-redesign-icon": {
-   "at": "2026-12-02T04:00:42.717988+00:00",
-   "title": "Google Translate rolling out floating bottom bar redesign and new icon",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/01/google-translate-redesign-icon/",
-   "score": 0,
-   "sources": 1,
-   "summary": "In addition to the gradient icon , Google Translate for Android is rolling out a redesign that adds floating bottom bar navigation. more…",
-   "title_ar": ""
-  },
-  "9to5google.com/2026/12/01/looks-like-inflation-is-hitting-the-google-play-store-too": {
-   "at": "2026-12-02T04:00:42.717988+00:00",
-   "title": "Looks like inflation is hitting Google Play Points, too",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/01/looks-like-inflation-is-hitting-the-google-play-store-too/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Everything is more expensive these days, and it looks like it’s going to cost you 50% more Play Points to redeem rewards, too. more…",
-   "title_ar": "يبدو أن التضخم يؤثر على نقاط Google Play أيضاً"
-  },
   "9to5google.com/2026/12/02/android-17-december-pixel-update": {
    "at": "2026-12-02T19:30:36.975805+00:00",
    "title": "Android 17 December update rolling out with eight Pixel fixes",
@@ -6700,6 +6678,17 @@
    "summary": "Google took everyone by surprise by announcing the release of Android 18 Beta 1, internally codenamed \"daifuku.\" Google says this build kicks off its bi-weekly Android 18 Beta release cycle, running…",
    "title_ar": ""
   },
+  "gsmarena.com/google_launches_nano_banana_3_with_precise_object_editing_and_layered_images-news-75823.php": {
+   "at": "2026-12-09T04:00:44.936742+00:00",
+   "title": "Google launches Nano Banana 3 with precise object editing and layered images",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/google_launches_nano_banana_3_with_precise_object_editing_and_layered_images-news-75823.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google last updated its Nano Banana image model back in October with Nano Banana 2.1, and the company has been bringing the AI image generator to more of its products throughout the year.",
+   "title_ar": ""
+  },
   "gsmarena.com/google_rolls_out_gemini_4_live_with_faster_replies_and_live_translation-news-75747.php": {
    "at": "2026-12-03T06:45:28.835054+00:00",
    "title": "Google rolls out Gemini 4 Live with faster replies and live translation",
@@ -11815,6 +11804,17 @@
    "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
    "title_ar": "الولايات المتحدة تتهم 3 رجال بتحويل مسار وحدات معالجة الرسوميات من Nvidia لبيعها إلى Megaspeed"
   },
+  "techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027": {
+   "at": "2026-12-09T04:00:44.936742+00:00",
+   "title": "Vevo is shutting down in 2027",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
+   "title_ar": "Vevo سيغلق أبوابه في عام 2027"
+  },
   "technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": {
    "at": "2026-12-07T12:00:50.295883+00:00",
    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
@@ -13426,7 +13426,7 @@
   "AI": "2026-12-09T01:15:25.685155+00:00",
   "Anime": "2026-12-09T01:30:34.561967+00:00",
   "Games": "2026-12-09T03:30:38.893223+00:00",
-  "Tech": "2026-12-09T03:45:31.421392+00:00"
+  "Tech": "2026-12-09T04:00:44.936742+00:00"
  },
  "digest_day": "2026-12-08",
  "weekly_day": "2026-12-04"
