@@ -4379,17 +4379,6 @@
    "summary": "There's a lot to like about One UI, including its sleek interface and exclusive features, but there are still some pain points Samsung should address.",
    "title_ar": "إليك الجوانب التي لا تزال تحتاج إلى تحسين في واجهة One UI من Samsung"
   },
-  "engadget.com/2332757/hackers-breached-a-canadian-government-permit-system": {
-   "at": "2026-12-02T03:15:26.933702+00:00",
-   "title": "Hackers breached a Canadian government permit system",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The Global Affairs Canada platform handles permissions for military goods and tech.",
-   "title_ar": "قراصنة يخترقون نظام تصاريح حكومياً كنديّاً"
-  },
   "engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier": {
    "at": "2026-12-02T15:15:34.263510+00:00",
    "title": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
@@ -11782,6 +11771,17 @@
    "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
    "title_ar": "Nvidia تستمر في معرفة معلومات حول تحويل مسار الرقاقات من خلال الصحفيين"
   },
+  "techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round": {
+   "at": "2026-12-09T03:15:28.654153+00:00",
+   "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+   "title_ar": "شركة الروبوتات الناشئة Mecka تجمع 126 مليون دولار بقيمة سوقية تبلغ 1.4 مليار دولار بعد شهرين فقط من جولتها السابقة"
+  },
   "techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work": {
    "at": "2026-12-08T15:15:28.705729+00:00",
    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
@@ -13404,7 +13404,7 @@
   "AI": "2026-12-09T01:15:25.685155+00:00",
   "Anime": "2026-12-09T01:30:34.561967+00:00",
   "Games": "2026-12-09T03:00:49.440570+00:00",
-  "Tech": "2026-12-09T02:45:28.265524+00:00"
+  "Tech": "2026-12-09T03:15:28.654153+00:00"
  },
  "digest_day": "2026-12-08",
  "weekly_day": "2026-12-04"
