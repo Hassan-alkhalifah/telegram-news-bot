@@ -573,17 +573,6 @@
    "summary": "As rumored, Samsung is preparing to bring its own take on Apple’s Dynamic Island feature in One UI 9.5 and, now, a hands-on leak shows off how it works. more…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/01/apple-loses-bid-to-appeal-class-certification-in-apple-pay-antitrust-case": {
-   "at": "2026-12-02T03:00:43.910513+00:00",
-   "title": "Apple loses bid to appeal class certification in Apple Pay antitrust case",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/01/apple-loses-bid-to-appeal-class-certification-in-apple-pay-antitrust-case/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The US Court of Appeals for the Ninth Circuit has denied Apple’s request to appeal the class certification of a multibillion-dollar antitrust lawsuit accusing Apple of stifling competition in the…",
-   "title_ar": "أبل تخسر محاولة استئناف اعتماد الدعوى الجماعية في قضية احتكار Apple Pay"
-  },
   "9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance": {
    "at": "2026-12-03T04:15:41.840970+00:00",
    "title": "Apple and other tech giants back US government’s new encryption guidance",
@@ -6975,17 +6964,6 @@
    "summary": "Over the years, Realme has used different brand slogans for its product launches.",
    "title_ar": "الإعلان الرسمي عن هاتف Realme 17 Ultra مع كشف العلامة التجارية عن شعار جديد"
   },
-  "gsmarena.com/redmi_pad_3_gets_certified_on_its_way_to_launch-news-75724.php": {
-   "at": "2026-12-02T02:45:40.794253+00:00",
-   "title": "Redmi Pad 3 gets certified on its way to launch",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/redmi_pad_3_gets_certified_on_its_way_to_launch-news-75724.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "The Redmi Pad 2 debuted in June of last year, and now it seems like its successor is very close to becoming official.",
-   "title_ar": "حهاز Redmi Pad 3 يحصل على الشهادة في طريق إطلاقه"
-  },
   "gsmarena.com/rugged_hmd_xr30_leaks_with_120hz_lcd_6200mah_battery_sd_6s_gen_4_chip-news-75812.php": {
    "at": "2026-12-08T12:45:28.943278+00:00",
    "title": "Rugged HMD XR30 leaks with 120Hz LCD, 6,200mAh battery, SD 6s Gen 4 chip",
@@ -7722,6 +7700,17 @@
    "sources": 1,
    "summary": "Marvel's Wolverine just got a free new update, revealing a new suit, a permadeath mode, and even \"expanded combat\" options.",
    "title_ar": ""
+  },
+  "ign.com/articles/new-avengers-doomsday-figure-reveals-the-name-of-doctor-dooms-green-latverian-witch": {
+   "at": "2026-12-09T03:00:49.440570+00:00",
+   "title": "New Avengers: Doomsday Figure Reveals the Name of Doctor Doom's Green Latverian Witch",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/new-avengers-doomsday-figure-reveals-the-name-of-doctor-dooms-green-latverian-witch",
+   "score": 2,
+   "sources": 1,
+   "summary": "Hot Toys has showcased a new batch of Avengers: Doomsday figures, including revealing the name of Doctor Doom's green witch companion.",
+   "title_ar": "مجسم جديد لفيلم Avengers: Doomsday يكشف عن اسم الساحرة اللاتفيرية الخضراء التابعة لـ Doctor Doom"
   },
   "ign.com/articles/new-call-of-duty-map-is-single-hallway": {
    "at": "2026-12-03T12:15:32.415287+00:00",
@@ -13414,7 +13403,7 @@
  "topic_last_posted": {
   "AI": "2026-12-09T01:15:25.685155+00:00",
   "Anime": "2026-12-09T01:30:34.561967+00:00",
-  "Games": "2026-12-09T02:30:36.470914+00:00",
+  "Games": "2026-12-09T03:00:49.440570+00:00",
   "Tech": "2026-12-09T02:45:28.265524+00:00"
  },
  "digest_day": "2026-12-08",
