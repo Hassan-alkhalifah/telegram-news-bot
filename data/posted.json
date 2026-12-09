@@ -485,6 +485,17 @@
    "summary": "A number of Google Nest Doorbells are failing due to what Google Home thinks are “extreme temperatures.",
    "title_ar": "جرس باب Google Nest يظهر خطأ غير مبرر بسبب \"درجة الحرارة القصوى\""
   },
+  "9to5google.com/2026/12/09/nothing-phone-3-airdrop-quick-share-update": {
+   "at": "2026-12-09T20:00:47.937939+00:00",
+   "title": "Nothing Phone (3) is the latest Android phone to get AirDrop support",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/09/nothing-phone-3-airdrop-quick-share-update/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Rolling out as of today, Nothing Phone (3) is the brand’s first device to add support for Apple’s AirDrop through Google Quick Share. more…",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance": {
    "at": "2026-12-03T04:15:41.840970+00:00",
    "title": "Apple and other tech giants back US government’s new encryption guidance",
@@ -539,17 +550,6 @@
    "sources": 1,
    "summary": "iOS 27.2 rolled out this fall with a new feature for age verification using a selfie.",
    "title_ar": ""
-  },
-  "9to5mac.com/2026/12/02/ios-27-gives-apple-mail-a-convenient-upgrade-with-this-new-setting": {
-   "at": "2026-12-02T19:45:31.691207+00:00",
-   "title": "iOS 27 gives Apple Mail a convenient upgrade with this new setting",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/02/ios-27-gives-apple-mail-a-convenient-upgrade-with-this-new-setting/",
-   "score": 1,
-   "sources": 1,
-   "summary": "iOS 27 adds a variety of new features and fixes for Apple Mail, including a powerful Smart Reply upgrade enabled by a new setting. more…",
-   "title_ar": "iOS 27 يمنح تطبيق Apple Mail ترقية مريحة مع هذا الإعداد الجديد"
   },
   "9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens": {
    "at": "2026-12-03T00:00:45.647050+00:00",
@@ -11881,17 +11881,6 @@
    "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate.",
    "title_ar": "جوجل تجبر مواقع الويب على تحديث تشفيرها بحلول مارس 2027 وإلا ستواجه تحذيرات ملء الشاشة في متصفح Chrome"
   },
-  "the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate": {
-   "at": "2026-12-02T19:45:31.691207+00:00",
-   "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate.",
-   "title_ar": ""
-  },
   "the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers": {
    "at": "2026-12-03T19:30:40.388847+00:00",
    "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
@@ -12254,6 +12243,17 @@
    "sources": 2,
    "summary": "YouTube is increasing the cost of YouTube TV's base plan by $7 per month, meaning the price of the subscription is going up from $82.99 to $89.99 per month, Variety reports.",
    "title_ar": "الاشتراك الأساسي في YouTube TV يكلف الآن 89.99 دولاراً شهرياً بعد زيادة الأسعار"
+  },
+  "theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails": {
+   "at": "2026-12-09T20:00:47.937939+00:00",
+   "title": "YouTube now shows different thumbnails to different people",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+   "score": 1,
+   "sources": 1,
+   "summary": "The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now.",
+   "title_ar": "يوتيوب يعرض الآن صور مصغرة مختلفة لمستخدمين مختلفين"
   },
   "theverge.com/tech/1048839/mastodon-redesign-5-update": {
    "at": "2026-12-03T01:00:47.189864+00:00",
@@ -13294,7 +13294,7 @@
   "AI": "2026-12-09T19:30:41.625672+00:00",
   "Anime": "2026-12-09T18:30:39.970416+00:00",
   "Games": "2026-12-09T19:45:29.698704+00:00",
-  "Tech": "2026-12-09T19:15:28.333765+00:00"
+  "Tech": "2026-12-09T20:00:47.937939+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
