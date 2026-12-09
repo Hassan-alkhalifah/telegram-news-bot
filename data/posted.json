@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/01/glasses-app-from-google": {
-   "at": "2026-12-02T02:30:33.411568+00:00",
-   "title": "‘Glasses app from Google’ companion released on Android and iOS",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/01/glasses-app-from-google/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Ahead of the Android XR launch on December 10, Google has released the “Glasses” companion app on the Play Store and Apple App Store . more…",
-   "title_ar": "إطلاق التطبيق المرافق لـ “Glasses app from Google” على Android و iOS"
-  },
   "9to5google.com/2026/12/01/google-photos-video-maker-upgrades": {
    "at": "2026-12-02T03:30:35.746594+00:00",
    "title": "Google Photos upgrades ‘Video maker’ with music sync, updated templates, more [Video]",
@@ -594,17 +583,6 @@
    "sources": 1,
    "summary": "The US Court of Appeals for the Ninth Circuit has denied Apple’s request to appeal the class certification of a multibillion-dollar antitrust lawsuit accusing Apple of stifling competition in the…",
    "title_ar": "أبل تخسر محاولة استئناف اعتماد الدعوى الجماعية في قضية احتكار Apple Pay"
-  },
-  "9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations": {
-   "at": "2026-12-02T02:15:31.597901+00:00",
-   "title": "Apple prepares to expand App Store subscriptions to groups and organizations",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/",
-   "score": 1,
-   "sources": 1,
-   "summary": "As announced during this year’s WWDC, Apple will soon let developers offer subscriptions to groups of up to 100 people through the App Store, as well as volume subscriptions for businesses and…",
-   "title_ar": "أبل تستعد لتوسع اشتراكات App Store لتشمل المجموعات والمنظمات"
   },
   "9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance": {
    "at": "2026-12-03T04:15:41.840970+00:00",
@@ -5468,6 +5446,17 @@
    "summary": "Developer Blizzard's fan convention BlizzCon will take 2027 off, but fans of its games will still get updates on what's next for World of Warcraft, Diablo, and Overwatch via dedicated showcases next…",
    "title_ar": ""
   },
+  "gamespot.com/articles/cyberpunk-2-studio-aiming-to-conquer-the-world-and-avoid-getting-acquired": {
+   "at": "2026-12-09T02:30:36.470914+00:00",
+   "title": "Cyberpunk 2 Studio Aiming To “Conquer The World” And Avoid Getting Acquired",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gamespot.com/articles/cyberpunk-2-studio-aiming-to-conquer-the-world-and-avoid-getting-acquired/",
+   "score": 2,
+   "sources": 1,
+   "summary": "CD Projekt Red is the biggest developer in Poland and one of the most renowned in the world, so it's only natural that the company might be an acquisition target.",
+   "title_ar": "استوديو Cyberpunk 2 يهدف إلى غزو العالم وتجنب التعرض للاستحواذ"
+  },
   "gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games": {
    "at": "2026-12-02T17:30:39.202399+00:00",
    "title": "Despite Being A Code In A Box, GTA 6 Just Outsold Years Of Physical Games",
@@ -5929,17 +5918,6 @@
    "sources": 2,
    "summary": "Point-and-click adventure game remaster Broken Sword: The Smoking Mirror – Reforged will launch for PlayStation …",
    "title_ar": "إطلاق لعبة Broken Sword: The Smoking Mirror – Reforged في 21 يناير 2027"
-  },
-  "gematsu.com/2026/12/bullet-hell-platformer-dream-of-limbo-launches-in-march-2027": {
-   "at": "2026-12-02T02:15:31.597901+00:00",
-   "title": "Bullet hell platformer Dream of Limbo launches in March 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/bullet-hell-platformer-dream-of-limbo-launches-in-march-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Bullet hell platformer Dream of Limbo will launch for PC via Steam in March 2027 for …",
-   "title_ar": ""
   },
   "gematsu.com/2026/12/cairn-coming-to-xbox-series-in-spring-2027": {
    "at": "2026-12-08T16:30:37.362345+00:00",
@@ -10429,6 +10407,17 @@
    "summary": "Fallout Shelter: The Experiment begins in January.",
    "title_ar": ""
   },
+  "pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died": {
+   "at": "2026-12-09T02:30:36.470914+00:00",
+   "title": "Frank Miller, creator of Batman: The Dark Knight Returns, has died",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
+   "score": 0,
+   "sources": 1,
+   "summary": "His influence spread throughout popular culture.",
+   "title_ar": ""
+  },
   "pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did": {
    "at": "2026-12-07T19:34:31.041131+00:00",
    "title": "EA says its Iron Man game 'may have' used generative AI, and I'm pretty sure that means it did",
@@ -13414,7 +13403,7 @@
  "topic_last_posted": {
   "AI": "2026-12-09T01:15:25.685155+00:00",
   "Anime": "2026-12-09T01:30:34.561967+00:00",
-  "Games": "2026-12-09T02:00:50.398922+00:00",
+  "Games": "2026-12-09T02:30:36.470914+00:00",
   "Tech": "2026-12-09T02:15:28.919798+00:00"
  },
  "digest_day": "2026-12-08",
