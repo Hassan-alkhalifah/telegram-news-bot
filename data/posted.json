@@ -12,17 +12,6 @@
    "summary": "Ahead of the Android XR launch on December 10, Google has released the “Glasses” companion app on the Play Store and Apple App Store . more…",
    "title_ar": "إطلاق التطبيق المرافق لـ “Glasses app from Google” على Android و iOS"
   },
-  "9to5google.com/2026/12/01/google-messages-settings-redesign-26": {
-   "at": "2026-12-02T00:30:45.213990+00:00",
-   "title": "Google Messages settings getting complete redesign",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/01/google-messages-settings-redesign-26/",
-   "score": 1,
-   "sources": 1,
-   "summary": "As testing on the homepage and pinned chats redesign continues, Google Messages is also overhauling its in-app Settings page. more…",
-   "title_ar": "إعدادات Google Messages تحصل على إعادة تصميم كاملة"
-  },
   "9to5google.com/2026/12/01/google-photos-video-maker-upgrades": {
    "at": "2026-12-02T03:30:35.746594+00:00",
    "title": "Google Photos upgrades ‘Video maker’ with music sync, updated templates, more [Video]",
@@ -1441,6 +1430,17 @@
    "sources": 1,
    "summary": "Apple has today opened its first European Developer Center following the introduction of others in Cupertino and three other cities.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/08/apple-tv-lands-32-emmy-nominations-for-its-kids-and-family-programming": {
+   "at": "2026-12-09T00:45:27.256688+00:00",
+   "title": "Apple TV lands 32 Emmy nominations for its kids and family programming",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/08/apple-tv-lands-32-emmy-nominations-for-its-kids-and-family-programming/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple TV today celebrated a record-breaking 32 nominations for the 5th Annual Children’s & Family Emmy Awards, set to take place in 2027 on a yet-to-be-announced date.",
+   "title_ar": "Apple TV يحصل على 32 ترشيحاً لجائزة Emmy عن برامجه المخصصة للأطفال والعائلة"
   },
   "9to5mac.com/2026/12/08/apple-tv-new-screensavers-tvos-27-3": {
    "at": "2026-12-08T11:30:38.185882+00:00",
@@ -9549,17 +9549,6 @@
    "summary": "Team try outs.",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/12/kirby-and-the-world-beyond-switch-2-estimated-file-size-revealed": {
-   "at": "2026-12-02T00:30:45.213990+00:00",
-   "title": "Kirby And The World Beyond Switch 2 Estimated File Size Revealed",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-switch-2-estimated-file-size-revealed",
-   "score": 0,
-   "sources": 1,
-   "summary": "All digital, Kirby.",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy": {
    "at": "2026-12-04T03:30:44.463281+00:00",
    "title": "Nightdive's Next Remaster Is The Iconic Xenomorph FPS 'Alien Trilogy'",
@@ -13371,7 +13360,7 @@
   "AI": "2026-12-09T00:30:37.871650+00:00",
   "Anime": "2026-12-09T00:00:49.750329+00:00",
   "Games": "2026-12-09T00:15:28.292105+00:00",
-  "Tech": "2026-12-08T23:45:28.525123+00:00"
+  "Tech": "2026-12-09T00:45:27.256688+00:00"
  },
  "digest_day": "2026-12-08",
  "weekly_day": "2026-12-04"
