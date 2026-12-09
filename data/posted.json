@@ -7008,6 +7008,17 @@
    "summary": "With recent AI advancements, government agencies, along with the tech industry as a whole, are issuing a warning that current encryption standards may be vulnerable.",
    "title_ar": ""
   },
+  "gsmarena.com/spotify_brings_unlimited_audiobook_listening_to_its_audiobooks_subscribers-news-75838.php": {
+   "at": "2026-12-09T22:15:28.313540+00:00",
+   "title": "Spotify brings unlimited audiobook listening to its Audiobooks+ subscribers",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/spotify_brings_unlimited_audiobook_listening_to_its_audiobooks_subscribers-news-75838.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Spotify announced in October that it would expand its audiobooks to more than 180 markets by the end of 2026, but listening time has always been capped.",
+   "title_ar": ""
+  },
   "gsmarena.com/this_is_when_the_oneplus_pad_go_2r_is_launching_in_india-news-75796.php": {
    "at": "2026-12-07T11:15:27.490348+00:00",
    "title": "OnePlus Pad Go 2r launch date confirmed",
@@ -7547,17 +7558,6 @@
    "summary": "GTA 6, Resident Evil Requiem, and Mixtape are among 10 Best Game contenders as BAFTA unveils its 2027 Games Awards longlist of 60 titles",
    "title_ar": ""
   },
-  "ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs": {
-   "at": "2026-12-02T22:00:48.962564+00:00",
-   "title": "GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million On Songs",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs",
-   "score": 4,
-   "sources": 2,
-   "summary": "Rockstar Games spent an eye-watering amount of money licensing music for GTA 6, according to leaked details.",
-   "title_ar": "تسريبات تشير إلى الكشف عن تكاليف ترخيص الموسيقى في GTA 6، وتقديرا لأن Rockstar أنفقت ما يصل إلى 16 مليون دولار على الأغاني"
-  },
   "ign.com/articles/halo-new-developer-announced-by-activision-methodical-games": {
    "at": "2026-12-03T22:15:28.284040+00:00",
    "title": "Halo's New Developer Announced by Activision",
@@ -8084,17 +8084,6 @@
    "score": 0,
    "sources": 1,
    "summary": "It looks like the GTA 6 stash bag glitch people were using to make loads of cash has been patched out by Rockstar Games.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/gta-6-music-reportedly-cost-between-11-and-16-million": {
-   "at": "2026-12-02T22:00:48.962564+00:00",
-   "title": "GTA 6 Music Reportedly Cost Between $11 and $16 Million",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/gta-6-music-reportedly-cost-between-11-and-16-million/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Music makes a huge difference in the ambiance of a game.",
    "title_ar": ""
   },
   "insider-gaming.com/gta-6-npc-depth-rockstar-confirms": {
@@ -8953,6 +8942,17 @@
    "score": 0,
    "sources": 1,
    "summary": "History is destined to repeat itself",
+   "title_ar": ""
+  },
+  "kotaku.com/sonic-hedgehog-4-trailer-references-metal-amy-shadow-2001006759": {
+   "at": "2026-12-09T22:15:28.313540+00:00",
+   "title": "11 Details We Spotted In The Sonic The Hedgehog 4 Trailer",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/sonic-hedgehog-4-trailer-references-metal-amy-shadow-2001006759",
+   "score": 0,
+   "sources": 1,
+   "summary": "The fourth movie is drawing from Sonic Heroes , CD , Riders , and much, much more",
    "title_ar": ""
   },
   "kotaku.com/sonic-the-hedgehog-4-movie-trailer-amy-shadow-eggman-2001006625": {
@@ -12794,6 +12794,17 @@
    "summary": "It remains unclear if Ms.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china": {
+   "at": "2026-12-09T22:15:28.313540+00:00",
+   "title": "ASML warns of ‘unintended consequences’ if US passes tighter export controls — Dutch officials vow ‘whatever it takes’ to kill US-proposed DUV and servicing bans",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china",
+   "score": 1,
+   "sources": 1,
+   "summary": "The MATCH Act has ASML concerned that it will lose control of its equipment deployed in China.",
+   "title_ar": "ASML تحذر من \"عواقب غير مقصودة\" إذا أقرت أمريكا قيود تصدير أكثر تشدداً - المسؤولون الهولنديون يتعهدون ببذل \"كل ما يتطلبه الأمر\" لإحباط حظر الأجهزة والخدمات من نوع DUV المقترح من قبل أمريكا"
+  },
   "tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage": {
    "at": "2026-12-06T16:15:27.084203+00:00",
    "title": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
@@ -13305,7 +13316,7 @@
   "AI": "2026-12-09T21:58:49.988270+00:00",
   "Anime": "2026-12-09T20:45:37.083677+00:00",
   "Games": "2026-12-09T21:00:54.376684+00:00",
-  "Tech": "2026-12-09T21:45:29.442523+00:00"
+  "Tech": "2026-12-09T22:15:28.313540+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
