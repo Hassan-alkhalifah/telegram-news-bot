@@ -485,6 +485,17 @@
    "summary": "Besides the new Nano Banana 3 image editor , the Gemini app is getting a handful of tweaks this week. more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/09/google-ai-ultra-gemini-agents": {
+   "at": "2026-12-09T23:00:47.140389+00:00",
+   "title": "Google letting AI Ultra subscribers use Gemini 4 in other coding agents",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google today announced a pilot program to let AI Ultra subscribers “use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents.” more…",
+   "title_ar": ""
+  },
   "9to5google.com/2026/12/09/google-nest-doorbell-extreme-temperature-bug": {
    "at": "2026-12-09T19:15:28.333765+00:00",
    "title": "Google Nest Doorbells throwing unwarranted ‘extreme temperature’ error",
@@ -4873,6 +4884,17 @@
    "sources": 1,
    "summary": "The prediction market platform argues it is actually a publisher.",
    "title_ar": "منصة Polymarket تتجه نحو الدفاع عن التعديل الأول للدستور ضد حظر في ولاية يوتا"
+  },
+  "engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court": {
+   "at": "2026-12-09T23:00:47.140389+00:00",
+   "title": "Apple takes its $2 billion EU fine to court",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Apple's lawyer argued streaming services like Spotify are \"thriving\" under its rules.",
+   "title_ar": "Apple تطعن في غرامتها البالغ قدرها 2 مليار دولار في الاتحاد الأوروبي أمام القضاء"
   },
   "eurogamer.net/back-4-blood-2-closed-beta-steam-leak": {
    "at": "2026-12-08T11:15:31.028420+00:00",
@@ -10979,17 +11001,6 @@
    "summary": "AI has swooped into the legal industry in a major way.",
    "title_ar": "شركة الـ AI الناشئة Manifest تشتري مكتب محاماة وتطلق ما قد يكون توجه استحواذ أكبر"
   },
-  "techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores": {
-   "at": "2026-12-02T22:45:42.759157+00:00",
-   "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup.",
-   "title_ar": "تعثر إطلاق هاتف iPhone Duo من Apple يستمر بسبب نقص الشاشات في متاجر التجزئة"
-  },
   "techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex": {
    "at": "2026-12-03T02:15:31.450734+00:00",
    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
@@ -11815,17 +11826,6 @@
    "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects.",
    "title_ar": "الاتحاد الأوروبي و8 شركات كبرى يطلقون مبادرة للرقائق الآلية والذكاء الاصطناعي الصناعي اللحاق بالركب أمريكا والصين"
   },
-  "the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake": {
-   "at": "2026-12-02T22:45:42.759157+00:00",
-   "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-   "score": 0,
-   "sources": 1,
-   "summary": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does.",
-   "title_ar": ""
-  },
   "the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman": {
    "at": "2026-12-03T21:15:27.749895+00:00",
    "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
@@ -12276,17 +12276,6 @@
    "sources": 1,
    "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads.",
    "title_ar": "Mastodon يطلق تحديثاً كبيراً يضم أداة إنشاء منشورات منبثقة وتحديثاً بصرياً"
-  },
-  "theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed": {
-   "at": "2026-12-02T23:00:43.484285+00:00",
-   "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use.",
-   "title_ar": "شارة \"Capturing\" الجديدة في Google Meet توضح أنه يتم تسجيل المكالمة"
   },
   "theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs": {
    "at": "2026-12-02T23:45:38.674400+00:00",
@@ -13256,6 +13245,17 @@
    "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
    "title_ar": "شكوى حقوقية جديدة تستهدف انبعاثات OpenAI"
   },
+  "wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal": {
+   "at": "2026-12-09T23:00:47.140389+00:00",
+   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "score": 0,
+   "sources": 1,
+   "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+   "title_ar": ""
+  },
   "wired.com/story/openai-power-users-water-and-energy-use": {
    "at": "2026-12-09T21:58:49.988270+00:00",
    "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
@@ -13305,7 +13305,7 @@
   "AI": "2026-12-09T22:45:29.408841+00:00",
   "Anime": "2026-12-09T22:30:39.000856+00:00",
   "Games": "2026-12-09T21:00:54.376684+00:00",
-  "Tech": "2026-12-09T22:15:28.313540+00:00"
+  "Tech": "2026-12-09T23:00:47.140389+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
