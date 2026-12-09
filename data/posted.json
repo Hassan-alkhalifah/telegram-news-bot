@@ -441,6 +441,17 @@
    "summary": "As rumored, Samsung is preparing to bring its own take on Apple’s Dynamic Island feature in One UI 9.5 and, now, a hands-on leak shows off how it works. more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/09/galaxy-s27-camera-ui-changes-zoom-options": {
+   "at": "2026-12-09T21:30:36.097719+00:00",
+   "title": "Galaxy S27 Ultra’s camera app might ditch familiar zoom option",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/09/galaxy-s27-camera-ui-changes-zoom-options/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Without the Camera Assistant app, the Galaxy S27 might lose the 3x zoom option by default. more…",
+   "title_ar": ""
+  },
   "9to5google.com/2026/12/09/galaxy-s27-could-start-at-128gb": {
    "at": "2026-12-09T16:30:42.843034+00:00",
    "title": "Samsung hits big undo button to bring back 128GB for Galaxy S27 series, leak says",
@@ -528,17 +539,6 @@
    "sources": 1,
    "summary": "After security researcher Hussein Saleh published an investigation detailing how fake Meta Ads Manager apps had slipped past App Review, Apple removed all 19 from the App Store, including two that…",
    "title_ar": "أبل تحذف 19 تطبيقاً مزيفاً لـ Meta Ads Manager من متجر App Store إثر تحقيق أمني"
-  },
-  "9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie": {
-   "at": "2026-12-02T21:15:38.743060+00:00",
-   "title": "iOS 27.2 adds new age verification feature using selfie",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie/",
-   "score": 0,
-   "sources": 1,
-   "summary": "iOS 27.2 rolled out this fall with a new feature for age verification using a selfie.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens": {
    "at": "2026-12-03T00:00:45.647050+00:00",
@@ -3332,6 +3332,17 @@
    "score": 0,
    "sources": 1,
    "summary": "NYT wants all Grok models trained on its articles destroyed.",
+   "title_ar": ""
+  },
+  "arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china": {
+   "at": "2026-12-09T21:30:36.097719+00:00",
+   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+   "score": 0,
+   "sources": 1,
+   "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
    "title_ar": ""
   },
   "crunchyroll.com/news/announcements/2026/12/6/spy-x-family-season-4-i-got-a-cheat-skill-in-another-world-season-2-crunchyroll-stream": {
@@ -11639,6 +11650,17 @@
    "summary": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the…",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots": {
+   "at": "2026-12-09T21:30:36.097719+00:00",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+   "score": 1,
+   "sources": 1,
+   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+   "title_ar": "إطلاق شركة World Mechanics بتمويل قدره 30 مليون دولار للتعرف على خبايا الذكاء الاصطناعي الذي يشغل الروبوتات"
+  },
   "technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": {
    "at": "2026-12-07T12:00:50.295883+00:00",
    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
@@ -12552,17 +12574,6 @@
    "summary": "Intel's next-generation chips will require a new motherboard, but manufacturers are confirming that existing LGA 1851-compatible coolers will support Nova Lake.",
    "title_ar": "معالجات Nova Lake من Intel لن تتطلب مبرد وحدة تبريد جديد"
   },
-  "tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage": {
-   "at": "2026-12-02T21:15:38.743060+00:00",
-   "title": "AMD CTO says high RAM prices ‘will free up for memory for servers’ as desktop PC market declines",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/cpus/amd-cto-says-high-ram-prices-will-free-up-for-memory-for-servers-as-desktop-pc-market-declines-warns-of-decline-across-its-entire-set-of-skus-due-to-memory-shortage",
-   "score": 1,
-   "sources": 1,
-   "summary": "AMD's CTO Mark Papermaster says AMD's client revenue will decline over the next year, but, optimistically, that frees up more RAM for servers.",
-   "title_ar": "المدير التقني لشركة AMD يقول إن أسعار الذاكرة العشوائية المرتفعة \"ستوفر المزيد من الذاكرة للخوادم\" مع تراجع سوق أجهزة الحاسب الشخصي المكتبية"
-  },
   "tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips": {
    "at": "2026-12-08T00:15:31.902111+00:00",
    "title": "Intel Core 2000 'Raptor Lake Next' desktop and mobile SKU leak reveals almost identical specs to older Raptor Lake CPUs — chips said to offer affordable DDR4-compatible alternatives to Nova Lake chips",
@@ -13280,7 +13291,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-09T20:45:37.083677+00:00",
+  "AI": "2026-12-09T21:30:36.097719+00:00",
   "Anime": "2026-12-09T20:45:37.083677+00:00",
   "Games": "2026-12-09T21:00:54.376684+00:00",
   "Tech": "2026-12-09T21:15:29.605136+00:00"
