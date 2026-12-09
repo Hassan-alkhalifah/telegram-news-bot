@@ -5303,6 +5303,17 @@
    "summary": "Nintendo is currently facing an ongoing battle with how it chooses to distribute games.",
    "title_ar": ""
   },
+  "eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list": {
+   "at": "2026-12-09T11:00:44.032608+00:00",
+   "title": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\"",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+   "score": 4,
+   "sources": 2,
+   "summary": "It looks like the Nintendo Switch 2 has been using some dedicated upscaling tech to make the games you play look and feel better.",
+   "title_ar": "تقرير جديد يكشف على ما يبدو أن Nintendo تستخدم تقنية \"NDSR\" في جهاز Switch 2، وهي تقنية رفع دقة مشابهة لتقنية \"PSSR\" الرائعة في PlayStation 5"
+  },
   "eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard": {
    "at": "2026-12-07T18:15:30.952890+00:00",
    "title": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
@@ -5378,6 +5389,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Sony has reportedly given publishers and developers until 1st December 2027 to order discs for new PlayStation games, after which, games are expected to be available digitally only.",
+   "title_ar": ""
+  },
+  "eurogamer.net/south-of-midnight-tv-show-obama-compulsion": {
+   "at": "2026-12-09T11:00:44.032608+00:00",
+   "title": "Months after separating from Xbox, Compulsion announces a South of Midnight TV show, made by the Obama's production company",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/south-of-midnight-tv-show-obama-compulsion",
+   "score": 0,
+   "sources": 1,
+   "summary": "Compulsion Games' music-infused Deep South action adventure game, South of Midnight , is being made into a TV show.",
    "title_ar": ""
   },
   "eurogamer.net/state-of-decay-3-new-publisher-early-access": {
@@ -8042,6 +8064,17 @@
    "summary": "Fortnite has come to an end after the announcement of Fortnite Infinite in November.",
    "title_ar": ""
   },
+  "insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details": {
+   "at": "2026-12-09T11:00:44.032608+00:00",
+   "title": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Alongside the first Injustice 3 screenshots, we have the first details on the game's story and the direction the new sequel is headed.",
+   "title_ar": ""
+  },
   "insider-gaming.com/fallout-overwatch-season-6": {
    "at": "2026-12-08T00:30:34.553439+00:00",
    "title": "Fallout Seems to Be Coming to Overwatch in Season 6",
@@ -9175,17 +9208,6 @@
    "summary": "A week after Tidal's hardline ban, the video platform aims to introduce new tools to flag and discourage AI-made music, despite Google's investments elsewhere",
    "title_ar": ""
   },
-  "myanimelist.net/news/75010071?_location=rss": {
-   "at": "2026-12-02T10:45:31.244861+00:00",
-   "title": "'Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season' Reveals Additional Cast, Theme Songs, Main Promo",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75010071?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "The official website for the Ookami to Koushinryou: Merchant Meets the Wise Wolf (Spice and Wolf: Merchant Meets the Wise Wolf) television anime revealed additional cast, theme songs, and the main…",
-   "title_ar": ""
-  },
   "myanimelist.net/news/75010641?_location=rss": {
    "at": "2026-12-02T14:45:31.187791+00:00",
    "title": "Manga 'Kuru Hi mo Neko Me~waku' Gets TV Anime in Spring 2027",
@@ -9789,6 +9811,17 @@
    "score": 0,
    "sources": 1,
    "summary": "\"Devs are people, and without devs, there are no games\".",
+   "title_ar": ""
+  },
+  "nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2": {
+   "at": "2026-12-09T11:00:44.032608+00:00",
+   "title": "Report Sheds Light On Nintendo's 'NDSR' Upscaler For Switch 2",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2",
+   "score": 0,
+   "sources": 1,
+   "summary": "Here are the games utilising it.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/resident-evil-requiem-feedback-reportedly-pushed-veronicas-release-date": {
@@ -13469,7 +13502,7 @@
  "topic_last_posted": {
   "AI": "2026-12-09T01:15:25.685155+00:00",
   "Anime": "2026-12-09T07:00:43.120237+00:00",
-  "Games": "2026-12-09T03:30:38.893223+00:00",
+  "Games": "2026-12-09T11:00:44.032608+00:00",
   "Tech": "2026-12-09T10:30:37.667418+00:00"
  },
  "digest_day": "2026-12-08",
