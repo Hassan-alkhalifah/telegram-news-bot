@@ -485,6 +485,17 @@
    "summary": "Google Cloud in October announced “Gemini agent” as a universal enterprise agent.",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/09/gemini-side-panel-chat": {
+   "at": "2026-12-09T19:00:42.673276+00:00",
+   "title": "Gemini app streamlines side panel, getting new ‘Live’ icon & ‘Search Google’ tool",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/09/gemini-side-panel-chat/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Besides the new Nano Banana 3 image editor , the Gemini app is getting a handful of tweaks this week. more…",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance": {
    "at": "2026-12-03T04:15:41.840970+00:00",
    "title": "Apple and other tech giants back US government’s new encryption guidance",
@@ -528,17 +539,6 @@
    "sources": 1,
    "summary": "If you thought the frenetic HomeView ad was anxiety-inducing, just wait until you watch Apple’s new ad, which takes a comedic approach to showcasing its accessibility features amid the everyday…",
    "title_ar": "أبل تشارك إعلاناً جديداً يبرز ميزات تسهيل الاستخدام للآباء"
-  },
-  "9to5mac.com/2026/12/02/apples-homeview-just-got-a-new-software-update-to-version-27-2-2": {
-   "at": "2026-12-02T18:45:34.197840+00:00",
-   "title": "Apple’s HomeView just got a new software update to version 27.2.2",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/02/apples-homeview-just-got-a-new-software-update-to-version-27-2-2/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple has released a new software update for HomeView users, with version 27.2.2 available now. more…",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie": {
    "at": "2026-12-02T21:15:38.743060+00:00",
@@ -3421,17 +3421,6 @@
    "sources": 1,
    "summary": "The movie will open in the United States and Canada on March 26, 2027",
    "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/2/magic-knight-rayearth-anime-cour-1-finale-trailer": {
-   "at": "2026-12-02T18:45:34.197840+00:00",
-   "title": "Magic Knight Rayearth Anime Unveils New Trailer Ahead of Cour 1 Finale",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/latest/2026/12/2/magic-knight-rayearth-anime-cour-1-finale-trailer",
-   "score": 1,
-   "sources": 1,
-   "summary": "Crunchyroll streams the new adaptation",
-   "title_ar": "أنمي Magic Knight Rayearth يكشف عن عرض دعائي جديد تمهيداً لعرض الحلقة الأخيرة من النصف الأول"
   },
   "crunchyroll.com/news/latest/2026/12/3/baki-dou-the-invincible-samurai-anime-part-2-new-trailer-final-battle": {
    "at": "2026-12-03T03:30:36.824760+00:00",
@@ -11089,17 +11078,6 @@
    "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm": {
-   "at": "2026-12-02T18:45:34.197840+00:00",
-   "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai": {
    "at": "2026-12-03T15:45:31.201986+00:00",
    "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
@@ -12045,6 +12023,17 @@
    "sources": 1,
    "summary": "OpenAI is missing its internal revenue forecast by nearly 20 percent.",
    "title_ar": "تقرير: OpenAI تتخلف عن توقعاتها للإيرادات بنحو 20 بالمئة قبيل طرح عام أولي محتمل"
+  },
+  "the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities": {
+   "at": "2026-12-09T19:00:42.673276+00:00",
+   "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics.",
+   "title_ar": "OpenAI تقول إن القفزة المدفوعة بقوة الحوسبة لنموذجها الداخلي تطلق \"قدرات رائدة ومثيرة\""
   },
   "the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators": {
    "at": "2026-12-03T20:15:35.007843+00:00",
@@ -13346,7 +13335,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-09T17:30:36.441773+00:00",
+  "AI": "2026-12-09T19:00:42.673276+00:00",
   "Anime": "2026-12-09T18:30:39.970416+00:00",
   "Games": "2026-12-09T18:45:31.880627+00:00",
   "Tech": "2026-12-09T18:15:28.796118+00:00"
