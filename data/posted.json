@@ -1387,6 +1387,17 @@
    "summary": "Xbox confirmed today that it is rolling out support for Apple and Google accounts, giving new users two additional ways to create an Xbox profile.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more": {
+   "at": "2026-12-09T01:15:25.685155+00:00",
+   "title": "Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple’s System Status page confirms an ongoing outage affecting some of its services, although the company notes that not all users are affected.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more": {
    "at": "2026-12-08T15:45:27.520191+00:00",
    "title": "Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more",
@@ -3146,6 +3157,17 @@
    "sources": 1,
    "summary": "Played Hārī in Jungle Emperor Leo , Jesus in The Flying House , Kiyoteru Kai in Patlabor",
    "title_ar": "وفاة مؤدي الأصوات Jun Hazumi عن عمر 92 عاماً"
+  },
+  "animenewsnetwork.com/news/2026-12-08/corpse-party-ii-darkness-distortion-game-gets-delay-to-july-22-new-switch-2-version/.244603": {
+   "at": "2026-12-09T01:15:25.685155+00:00",
+   "title": "Corpse Party II: Darkness Distortion Game Gets Delay to July 22, New Switch 2 Version",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-08/corpse-party-ii-darkness-distortion-game-gets-delay-to-july-22-new-switch-2-version/.244603",
+   "score": 0,
+   "sources": 1,
+   "summary": "Game launches for Switch, PS4, PS5, PC with digital Switch 2 release on same day",
+   "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-12-08/ghost-of-tsushima-legends-anime-reveals-teaser-trailer-new-cast-member/.244584": {
    "at": "2026-12-08T21:00:42.914894+00:00",
@@ -6161,6 +6183,17 @@
    "summary": "Medieval Birmingham-set physics-driven zombie survival simulator God Save Birmingham will launch in Early Access for …",
    "title_ar": ""
   },
+  "gematsu.com/2026/12/gunny-ascend-launches-february-11-2027-for-xbox-series-switch-and-pc": {
+   "at": "2026-12-09T01:15:25.685155+00:00",
+   "title": "Gunny Ascend launches February 11, 2027 for Xbox Series, Switch, and PC",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/gunny-ascend-launches-february-11-2027-for-xbox-series-switch-and-pc",
+   "score": 0,
+   "sources": 1,
+   "summary": "Roguelite puzzle game Gunny Ascend will launch for for Xbox Series, Switch, and PC via …",
+   "title_ar": ""
+  },
   "gematsu.com/2026/12/imperium-romanum-ii-announced-for-ps5-xbox-series-and-pc": {
    "at": "2026-12-08T14:30:38.405854+00:00",
    "title": "Imperium Romanum II announced for PS5, Xbox Series, and PC",
@@ -6445,6 +6478,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Publisher SEGA and developer RGG Studio have released the “Act 4: Atami / Act 5: …",
+   "title_ar": ""
+  },
+  "gematsu.com/2026/12/the-precinct-coming-to-switch-2-on-december-17": {
+   "at": "2026-12-09T01:15:25.685155+00:00",
+   "title": "The Precinct coming to Switch 2 on December 17",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/the-precinct-coming-to-switch-2-on-december-17",
+   "score": 0,
+   "sources": 1,
+   "summary": "Publisher Kwalee and developer Fallen Tree Games will release neon-noir action sandbox police game The …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/the-talos-principle-iii-adds-xbox-series-version-launches-march-11-2027": {
@@ -13311,6 +13355,17 @@
    "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing.",
    "title_ar": "باحث سابق في Anthropic يريد إصلاح اختبارات الأمان المعطلة في الذكاء الاصطناعي"
   },
+  "wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort": {
+   "at": "2026-12-09T01:15:25.685155+00:00",
+   "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts.",
+   "title_ar": "Google تريد لفن الذكاء الاصطناعي أن يتطور.. وعينت مصمماً سابقاً في Apple لقيادة الجهود"
+  },
   "wired.com/story/new-human-rights-complaint-targets-openais-emissions": {
    "at": "2026-12-03T00:15:29.751282+00:00",
    "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
@@ -13346,7 +13401,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-09T00:30:37.871650+00:00",
+  "AI": "2026-12-09T01:15:25.685155+00:00",
   "Anime": "2026-12-09T00:00:49.750329+00:00",
   "Games": "2026-12-09T01:00:45.781665+00:00",
   "Tech": "2026-12-09T00:45:27.256688+00:00"
