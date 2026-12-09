@@ -12,17 +12,6 @@
    "summary": "Following last month’s expansion to six countries, Google is making Gemini Tasks available for free “across 190 countries and territories.” more…",
    "title_ar": "غوغل تطلق الوصول المجاني إلى Gemini Tasks حول العالم"
   },
-  "9to5google.com/2026/12/02/google-gradient-redesign": {
-   "at": "2026-12-02T23:15:36.258899+00:00",
-   "title": "Google explains how its company-wide gradient redesign is focused on ‘energy’",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/02/google-gradient-redesign/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The redesigned gradient ‘G’ icon was introduced in May 2025 , and this updated branding has slowly expanded to all Google products.",
-   "title_ar": "Google تشرح كيف تركز إعادة تصميم التدرج اللوني على مستوى الشركة على \"الطاقة\""
-  },
   "9to5google.com/2026/12/03/fitbit-air-is-outselling-whoop-as-googles-tracker-shipments-skyrocket": {
    "at": "2026-12-04T04:15:34.583151+00:00",
    "title": "Fitbit Air is outselling Whoop as Google’s tracker shipments skyrocket",
@@ -561,17 +550,6 @@
    "sources": 1,
    "summary": "The supply shortages impacting iPhone Duo continue, with Apple Stores now facing constraints on replacement screens and other components for the foldable device.",
    "title_ar": "تقرير: تباطؤ إصلاحات iPhone Duo بسبب نقص إمدادات الشاشات وغيرها"
-  },
-  "9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios": {
-   "at": "2026-12-02T23:30:37.236391+00:00",
-   "title": "Proton Mail expands encrypted email content search to iOS",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Users who rely on Proton’s email service to keep their communications private can now search the contents of their encrypted emails directly from the iOS app.",
-   "title_ar": "Proton Mail يوسع ميزة البحث في محتوى البريد الإلكتروني المشفر لتشمل نظام iOS"
   },
   "9to5mac.com/2026/12/03/2026-app-store-awards-winners": {
    "at": "2026-12-03T14:00:49.851169+00:00",
@@ -9461,6 +9439,17 @@
    "summary": "Mangaka Yuuichi Katou's official X announced on Thursday that an anime adaptation of the Yancha Gal no Anjou-san (Anjo the Mischievous Gal) manga is in production.",
    "title_ar": "حصول مانغا Yancha Gal no Anjou-san على اقتباس لإنمي"
   },
+  "myanimelist.net/news/75039391?_location=rss": {
+   "at": "2026-12-09T23:30:39.047475+00:00",
+   "title": "Manga 'Ogami Tsumiki to Kinichijou.' Receives TV Anime Adaptation in 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75039391?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "Production company Aniplex opened an official website for a television anime adaptation of Miyu Morishita's Ogami Tsumiki to Kinichijou.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2": {
    "at": "2026-12-09T18:15:28.796118+00:00",
    "title": "An Official Twin Peaks Game Has Been Announced For Switch 2",
@@ -12156,6 +12145,17 @@
    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.",
    "title_ar": ""
   },
+  "theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": {
+   "at": "2026-12-09T23:30:39.047475+00:00",
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and…",
+   "title_ar": "OpenAI تذكر أن ChatGPT يحتوي على تدخلات جديدة للمحادثات التي تتضمن \"خطر العنف\" تجاه الآخرين"
+  },
   "theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal": {
    "at": "2026-12-09T03:30:38.893223+00:00",
    "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
@@ -13313,7 +13313,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-09T22:45:29.408841+00:00",
+  "AI": "2026-12-09T23:30:39.047475+00:00",
   "Anime": "2026-12-09T23:15:30.954919+00:00",
   "Games": "2026-12-09T21:00:54.376684+00:00",
   "Tech": "2026-12-09T23:00:47.140389+00:00"
