@@ -10825,6 +10825,17 @@
    "summary": "Off your Rocket Boy.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/mortal-kombat-dev-netherrealms-next-game-leaked-ahead-of-the-game-awards": {
+   "at": "2026-12-09T13:45:29.686110+00:00",
+   "title": "Mortal Kombat Dev NetherRealm's Next Game Leaked Ahead of The Game Awards",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/mortal-kombat-dev-netherrealms-next-game-leaked-ahead-of-the-game-awards",
+   "score": 0,
+   "sources": 1,
+   "summary": "First artwork and images removed by copyright owner.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision": {
    "at": "2026-12-03T19:15:29.909578+00:00",
    "title": "New Halo Developer Announced as Methodical Games, Under Activision",
@@ -12915,6 +12926,17 @@
    "summary": "Chinese satellite company trains AI on Nvidia GPUs, then sells satellite images to Iran's Revolutionary Guard.",
    "title_ar": "شركة أقمار صناعية صينية استخدمت 16 وحدة معالجة رسوميات من طراز Nvidia A800 لتدريب ذكاء اصطناعي لرصد الأنشطة العسكرية قبل بيع قمر صناعي لإيران"
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute": {
+   "at": "2026-12-09T13:45:29.686110+00:00",
+   "title": "Microsoft says AI is 'veering off course' and 'will not save itself'",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
+   "score": 1,
+   "sources": 1,
+   "summary": "Microsoft asks for significant regulation on frontier AI including customer checks and mandatory government evaluations — firm believes that AI is veering off course and that the sector will not…",
+   "title_ar": "ميكروسوفت تقول إن الذكاء الاصطناعي \"ينحرف عن مساره\" و\"لن ينقذ نفسه\""
+  },
   "tomshardware.com/tech-industry/big-tech/chinese-electronics-ceo-indicted-over-claims-he-worked-with-megaspeed-to-finance-nvidia-chip-smuggling-unsealed-indictment-the-first-to-directly-allege-megaspeed-involved-in-export-control-dodging": {
    "at": "2026-12-08T21:45:26.936823+00:00",
    "title": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling",
@@ -13437,7 +13459,7 @@
   "AI": "2026-12-09T13:15:32.654173+00:00",
   "Anime": "2026-12-09T11:15:27.103074+00:00",
   "Games": "2026-12-09T12:45:31.027025+00:00",
-  "Tech": "2026-12-09T13:30:38.332775+00:00"
+  "Tech": "2026-12-09T13:45:29.686110+00:00"
  },
  "digest_day": "2026-12-08",
  "weekly_day": "2026-12-04"
