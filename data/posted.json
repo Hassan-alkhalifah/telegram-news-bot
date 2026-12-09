@@ -3543,17 +3543,6 @@
    "summary": "Crunchyroll streams the new adaptation",
    "title_ar": "أنمي Magic Knight Rayearth يكشف عن عرض دعائي جديد تمهيداً لعرض الحلقة الأخيرة من النصف الأول"
   },
-  "crunchyroll.com/news/latest/2026/12/2/mashle-magic-and-muscles-season-3-anime-domina-blowelive-character-trailer-visual": {
-   "at": "2026-12-02T01:30:40.439954+00:00",
-   "title": "MASHLE: MAGIC AND MUSCLES Season 3 Anime Shares Domina Blowelive Character Trailer, Visual",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/2/mashle-magic-and-muscles-season-3-anime-domina-blowelive-character-trailer-visual",
-   "score": 0,
-   "sources": 1,
-   "summary": "Crunchyroll will start streaming the new season in January 2027",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/2/pokemon-pokopia-dazzling-decorations-expansion-pass-trailer": {
    "at": "2026-12-02T16:00:46.085097+00:00",
    "title": "Pokémon Pokopia Gets Trendy in New Expansion Pass Trailer",
@@ -4478,17 +4467,6 @@
    "summary": "The Global Affairs Canada platform handles permissions for military goods and tech.",
    "title_ar": "قراصنة يخترقون نظام تصاريح حكومياً كنديّاً"
   },
-  "engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents": {
-   "at": "2026-12-02T01:30:40.439954+00:00",
-   "title": "Google's push for AI in schools sparks class action suit from parents",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2332956/google-push-for-ai-in-schools-sparks-class-action-suit-from-parents/",
-   "score": 1,
-   "sources": 1,
-   "summary": "It's the latest protest against the company baking AI features into its search tools.",
-   "title_ar": "دفع جوجل نحو الذكاء الاصطناعي في المدارس يثير دعوى جماعية من أولياء الأمور"
-  },
   "engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier": {
    "at": "2026-12-02T15:15:34.263510+00:00",
    "title": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
@@ -4785,6 +4763,17 @@
    "sources": 1,
    "summary": "You really don't need all those memes your friends send you.",
    "title_ar": "إعداد واحد في WhatsApp قد يمتلئ به هاتفك ببطء"
+  },
+  "engadget.com/2335613/improve-ipad-experience-doing-simple-things": {
+   "at": "2026-12-09T01:45:29.044610+00:00",
+   "title": "Improve your iPad experience by doing these simple things",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2335613/improve-ipad-experience-doing-simple-things/",
+   "score": 1,
+   "sources": 1,
+   "summary": "If your iPad still feels like an oversized phone, a few simple setting changes can improve how it handles your work, notes and daily routine.",
+   "title_ar": "حسن تجربة جهاز iPad الخاص بك من خلال القيام بهذه الأمور البسيطة"
   },
   "engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5": {
    "at": "2026-12-04T00:00:45.361590+00:00",
@@ -7007,6 +6996,17 @@
    "sources": 1,
    "summary": "Qualcomm's Snapdragon 8 Elite Extreme Gen 6 chipset, which debuted in September, already puts a lot of emphasis on on-device AI.",
    "title_ar": "Qualcomm تعمل على رقاقة ذكاء اصطناعي مخصصة للهواتف والأجهزة اللوحية، وإليك موعد إصدارها"
+  },
+  "gsmarena.com/realme_17_5g_reportedly_set_for_a_january_2027_launch-news-75814.php": {
+   "at": "2026-12-09T01:45:29.044610+00:00",
+   "title": "Realme 17 5G reportedly set for a January 2027 launch",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/realme_17_5g_reportedly_set_for_a_january_2027_launch-news-75814.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "We've been hearing about the Realme 17 Pro and Realme 17T for the past couple of weeks, and the company just confirmed that it will also unveil a Realme 17 Ultra.",
+   "title_ar": ""
   },
   "gsmarena.com/realme_17_ultra_new_brand_slogan-news-75809.php": {
    "at": "2026-12-08T09:30:38.898284+00:00",
@@ -13426,7 +13426,7 @@
   "AI": "2026-12-09T01:15:25.685155+00:00",
   "Anime": "2026-12-09T01:30:34.561967+00:00",
   "Games": "2026-12-09T01:00:45.781665+00:00",
-  "Tech": "2026-12-09T00:45:27.256688+00:00"
+  "Tech": "2026-12-09T01:45:29.044610+00:00"
  },
  "digest_day": "2026-12-08",
  "weekly_day": "2026-12-04"
