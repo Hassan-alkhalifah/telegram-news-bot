@@ -562,17 +562,6 @@
    "summary": "Users who rely on Proton’s email service to keep their communications private can now search the contents of their encrypted emails directly from the iOS app.",
    "title_ar": "Proton Mail يوسع ميزة البحث في محتوى البريد الإلكتروني المشفر لتشمل نظام iOS"
   },
-  "9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro": {
-   "at": "2026-12-02T22:30:40.525286+00:00",
-   "title": "You can now build apps with AI coding agents in FileMaker Pro",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple-owned Claris today rolled out early access to its Agentic Development Kit for FileMaker, which lets users connect AI coding tools to FileMaker Pro to build and modify custom business apps.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/03/2026-app-store-awards-winners": {
    "at": "2026-12-03T14:00:49.851169+00:00",
    "title": "Here are the winners of the 2026 App Store Awards",
@@ -11595,6 +11584,17 @@
    "summary": "Anthropic is also releasing a curated page of public artifacts.",
    "title_ar": "صفحة الاستكشاف الجديدة في Claude تتيح لك العثور على الأدوات والملفات التي أنشأها زملاؤك"
   },
+  "techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil": {
+   "at": "2026-12-09T22:45:29.408841+00:00",
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "score": 1,
+   "sources": 1,
+   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+   "title_ar": "مدير المنتجات السابق في X يطلق شركة ناشئة للبنية التحتية للثقة تحمل اسم Foil"
+  },
   "techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses": {
    "at": "2026-12-09T17:00:48.391402+00:00",
    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
@@ -13036,17 +13036,6 @@
    "summary": "EA finally reveals the single-player action-adventure game developed by Motive",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/former-id-software-devs-say-xboxs-layoffs-were-just-shocking-because-it-was-a-lean-studio-with-nowhere-to-cut": {
-   "at": "2026-12-02T22:30:40.525286+00:00",
-   "title": "Former id Software devs say Xbox’s layoffs were ‘just shocking’ because it was a lean studio with ‘nowhere to cut’",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.videogameschronicle.com/news/former-id-software-devs-say-xboxs-layoffs-were-just-shocking-because-it-was-a-lean-studio-with-nowhere-to-cut/",
-   "score": 2,
-   "sources": 1,
-   "summary": "\"We thought it would've been 10 people, max\"",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/gamestop-is-selling-game-informers-entire-vault-of-nearly-15000-items-and-its-former-editor-is-angry": {
    "at": "2026-12-03T10:15:29.333037+00:00",
    "title": "GameStop is selling Game Informer’s entire vault of nearly 15,000 items and its former editor is angry",
@@ -13313,7 +13302,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-09T21:58:49.988270+00:00",
+  "AI": "2026-12-09T22:45:29.408841+00:00",
   "Anime": "2026-12-09T22:30:39.000856+00:00",
   "Games": "2026-12-09T21:00:54.376684+00:00",
   "Tech": "2026-12-09T22:15:28.313540+00:00"
