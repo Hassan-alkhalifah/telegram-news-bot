@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/01/google-photos-video-maker-upgrades": {
-   "at": "2026-12-02T03:30:35.746594+00:00",
-   "title": "Google Photos upgrades ‘Video maker’ with music sync, updated templates, more [Video]",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/01/google-photos-video-maker-upgrades/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google Photos is upgrading its “Video maker” with an easier workflow for creating shareable videos from your existing library, complete with music, templates, and more. more…",
-   "title_ar": "تطبيق Google Photos يُحدّث ميزة صانع الفيديو بمزامنة الموسيقى وقوالب محدثة والمزيد [فيديو]"
-  },
   "9to5google.com/2026/12/01/google-translate-redesign-icon": {
    "at": "2026-12-02T04:00:42.717988+00:00",
    "title": "Google Translate rolling out floating bottom bar redesign and new icon",
@@ -2002,6 +1991,17 @@
    "sources": 1,
    "summary": "Takopi’s Original Sin -Thank You, See You Tomorrow- anime film revealed its second key visual and released the first 13 minutes of the movie on YouTube.",
    "title_ar": "فيلم Takopi’s Original Sin يكشف عن الملصق الترويجي الثاني، وأول 13 دقيقة متاحة على YouTube"
+  },
+  "animecorner.me/the-apothecary-diaries-maomaos-notes-on-the-inner-palace-manga-artist-draws-special-illustration-ahead-of-movie-premiere": {
+   "at": "2026-12-09T03:30:38.893223+00:00",
+   "title": "The Apothecary Diaries: Maomao's Notes on the Inner Palace Manga Artist Draws Special Illustration Ahead of Movie Premiere",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/the-apothecary-diaries-maomaos-notes-on-the-inner-palace-manga-artist-draws-special-illustration-ahead-of-movie-premiere/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Apothecary Diaries: Maomao’s Notes on the Inner Palace manga artist Minoji Kurata drew a special support illustration for upcoming film.",
+   "title_ar": ""
   },
   "animecorner.me/the-apothecary-diaries-movie-final-trailer-revealed-gosho-aoyama-and-21-other-artists-join-illustration-project": {
    "at": "2026-12-05T04:30:35.797369+00:00",
@@ -8823,6 +8823,17 @@
    "summary": "'What kind of horrible advice is this man getting?",
    "title_ar": ""
   },
+  "kotaku.com/kai-cenat-becomes-the-next-experiment-in-streamer-turned-tv-star-signing-125-million-content-deal-with-amazon-2001006190": {
+   "at": "2026-12-09T03:30:38.893223+00:00",
+   "title": "Kai Cenat Becomes The Next Experiment In Streamer-Turned-TV-Star, Signing $125 Million Content Deal With Amazon",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://kotaku.com/kai-cenat-becomes-the-next-experiment-in-streamer-turned-tv-star-signing-125-million-content-deal-with-amazon-2001006190",
+   "score": 2,
+   "sources": 2,
+   "summary": "Old and busted: Mr.",
+   "title_ar": "Kai Cenat يصبح التجربة التالية لظاهرة تحول المؤثرين إلى نجوم تلفزيون، بعد توقيع صفقة محتوى بقيمة 125 مليون دولار مع Amazon"
+  },
   "kotaku.com/magic-the-gathering-is-finally-going-to-a-galaxy-far-far-away-2001006213": {
    "at": "2026-12-08T21:30:38.019551+00:00",
    "title": "Magic: The Gathering Is Finally Teaming Up With Star Wars And Going To A Galaxy Far, Far Away",
@@ -12321,6 +12332,17 @@
    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.",
    "title_ar": ""
   },
+  "theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal": {
+   "at": "2026-12-09T03:30:38.893223+00:00",
+   "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal",
+   "score": 0,
+   "sources": 1,
+   "summary": "Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company's podcasting platform, Wondery.",
+   "title_ar": ""
+  },
   "theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm": {
    "at": "2026-12-04T23:00:46.656835+00:00",
    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
@@ -13403,7 +13425,7 @@
  "topic_last_posted": {
   "AI": "2026-12-09T01:15:25.685155+00:00",
   "Anime": "2026-12-09T01:30:34.561967+00:00",
-  "Games": "2026-12-09T03:00:49.440570+00:00",
+  "Games": "2026-12-09T03:30:38.893223+00:00",
   "Tech": "2026-12-09T03:15:28.654153+00:00"
  },
  "digest_day": "2026-12-08",
