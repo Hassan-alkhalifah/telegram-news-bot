@@ -529,17 +529,6 @@
    "summary": "After security researcher Hussein Saleh published an investigation detailing how fake Meta Ads Manager apps had slipped past App Review, Apple removed all 19 from the App Store, including two that…",
    "title_ar": "أبل تحذف 19 تطبيقاً مزيفاً لـ Meta Ads Manager من متجر App Store إثر تحقيق أمني"
   },
-  "9to5mac.com/2026/12/02/apple-shares-new-ad-highlighting-accessibility-features-for-parents": {
-   "at": "2026-12-02T20:45:30.346727+00:00",
-   "title": "Apple shares new ad highlighting accessibility features for parents",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/02/apple-shares-new-ad-highlighting-accessibility-features-for-parents/",
-   "score": 1,
-   "sources": 1,
-   "summary": "If you thought the frenetic HomeView ad was anxiety-inducing, just wait until you watch Apple’s new ad, which takes a comedic approach to showcasing its accessibility features amid the everyday…",
-   "title_ar": "أبل تشارك إعلاناً جديداً يبرز ميزات تسهيل الاستخدام للآباء"
-  },
   "9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie": {
    "at": "2026-12-02T21:15:38.743060+00:00",
    "title": "iOS 27.2 adds new age verification feature using selfie",
@@ -6832,17 +6821,6 @@
    "summary": "The Galaxy S26, Galaxy S26+, and Galaxy S26 Ultra already got mid-cycle price increases in several markets back in early October.",
    "title_ar": ""
   },
-  "gsmarena.com/openai_expands_its_dots_agents_to_chatgpt_plus_users_worldwide-news-75744.php": {
-   "at": "2026-12-02T20:45:30.346727+00:00",
-   "title": "OpenAI expands its Dots agents to ChatGPT Plus users worldwide",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/openai_expands_its_dots_agents_to_chatgpt_plus_users_worldwide-news-75744.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "OpenAI introduced Dots in ChatGPT back in late September, calling them proactive personal assistants that can take on ongoing responsibilities.",
-   "title_ar": ""
-  },
   "gsmarena.com/pixel_11_pros_hilight_gets_support_for_priority_notifications_in_android_17_beta-news-75738.php": {
    "at": "2026-12-02T23:45:38.674400+00:00",
    "title": "Pixel 11 Pro's HiLight gets support for priority notifications in Android 17 beta",
@@ -9394,6 +9372,17 @@
    "sources": 1,
    "summary": "The official website of the Shishite Ikiru SSS-kyuu Hunter (SSS-Class Revival Hunter) television anime unveiled additional staff, a key visual (pictured), the opening theme, and third promotional…",
    "title_ar": ""
+  },
+  "myanimelist.net/news/75038780?_location=rss": {
+   "at": "2026-12-09T20:45:37.083677+00:00",
+   "title": "Manga 'Yancha Gal no Anjou-san' Gets Anime Adaptation",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://myanimelist.net/news/75038780?_location=rss",
+   "score": 1,
+   "sources": 1,
+   "summary": "Mangaka Yuuichi Katou's official X announced on Thursday that an anime adaptation of the Yancha Gal no Anjou-san (Anjo the Mischievous Gal) manga is in production.",
+   "title_ar": "حصول مانغا Yancha Gal no Anjou-san على اقتباس لإنمي"
   },
   "nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2": {
    "at": "2026-12-09T18:15:28.796118+00:00",
@@ -11958,6 +11947,17 @@
    "summary": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says.",
    "title_ar": "OpenAI تقول إن النماذج الأحدث تصبح أفضل في رصد الاختبارات وتخصيص إجاباتها بما يناسب المُقيّمين"
   },
+  "the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use": {
+   "at": "2026-12-09T20:45:37.083677+00:00",
+   "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples.",
+   "title_ar": "العلامة المائية للنصوص في ChatGPT من OpenAI غير موثوقة بالقدر الكافي للاستخدام اليومي"
+  },
   "the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help": {
    "at": "2026-12-05T10:45:30.194354+00:00",
    "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
@@ -13247,8 +13247,8 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-09T19:30:41.625672+00:00",
-  "Anime": "2026-12-09T18:30:39.970416+00:00",
+  "AI": "2026-12-09T20:45:37.083677+00:00",
+  "Anime": "2026-12-09T20:45:37.083677+00:00",
   "Games": "2026-12-09T20:15:38.636466+00:00",
   "Tech": "2026-12-09T20:30:49.506037+00:00"
  },
