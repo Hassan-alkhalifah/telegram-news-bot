@@ -1431,6 +1431,17 @@
    "summary": "Canva is completely overhauling its AI platform today with the introduction of Cora, a new AI agent that can create and edit entire projects across its apps.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required": {
+   "at": "2026-12-09T03:45:31.421392+00:00",
+   "title": "Firefox expands its free built-in VPN to iOS, no account required",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Mozilla today announced that it has started rolling out its free built-in VPN to Firefox users on iOS, offering 5GB of free VPN browsing per month without requiring an account.",
+   "title_ar": "متصفح Firefox يوسع نطاق شبكته الافتراضية الخاصة (VPN) المجانية المدمجة لتشمل نظام iOS دون الحاجة لإنشاء حساب"
+  },
   "9to5mac.com/2026/12/08/ios-27-3-gives-apples-calendar-app-convenient-new-advantage": {
    "at": "2026-12-08T16:45:29.036257+00:00",
    "title": "iOS 27.3 gives Apple’s Calendar app convenient new advantage",
@@ -11122,17 +11133,6 @@
    "summary": "Secret speech discovered.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation": {
-   "at": "2026-12-02T03:45:25.490250+00:00",
-   "title": "AI data startup Eon raises $250M at $7B valuation",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
-   "title_ar": "شركة البيانات الناشئة في مجال الذكاء الاصطناعي Eon تجمع 250 مليون دولار بقيمة سوقية تبلغ 7 مليارات دولار"
-  },
   "techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend": {
    "at": "2026-12-03T02:00:47.875590+00:00",
    "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
@@ -13426,7 +13426,7 @@
   "AI": "2026-12-09T01:15:25.685155+00:00",
   "Anime": "2026-12-09T01:30:34.561967+00:00",
   "Games": "2026-12-09T03:30:38.893223+00:00",
-  "Tech": "2026-12-09T03:15:28.654153+00:00"
+  "Tech": "2026-12-09T03:45:31.421392+00:00"
  },
  "digest_day": "2026-12-08",
  "weekly_day": "2026-12-04"
