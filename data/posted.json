@@ -3499,17 +3499,6 @@
    "summary": "More original Japanese cast members reprise their roles, new dub cast unveiled",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/2/voice-actor-nao-toyama-10th-anniversary-best-album-march-2027": {
-   "at": "2026-12-02T04:15:29.593055+00:00",
-   "title": "Voice Actor Nao Toyama to Release 10th Anniversary Best Album in March 2027",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/2/voice-actor-nao-toyama-10th-anniversary-best-album-march-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Fans can vote for the songs they want included",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/2/yura-yura-queen-anime-april-2027-release-date-cast-teaser-trailer-key-visual": {
    "at": "2026-12-02T08:45:31.876892+00:00",
    "title": "Yura Yura Queen Anime Reveals April 2027 Broadcast, Main Cast in Teaser Trailer",
@@ -4279,17 +4268,6 @@
    "sources": 1,
    "summary": "Samsung offers one of the longest support windows around, and these devices will stay updated for seven years.",
    "title_ar": "هذه هواتف Samsung Galaxy التي ستحصل على دعم برمجي حتى عام 2033"
-  },
-  "engadget.com/2329588/why-gen-z-is-willing-to-pay-good-money-for-an-old-iphone-5c": {
-   "at": "2026-12-02T04:15:29.593055+00:00",
-   "title": "Why Gen Z is willing to pay good money for an old iPhone 5c",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2329588/why-gen-z-is-willing-to-pay-good-money-for-an-old-iphone-5c/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The point-and-shoot retro craze is spreading to 13-year-old smartphones.",
-   "title_ar": "لماذا يستعد الجيل زد لدفع أموال طائلة مقابل هاتف iPhone 5c قديم"
   },
   "engadget.com/2331681/microsoft-products-services-discontinued-2026": {
    "at": "2026-12-05T19:00:38.687682+00:00",
@@ -6610,17 +6588,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The current 11-inch and 13-inch iPad Air still use LCD panels, even though the latest 11-inch and 13-inch iPad Pro and the iPad mini have already moved to OLED.",
-   "title_ar": ""
-  },
-  "gsmarena.com/fairphone_5_will_get_android_updates_through_android_19-news-75723.php": {
-   "at": "2026-12-02T04:15:29.593055+00:00",
-   "title": "Fairphone 5 will get Android updates through Android 19",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/fairphone_5_will_get_android_updates_through_android_19-news-75723.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Yesterday Fairphone started a staged rollout of Android 17 to the Fairphone 6 and the Fairphone 6+, and said the Fairphone 5 would skip Android 16 and go straight to Android 17 in the first half of…",
    "title_ar": ""
   },
   "gsmarena.com/fully_bezelless_design_unlikely_for_the_20thanniversary_iphone_new_rumor_says-news-75746.php": {
@@ -12354,6 +12321,17 @@
    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report.",
    "title_ar": ""
   },
+  "theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case": {
+   "at": "2026-12-09T04:15:29.913617+00:00",
+   "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+   "score": 1,
+   "sources": 1,
+   "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day.",
+   "title_ar": "مع بطارية، وتقنية MagSafe، ومسند، حافظة Juice Pack Extreme من Mophie هي حافظة الآيفون الشاملة لكل شيء"
+  },
   "theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox": {
    "at": "2026-12-03T17:30:38.127808+00:00",
    "title": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
@@ -13426,7 +13404,7 @@
   "AI": "2026-12-09T01:15:25.685155+00:00",
   "Anime": "2026-12-09T01:30:34.561967+00:00",
   "Games": "2026-12-09T03:30:38.893223+00:00",
-  "Tech": "2026-12-09T04:00:44.936742+00:00"
+  "Tech": "2026-12-09T04:15:29.913617+00:00"
  },
  "digest_day": "2026-12-08",
  "weekly_day": "2026-12-04"
