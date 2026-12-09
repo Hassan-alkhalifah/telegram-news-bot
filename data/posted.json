@@ -11617,6 +11617,17 @@
    "summary": "Google has launched its own breed of cute little AI helpers.",
    "title_ar": "جوجل تطلق نماذج Gemini مصغرة، وهي مساعدات لطيفة مثل Dots and Muse مخصصة لمساعدتك في العمل"
   },
+  "techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1": {
+   "at": "2026-12-09T21:58:49.988270+00:00",
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "score": 0,
+   "sources": 1,
+   "summary": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber": {
    "at": "2026-12-09T14:00:45.448997+00:00",
    "title": "Rivian’s answer to Tesla FSD unlocks an investment from Uber",
@@ -11626,6 +11637,17 @@
    "score": 1,
    "sources": 1,
    "summary": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the…",
+   "title_ar": ""
+  },
+  "techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots": {
+   "at": "2026-12-09T21:58:49.988270+00:00",
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
    "title_ar": ""
   },
   "techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots": {
@@ -12585,17 +12607,6 @@
    "summary": "Intel marks a Hyper-Threading erratum on 12th, 13th and 14th Gen Core and some Core Ultra CPUs as “No Fix.”",
    "title_ar": ""
   },
-  "tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits": {
-   "at": "2026-12-02T21:45:29.638870+00:00",
-   "title": "Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/cpus/leaked-amd-zen-6-olympic-ridge-overclocking-features-reveal-per-chiplet-control-and-individual-core-clock-floors-potentially-significant-features-for-stability-and-higher-overclocking-limits",
-   "score": 2,
-   "sources": 1,
-   "summary": "A developer has uncovered various new overclocking features for AMD's upcoming Zen 6 desktop CPUs, including per-chiplet control.",
-   "title_ar": "تسريبات ميزات كسر السرعة لمعالجات AMD Zen 6 القادمة تحمل اسم Olympic Ridge تكشف عن تحكم لكل شريحة وحدود تردد فردية للأذرع - وهي ميزات قد تكون مهمة للاستقرار وحدود كسر السرعة الأعلى"
-  },
   "tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations": {
    "at": "2026-12-06T12:15:28.623865+00:00",
    "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
@@ -13245,6 +13256,17 @@
    "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
    "title_ar": "شكوى حقوقية جديدة تستهدف انبعاثات OpenAI"
   },
+  "wired.com/story/openai-power-users-water-and-energy-use": {
+   "at": "2026-12-09T21:58:49.988270+00:00",
+   "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+   "score": 1,
+   "sources": 1,
+   "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+   "title_ar": "مستخدمو OpenAI المتميزون يدفعون نحو زيادة استهلاك المياه والطاقة"
+  },
   "wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return": {
    "at": "2026-12-03T10:15:29.333037+00:00",
    "title": "The Jensen Huang Scandal Has Only Gotten Worse",
@@ -13280,7 +13302,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-09T21:30:36.097719+00:00",
+  "AI": "2026-12-09T21:58:49.988270+00:00",
   "Anime": "2026-12-09T20:45:37.083677+00:00",
   "Games": "2026-12-09T21:00:54.376684+00:00",
   "Tech": "2026-12-09T21:45:29.442523+00:00"
