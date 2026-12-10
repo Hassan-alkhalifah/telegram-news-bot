@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/02/gemini-tasks-free-world": {
-   "at": "2026-12-03T00:45:27.854543+00:00",
-   "title": "Google rolling out free access to Gemini Tasks around the world",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/02/gemini-tasks-free-world/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Following last month’s expansion to six countries, Google is making Gemini Tasks available for free “across 190 countries and territories.” more…",
-   "title_ar": "غوغل تطلق الوصول المجاني إلى Gemini Tasks حول العالم"
-  },
   "9to5google.com/2026/12/03/fitbit-air-is-outselling-whoop-as-googles-tracker-shipments-skyrocket": {
    "at": "2026-12-04T04:15:34.583151+00:00",
    "title": "Fitbit Air is outselling Whoop as Google’s tracker shipments skyrocket",
@@ -506,6 +495,17 @@
    "sources": 1,
    "summary": "Rolling out as of today, Nothing Phone (3) is the brand’s first device to add support for Apple’s AirDrop through Google Quick Share. more…",
    "title_ar": ""
+  },
+  "9to5google.com/2026/12/09/pixel-camera-11-3": {
+   "at": "2026-12-10T00:45:33.641922+00:00",
+   "title": "Pixel Camera 11.3 rolling out ‘Quick access’ slider redesign, Launch mode [U]",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/09/pixel-camera-11-3/",
+   "score": 2,
+   "sources": 1,
+   "summary": "After debuting on the Pixel 11 series in August, Pixel Camera 11.x is now coming to older Google phones with a handful of new features. more…",
+   "title_ar": "تطبيق Pixel Camera 11.3 يبدأ طرح إعادة تصميم شريط الوصول السريع ووضع الإطلاق [تحديث]"
   },
   "9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance": {
    "at": "2026-12-03T04:15:41.840970+00:00",
@@ -3409,17 +3409,6 @@
    "score": 0,
    "sources": 1,
    "summary": "MADHOUSE animates adaptation based on manga by Fujiko F.",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/3/fukakouryoku-no-i-love-you-live-action-movie-teaser-trailer-visual-additional-cast": {
-   "at": "2026-12-03T00:45:27.854543+00:00",
-   "title": "Fukakouryoku no I LOVE YOU Live-Action Movie Unveils Teaser Trailer, Visual, Additional Cast",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/3/fukakouryoku-no-i-love-you-live-action-movie-teaser-trailer-visual-additional-cast",
-   "score": 0,
-   "sources": 1,
-   "summary": "The adaptation of Mizuki Hoshino's manga opens in Japan on March 5, 2027",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/3/giant-ojo-sama-anime-premiere-date-trailer-visual-theme-song-cast": {
@@ -9604,6 +9593,17 @@
    "summary": "Team try outs.",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/mortal-kombat-devs-next-fighting-game-seemingly-revealed": {
+   "at": "2026-12-10T00:45:33.641922+00:00",
+   "title": "Mortal Kombat Dev's Next Fighting Game Seemingly Revealed",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/mortal-kombat-devs-next-fighting-game-seemingly-revealed",
+   "score": 0,
+   "sources": 1,
+   "summary": "Key art and screenshots have reportedly leaked.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy": {
    "at": "2026-12-04T03:30:44.463281+00:00",
    "title": "Nightdive's Next Remaster Is The Iconic Xenomorph FPS 'Alien Trilogy'",
@@ -10691,6 +10691,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Here's what GTA 6 patch 1.003.001 does.",
+   "title_ar": ""
+  },
+  "pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while": {
+   "at": "2026-12-10T00:45:33.641922+00:00",
+   "title": "GTA 6's Online Multiplayer Mode May Not Be Ready for a While",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while",
+   "score": 0,
+   "sources": 1,
+   "summary": "Sit it out.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/gta-6s-ridiculous-soundtrack-cost-usd16-million-to-license": {
@@ -13360,7 +13371,7 @@
   "AI": "2026-12-10T00:30:37.629805+00:00",
   "Anime": "2026-12-10T00:00:49.748432+00:00",
   "Games": "2026-12-10T00:15:29.227265+00:00",
-  "Tech": "2026-12-09T23:45:30.548388+00:00"
+  "Tech": "2026-12-10T00:45:33.641922+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
