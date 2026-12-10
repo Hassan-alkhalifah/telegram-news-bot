@@ -34,17 +34,6 @@
    "summary": "This year has quickly turned into the year of wide folds, and Motorola is the next expected participant, with the subject of a recent render leak – the Motorola Razr Flex. more…",
    "title_ar": "تسريب تصميمات هاتف Motorola Razr Flex لتقدم لنا أفضل نظرة حتى الآن على الهاتف القابل للطي العريض"
   },
-  "9to5google.com/2026/12/03/samsung-galaxy-s27-privacy-display-report": {
-   "at": "2026-12-03T21:45:30.443073+00:00",
-   "title": "Galaxy S27 Ultra reportedly gets upgraded Privacy Display, smaller Pro does not",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/03/samsung-galaxy-s27-privacy-display-report/",
-   "score": 4,
-   "sources": 2,
-   "summary": "The key feature on Samsung’s Galaxy S26 Ultra was the Privacy Display, but while there’s an expansion coming in the Galaxy S27 series, only the Ultra will see improvements. more…",
-   "title_ar": "تشاريًا: Galaxy S27 Ultra يحصل على شاشة خصوصية محسنة بينما لا يحصل الإصدار الأصغر Pro على ذلك"
-  },
   "9to5google.com/2026/12/04/android-18-beta-1-pixel": {
    "at": "2026-12-04T20:00:44.750840+00:00",
    "title": "Google rolling out Android 18 Beta 1 for Pixel",
@@ -1561,6 +1550,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Anthropic is expanding access to Claude Duet, its proactive AI agent for work, to more than 150 countries.",
+   "title_ar": ""
+  },
+  "9to5mac.com/2026/12/10/happy-hour-620": {
+   "at": "2026-12-10T21:45:32.142340+00:00",
+   "title": "macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/10/happy-hour-620/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Benjamin and Chance talk about the latest round of 27.3 betas, including the latest policy decisions for the app activity indicators on macOS, and how it is still an over-reach.",
    "title_ar": ""
   },
   "9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update": {
@@ -6051,17 +6051,6 @@
    "summary": "Echoes of Aincrad: Sword Art Online downloadable content “Genesis Maidens” will launch on December 18, …",
    "title_ar": ""
   },
-  "gematsu.com/2026/12/erosion-launches-april-2-2027": {
-   "at": "2026-12-03T21:45:30.443073+00:00",
-   "title": "Erosion launches April 2, 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/erosion-launches-april-2-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Wild West open-world time-looping roguelike action game Erosion will launch for PlayStation 5, Xbox Series, and …",
-   "title_ar": ""
-  },
   "gematsu.com/2026/12/everbloom-adds-ps5-xbox-series-versions": {
    "at": "2026-12-05T17:45:33.253186+00:00",
    "title": "Everbloom adds PS5, Xbox Series versions",
@@ -6480,17 +6469,6 @@
    "summary": "Publisher Kwalee and developer Fallen Tree Games will release neon-noir action sandbox police game The …",
    "title_ar": ""
   },
-  "gematsu.com/2026/12/the-talos-principle-iii-adds-xbox-series-version-launches-march-11-2027": {
-   "at": "2026-12-03T21:45:30.443073+00:00",
-   "title": "The Talos Principle III adds Xbox Series version, launches March 11, 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/the-talos-principle-iii-adds-xbox-series-version-launches-march-11-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Philosophical puzzle game sequel The Talos Principle III will launch for PlayStation 5, Xbox Series, …",
-   "title_ar": ""
-  },
   "gematsu.com/2026/12/time-loop-rpg-rewinding-cadence-first-loop-closed-beta-test-sign-ups-now-available": {
    "at": "2026-12-08T10:45:38.530070+00:00",
    "title": "Time-loop RPG Rewinding Cadence ‘First Loop Closed Beta Test’ sign-ups now available",
@@ -6522,17 +6500,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Publisher PM Studios and developer Observer Interactive have announced Twin Peaks: The Game, a retro-style …",
-   "title_ar": ""
-  },
-  "gematsu.com/2026/12/wild-wild-eden-pc-gaming-show-2026-most-wanted-trailer": {
-   "at": "2026-12-03T21:45:30.443073+00:00",
-   "title": "Wild Wild Eden – PC Gaming Show 2026: Most Wanted trailer",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/wild-wild-eden-pc-gaming-show-2026-most-wanted-trailer",
-   "score": 0,
-   "sources": 1,
-   "summary": "Publisher Shueisha Games and developer Magnus Games Studio have released a new trailer for open-world …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/winning-post-dreams-announced-for-ps5-switch-2-switch-and-pc": {
@@ -6776,17 +6743,6 @@
    "sources": 1,
    "summary": "A new rumor from a tipster on X today claims to shed light on the camera systems of Samsung's upcoming 2027 foldables, the Galaxy Z Fold9, Galaxy Z Fold9 Ultra, and Galaxy Z Flip9.",
    "title_ar": "تسريب يكشف تفاصيل كاميرات Galaxy Z Fold9 و Fold9 Ultra و Flip9"
-  },
-  "gsmarena.com/leakster_the_galaxy_s27_pro_and_s27_ultra_will_have_different_versions_of_privacy_display-news-75753.php": {
-   "at": "2026-12-03T21:45:30.443073+00:00",
-   "title": "Leakster: the Galaxy S27 Pro and S27 Ultra will have different versions of Privacy Display",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/leakster_the_galaxy_s27_pro_and_s27_ultra_will_have_different_versions_of_privacy_display-news-75753.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Samsung will reportedly introduce a second generation Privacy Display feature next year.",
-   "title_ar": ""
   },
   "gsmarena.com/meta_is_considering_a_smartphone_as_part_of_its_muse_hardware_plans-news-75767.php": {
    "at": "2026-12-04T09:30:38.052364+00:00",
@@ -10121,17 +10077,6 @@
    "summary": "Or else someone out there can do an excellent Raphael Sbarge impression.",
    "title_ar": ""
   },
-  "pcgamer.com/games/sim/become-a-croissant-spitting-squirrel-in-acornia-mirror-worlds-a-baking-sim-dungeon-crawler-where-pastries-are-your-weapons": {
-   "at": "2026-12-03T21:45:30.443073+00:00",
-   "title": "Become a croissant-spitting squirrel in Acornia: Mirror Worlds, a baking sim dungeon crawler where pastries are your weapons",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/sim/become-a-croissant-spitting-squirrel-in-acornia-mirror-worlds-a-baking-sim-dungeon-crawler-where-pastries-are-your-weapons/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The latest adventure from the creators of Tinykin blends shop management with dessert-based destruction.",
-   "title_ar": ""
-  },
   "pcgamer.com/games/sim/prison-architect-2-is-finally-back-with-a-new-release-window": {
    "at": "2026-12-03T23:00:48.531341+00:00",
    "title": "Prison Architect 2 is finally back with a new release window",
@@ -11947,6 +11892,17 @@
    "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate.",
    "title_ar": "جوجل تجبر مواقع الويب على تحديث تشفيرها بحلول مارس 2027 وإلا ستواجه تحذيرات ملء الشاشة في متصفح Chrome"
   },
+  "the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors": {
+   "at": "2026-12-10T21:45:32.142340+00:00",
+   "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors.",
+   "title_ar": "جوجل تطلق Gemini Transcribe 1 و Gemini Transcribe Live 1 بأسعار أقل وأخطاء أقل"
+  },
   "the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model": {
    "at": "2026-12-08T19:30:36.617839+00:00",
    "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
@@ -12308,17 +12264,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China.",
-   "title_ar": ""
-  },
-  "theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming": {
-   "at": "2026-12-03T21:45:30.443073+00:00",
-   "title": "Twitch’s new CEO says gaming prepared him to become an executive",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
-   "score": 0,
-   "sources": 1,
-   "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily.",
    "title_ar": ""
   },
   "theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": {
@@ -13313,7 +13258,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-10T21:15:31.498448+00:00",
+  "AI": "2026-12-10T21:45:32.142340+00:00",
   "Anime": "2026-12-10T20:45:29.065395+00:00",
   "Games": "2026-12-10T19:15:30.636799+00:00",
   "Tech": "2026-12-10T21:30:44.410004+00:00"
