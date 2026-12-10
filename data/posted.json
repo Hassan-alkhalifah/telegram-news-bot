@@ -23,17 +23,6 @@
    "summary": "Meta’s Tamagotchi-like device packs a powerful personal assistant inside, two cameras, a fingerprint sensor, a display, and even Verizon connectivity. more…",
    "title_ar": "شهرة أداة Muse Charm من Meta الواسعة تعيد إحياء خطط الشركة للهواتف الذكية والساعات الذكية وفقاً للتقارير"
   },
-  "9to5google.com/2026/12/03/motorola-razr-flex-best-renders-leak": {
-   "at": "2026-12-03T22:15:28.284040+00:00",
-   "title": "Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/03/motorola-razr-flex-best-renders-leak/",
-   "score": 3,
-   "sources": 2,
-   "summary": "This year has quickly turned into the year of wide folds, and Motorola is the next expected participant, with the subject of a recent render leak – the Motorola Razr Flex. more…",
-   "title_ar": "تسريب تصميمات هاتف Motorola Razr Flex لتقدم لنا أفضل نظرة حتى الآن على الهاتف القابل للطي العريض"
-  },
   "9to5google.com/2026/12/04/android-18-beta-1-pixel": {
    "at": "2026-12-04T20:00:44.750840+00:00",
    "title": "Google rolling out Android 18 Beta 1 for Pixel",
@@ -1529,6 +1518,17 @@
    "sources": 1,
    "summary": "Apple today released HomeView Software 27.3.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini": {
+   "at": "2026-12-10T22:15:35.231405+00:00",
+   "title": "Bitrig gives you another reason to team up with a Mac mini",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Bitrig, the AI app development tool from co-creators of SwiftUI, is bringing Bitrig Remote to the Mac , giving the Mac mini more work to do. more…",
+   "title_ar": "Bitrig يمنحك سبباً آخر للتعاون مع جهاز Mac mini"
   },
   "9to5mac.com/2026/12/10/carplay-gets-better-in-ios-27-3-with-convenient-new-upgrade": {
    "at": "2026-12-10T17:00:51.425777+00:00",
@@ -5116,6 +5116,17 @@
    "summary": "\"Managed Financing\" is only available from participating resellers in South Africa for now.",
    "title_ar": ""
   },
+  "engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china": {
+   "at": "2026-12-10T22:15:35.231405+00:00",
+   "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The company plans to maintain ownership of its systems as well as more thoroughly tracking their whereabouts.",
+   "title_ar": ""
+  },
   "eurogamer.net/back-4-blood-2-closed-beta-steam-leak": {
    "at": "2026-12-08T11:15:31.028420+00:00",
    "title": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
@@ -5928,17 +5939,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Camouflaj, the studio behind Batman: Arkham Shadow and Marvel’s Iron Man VR, has split from …",
-   "title_ar": ""
-  },
-  "gematsu.com/2026/12/cassette-beasts-2002-launches-march-4-2027": {
-   "at": "2026-12-03T22:15:28.284040+00:00",
-   "title": "Cassette Beasts 2002 launches March 4, 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/cassette-beasts-2002-launches-march-4-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Creature collector RPG Cassette Beasts 2002 will launch for PlayStation 5, Xbox Series, Switch 2, …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/console-archives-front-line-launches-december-10": {
@@ -6777,17 +6777,6 @@
    "summary": "The Motorola Signature 27, unveiled last month, debuted in India today.",
    "title_ar": "إطلاق Motorola Signature 27 في الهند"
   },
-  "gsmarena.com/motorolas_wide_foldable_appears_in_new_officiallooking_renders-news-75766.php": {
-   "at": "2026-12-03T22:15:28.284040+00:00",
-   "title": "Motorola's wide foldable appears in new official-looking renders",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/motorolas_wide_foldable_appears_in_new_officiallooking_renders-news-75766.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Late last month, the first renders of Motorola’s wide foldable surfaced online, showing the device in two color options.",
-   "title_ar": ""
-  },
   "gsmarena.com/nothing_phone_3_gets_airdrop_support_through_quick_share-news-75840.php": {
    "at": "2026-12-10T00:15:29.227265+00:00",
    "title": "Nothing Phone (3) gets AirDrop support through Quick Share",
@@ -7040,6 +7029,17 @@
    "sources": 1,
    "summary": "After recently appearing on Google Play Console and Geekbench, the OnePlus Pad Go 2r has now been officially confirmed by the company.",
    "title_ar": "التأكيد على موعد إطلاق جهاز OnePlus Pad Go 2r"
+  },
+  "gsmarena.com/tmobile_brings_back_early_upgrades_for_tmix_plans_with_a_catch-news-75854.php": {
+   "at": "2026-12-10T22:15:35.231405+00:00",
+   "title": "T-Mobile brings back early upgrades for T-Mix plans, with a catch",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/tmobile_brings_back_early_upgrades_for_tmix_plans_with_a_catch-news-75854.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "When T-Mobile launched its T-Mix plans back in October, the big idea was choice, with each plan (except T-Mix Saver) coming with a number of \"Picks\" that you can spend on perks like streaming…",
+   "title_ar": ""
   },
   "gsmarena.com/vivo_s70_series_launch_date_is_now_official-news-75774.php": {
    "at": "2026-12-04T14:00:48.720312+00:00",
@@ -7426,17 +7426,6 @@
    "summary": "Pearl Abyss is almost ready to show more of DokeV, its cutesy open world creature collecting sim it announced seven years ago, but it won’t be at The Game Awards.",
    "title_ar": "لعبة جمع المخلوقات اللطيفة في عالم مفتوح DokeV من مطوري Crimson Desert تعود للظهور مع مقطع دعوي لعرض طريقة اللعب"
   },
-  "ign.com/articles/critical-role-is-making-a-live-action-movie-now": {
-   "at": "2026-12-03T22:15:28.284040+00:00",
-   "title": "Critical Role Is Making a Live-Action Movie Now",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/critical-role-is-making-a-live-action-movie-now",
-   "score": 0,
-   "sources": 1,
-   "summary": "Critical Role has been growing for the last few years, and now that it has The Legend of Vox Machina and The Mighty Nein under its belt, it's teaming up with Fox Creator Studios to make a…",
-   "title_ar": ""
-  },
   "ign.com/articles/disney-game-leak-appears-to-confirm-trailers-for-the-simpsons-hit-run-kingdom-hearts-4-and-more-at-the-game-awards-2026": {
    "at": "2026-12-10T14:00:47.082077+00:00",
    "title": "Disney Game Leak Appears to Confirm Trailers for The Simpsons: Hit & Run, Kingdom Hearts 4, and More at The Game Awards 2026",
@@ -7558,17 +7547,6 @@
    "summary": "Developer Flames Studio has announced Fourteen Years of Flames, a new cinematic, linear, narrative-driven single-player first-person shooter set during Japan's invasion of China during the 1930s and…",
    "title_ar": ""
   },
-  "ign.com/articles/gamestop-is-auctioning-off-game-informers-massive-gaming-collection-and-ex-staff-are-extremely-frustrated-about-it": {
-   "at": "2026-12-03T22:15:28.284040+00:00",
-   "title": "GameStop Is Auctioning Off Game Informer's Massive Gaming Collection, and Ex-Staff Are Extremely Frustrated About It",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/gamestop-is-auctioning-off-game-informers-massive-gaming-collection-and-ex-staff-are-extremely-frustrated-about-it",
-   "score": 0,
-   "sources": 1,
-   "summary": "GameStop is auctioning off Game Informer's extensive collection of gaming history for millions of dollars, much to the dismay of ex-staff.",
-   "title_ar": ""
-  },
   "ign.com/articles/go-camping-with-spongebob-and-the-teenage-mutant-ninja-turtles-in-nickelodeon-cozy-adventures": {
    "at": "2026-12-08T18:45:29.653299+00:00",
    "title": "Go Camping With Spongebob and the Teenage Mutant Ninja Turtles in Nickelodeon Cozy Adventures",
@@ -7679,17 +7657,6 @@
    "summary": "GTA 6, Resident Evil Requiem, and Mixtape are among 10 Best Game contenders as BAFTA unveils its 2027 Games Awards longlist of 60 titles",
    "title_ar": ""
   },
-  "ign.com/articles/halo-new-developer-announced-by-activision-methodical-games": {
-   "at": "2026-12-03T22:15:28.284040+00:00",
-   "title": "Halo's New Developer Announced by Activision",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/halo-new-developer-announced-by-activision-methodical-games",
-   "score": 0,
-   "sources": 1,
-   "summary": "Activision has named the development team that will be taking over primary development duties on the Halo franchise after Xbox CEO Asha Sharma took it away from Halo Studios (formerly 343…",
-   "title_ar": ""
-  },
   "ign.com/articles/iman-vellani-officially-returns-as-ms-marvel-in-avengers-doomsday": {
    "at": "2026-12-10T11:15:30.422847+00:00",
    "title": "Iman Vellani Officially Returns as Ms. Marvel in Avengers: Doomsday",
@@ -7766,17 +7733,6 @@
    "sources": 2,
    "summary": "Marvel Studios boss Kevin Feige says AI wasn't used on Avengers: Doomsday, but they're not totally ruling it out for future projects if they find the right use for it.",
    "title_ar": "رئيس Marvel، كيفن فيج، يقول إن الذكاء الاصطناعي لم يُستخدم في فيلم Avengers: Doomsday، لكنه قد يُستخدم في المستقبل"
-  },
-  "ign.com/articles/marvels-iron-man-game-gets-2027-release-date-and-first-trailer-with-cameos-from-black-panther-madame-masque-and-more": {
-   "at": "2026-12-03T22:15:28.284040+00:00",
-   "title": "Marvel's Iron Man Game Gets 2027 Release Date and First Trailer With Cameos From The Wasp, Crimson Dynamo, and More",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/marvels-iron-man-game-gets-2027-release-date-and-first-trailer-with-cameos-from-black-panther-madame-masque-and-more",
-   "score": 0,
-   "sources": 1,
-   "summary": "Marvel’s Iron Man game has gotten its first official trailer, along with a 2027 launch window.",
-   "title_ar": ""
   },
   "ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak": {
    "at": "2026-12-04T23:45:26.191148+00:00",
@@ -7974,17 +7930,6 @@
    "score": 0,
    "sources": 1,
    "summary": "A live performance of GTA 6’s soundtrack is heading to The Game Awards 2026.",
-   "title_ar": ""
-  },
-  "ign.com/articles/the-witcher-4-the-game-awards-2026": {
-   "at": "2026-12-03T22:15:28.284040+00:00",
-   "title": "The Witcher 4 Reveal Teased for The Game Awards 2026",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/the-witcher-4-the-game-awards-2026",
-   "score": 0,
-   "sources": 1,
-   "summary": "CD Projekt Red is ready to show more of The Witcher 4, the Ciri-fronted follow up to one of the best western RPGs ever made.",
    "title_ar": ""
   },
   "ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6": {
@@ -10009,17 +9954,6 @@
    "score": 0,
    "sources": 1,
    "summary": "What's nine more months?",
-   "title_ar": ""
-  },
-  "pcgamer.com/games/roguelike/roguelike-shoot-em-up-maximum-thunderness-looks-like-a-playable-saturday-morning-cartoon-and-its-out-in-january": {
-   "at": "2026-12-03T22:15:28.284040+00:00",
-   "title": "Roguelike shoot 'em up Maximum Thunderness looks like a playable Saturday morning cartoon, and it's out in January",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/roguelike/roguelike-shoot-em-up-maximum-thunderness-looks-like-a-playable-saturday-morning-cartoon-and-its-out-in-january/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Take control of one of three heroes as you battle an alien menace.",
    "title_ar": ""
   },
   "pcgamer.com/games/rpg/cassette-beasts-2002-finally-gets-a-launch-date": {
@@ -12244,17 +12178,6 @@
    "summary": "The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now.",
    "title_ar": "يوتيوب يعرض الآن صور مصغرة مختلفة لمستخدمين مختلفين"
   },
-  "theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments": {
-   "at": "2026-12-03T22:15:28.284040+00:00",
-   "title": "9 big moments from Jensen Huang’s hearing",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China.",
-   "title_ar": ""
-  },
   "theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach": {
    "at": "2026-12-04T14:00:48.720312+00:00",
    "title": "DoorDash systems were hacked using ‘automated AI tools’",
@@ -13261,7 +13184,7 @@
   "AI": "2026-12-10T21:45:32.142340+00:00",
   "Anime": "2026-12-10T20:45:29.065395+00:00",
   "Games": "2026-12-10T22:00:48.681130+00:00",
-  "Tech": "2026-12-10T21:30:44.410004+00:00"
+  "Tech": "2026-12-10T22:15:35.231405+00:00"
  },
  "digest_day": "2026-12-10",
  "weekly_day": "2026-12-04"
