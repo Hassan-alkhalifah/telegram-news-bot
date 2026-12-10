@@ -3631,17 +3631,6 @@
    "summary": "Sequel to mark 15th anniversary of the Yamato remakes",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/3/tsugumi-project-anime-january-7-2027-release-date-main-trailer-staff-additional-cast": {
-   "at": "2026-12-03T11:30:36.705451+00:00",
-   "title": "Tsugumi Project Anime Trailer Reveals Premiere Date, Main Staff and More",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/3/tsugumi-project-anime-january-7-2027-release-date-main-trailer-staff-additional-cast",
-   "score": 0,
-   "sources": 1,
-   "summary": "Yasuhiro Irie (Fullmetal Alchemist: Brotherhood) directs the post-apocalyptic action series",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/4/doom-breaker-anime-adaptation-announced-for-2027-trailer-staff-visual": {
    "at": "2026-12-04T01:15:29.204616+00:00",
    "title": "Doom Breaker Anime Adaptation Announced for 2027",
@@ -4467,17 +4456,6 @@
    "summary": "It's all about the storage (and other things.)",
    "title_ar": "الأسباب التي تجعل جرس الباب المرئي الخاص بك لا يجب أن يسجل لفترة أطول"
   },
-  "engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog": {
-   "at": "2026-12-03T11:15:35.319779+00:00",
-   "title": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Huang has already been speaking publicly at NVIDIA's GTC event in Washington, DC this week.",
-   "title_ar": ""
-  },
   "engadget.com/2334385/cloud-icons-on-mac-files-meaning": {
    "at": "2026-12-06T20:00:40.515484+00:00",
    "title": "What the different cloud icons mean on your Mac files",
@@ -5191,17 +5169,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game's biggest missions.",
-   "title_ar": ""
-  },
-  "eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists": {
-   "at": "2026-12-03T11:15:35.319779+00:00",
-   "title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
-   "score": 0,
-   "sources": 1,
-   "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there.",
    "title_ar": ""
   },
   "eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming": {
@@ -13212,6 +13179,17 @@
    "summary": "Intel is set to tangibly increase CapEx spending on new production capacity as some customers are mulling to make equity investments in the company to secure production capacity in the future.",
    "title_ar": "المدير المالي لشركة Intel يکشف عن تفكير عملاء قطاع المسابك في الاستثمار برأس المال"
   },
+  "tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume": {
+   "at": "2026-12-10T11:30:42.542790+00:00",
+   "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+   "score": 1,
+   "sources": 1,
+   "summary": "The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.",
+   "title_ar": "Rapidus تتعاون مع Nvidia لتحدي TSMC: شركة ناشئة مدعومة من اليابان تركز على السرعة بدلاً من الحجم"
+  },
   "tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets": {
    "at": "2026-12-05T14:15:28.345546+00:00",
    "title": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
@@ -13646,7 +13624,7 @@
   "AI": "2026-12-10T09:45:34.545148+00:00",
   "Anime": "2026-12-10T10:45:28.869728+00:00",
   "Games": "2026-12-10T11:00:51.839387+00:00",
-  "Tech": "2026-12-10T11:15:30.422847+00:00"
+  "Tech": "2026-12-10T11:30:42.542790+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
