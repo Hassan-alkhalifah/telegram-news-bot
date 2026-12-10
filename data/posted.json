@@ -2432,17 +2432,6 @@
    "summary": "Gō Kurosaki directs series at Sublimation; video game adaptation also announced",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-12-03/firefly-wedding-oreco-tachibana-new-manga-launches-in-december/.244422": {
-   "at": "2026-12-03T19:45:29.559533+00:00",
-   "title": "Firefly Wedding's Oreco Tachibana's New Manga Launches in December",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-03/firefly-wedding-oreco-tachibana-new-manga-launches-in-december/.244422",
-   "score": 1,
-   "sources": 1,
-   "summary": "Ikusaotome to Ryūtei debuts on Manga ONE on December 14",
-   "title_ar": "إطلاق المانجا الجديدة لـ Oreco Tachibana مؤلفة Firefly Wedding في ديسمبر"
-  },
   "animenewsnetwork.com/news/2026-12-03/giant-ojosama-anime-video-reveals-more-cast-opening-song-january-11-tv-debut/.244450": {
    "at": "2026-12-04T04:15:34.583151+00:00",
    "title": "Giant Ojosama Anime's Video Reveals More Cast, Opening Song, January 11 TV Debut",
@@ -8713,6 +8702,17 @@
    "summary": "The Until Dawn 2 showcase will not only be live on YouTube, but will also stream to Alamo Drafthouse for a dine-in theater experience.",
    "title_ar": ""
   },
+  "kotaku.com/avengers-doomsday-feud-actor-on-set-drama-who-simu-liu-anthony-mackie-2001007136": {
+   "at": "2026-12-10T19:45:43.484762+00:00",
+   "title": "Who Was The Asshole On The Avengers: Doomsday Set? Fans Have Theories",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/avengers-doomsday-feud-actor-on-set-drama-who-simu-liu-anthony-mackie-2001007136",
+   "score": 0,
+   "sources": 1,
+   "summary": "Someone was bringing bad vibes to the MCU",
+   "title_ar": ""
+  },
   "kotaku.com/avengers-doomsday-marvel-studios-ai-genai-kevin-feige-2001005524": {
    "at": "2026-12-07T21:15:34.911691+00:00",
    "title": "Marvel Says There Was No AI Used In Avengers: Doomsday, But That Might Change For Future MCU Projects",
@@ -10583,6 +10583,17 @@
    "summary": "Off the grid.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/bioshock-trilogy-upgraded-with-4k-60fps-boosts-in-new-legacy-versions": {
+   "at": "2026-12-10T19:45:43.484762+00:00",
+   "title": "BioShock Trilogy Upgraded with 4K, 60fps Boosts in New Legacy Versions",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/bioshock-trilogy-upgraded-with-4k-60fps-boosts-in-new-legacy-versions",
+   "score": 0,
+   "sources": 1,
+   "summary": "All three games updated and enhanced.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/capcoms-bringing-resident-evil-veronica-to-the-game-awards": {
    "at": "2026-12-05T21:15:33.313849+00:00",
    "title": "Capcom's Bringing Resident Evil Veronica to The Game Awards",
@@ -12310,6 +12321,17 @@
    "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it.",
    "title_ar": ""
   },
+  "theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": {
+   "at": "2026-12-10T19:45:43.484762+00:00",
+   "title": "Google’s new Gemini transcription models are built right into the app",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says.",
+   "title_ar": "نماذج النسخ الصوتي الجديدة Gemini من Google مدمجة مباشرة داخل التطبيق"
+  },
   "theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover": {
    "at": "2026-12-07T01:15:28.760313+00:00",
    "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
@@ -13335,7 +13357,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-10T19:00:47.542604+00:00",
+  "AI": "2026-12-10T19:45:43.484762+00:00",
   "Anime": "2026-12-10T16:30:40.376370+00:00",
   "Games": "2026-12-10T19:15:30.636799+00:00",
   "Tech": "2026-12-10T19:30:45.234917+00:00"
