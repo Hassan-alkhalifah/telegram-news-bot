@@ -6667,17 +6667,6 @@
    "summary": "Apple stopped offering leather accessories in 2023 as part of a wider environmental push, replacing them with FineWoven, a material that scratched easily and didn't hold up well over time.",
    "title_ar": ""
   },
-  "gsmarena.com/fully_bezelless_design_unlikely_for_the_20thanniversary_iphone_new_rumor_says-news-75746.php": {
-   "at": "2026-12-03T07:45:29.009789+00:00",
-   "title": "Fully bezel-less design unlikely for the 20th-anniversary iPhone, new rumor says",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/fully_bezelless_design_unlikely_for_the_20thanniversary_iphone_new_rumor_says-news-75746.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple has long been rumored to be planning a major redesign for its 20th-anniversary iPhone next year, with the iPhone 20 Pro models expected to get a four-sided curved display and a nearly…",
-   "title_ar": "شائعة جديدة: تصميم بدون حواف تماماً مستبعد لهاتف iPhone الخاص بالذكرى العشرين"
-  },
   "gsmarena.com/galaxy_s27_ultra_could_use_insensor_crop_for_3x_zoom-news-75749.php": {
    "at": "2026-12-03T13:00:47.920712+00:00",
    "title": "Galaxy S27 Ultra could use in-sensor crop for 3x zoom",
@@ -7216,6 +7205,17 @@
    "sources": 1,
    "summary": "WhatsApp has announced a new feature designed to warn users about potential scams involving messages from unknown contacts.",
    "title_ar": ""
+  },
+  "gsmarena.com/whatsapp_scheduled_status_update_feature_development-news-75844.php": {
+   "at": "2026-12-10T07:45:31.347486+00:00",
+   "title": "WhatsApp is now testing the scheduled status updates feature",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/whatsapp_scheduled_status_update_feature_development-news-75844.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Last month, WhatsApp rolled out the scheduled messages feature to all users, letting them automatically send messages at a date and time they choose.",
+   "title_ar": "WhatsApp يختبر الآن ميزة جدولة تحديثات الحالة"
   },
   "gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php": {
    "at": "2026-12-05T15:15:26.334578+00:00",
@@ -13481,7 +13481,7 @@
   "AI": "2026-12-10T01:00:51.818035+00:00",
   "Anime": "2026-12-10T06:00:47.998721+00:00",
   "Games": "2026-12-10T00:15:29.227265+00:00",
-  "Tech": "2026-12-10T06:15:30.545810+00:00"
+  "Tech": "2026-12-10T07:45:31.347486+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
