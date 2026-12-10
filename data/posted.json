@@ -1519,6 +1519,17 @@
    "summary": "A new report says Amazon is planning to release a range of mobile devices based around Alexa, with a senior executive hinting that one of them may be a phone.",
    "title_ar": "أمازون تلمح إلى احتمال إطلاق هاتف ذكي مدعوم بـ Alexa بعد شائعات سابقة"
   },
+  "9to5mac.com/2026/12/10/ios-27-3-adds-two-new-features-that-should-prove-instant-favorites": {
+   "at": "2026-12-10T15:00:50.818508+00:00",
+   "title": "iOS 27.3 adds two new features that should prove instant favorites",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/10/ios-27-3-adds-two-new-features-that-should-prove-instant-favorites/",
+   "score": 0,
+   "sources": 1,
+   "summary": "iOS 27.3 launches in the next few days, and among its many new features , there are at least two that should prove instant favorites with users.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/10/t-mobile-lets-you-upgrade-to-a-new-iphone-early-with-some-catches": {
    "at": "2026-12-10T12:00:46.266034+00:00",
    "title": "T-Mobile lets you upgrade to a new iPhone early – with some catches",
@@ -5424,17 +5435,6 @@
    "summary": "Methodical Games, a studio featuring veterans of franchises like Titanfall, Gears of War, and Destiny, has joined Activision to lead development on the Halo series.",
    "title_ar": ""
   },
-  "gamespot.com/articles/backbone-announces-neo-controller-game-streaming-roku-tv-remote-play": {
-   "at": "2026-12-03T15:00:45.816756+00:00",
-   "title": "Backbone Announces Neo Controller, Finally Brings Game Streaming To Roku",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gamespot.com/articles/backbone-announces-neo-controller-game-streaming-roku-tv-remote-play/",
-   "score": 4,
-   "sources": 2,
-   "summary": "Backbone, the company behind the popular mobile-phone controller grips Backbone One and Backbone Pro, has announced its latest controller, the Backbone Neo - PlayStation Edition, alongside a new…",
-   "title_ar": "شركة Backbone تعلن عن وحدة التحكم Neo وتجلب أخيرًا ميزة بث الألعاب إلى أجهزة Roku"
-  },
   "gamespot.com/articles/bethesda-invites-man-with-cancer-to-play-elder-scrolls-6-after-fearing-he-wouldnt-live-long-enough-to-play-it": {
    "at": "2026-12-07T16:15:28.653327+00:00",
    "title": "Bethesda Invites Man With Cancer To Play Elder Scrolls 6 After Fearing He Wouldn’t Live Long Enough To Play It",
@@ -6632,17 +6632,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Apple announced the finalists for this year's App Store Awards back in mid-November, and said the winners would follow in the coming weeks.",
-   "title_ar": ""
-  },
-  "gsmarena.com/apple_faces_iphone_duo_screen_and_repair_parts_shortages_says_gurman-news-75752.php": {
-   "at": "2026-12-03T15:00:45.816756+00:00",
-   "title": "Apple faces iPhone Duo screen and repair parts shortages, says Gurman",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/apple_faces_iphone_duo_screen_and_repair_parts_shortages_says_gurman-news-75752.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "According to a new report by Bloomberg's Mark Gurman, Apple retail stores are facing shortages of repair parts for the iPhone Duo, including replacement screens.",
    "title_ar": ""
   },
   "gsmarena.com/apple_is_considering_an_app_store_for_ai_agents-news-75805.php": {
@@ -8152,17 +8141,6 @@
    "summary": "A closed beta test for Back 4 Blood 2 has been discovered on Steam ahead of this year's The Game Awards, potentially teasing a reveal.",
    "title_ar": ""
   },
-  "insider-gaming.com/backbone-neo-playstation-edition-hands-on-preview": {
-   "at": "2026-12-03T15:00:45.816756+00:00",
-   "title": "Hands-On with PlayStation’s Newest Controller: Introducing the Backbone Neo",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/backbone-neo-playstation-edition-hands-on-preview/",
-   "score": 0,
-   "sources": 1,
-   "summary": "I've had time with Backbone's Neo PlayStation Edition, a phenomenal controller that works wonders with PS Remote Play.",
-   "title_ar": ""
-  },
   "insider-gaming.com/blizzcon-skipping-2027": {
    "at": "2026-12-07T20:30:37.223571+00:00",
    "title": "BlizzCon Skipping 2027",
@@ -9349,17 +9327,6 @@
    "score": 0,
    "sources": 1,
    "summary": "A week after Tidal's hardline ban, the video platform aims to introduce new tools to flag and discourage AI-made music, despite Google's investments elsewhere",
-   "title_ar": ""
-  },
-  "myanimelist.net/news/75015048?_location=rss": {
-   "at": "2026-12-03T15:00:45.816756+00:00",
-   "title": "'Uchuu Senkan Yamato' Remake Series Gets New Sequel Anime",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75015048?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "Production company Bandai Namco Filmworks announced a new Uchuu Senkan Yamato (Space Battleship Yamato) remake series, titled Uchuu Senkan Yamato: Kanketsu-hen Zero - Mugen Kouro (Space Battleship…",
    "title_ar": ""
   },
   "myanimelist.net/news/75015384?_location=rss": {
@@ -11991,6 +11958,17 @@
    "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
    "title_ar": "قد تتمكن من الحصول على iPhone Duo في عطلة نهاية العام بعد كل شيء"
   },
+  "techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites": {
+   "at": "2026-12-10T15:00:50.818508+00:00",
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+   "title_ar": "تعليق العمل في مركز بيانات Anthropic التابع لشركة Nscale وسط تداعيات إجراءات التقشف من Nvidia"
+  },
   "techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai": {
    "at": "2026-12-10T14:30:40.147025+00:00",
    "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
@@ -13520,6 +13498,17 @@
    "summary": "The accidentally leaked trailer suggests the remake is no longer a PS5 exclusive",
    "title_ar": ""
   },
+  "videogameschronicle.com/news/the-game-awards-2026-heres-where-to-watch-tonights-big-presentation": {
+   "at": "2026-12-10T15:00:50.818508+00:00",
+   "title": "The Game Awards 2026: Here’s where to watch tonight’s big presentation",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-heres-where-to-watch-tonights-big-presentation/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A number of big reveals are expected GTA is the favourite to win Game of the Year",
+   "title_ar": ""
+  },
   "videogameschronicle.com/news/the-official-sonic-the-hedgehog-4-movie-trailer-shows-sonic-tails-amy-knuckles-and-shadow-travelling-through-time": {
    "at": "2026-12-09T14:30:37.085635+00:00",
    "title": "The official Sonic the Hedgehog 4 movie trailer shows Sonic, Tails, Amy, Knuckles and Shadow travelling through time",
@@ -13632,7 +13621,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-10T12:15:30.747521+00:00",
+  "AI": "2026-12-10T15:00:50.818508+00:00",
   "Anime": "2026-12-10T14:15:39.175060+00:00",
   "Games": "2026-12-10T14:00:47.082077+00:00",
   "Tech": "2026-12-10T14:45:29.564372+00:00"
