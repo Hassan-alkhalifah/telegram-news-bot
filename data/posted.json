@@ -9329,17 +9329,6 @@
    "summary": "Broadcast station NHK announced a new television anime adaptation of Fujio F.",
    "title_ar": ""
   },
-  "myanimelist.net/news/75014528?_location=rss": {
-   "at": "2026-12-03T10:00:45.223061+00:00",
-   "title": "'Kusunoki-san wa Koukou Debut ni Shippai shiteiru' Reveals Additional Cast Pair, Spring 2027 Debut",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75014528?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "The official website of the Kusunoki-san wa Koukou Debut ni Shippaishiteiru (Kusunoki's Flunking Her High School Glow-Up) television anime revealed a pair of additional cast and key visual (pictured).",
-   "title_ar": ""
-  },
   "myanimelist.net/news/75014609?_location=rss": {
    "at": "2026-12-03T10:45:30.712892+00:00",
    "title": "'Toratsugumi: Tsugumi Project' Unveils Main Staff, Additional Cast, Opening Theme, First Promo",
@@ -10450,6 +10439,17 @@
    "sources": 1,
    "summary": "Huang is the only witness in the committee hearing, \"Protecting America's AI Advantage: Oversight of US Export Controls\".",
    "title_ar": ""
+  },
+  "pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon": {
+   "at": "2026-12-10T10:00:50.278696+00:00",
+   "title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+   "score": 3,
+   "sources": 2,
+   "summary": "It uses 'Frame Warp', which sounds sci-fi enough for me.",
+   "title_ar": "شركة Nvidia تطلق أخيراً تقنية Reflex 2 في لعبة The Finals مع وعود بتقليل التأخير بنسبة تصل إلى 74% وانضمام المزيد من الألعاب قريباً"
   },
   "pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety": {
    "at": "2026-12-08T00:01:20.821099+00:00",
@@ -12508,6 +12508,17 @@
    "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs.",
    "title_ar": ""
   },
+  "theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals": {
+   "at": "2026-12-10T10:00:50.278696+00:00",
+   "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+   "score": 0,
+   "sources": 1,
+   "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it.",
+   "title_ar": ""
+  },
   "theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover": {
    "at": "2026-12-07T01:15:28.760313+00:00",
    "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
@@ -13546,7 +13557,7 @@
  "topic_last_posted": {
   "AI": "2026-12-10T09:45:34.545148+00:00",
   "Anime": "2026-12-10T09:30:40.360017+00:00",
-  "Games": "2026-12-10T00:15:29.227265+00:00",
+  "Games": "2026-12-10T10:00:50.278696+00:00",
   "Tech": "2026-12-10T07:45:31.347486+00:00"
  },
  "digest_day": "2026-12-09",
