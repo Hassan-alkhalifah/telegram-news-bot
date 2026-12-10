@@ -540,17 +540,6 @@
    "summary": "After security researcher Hussein Saleh published an investigation detailing how fake Meta Ads Manager apps had slipped past App Review, Apple removed all 19 from the App Store, including two that…",
    "title_ar": "أبل تحذف 19 تطبيقاً مزيفاً لـ Meta Ads Manager من متجر App Store إثر تحقيق أمني"
   },
-  "9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens": {
-   "at": "2026-12-03T00:00:45.647050+00:00",
-   "title": "iPhone Duo repairs slowed by supply shortages of displays and more, per report",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The supply shortages impacting iPhone Duo continue, with Apple Stores now facing constraints on replacement screens and other components for the foldable device.",
-   "title_ar": "تقرير: تباطؤ إصلاحات iPhone Duo بسبب نقص إمدادات الشاشات وغيرها"
-  },
   "9to5mac.com/2026/12/03/2026-app-store-awards-winners": {
    "at": "2026-12-03T14:00:49.851169+00:00",
    "title": "Here are the winners of the 2026 App Store Awards",
@@ -3146,6 +3135,17 @@
    "sources": 1,
    "summary": "Also: Hirofumi Nojima temporarily replaces Kentarō Itō as Yoshitake Shiraishi",
    "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-09/j-novel-club-announces-print-releases-for-the-oblivious-saint-cant-contain-her-power-nia-liston-/.244629": {
+   "at": "2026-12-10T00:00:49.748432+00:00",
+   "title": "J-Novel Club Announces Print Releases for The Oblivious Saint Can't Contain Her Power, Nia Liston, More Titles",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-09/j-novel-club-announces-print-releases-for-the-oblivious-saint-cant-contain-her-power-nia-liston-/.244629",
+   "score": 1,
+   "sources": 1,
+   "summary": "Also: A Wild Last Boss Appeared! , The Eternal Fool's Words of Wisdom",
+   "title_ar": "منصة J-Novel Club تعلن عن إصدارات مطبوعة لكل من The Oblivious Saint Can't Contain Her Power و Nia Liston وعناوين أخرى"
   },
   "animenewsnetwork.com/news/2026-12-09/lalliance-new-york-animation-first-2027-fest-screens-u.s-premiere-of-a-new-dawn-anime-film-on-/.244630": {
    "at": "2026-12-09T18:30:39.970416+00:00",
@@ -6852,17 +6852,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The Galaxy S26, Galaxy S26+, and Galaxy S26 Ultra already got mid-cycle price increases in several markets back in early October.",
-   "title_ar": ""
-  },
-  "gsmarena.com/pixel_11_pros_hilight_gets_support_for_priority_notifications_in_android_17_beta-news-75738.php": {
-   "at": "2026-12-02T23:45:38.674400+00:00",
-   "title": "Pixel 11 Pro's HiLight gets support for priority notifications in Android 17 beta",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/pixel_11_pros_hilight_gets_support_for_priority_notifications_in_android_17_beta-news-75738.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google's latest Pixel 11 Pro phones feature a rear LED notification light called HiLight.",
    "title_ar": ""
   },
   "gsmarena.com/qualcomm_is_working_on_a_dedicated_ai_chip_for_phones_and_tablets_heres_when_its_coming-news-75776.php": {
@@ -12310,17 +12299,6 @@
    "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads.",
    "title_ar": "Mastodon يطلق تحديثاً كبيراً يضم أداة إنشاء منشورات منبثقة وتحديثاً بصرياً"
   },
-  "theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs": {
-   "at": "2026-12-02T23:45:38.674400+00:00",
-   "title": "The iPhone Duo might have more hinge issues",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
-   "score": 1,
-   "sources": 1,
-   "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that…",
-   "title_ar": "هاتف iPhone Duo قد يواجه المزيد من مشاكل المفصلات"
-  },
   "theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns": {
    "at": "2026-12-03T16:30:54.406853+00:00",
    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
@@ -13336,7 +13314,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-09T23:30:39.047475+00:00",
-  "Anime": "2026-12-09T23:15:30.954919+00:00",
+  "Anime": "2026-12-10T00:00:49.748432+00:00",
   "Games": "2026-12-09T21:00:54.376684+00:00",
   "Tech": "2026-12-09T23:45:30.548388+00:00"
  },
