@@ -6920,17 +6920,6 @@
    "summary": "Apple launched the HomeView in October after a reported two-year delay due to issues with the company's AI software, and now the usually reliable Mark Gurman reiterates that the company is working…",
    "title_ar": "ظهور المزيد من التفاصيل حول جهاز HomeView الروبوت القادم من Apple"
   },
-  "gsmarena.com/more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742.php": {
-   "at": "2026-12-03T05:45:27.501765+00:00",
-   "title": "More OnePlus Pad Go 2r specs appear in a Google Play Console listing",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/more_oneplus_pad_go_2r_specs_appear_in_a_google_play_console_listing-news-75742.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "We've already seen the OnePlus Pad Go 2r in Google's supported devices list, and it also recently showed up in the Geekbench database with the MediaTek Helio G99 chipset, 6GB of RAM, and Android 17.",
-   "title_ar": ""
-  },
   "gsmarena.com/motorola_razr_flex_27_leaks_in_new_set_of_images_-news-75797.php": {
    "at": "2026-12-07T12:30:42.396331+00:00",
    "title": "Motorola Razr Flex 27 leaks in new set of images",
@@ -11771,6 +11760,17 @@
    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
    "title_ar": "AgentPhone تجمع 4.5 مليون دولار لمنح وكلاء الذكاء الاصطناعي أرقام هواتف خاصة بهم"
   },
+  "techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months": {
+   "at": "2026-12-10T05:45:36.702540+00:00",
+   "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+   "score": 1,
+   "sources": 1,
+   "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early…",
+   "title_ar": "شركة البحث المعزز بالذكاء الاصطناعي Exa تجمع 500 مليون دولار بقيمة سوقية تبلغ 7 مليارات دولار، بزيادة قدرها 3 أضعاف في 7 أشهر"
+  },
   "techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger": {
    "at": "2026-12-09T18:00:43.339901+00:00",
    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -13503,7 +13503,7 @@
   "AI": "2026-12-10T01:00:51.818035+00:00",
   "Anime": "2026-12-10T04:45:37.298052+00:00",
   "Games": "2026-12-10T00:15:29.227265+00:00",
-  "Tech": "2026-12-10T05:30:37.760870+00:00"
+  "Tech": "2026-12-10T05:45:36.702540+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
