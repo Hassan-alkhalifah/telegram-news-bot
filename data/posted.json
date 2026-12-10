@@ -1508,6 +1508,17 @@
    "summary": "It’s been a while since a new email app landed on the iPhone and iPad.",
    "title_ar": "تطبيق Gmail جديد لأجهزة iPhone و iPad يهدف إلى تهدئة صندوق الوصلات لديك"
   },
+  "9to5mac.com/2026/12/10/adobe-just-gave-metas-muse-a-useful-new-set-of-skills": {
+   "at": "2026-12-10T20:15:31.044440+00:00",
+   "title": "Adobe just gave Meta’s Muse a useful new set of skills",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/10/adobe-just-gave-metas-muse-a-useful-new-set-of-skills/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Adobe today announced a new connector for Meta’s Muse personal AI agent, bringing tools from Photoshop, Lightroom, Adobe Express, and Acrobat into conversations. more…",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/10/amazon-hints-at-a-possible-alexa-smartphone-after-earlier-rumors": {
    "at": "2026-12-10T12:45:30.489299+00:00",
    "title": "Amazon hints at a possible Alexa smartphone, after earlier rumors",
@@ -7217,17 +7228,6 @@
    "summary": "The Xiaomi 18 is set to debut in China later today, and the company has already confirmed several of its key specifications, including the battery capacity.",
    "title_ar": ""
   },
-  "gsmarena.com/xiaomi_18_design_camera_specs_and_launch_timeline_revealed-news-75759.php": {
-   "at": "2026-12-03T20:00:46.582111+00:00",
-   "title": "Xiaomi 18 design, camera specs, and launch timeline revealed",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/xiaomi_18_design_camera_specs_and_launch_timeline_revealed-news-75759.php",
-   "score": 2,
-   "sources": 1,
-   "summary": "After opening blind reservations for the Xiaomi 18 last month, the Chinese smartphone maker has now revealed the phone's design, camera features, and launch timeline.",
-   "title_ar": "الكشف عن تصميم ومواصفات كاميرا وموعد إطلاق Xiaomi 18"
-  },
   "gsmarena.com/xiaomi_18_goes_official_with_7250_mah_battery_same_chip_and_cameras_as_the_18_pro-news-75858.php": {
    "at": "2026-12-10T14:45:29.564372+00:00",
    "title": "Xiaomi 18 goes official with 7,250 mAh battery, same chip and cameras as the 18 Pro",
@@ -9571,6 +9571,17 @@
    "summary": "This is – excuse me – a damn fine piece of news.",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2": {
+   "at": "2026-12-10T20:15:31.044440+00:00",
+   "title": "Bioshock Collection Receives Surprise Update, Now Enhanced On Switch 2",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2",
+   "score": 0,
+   "sources": 1,
+   "summary": "Would you kindly give these patch notes a read.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/cassette-beasts-switch-2-sequel-mixes-up-march-2027-release": {
    "at": "2026-12-07T12:45:28.512480+00:00",
    "title": "Cassette Beasts' Switch 2 Sequel Mixes Up March 2027 Release",
@@ -11122,17 +11133,6 @@
    "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
    "title_ar": "شركة الاستدلال الناشئة Baseten ترفع 3 مليارات دولار بتقييم 30 مليار دولار"
   },
-  "techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling": {
-   "at": "2026-12-03T20:00:46.582111+00:00",
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate": {
    "at": "2026-12-04T00:45:36.877723+00:00",
    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
@@ -12629,6 +12629,17 @@
    "summary": "The next bi-weekly update for Google Home and Gemini for Home was announced yesterday.",
    "title_ar": ""
   },
+  "theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps": {
+   "at": "2026-12-10T20:15:31.044440+00:00",
+   "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
+   "score": 1,
+   "sources": 1,
+   "summary": "iPhones purchased through Apple's new \"Managed Financing\" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document on its website.",
+   "title_ar": "التمويل المُدار الجديد من Apple سيعطل تطبيقات iPhone إذا لم تتخلف عن السداد في الوقت المحدد"
+  },
   "theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence": {
    "at": "2026-12-04T00:30:46.359277+00:00",
    "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
@@ -13415,7 +13426,7 @@
   "AI": "2026-12-10T19:45:43.484762+00:00",
   "Anime": "2026-12-10T16:30:40.376370+00:00",
   "Games": "2026-12-10T19:15:30.636799+00:00",
-  "Tech": "2026-12-10T20:00:44.402598+00:00"
+  "Tech": "2026-12-10T20:15:31.044440+00:00"
  },
  "digest_day": "2026-12-10",
  "weekly_day": "2026-12-04"
