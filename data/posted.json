@@ -12,17 +12,6 @@
    "summary": "Google’s Fitbit Air is a hit, with the screenless tracker now outselling the Whoop band that launched the category, while the Pixel Watch is also growing too. more…",
    "title_ar": "سوار Fitbit Air يتفوق في المبيعات على Whoop مع ارتفاع شحنات أجهزة التتبع من Google"
   },
-  "9to5google.com/2026/12/03/google-home-favorites-page-upgrade-prep": {
-   "at": "2026-12-03T15:45:31.201986+00:00",
-   "title": "Google Home app prepares upgrade for Favorites page with more tile customization",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/03/google-home-favorites-page-upgrade-prep/",
-   "score": 1,
-   "sources": 1,
-   "summary": "It looks like Google Home is preparing an app update with an improvement for the Favorites page that better allows users to customize their selected tiles. more…",
-   "title_ar": "تطبيق Google Home يستعد لتحديث لصفحة Favorites مع مزيد من التخصيص للمربعات"
-  },
   "9to5google.com/2026/12/03/googlebook-december-update": {
    "at": "2026-12-03T19:15:29.909578+00:00",
    "title": "Googlebook December update rolling out 48 new features & fixes: Better fingerprint unlock",
@@ -1507,6 +1496,17 @@
    "sources": 1,
    "summary": "Spotify audiobooks fans in the US, UK, Canada, Australia, and New Zealand can now get unlimited listening time for a selection of 10,000 titles … more…",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox": {
+   "at": "2026-12-10T15:45:33.899894+00:00",
+   "title": "A new Gmail app for iPhone and iPad wants to calm your inbox",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox/",
+   "score": 1,
+   "sources": 1,
+   "summary": "It’s been a while since a new email app landed on the iPhone and iPad.",
+   "title_ar": "تطبيق Gmail جديد لأجهزة iPhone و iPad يهدف إلى تهدئة صندوق الوصلات لديك"
   },
   "9to5mac.com/2026/12/10/amazon-hints-at-a-possible-alexa-smartphone-after-earlier-rumors": {
    "at": "2026-12-10T12:45:30.489299+00:00",
@@ -7327,6 +7327,17 @@
    "summary": "Bethesda has released A Wasteland Full of Cats on Steam.",
    "title_ar": ""
   },
+  "ign.com/articles/after-multiple-affairs-an-alleged-china-spy-scandal-and-a-temporary-resignation-nvidia-cuts-jensen-huangs-salary-to-1": {
+   "at": "2026-12-10T15:45:33.899894+00:00",
+   "title": "After Multiple Affairs, an Alleged China Spy Scandal, and a Temporary Resignation, Nvidia Cuts Jensen Huang's Salary to $1",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/after-multiple-affairs-an-alleged-china-spy-scandal-and-a-temporary-resignation-nvidia-cuts-jensen-huangs-salary-to-1",
+   "score": 0,
+   "sources": 1,
+   "summary": "You probably earn more than Jensen Huang, if you ignore his stock, assets, and everything else he has squirreled away.",
+   "title_ar": ""
+  },
   "ign.com/articles/anthony-mackie-and-simu-liu-reveal-one-of-their-marvel-castmates-wore-a-fake-butt-in-avengers-doomsday": {
    "at": "2026-12-10T02:00:46.576970+00:00",
    "title": "Anthony Mackie and Simu Liu Reveal One of Their Marvel Castmates Wore a 'Fake Butt' in Avengers: Doomsday",
@@ -11221,17 +11232,6 @@
    "summary": "Secret speech discovered.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai": {
-   "at": "2026-12-03T15:45:31.201986+00:00",
-   "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, film-like photography, and playful design -- but not AI.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller": {
    "at": "2026-12-03T17:30:38.127808+00:00",
    "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
@@ -13591,7 +13591,7 @@
   "AI": "2026-12-10T15:00:50.818508+00:00",
   "Anime": "2026-12-10T14:15:39.175060+00:00",
   "Games": "2026-12-10T14:00:47.082077+00:00",
-  "Tech": "2026-12-10T15:30:44.034377+00:00"
+  "Tech": "2026-12-10T15:45:33.899894+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
