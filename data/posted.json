@@ -2278,17 +2278,6 @@
    "summary": "Yurayura Q anime revealed a teaser visual and trailer, along with the main voice…",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-12-02/live-action-this-world-is-worth-fighting-for-series-reveals-4-cast-members/.244424": {
-   "at": "2026-12-03T05:00:45.106483+00:00",
-   "title": "Live-Action This World is Worth Fighting For Series Reveals 4 Cast Members",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-02/live-action-this-world-is-worth-fighting-for-series-reveals-4-cast-members/.244424",
-   "score": 1,
-   "sources": 1,
-   "summary": "Toranosuke Kobayashi, Kazuto Mokudai, Fūju Kamio, Yua Shinkawa join cast",
-   "title_ar": "الإعلان عن 4 ممثلين في طاقم عمل المسلسل الواقعي This World is Worth Fighting For"
-  },
   "animenewsnetwork.com/news/2026-12-03/30th-detective-conan-film-teaser-hints-return-to-fateful-tropical-land/.244445": {
    "at": "2026-12-03T21:30:38.705170+00:00",
    "title": "30th Detective Conan Film's Teaser Hints Return to Fateful Tropical Land",
@@ -6326,6 +6315,17 @@
    "summary": "Rhythm adventure game MR.",
    "title_ar": ""
   },
+  "gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026": {
+   "at": "2026-12-10T05:15:29.078768+00:00",
+   "title": "Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026",
+   "score": 0,
+   "sources": 1,
+   "summary": "Several announcement trailers for games based on Disney-owned intellectual property have appeared in the Entertainment …",
+   "title_ar": ""
+  },
   "gematsu.com/2026/12/new-dokev-gameplay-to-premiere-on-december-16-teaser-trailer": {
    "at": "2026-12-09T19:15:28.333765+00:00",
    "title": "New DokeV gameplay to premiere on December 16; teaser trailer",
@@ -7040,6 +7040,17 @@
    "sources": 1,
    "summary": "Over the years, Realme has used different brand slogans for its product launches.",
    "title_ar": "الإعلان الرسمي عن هاتف Realme 17 Ultra مع كشف العلامة التجارية عن شعار جديد"
+  },
+  "gsmarena.com/redmi_pad_3_renders_leak_showing_a_familiar_design_and_new_colors-news-75841.php": {
+   "at": "2026-12-10T05:15:29.078768+00:00",
+   "title": "Redmi Pad 3 renders leak showing a familiar design and new colors",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/redmi_pad_3_renders_leak_showing_a_familiar_design_and_new_colors-news-75841.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "The Redmi Pad 2 launched in June of 2025, and now the brand is working on its successor, which has already been certified by a bunch of different regulatory agencies in a multitude of countries.",
+   "title_ar": "تسريب صور تصميم Redmi Pad 3 مع إظهار تصميم مألوف وألوان جديدة"
   },
   "gsmarena.com/rugged_hmd_xr30_leaks_with_120hz_lcd_6200mah_battery_sd_6s_gen_4_chip-news-75812.php": {
    "at": "2026-12-08T12:45:28.943278+00:00",
@@ -10031,6 +10042,17 @@
    "score": 0,
    "sources": 1,
    "summary": "A Wasteland Full of Cats is here.",
+   "title_ar": ""
+  },
+  "pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards": {
+   "at": "2026-12-10T05:15:29.078768+00:00",
+   "title": "Looks like Injustice 3 has leaked right before The Game Awards",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The new Batsuit looks quite decent.",
    "title_ar": ""
   },
   "pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month": {
@@ -13470,7 +13492,7 @@
   "AI": "2026-12-10T01:00:51.818035+00:00",
   "Anime": "2026-12-10T04:45:37.298052+00:00",
   "Games": "2026-12-10T00:15:29.227265+00:00",
-  "Tech": "2026-12-10T05:00:44.115696+00:00"
+  "Tech": "2026-12-10T05:15:29.078768+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
