@@ -67,17 +67,6 @@
    "summary": "The key feature on Samsung’s Galaxy S26 Ultra was the Privacy Display, but while there’s an expansion coming in the Galaxy S27 series, only the Ultra will see improvements. more…",
    "title_ar": "تشاريًا: Galaxy S27 Ultra يحصل على شاشة خصوصية محسنة بينما لا يحصل الإصدار الأصغر Pro على ذلك"
   },
-  "9to5google.com/2026/12/03/youtube-tv-standard-plan-90-price-hike": {
-   "at": "2026-12-03T17:45:31.391723+00:00",
-   "title": "YouTube TV’s standard plan hits $90 starting next month, a $7-per-month price hike",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/03/youtube-tv-standard-plan-90-price-hike/",
-   "score": 0,
-   "sources": 1,
-   "summary": "If you thought we could get to 2027 without another major streaming service raising its subscription rates, think again.",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/04/android-18-beta-1-pixel": {
    "at": "2026-12-04T20:00:44.750840+00:00",
    "title": "Google rolling out Android 18 Beta 1 for Pixel",
@@ -528,6 +517,17 @@
    "sources": 1,
    "summary": "Google is giving Android Auto a new look for when you’re talking to Gemini, with a new waveform popping up to show the assistant hears you. more…",
    "title_ar": "تحديث Android Auto تختبر تصميماً جديداً عند التحدث مع Gemini وقد لا يعجبك"
+  },
+  "9to5google.com/2026/12/10/pixel-google-search-bar": {
+   "at": "2026-12-10T17:45:34.502132+00:00",
+   "title": "Google partially modernizes what appears after tapping the Pixel Launcher search bar",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/10/pixel-google-search-bar/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Last December , the Google app replaced Pixel Launcher device search.",
+   "title_ar": "جوجل تحدث جزئياً ما يظهر بعد النقر على شريط بحث Pixel Launcher"
   },
   "9to5google.com/2026/12/10/youtube-dynamic-thumbnails-rolling-out": {
    "at": "2026-12-10T16:45:34.715031+00:00",
@@ -5116,6 +5116,17 @@
    "summary": "Will GTA 6 win everything?",
    "title_ar": ""
   },
+  "engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028": {
+   "at": "2026-12-10T17:45:34.502132+00:00",
+   "title": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/",
+   "score": 0,
+   "sources": 1,
+   "summary": "He's worth around $120 billion, so this is largely symbolic.",
+   "title_ar": ""
+  },
   "eurogamer.net/back-4-blood-2-closed-beta-steam-leak": {
    "at": "2026-12-08T11:15:31.028420+00:00",
    "title": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
@@ -5587,6 +5598,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Grand Theft Auto 6 continues Rockstar's efforts to make immersive sandboxes with a realistic edge, but only to a point, as the game's protagonists have bladders--and bowels--of steel.",
+   "title_ar": ""
+  },
+  "gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever": {
+   "at": "2026-12-10T17:45:34.502132+00:00",
+   "title": "GTA 6 Passes 60 Million Copies Sold In 21 Days, Report Says",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A new report puts GTA 6 's enormous success into further focus, claiming the game has sold about 60 million copies over its first three weeks.",
    "title_ar": ""
   },
   "gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards": {
@@ -9010,17 +9032,6 @@
    "summary": "‘EA just reused the Anthem mechanics they had lying around after killing off BioWare’",
    "title_ar": ""
   },
-  "kotaku.com/new-call-of-duty-mw4-map-thats-just-a-hallway-dubbed-peak-brainrot-2001003303": {
-   "at": "2026-12-03T17:45:31.391723+00:00",
-   "title": "New Call Of Duty: MW4 Map That’s Just A Hallway Dubbed ‘Peak Brainrot’",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/new-call-of-duty-mw4-map-thats-just-a-hallway-dubbed-peak-brainrot-2001003303",
-   "score": 0,
-   "sources": 1,
-   "summary": "In Hallway map, spawn camp you",
-   "title_ar": ""
-  },
   "kotaku.com/nobody-got-permission-from-sega-to-put-ugly-sonic-in-the-chip-n-dale-movie-every-single-sentence-he-says-has-to-be-something-the-real-sonic-would-never-say-2001005587": {
    "at": "2026-12-07T20:15:32.695234+00:00",
    "title": "Nobody Got Permission From Sega To Put Ugly Sonic In The Chip ‘N Dale Movie: ‘Every Single Sentence He Says Has To Be Something The Real Sonic Would Never Say’",
@@ -9910,6 +9921,17 @@
    "score": 0,
    "sources": 1,
    "summary": "A small but welcome patch.",
+   "title_ar": ""
+  },
+  "pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty": {
+   "at": "2026-12-10T17:45:34.502132+00:00",
+   "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
+   "score": 0,
+   "sources": 1,
+   "summary": "If you're not sure whether Control Resonant is the sequel you really wanted, here's your opportunity to find out.",
    "title_ar": ""
   },
   "pcgamer.com/games/action/ea-gives-its-first-look-at-iron-man-gameplay-but-im-not-exactly-feeling-superheroic-hype": {
@@ -11153,17 +11175,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-   "title_ar": ""
-  },
-  "techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin": {
-   "at": "2026-12-03T17:45:31.391723+00:00",
-   "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
-   "score": 0,
-   "sources": 1,
-   "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too.",
    "title_ar": ""
   },
   "techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups": {
@@ -12420,17 +12431,6 @@
    "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he…",
    "title_ar": "مايكروسوفت تقول إن \"البشرية فقدت السيطرة\" على الذكاء الاصطناعي، وقد حان الوقت لفعل حيال ذلك"
   },
-  "theverge.com/streaming/1049530/youtube-tv-price-increase": {
-   "at": "2026-12-03T17:45:31.391723+00:00",
-   "title": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
-   "score": 4,
-   "sources": 2,
-   "summary": "YouTube is increasing the cost of YouTube TV's base plan by $7 per month, meaning the price of the subscription is going up from $82.99 to $89.99 per month, Variety reports.",
-   "title_ar": "الاشتراك الأساسي في YouTube TV يكلف الآن 89.99 دولاراً شهرياً بعد زيادة الأسعار"
-  },
   "theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails": {
    "at": "2026-12-09T20:00:47.937939+00:00",
    "title": "YouTube now shows different thumbnails to different people",
@@ -13448,7 +13448,7 @@
   "AI": "2026-12-10T17:30:41.435991+00:00",
   "Anime": "2026-12-10T16:30:40.376370+00:00",
   "Games": "2026-12-10T14:00:47.082077+00:00",
-  "Tech": "2026-12-10T17:15:29.021416+00:00"
+  "Tech": "2026-12-10T17:45:34.502132+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
