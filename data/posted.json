@@ -1530,6 +1530,17 @@
    "summary": "Spotify audiobooks fans in the US, UK, Canada, Australia, and New Zealand can now get unlimited listening time for a selection of 10,000 titles … more…",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/10/amazon-hints-at-a-possible-alexa-smartphone-after-earlier-rumors": {
+   "at": "2026-12-10T12:45:30.489299+00:00",
+   "title": "Amazon hints at a possible Alexa smartphone, after earlier rumors",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/10/amazon-hints-at-a-possible-alexa-smartphone-after-earlier-rumors/",
+   "score": 1,
+   "sources": 1,
+   "summary": "A new report says Amazon is planning to release a range of mobile devices based around Alexa, with a senior executive hinting that one of them may be a phone.",
+   "title_ar": "أمازون تلمح إلى احتمال إطلاق هاتف ذكي مدعوم بـ Alexa بعد شائعات سابقة"
+  },
   "9to5mac.com/2026/12/10/t-mobile-lets-you-upgrade-to-a-new-iphone-early-with-some-catches": {
    "at": "2026-12-10T12:00:46.266034+00:00",
    "title": "T-Mobile lets you upgrade to a new iPhone early – with some catches",
@@ -3378,6 +3389,17 @@
    "summary": "Ruriko Noguchi voices new character Luchika Himeori",
    "title_ar": "أنمي CG السينمائي Pole Princess!!: Croix du Nord يكشف عن عرض دعائي ومزيد من طاقم الممثلين"
   },
+  "animenewsnetwork.com/news/2026-12-10/though-i-am-an-inept-villainess-tv-anime-reveals-new-opening-theme-more-cast-january-10-debut-for-/.244653": {
+   "at": "2026-12-10T12:45:30.489299+00:00",
+   "title": "Though I Am an Inept Villainess TV Anime Reveals New Opening Theme, More Cast, January 10 Debut for 2nd Part",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-10/though-i-am-an-inept-villainess-tv-anime-reveals-new-opening-theme-more-cast-january-10-debut-for-/.244653",
+   "score": 0,
+   "sources": 1,
+   "summary": "Kōsuke Toriumi, Kenichirō Matsuda, Toshiya Miyata join cast; 2nd part debuts on January 10",
+   "title_ar": ""
+  },
   "arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers": {
    "at": "2026-12-08T20:00:46.517955+00:00",
    "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
@@ -3399,17 +3421,6 @@
    "sources": 1,
    "summary": "The new model rolls out across Google's Gemini ecosystem today.",
    "title_ar": ""
-  },
-  "arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants": {
-   "at": "2026-12-03T12:30:40.903208+00:00",
-   "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-   "score": 1,
-   "sources": 1,
-   "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-   "title_ar": "شركة AMD تعيد إطلاق سلسلة معالجات Ryzen 8000 مع 7 إصدارات جديدة"
   },
   "arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more": {
    "at": "2026-12-04T05:00:52.416068+00:00",
@@ -13465,17 +13476,6 @@
    "summary": "Plans to stop releasing games on disc show no signs of changing",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks": {
-   "at": "2026-12-03T12:30:40.903208+00:00",
-   "title": "Sony updates PS5 firmware for the fourth time in six weeks as it continues to fight jailbreaks",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Shortly after a hacker warned players not to update their console, Sony has rolled out another patch",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/south-of-midnight-is-being-adapted-into-a-tv-show-by-barack-and-michelle-obamas-production-company": {
    "at": "2026-12-09T12:15:38.801495+00:00",
    "title": "South of Midnight is being adapted into a TV show by Barack and Michelle Obama’s production company",
@@ -13624,7 +13624,7 @@
   "AI": "2026-12-10T12:15:30.747521+00:00",
   "Anime": "2026-12-10T10:45:28.869728+00:00",
   "Games": "2026-12-10T11:00:51.839387+00:00",
-  "Tech": "2026-12-10T12:00:46.266034+00:00"
+  "Tech": "2026-12-10T12:45:30.489299+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
