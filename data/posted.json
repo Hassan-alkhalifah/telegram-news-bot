@@ -3312,6 +3312,17 @@
    "summary": "May Tachibana, Shūichirō Umeda star in Miyu Morishita's boy-meets-werewolf-girl comedy from A-1 Pictures",
    "title_ar": ""
   },
+  "animenewsnetwork.com/news/2026-12-10/midori-yuma-maydare-tensei-monogatari-novels-get-anime-adaptation/.244645": {
+   "at": "2026-12-10T08:45:31.162980+00:00",
+   "title": "Midori Yūma's Maydare Tensei Monogatari Novels Get Anime Adaptation",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-10/midori-yuma-maydare-tensei-monogatari-novels-get-anime-adaptation/.244645",
+   "score": 0,
+   "sources": 1,
+   "summary": "Remake of Yūma's original story Ore-tachi no Maō wa Kore kara da. launched in 2019",
+   "title_ar": ""
+  },
   "arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers": {
    "at": "2026-12-08T20:00:46.517955+00:00",
    "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
@@ -4499,17 +4510,6 @@
    "sources": 1,
    "summary": "Google Maps' ability to predict traffic and suggest alternate routes on the fly unsurprisingly relies on the firm's AI smarts.",
    "title_ar": "كيف تستخدم Google Maps الذكاء الاصطناعي للتنبؤ بحركة المرور"
-  },
-  "engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat": {
-   "at": "2026-12-03T08:45:30.433199+00:00",
-   "title": "Tech giants advise shift to new encryption methods over impending AI threat",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Tech companies and US security agencies are sounding a warning about vulnerabilities in current encryption standards.",
-   "title_ar": ""
   },
   "engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix": {
    "at": "2026-12-06T23:15:30.790088+00:00",
@@ -12156,6 +12156,17 @@
    "summary": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images.",
    "title_ar": ""
   },
+  "the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research": {
+   "at": "2026-12-10T08:45:31.162980+00:00",
+   "title": "Meta brings the foundation model approach behind modern AI to brain research",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods.",
+   "title_ar": "ميتا تجلب نهج النموذج الأساسي الكامن وراء الذكاء الاصطناعي الحديث إلى أبحاث الدماغ"
+  },
   "the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics": {
    "at": "2026-12-03T14:15:40.447049+00:00",
    "title": "Mistral AI applies language model architecture to vehicle crash physics",
@@ -13489,7 +13500,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-10T01:00:51.818035+00:00",
+  "AI": "2026-12-10T08:45:31.162980+00:00",
   "Anime": "2026-12-10T06:00:47.998721+00:00",
   "Games": "2026-12-10T00:15:29.227265+00:00",
   "Tech": "2026-12-10T07:45:31.347486+00:00"
