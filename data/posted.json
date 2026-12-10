@@ -1585,6 +1585,17 @@
    "summary": "iOS 27.3 launches in the next few days, and among its many new features , there are at least two that should prove instant favorites with users.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/10/new-soundscapes-app-now-available-with-homeview-27-3": {
+   "at": "2026-12-10T19:00:47.542604+00:00",
+   "title": "New Soundscapes app now available with HomeView 27.3",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/10/new-soundscapes-app-now-available-with-homeview-27-3/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Today Apple released a new HomeView 27.3 software update, which adds support for third-party AI apps and also introduces a new Soundscapes app.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/10/philips-hue-doorbell-and-cameras-just-got-more-useful-with-apple-home": {
    "at": "2026-12-10T16:15:31.955321+00:00",
    "title": "Philips Hue doorbell and cameras just got more useful with Apple Home",
@@ -11716,6 +11727,17 @@
    "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
    "title_ar": "قد تتمكن من الحصول على iPhone Duo في عطلة نهاية العام بعد كل شيء"
   },
+  "techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills": {
+   "at": "2026-12-10T19:00:47.542604+00:00",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "score": 1,
+   "sources": 1,
+   "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+   "title_ar": "تحديث Gemini في Chrome يتيح الآن تطبيق مهارات الذكاء الاصطناعي المحفوظة تلقائياً"
+  },
   "techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support": {
    "at": "2026-12-10T16:45:34.715031+00:00",
    "title": "Instinct brings its AI agent to Google Messages with RCS support",
@@ -13357,7 +13379,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-10T17:30:41.435991+00:00",
+  "AI": "2026-12-10T19:00:47.542604+00:00",
   "Anime": "2026-12-10T16:30:40.376370+00:00",
   "Games": "2026-12-10T14:00:47.082077+00:00",
   "Tech": "2026-12-10T18:45:30.781306+00:00"
