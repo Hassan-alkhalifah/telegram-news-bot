@@ -2278,17 +2278,6 @@
    "summary": "Toranosuke Kobayashi, Kazuto Mokudai, Fūju Kamio, Yua Shinkawa join cast",
    "title_ar": "الإعلان عن 4 ممثلين في طاقم عمل المسلسل الواقعي This World is Worth Fighting For"
   },
-  "animenewsnetwork.com/news/2026-12-02/votoms-manga-artist-minoru-nonaka-dies-at-69/.244349": {
-   "at": "2026-12-03T04:30:41.489845+00:00",
-   "title": "Votoms Manga Artist Minoru Nonaka Dies at 69",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-02/votoms-manga-artist-minoru-nonaka-dies-at-69/.244349",
-   "score": 1,
-   "sources": 1,
-   "summary": "Nonaka drew 1983-1984 manga adaptation of Armored Trooper Votoms",
-   "title_ar": "وفاة فنان مانغا Votoms الفنان Minoru Nonaka عن عمر يناهز 69 عاماً"
-  },
   "animenewsnetwork.com/news/2026-12-03/30th-detective-conan-film-teaser-hints-return-to-fateful-tropical-land/.244445": {
    "at": "2026-12-03T21:30:38.705170+00:00",
    "title": "30th Detective Conan Film's Teaser Hints Return to Fateful Tropical Land",
@@ -3498,6 +3487,17 @@
    "sources": 1,
    "summary": "The movie will open in the United States and Canada on March 26, 2027",
    "title_ar": ""
+  },
+  "crunchyroll.com/news/latest/2026/12/10/chiikawa-the-movie-the-secret-of-the-mermaid-island-anime-film-international-film-festival-rotterdam": {
+   "at": "2026-12-10T04:45:37.298052+00:00",
+   "title": "Chiikawa the Movie: The Secret of the Mermaid Island Anime Film Selected for International Film Festival Rotterdam",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://crunchyroll.com/news/latest/2026/12/10/chiikawa-the-movie-the-secret-of-the-mermaid-island-anime-film-international-film-festival-rotterdam",
+   "score": 1,
+   "sources": 1,
+   "summary": "The film has earned 19.36 billion yen at Japanese box office",
+   "title_ar": "اختيار فيلم الأنمي Chiikawa the Movie: The Secret of the Mermaid Island للمشاركة في مهرجان روتردام السينمائي الدولي"
   },
   "crunchyroll.com/news/latest/2026/12/10/jojos-bizarre-adventure-anime-15th-anniversary-project-teaser-trailer": {
    "at": "2026-12-10T02:15:33.093261+00:00",
@@ -7217,17 +7217,6 @@
    "summary": "The vivo V80 FE, unveiled last week, will launch in India on December 17 at 12 PM local time.",
    "title_ar": "الإعلان عن موعد إطلاق هاتف vivo V80 FE في الهند"
   },
-  "gsmarena.com/vivo_v80_fe_tipped_to_launch_in_india_in_new_canyon_red_color-news-75739.php": {
-   "at": "2026-12-03T04:45:36.004246+00:00",
-   "title": "vivo V80 FE tipped to launch in India in new Canyon Red color",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/vivo_v80_fe_tipped_to_launch_in_india_in_new_canyon_red_color-news-75739.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "The vivo V80 FE, which debuted in the Philippines recently, is also expected to launch in India soon.",
-   "title_ar": "تسريبات تشير إلى إطلاق هاتف vivo V80 FE في الهند بلون Canyon Red الجديد"
-  },
   "gsmarena.com/whatsapp_introduces_a_new_feature_to_warn_users_about_scams-news-75817.php": {
    "at": "2026-12-08T22:10:47.219653+00:00",
    "title": "WhatsApp introduces a new feature to warn users about scams",
@@ -7964,6 +7953,17 @@
    "sources": 2,
    "summary": "Employees at Skydance are preparing for a huge wave of layoffs, with estimates ranging from 4,500 to a whopping 8,000 jobs potentially being affected.",
    "title_ar": "تقارير تشير إلى أن شركة Skydance قد تعتزم تسريح 50% من موظفيها في الولايات المتحدة وكندا عقب اندماج Warner Bros. و Paramount"
+  },
+  "ign.com/articles/somehow-dark-helmet-has-returned-in-the-first-trailer-for-spaceballs-the-new-one": {
+   "at": "2026-12-10T04:45:37.298052+00:00",
+   "title": "Somehow, Dark Helmet Has Returned in the First Trailer for Spaceballs: The New One",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/somehow-dark-helmet-has-returned-in-the-first-trailer-for-spaceballs-the-new-one",
+   "score": 0,
+   "sources": 1,
+   "summary": "The first Spaceballs trailer for The New One brings back Rick Moranis as Dark Helmet.",
+   "title_ar": ""
   },
   "ign.com/articles/sony-opens-refurbished-ps5-slim-model-bundles-for-pre-order-as-console-demand-soars": {
    "at": "2026-12-04T01:30:36.911291+00:00",
@@ -13457,7 +13457,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-10T01:00:51.818035+00:00",
-  "Anime": "2026-12-10T04:15:31.839333+00:00",
+  "Anime": "2026-12-10T04:45:37.298052+00:00",
   "Games": "2026-12-10T00:15:29.227265+00:00",
   "Tech": "2026-12-10T04:30:37.651037+00:00"
  },
