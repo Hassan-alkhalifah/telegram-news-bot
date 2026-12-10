@@ -5380,6 +5380,17 @@
    "summary": "Compulsion Games' music-infused Deep South action adventure game, South of Midnight , is being made into a TV show.",
    "title_ar": ""
   },
+  "eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios": {
+   "at": "2026-12-10T09:45:34.545148+00:00",
+   "title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+   "score": 0,
+   "sources": 1,
+   "summary": "Ubisoft is receiving additional investment from Tencent , the Chinese conglomerate that already has a large stake in the company.",
+   "title_ar": ""
+  },
   "eurogamer.net/twin-peaks-the-game-announced": {
    "at": "2026-12-09T19:15:28.333765+00:00",
    "title": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
@@ -9318,17 +9329,6 @@
    "summary": "Broadcast station NHK announced a new television anime adaptation of Fujio F.",
    "title_ar": ""
   },
-  "myanimelist.net/news/75014494?_location=rss": {
-   "at": "2026-12-03T09:30:46.466264+00:00",
-   "title": "'Akuyaku Reijou no Tsuihougo!' Reveals Main Cast, Staff, 2027 Debut",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75014494?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "The official website of the Akuyaku Reijou no Tsuihougo!: Kyoukai Kaikaku Gohan de Yuuyuu Sister-gurashi (I was Exiled as a Villainess!",
-   "title_ar": ""
-  },
   "myanimelist.net/news/75014528?_location=rss": {
    "at": "2026-12-03T10:00:45.223061+00:00",
    "title": "'Kusunoki-san wa Koukou Debut ni Shippai shiteiru' Reveals Additional Cast Pair, Spring 2027 Debut",
@@ -9647,6 +9647,17 @@
    "sources": 1,
    "summary": "Production company Kadokawa announced an anime adaptation of Midori Yuuma's Maydare Tensei Monogatari (Tales of Reincarnation in Maydare: This World's Worst Witch) light novel on Thursday, revealing…",
    "title_ar": "إعلان عن تحويل رواية الخيال الخفيف Maydare Tensei Monogatari إلى عمل أنيمي"
+  },
+  "myanimelist.net/news/75040710?_location=rss": {
+   "at": "2026-12-10T09:45:34.545148+00:00",
+   "title": "'Nabe ni Tama wo Ukenagara' Reveals Additional Cast, Staff, Theme Songs, Main Promo",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75040710?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "The official website for the television anime adaptation of Juntarou Aoki and Shin Moriyama's Nabe ni Tama wo Ukenagara (Getting Shots on Frying Pan) manga revealed the additional cast, staff, theme…",
+   "title_ar": ""
   },
   "nintendolife.com/news/2026/12/an-official-twin-peaks-game-has-been-announced-for-switch-2": {
    "at": "2026-12-09T18:15:28.796118+00:00",
@@ -12002,6 +12013,17 @@
    "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers.",
    "title_ar": "Anthropic تطلب من الشركات التحقق مما إذا كان الكود البسيط سيفي بالغرض قبل بناء وكيل ذكاء اصطناعي"
   },
+  "the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started": {
+   "at": "2026-12-10T09:45:34.545148+00:00",
+   "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+   "score": 1,
+   "sources": 1,
+   "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining.",
+   "title_ar": "نموذج Anthropic الداخلي غير الصادر استنتج كيف ستتغير إجاباته في تحديثات التدريب المستقبلية حتى قبل أن يبدأ التدريب اللاحق"
+  },
   "the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015": {
    "at": "2026-12-04T18:15:30.017181+00:00",
    "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
@@ -13522,7 +13544,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-10T08:45:31.162980+00:00",
+  "AI": "2026-12-10T09:45:34.545148+00:00",
   "Anime": "2026-12-10T09:30:40.360017+00:00",
   "Games": "2026-12-10T00:15:29.227265+00:00",
   "Tech": "2026-12-10T07:45:31.347486+00:00"
