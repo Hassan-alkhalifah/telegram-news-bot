@@ -529,17 +529,6 @@
    "summary": "A new report from Axios this week says Apple is “exploring ways to let consumers buy its hardware products directly through AI chat interfaces.” The report, which cites recent Apple job postings…",
    "title_ar": "تقرير: شركة Apple تستكشف طرقاً لبيع منتجاتها عبر وكلاء الذكاء الاصطناعي"
   },
-  "9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation": {
-   "at": "2026-12-03T00:30:35.818921+00:00",
-   "title": "Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation/",
-   "score": 1,
-   "sources": 1,
-   "summary": "After security researcher Hussein Saleh published an investigation detailing how fake Meta Ads Manager apps had slipped past App Review, Apple removed all 19 from the App Store, including two that…",
-   "title_ar": "أبل تحذف 19 تطبيقاً مزيفاً لـ Meta Ads Manager من متجر App Store إثر تحقيق أمني"
-  },
   "9to5mac.com/2026/12/03/2026-app-store-awards-winners": {
    "at": "2026-12-03T14:00:49.851169+00:00",
    "title": "Here are the winners of the 2026 App Store Awards",
@@ -4917,6 +4906,17 @@
    "sources": 1,
    "summary": "Apple's lawyer argued streaming services like Spotify are \"thriving\" under its rules.",
    "title_ar": "Apple تطعن في غرامتها البالغ قدرها 2 مليار دولار في الاتحاد الأوروبي أمام القضاء"
+  },
+  "engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction": {
+   "at": "2026-12-10T00:30:37.629805+00:00",
+   "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
+   "score": 0,
+   "sources": 1,
+   "summary": "It's the first Republican-led federal proposal to limit new data center builds.",
+   "title_ar": ""
   },
   "eurogamer.net/back-4-blood-2-closed-beta-steam-leak": {
    "at": "2026-12-08T11:15:31.028420+00:00",
@@ -11716,6 +11716,17 @@
    "summary": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the…",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican": {
+   "at": "2026-12-10T00:30:37.629805+00:00",
+   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "score": 2,
+   "sources": 2,
+   "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+   "title_ar": "السيناتور هاولي يطرح مشروع قانون لوقف إنشاء مراكز البيانات، وهو الأول من نوعه من قبل جمهوري"
+  },
   "techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots": {
    "at": "2026-12-09T21:58:49.988270+00:00",
    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
@@ -12838,17 +12849,6 @@
    "summary": "An investor has filed a complaint against Nvidia's board, claiming they acted under pressure from the Trump administration and Jensen Huang's own wishes.",
    "title_ar": ""
   },
-  "tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo": {
-   "at": "2026-12-03T00:30:35.818921+00:00",
-   "title": "Nvidia VP who had affair with Jensen Huang on leave, report claims",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/nvidia-vp-who-had-affair-with-jensen-huang-on-leave-report-claims-kimberly-powell-not-seen-since-revelation-of-relationship-with-ceo",
-   "score": 0,
-   "sources": 1,
-   "summary": "It remains unclear if Ms.",
-   "title_ar": ""
-  },
   "tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china": {
    "at": "2026-12-09T22:15:28.313540+00:00",
    "title": "ASML warns of ‘unintended consequences’ if US passes tighter export controls — Dutch officials vow ‘whatever it takes’ to kill US-proposed DUV and servicing bans",
@@ -13300,17 +13300,6 @@
    "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts.",
    "title_ar": "Google تريد لفن الذكاء الاصطناعي أن يتطور.. وعينت مصمماً سابقاً في Apple لقيادة الجهود"
   },
-  "wired.com/story/new-human-rights-complaint-targets-openais-emissions": {
-   "at": "2026-12-03T00:15:29.751282+00:00",
-   "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-   "title_ar": "شكوى حقوقية جديدة تستهدف انبعاثات OpenAI"
-  },
   "wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal": {
    "at": "2026-12-09T23:00:47.140389+00:00",
    "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
@@ -13368,7 +13357,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-09T23:30:39.047475+00:00",
+  "AI": "2026-12-10T00:30:37.629805+00:00",
   "Anime": "2026-12-10T00:00:49.748432+00:00",
   "Games": "2026-12-10T00:15:29.227265+00:00",
   "Tech": "2026-12-09T23:45:30.548388+00:00"
