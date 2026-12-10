@@ -3631,28 +3631,6 @@
    "summary": "The upcoming Detective Conan movies opens on April 16, 2027 in Japan",
    "title_ar": "الكشف عن العرض الترويجي الأول لفيلم الأنمي Detective Conan the Movie: The Two Great Detectives"
   },
-  "crunchyroll.com/news/latest/2026/12/3/giant-ojo-sama-anime-premiere-date-trailer-visual-theme-song-cast": {
-   "at": "2026-12-03T16:00:48.326269+00:00",
-   "title": "Giant Ojo-sama Anime Premiere Date Set Alongside New Trailer and More",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/3/giant-ojo-sama-anime-premiere-date-trailer-visual-theme-song-cast",
-   "score": 0,
-   "sources": 1,
-   "summary": "New visual, theme song info and cast member announced",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/3/murcielago-anime-ending-theme-song-performer": {
-   "at": "2026-12-03T16:00:48.326269+00:00",
-   "title": "MURCIÉLAGO Anime Reveals Ending Theme Song Performer",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/latest/2026/12/3/murcielago-anime-ending-theme-song-performer",
-   "score": 1,
-   "sources": 1,
-   "summary": "Adaptation based on manga by Yoshimurakana broadcasts in January",
-   "title_ar": "الإعلان عن مؤدي أغنية شارة النهاية لأنمي MURCIÉLAGO"
-  },
   "crunchyroll.com/news/latest/2026/12/3/shonen-jump-plus-shorts-2027-theatrical-release": {
    "at": "2026-12-03T18:00:48.932635+00:00",
    "title": "Shonen Jump+ Shorts to Animate 3 One-Shots for a 2027 Release",
@@ -11342,17 +11320,6 @@
    "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties": {
-   "at": "2026-12-03T16:00:48.326269+00:00",
-   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Sen.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7": {
    "at": "2026-12-03T19:15:29.909578+00:00",
    "title": "YouTube TV’s base plan price is increasing by $7",
@@ -11924,6 +11891,17 @@
    "sources": 1,
    "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
    "title_ar": "قد تتمكن من الحصول على iPhone Duo في عطلة نهاية العام بعد كل شيء"
+  },
+  "techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits": {
+   "at": "2026-12-10T16:00:49.628974+00:00",
+   "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Meta video editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
+   "title_ar": "ميتا تضيف باقة مدفوعة لتطبيق Edits مع مساحة تخزين أكبر وحدود أعلى للذكاء الاصطناعي"
   },
   "techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites": {
    "at": "2026-12-10T15:00:50.818508+00:00",
@@ -13591,7 +13569,7 @@
   "AI": "2026-12-10T15:00:50.818508+00:00",
   "Anime": "2026-12-10T14:15:39.175060+00:00",
   "Games": "2026-12-10T14:00:47.082077+00:00",
-  "Tech": "2026-12-10T15:45:33.899894+00:00"
+  "Tech": "2026-12-10T16:00:49.628974+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
