@@ -6392,17 +6392,6 @@
    "summary": "Total sales for swordplay action game Onimusha: Way of the Sword have surpassed two million …",
    "title_ar": "مبيعات Onimusha: Way of the Sword تتجاوز مليوني نسخة"
   },
-  "gematsu.com/2026/12/playstation-partner-awards-2026-japan-asia-winners-announced": {
-   "at": "2026-12-03T13:30:40.860477+00:00",
-   "title": "PlayStation Partner Awards 2026 Japan Asia winners announced",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gematsu.com/2026/12/playstation-partner-awards-2026-japan-asia-winners-announced",
-   "score": 2,
-   "sources": 1,
-   "summary": "Sony Interactive Entertainment Japan Asia has announced the winners of PlayStation Partner Awards 2026 Japan …",
-   "title_ar": "الإعلان عن الفائزين بجوائز PlayStation Partner Awards 2026 في اليابان وآسيا"
-  },
   "gematsu.com/2026/12/playstation-plus-game-catalog-and-classics-catalog-lineup-for-december-2026-announced": {
    "at": "2026-12-09T16:45:29.247911+00:00",
    "title": "PlayStation Plus Game Catalog and Classics Catalog lineup for December 2026 announced",
@@ -13245,6 +13234,17 @@
    "summary": "The House Select Committee on China accuses Nvidia of systematic negligence of U.S. national security concerns.",
    "title_ar": "لجنة في الكونغرس تدعي أن Nvidia أبرمت اتفاقاً سرياً مع الحزب الشيوعي الصيني"
   },
+  "tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims": {
+   "at": "2026-12-10T13:45:28.279414+00:00",
+   "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims",
+   "score": 1,
+   "sources": 1,
+   "summary": "Joshua Brown claims to have emailed company executives of potential export control violations after it celebrated a deal with the University of Science and Technology of China.",
+   "title_ar": "المبلغ عن مخالفات تهريب Nvidia يدعي أنه طرد من قبل Supermicro بعد شهر من إثارة مخاوف بشأن الرقابة على الصادرات"
+  },
   "tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues": {
    "at": "2026-12-08T22:00:56.601506+00:00",
    "title": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal",
@@ -13701,7 +13701,7 @@
   "AI": "2026-12-10T12:15:30.747521+00:00",
   "Anime": "2026-12-10T13:30:39.123062+00:00",
   "Games": "2026-12-10T13:15:34.265789+00:00",
-  "Tech": "2026-12-10T13:00:47.969795+00:00"
+  "Tech": "2026-12-10T13:45:28.279414+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
