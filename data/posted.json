@@ -1519,6 +1519,17 @@
    "summary": "Attack on Titan 3 game revealed a sneak peek preview of its newly produced opening animation by studio MAPPA ahead of its December 10 launch.",
    "title_ar": "لعبة Attack on Titan 3 تستعرض رسماً تحريكياً افتتاحياً جديداً من إستوديو MAPPA في إعلان تشويقي قصير، وتكشف عن فيديو لکواليس الصناعة"
   },
+  "animecorner.me/attack-on-titan-3-game-reveals-full-new-opening-animation-by-mappa-with-reanimated-scenes": {
+   "at": "2026-12-10T02:30:51.909894+00:00",
+   "title": "Attack on Titan 3 Game Reveals Full New Opening Animation by MAPPA With Reanimated Scenes",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/attack-on-titan-3-game-reveals-full-new-opening-animation-by-mappa-with-reanimated-scenes/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Koei Tecmo released the full opening animation by studio MAPPA for Attack on Titan 3 game, which officially launched worldwide on December 10, 2026.",
+   "title_ar": ""
+  },
   "animecorner.me/because-i-the-true-saint-was-banished-that-country-is-done-for-anime-reveals-key-visual-main-trailer-additional-cast-theme-songs": {
    "at": "2026-12-07T10:15:29.516727+00:00",
    "title": "Because I, the True Saint, was Banished, that Country is Done For Anime Reveals Key Visual, Main Trailer, Additional Cast, Theme Songs",
@@ -3344,6 +3355,17 @@
    "sources": 1,
    "summary": "Google is addressing several notable pain points in its new laptop OS.",
    "title_ar": "Google تمنح نظام Googlebook OS اهتماماً كبيراً ومطلوباً في تحديث شهر ديسمبر الضخم"
+  },
+  "arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search": {
+   "at": "2026-12-10T02:30:51.909894+00:00",
+   "title": "Microsoft finally addresses years of complaints about Windows Search",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+   "title_ar": "مايكروسوفت تستجيب أخيراً لسنوات من الشكاوي بشأن Windows Search"
   },
   "arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs": {
    "at": "2026-12-04T05:30:40.267747+00:00",
@@ -6093,17 +6115,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Open-world survival first-person shooter Frostrail will launch in Early Access for PC via Steam and …",
-   "title_ar": ""
-  },
-  "gematsu.com/2026/12/funghi-days-launches-april-22-2027-for-switch-2": {
-   "at": "2026-12-03T02:30:37.088060+00:00",
-   "title": "Funghi Days launches April 22, 2027 for Switch 2",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/funghi-days-launches-april-22-2027-for-switch-2",
-   "score": 0,
-   "sources": 1,
-   "summary": "Funghi Days, the newly announced console game celebrating the 15th anniversary of the Nameko / …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16": {
@@ -12354,17 +12365,6 @@
    "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs.",
    "title_ar": ""
   },
-  "theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview": {
-   "at": "2026-12-03T02:30:37.088060+00:00",
-   "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
-   "score": 1,
-   "sources": 1,
-   "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday.",
-   "title_ar": "رئيس الشؤون القانونية في Nvidia يجعل Jensen Huang يبدو أسوأ بكثير"
-  },
   "theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover": {
    "at": "2026-12-07T01:15:28.760313+00:00",
    "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
@@ -13404,7 +13404,7 @@
   "AI": "2026-12-10T01:00:51.818035+00:00",
   "Anime": "2026-12-10T01:45:28.302821+00:00",
   "Games": "2026-12-10T00:15:29.227265+00:00",
-  "Tech": "2026-12-10T02:15:33.093261+00:00"
+  "Tech": "2026-12-10T02:30:51.909894+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
