@@ -5435,6 +5435,17 @@
    "summary": "Bethesda invited a man with a rare form of cancer to its offices in Maryland to play an early version of The Elder Scrolls 6: Sentinel and meet game director Todd Howard after he feared he wouldn't…",
    "title_ar": ""
   },
+  "gamespot.com/articles/bioshock-legacy-updates-expand-the-trilogy-with-new-collectibles-and-more": {
+   "at": "2026-12-10T19:30:45.234917+00:00",
+   "title": "BioShock Legacy Updates Expand The Trilogy With New Collectibles And More",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/bioshock-legacy-updates-expand-the-trilogy-with-new-collectibles-and-more/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Out of nowhere, publisher 2K dropped a new BioShock bundle that comes with some welcome quality-of-life improvements, such as 4K visuals and a 60fps option for all three games.",
+   "title_ar": ""
+  },
   "gamespot.com/articles/blizzcon-will-skip-2027-but-franchise-showcases-will-return": {
    "at": "2026-12-07T18:30:52.261433+00:00",
    "title": "BlizzCon Will Skip 2027, But Franchise Showcases Will Return",
@@ -8141,6 +8152,17 @@
    "summary": "A closed beta test for Back 4 Blood 2 has been discovered on Steam ahead of this year's The Game Awards, potentially teasing a reveal.",
    "title_ar": ""
   },
+  "insider-gaming.com/bioshock-legacy-collection-updates-free-for-collection-owners": {
+   "at": "2026-12-10T19:30:45.234917+00:00",
+   "title": "BioShock: Legacy Collection Updates Free For Collection Owners",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/bioshock-legacy-collection-updates-free-for-collection-owners/",
+   "score": 0,
+   "sources": 1,
+   "summary": "BioShock is getting an update with the BioShock: Legacy Collection.",
+   "title_ar": ""
+  },
   "insider-gaming.com/blizzcon-skipping-2027": {
    "at": "2026-12-07T20:30:37.223571+00:00",
    "title": "BlizzCon Skipping 2027",
@@ -9217,17 +9239,6 @@
    "score": 0,
    "sources": 1,
    "summary": "A week after Tidal's hardline ban, the video platform aims to introduce new tools to flag and discourage AI-made music, despite Google's investments elsewhere",
-   "title_ar": ""
-  },
-  "myanimelist.net/news/75015912?_location=rss": {
-   "at": "2026-12-03T19:30:40.388847+00:00",
-   "title": "North American Anime & Manga Releases for December",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75015912?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "Here are the North American anime, manga, and light novel releases for December.",
    "title_ar": ""
   },
   "myanimelist.net/news/75016749?_location=rss": {
@@ -11683,6 +11694,17 @@
    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
    "title_ar": "تحديث Gemini في Chrome يتيح الآن تطبيق مهارات الذكاء الاصطناعي المحفوظة تلقائياً"
   },
+  "techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads": {
+   "at": "2026-12-10T19:30:45.234917+00:00",
+   "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
+   "title_ar": "جوجل تحدث بروتوكول التسوق الخاص بها للسماح للمستخدمين بالشراء مباشرة من إعلانات YouTube"
+  },
   "techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support": {
    "at": "2026-12-10T16:45:34.715031+00:00",
    "title": "Instinct brings its AI agent to Google Messages with RCS support",
@@ -11968,17 +11990,6 @@
    "sources": 1,
    "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate.",
    "title_ar": "جوجل تجبر مواقع الويب على تحديث تشفيرها بحلول مارس 2027 وإلا ستواجه تحذيرات ملء الشاشة في متصفح Chrome"
-  },
-  "the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers": {
-   "at": "2026-12-03T19:30:40.388847+00:00",
-   "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google is releasing MedGemma 2, an open AI model for healthcare.",
-   "title_ar": "جوجل تطلق MedGemma 2 كذكاء اصطناعي مفتوح للرعاية الصحية يعمل بدون إنترنت على الهواتف والأجهزة المحلية"
   },
   "the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model": {
    "at": "2026-12-08T19:30:36.617839+00:00",
@@ -13327,7 +13338,7 @@
   "AI": "2026-12-10T19:00:47.542604+00:00",
   "Anime": "2026-12-10T16:30:40.376370+00:00",
   "Games": "2026-12-10T19:15:30.636799+00:00",
-  "Tech": "2026-12-10T18:45:30.781306+00:00"
+  "Tech": "2026-12-10T19:30:45.234917+00:00"
  },
  "digest_day": "2026-12-10",
  "weekly_day": "2026-12-04"
