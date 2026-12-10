@@ -12,17 +12,6 @@
    "summary": "Google’s Fitbit Air is a hit, with the screenless tracker now outselling the Whoop band that launched the category, while the Pixel Watch is also growing too. more…",
    "title_ar": "سوار Fitbit Air يتفوق في المبيعات على Whoop مع ارتفاع شحنات أجهزة التتبع من Google"
   },
-  "9to5google.com/2026/12/03/gemini-4-neon-has-google-going-from-cooked-to-cooking": {
-   "at": "2026-12-03T12:00:47.219766+00:00",
-   "title": "Gemini 4 Neon has Google going from cooked to cooking",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/03/gemini-4-neon-has-google-going-from-cooked-to-cooking/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Good morning.",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push": {
    "at": "2026-12-03T14:15:40.447049+00:00",
    "title": "Google, Anthropic, OpenAI, more back joint statement in a harrowing push for upgraded encryption",
@@ -6909,6 +6898,17 @@
    "summary": "Apple launched the HomeView in October after a reported two-year delay due to issues with the company's AI software, and now the usually reliable Mark Gurman reiterates that the company is working…",
    "title_ar": "ظهور المزيد من التفاصيل حول جهاز HomeView الروبوت القادم من Apple"
   },
+  "gsmarena.com/more_xiaomi_18_live_images_leak_ahead_of_its_imminent_unveiling-news-75849.php": {
+   "at": "2026-12-10T12:15:30.747521+00:00",
+   "title": "More Xiaomi 18 live images leak ahead of its imminent unveiling",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/more_xiaomi_18_live_images_leak_ahead_of_its_imminent_unveiling-news-75849.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "The vanilla Xiaomi 18 is getting unveiled later today, and we've already seen it in some live images yesterday.",
+   "title_ar": ""
+  },
   "gsmarena.com/motorola_razr_flex_27_leaks_in_new_set_of_images_-news-75797.php": {
    "at": "2026-12-07T12:30:42.396331+00:00",
    "title": "Motorola Razr Flex 27 leaks in new set of images",
@@ -12035,6 +12035,17 @@
    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible.",
    "title_ar": ""
   },
+  "the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics": {
+   "at": "2026-12-10T12:15:30.747521+00:00",
+   "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and…",
+   "title_ar": "شركة الذكاء الاصطناعي للصور والفيديوهات Black Forest Labs تتوسع إلى تصنيع الروبوتات عبر الاستحواذ على mimic robotics"
+  },
   "the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up": {
    "at": "2026-12-06T10:00:38.639838+00:00",
    "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
@@ -13621,7 +13632,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-10T09:45:34.545148+00:00",
+  "AI": "2026-12-10T12:15:30.747521+00:00",
   "Anime": "2026-12-10T10:45:28.869728+00:00",
   "Games": "2026-12-10T11:00:51.839387+00:00",
   "Tech": "2026-12-10T12:00:46.266034+00:00"
