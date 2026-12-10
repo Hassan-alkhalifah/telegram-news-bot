@@ -562,17 +562,6 @@
    "summary": "Despite recent price hikes, YouTube TV has just hit a major milestone with over 10 million subscribers.",
    "title_ar": "خدمة YouTube TV تتجاوز 10 ملايين مشترك رغم زيادة الأسعار"
   },
-  "9to5mac.com/2026/12/03/apple-accuses-jon-prosser-of-withholding-evidence-as-leaker-seeks-one-year-trial-delay": {
-   "at": "2026-12-03T20:45:32.301247+00:00",
-   "title": "Apple accuses Jon Prosser of withholding evidence as leaker seeks one-year trial delay",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/03/apple-accuses-jon-prosser-of-withholding-evidence-as-leaker-seeks-one-year-trial-delay/",
-   "score": 2,
-   "sources": 1,
-   "summary": "In a joint status report filed yesterday, Apple and leaker Jon Prosser laid out conflicting accounts of the discovery process and proposed timelines for bringing the company’s trade secrets case to…",
-   "title_ar": "Apple تتهم Jon Prosser بإخفاء أدلة بينما يسعى المسرب لتأجيل المحاكمة لمدة عام"
-  },
   "9to5mac.com/2026/12/03/apple-tvs-new-fraggle-rock-holiday-special-now-available-to-stream": {
    "at": "2026-12-04T02:00:47.959756+00:00",
    "title": "Apple TV’s new Fraggle Rock holiday special now available to stream",
@@ -1595,6 +1584,17 @@
    "sources": 1,
    "summary": "iOS 27.3 launches in the next few days, and among its many new features , there are at least two that should prove instant favorites with users.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup": {
+   "at": "2026-12-10T21:00:45.083299+00:00",
+   "title": "New ‘iPhone 20’ leak raises a very big question about Apple’s lineup",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Earlier today, a very surprising report claimed that Apple is developing four new ‘iPhone 20 Pro’ models for iPhone’s 20th anniversary next year.",
+   "title_ar": "تسريب جديد لهاتف iPhone 20 يثير سؤالاً كبيراً حول تشكيلة أجهزة Apple"
   },
   "9to5mac.com/2026/12/10/new-soundscapes-app-now-available-with-homeview-27-3": {
    "at": "2026-12-10T19:00:47.542604+00:00",
@@ -5908,17 +5908,6 @@
    "summary": "Publisher 2K has released a free “Legacy Edition” update for BioShock: The Collection, renaming it …",
    "title_ar": ""
   },
-  "gematsu.com/2026/12/blighted-launches-in-spring-2027": {
-   "at": "2026-12-03T20:45:32.301247+00:00",
-   "title": "Blighted launches in spring 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/blighted-launches-in-spring-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Metroidvania action RPG Blighted will launch for Switch 2 and PC via Steam in spring …",
-   "title_ar": ""
-  },
   "gematsu.com/2026/12/blizzcon-returns-in-november-2028": {
    "at": "2026-12-07T18:30:52.261433+00:00",
    "title": "BlizzCon returns in November 2028",
@@ -6148,17 +6137,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Publisher 2P Games and Shenzhen, China-based developer Flames Studio have released a 12-minute gameplay trailer …",
-   "title_ar": ""
-  },
-  "gematsu.com/2026/12/frostrail-launches-in-early-access-on-january-21-2027": {
-   "at": "2026-12-03T20:45:32.301247+00:00",
-   "title": "Frostrail launches in Early Access on January 21, 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/frostrail-launches-in-early-access-on-january-21-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Open-world survival first-person shooter Frostrail will launch in Early Access for PC via Steam and …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/genshin-impact-version-version-7-3-update-the-world-she-loves-launches-december-16": {
@@ -6456,17 +6434,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Shadowstone, a turn-based cooperative tactics roguelite game for up to four players, will launch in …",
-   "title_ar": ""
-  },
-  "gematsu.com/2026/12/slashzero-stellar-reveal-trailer-screenshots": {
-   "at": "2026-12-03T20:45:32.301247+00:00",
-   "title": "SlashZero – STELLAR reveal trailer, screenshots",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/slashzero-stellar-reveal-trailer-screenshots",
-   "score": 0,
-   "sources": 1,
-   "summary": "Publisher Skystone Games and developer Streetlamp Studio have released a new trailer and screenshots for …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/star-wars-galactic-racer-speed-legends-update-now-available": {
@@ -13415,7 +13382,7 @@
   "AI": "2026-12-10T20:30:40.802647+00:00",
   "Anime": "2026-12-10T20:45:29.065395+00:00",
   "Games": "2026-12-10T19:15:30.636799+00:00",
-  "Tech": "2026-12-10T20:15:31.044440+00:00"
+  "Tech": "2026-12-10T21:00:45.083299+00:00"
  },
  "digest_day": "2026-12-10",
  "weekly_day": "2026-12-04"
