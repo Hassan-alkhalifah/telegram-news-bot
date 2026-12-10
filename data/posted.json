@@ -496,6 +496,17 @@
    "summary": "Google today announced a pilot program to let AI Ultra subscribers “use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents.” more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors": {
+   "at": "2026-12-10T04:00:52.351358+00:00",
+   "title": "New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The latest Google Home update is now rolling out with more Gemini, Nest, and app updates, with two notable inclusions being saved information in Gemini as well as fixes for the all-too-common “Live…",
+   "title_ar": "تحديث Google Home الجديد يعالج أخطاء \"البث المباشر غير متوفر\" ويتيح لـ Gemini تذكر اسم كلبك"
+  },
   "9to5google.com/2026/12/09/google-nest-doorbell-extreme-temperature-bug": {
    "at": "2026-12-09T19:15:28.333765+00:00",
    "title": "Google Nest Doorbells throwing unwarranted ‘extreme temperature’ error",
@@ -13437,7 +13448,7 @@
   "AI": "2026-12-10T01:00:51.818035+00:00",
   "Anime": "2026-12-10T01:45:28.302821+00:00",
   "Games": "2026-12-10T00:15:29.227265+00:00",
-  "Tech": "2026-12-10T03:45:33.651687+00:00"
+  "Tech": "2026-12-10T04:00:52.351358+00:00"
  },
  "digest_day": "2026-12-09",
  "weekly_day": "2026-12-04"
