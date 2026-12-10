@@ -529,6 +529,17 @@
    "summary": "No, you can’t actually buy or read books in YouTube’s new section, but there are already plenty of audiobooks and reviews live on the page. more…",
    "title_ar": "يوتيوب تطلق صفحة جديدة مخصصة بالكامل للكتب"
   },
+  "9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music": {
+   "at": "2026-12-10T18:45:30.781306+00:00",
+   "title": "YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Music generated with AI will no longer be eligible for subscription payouts on YouTube and YouTube Music.",
+   "title_ar": "يوتيوب يجعل الموسيقى المولدة بالذكاء الاصطناعي غير مؤهلة للأرباح ويضيف أداة لكشف تشابه الأصوات"
+  },
   "9to5google.com/2026/12/10/youtube-dynamic-thumbnails-rolling-out": {
    "at": "2026-12-10T16:45:34.715031+00:00",
    "title": "YouTube starts rolling out Dynamic Thumbnails, here’s what that means",
@@ -1550,6 +1561,17 @@
    "score": 0,
    "sources": 1,
    "summary": "CarPlay in iOS 27.3 benefits from a big expansion of Siri’s capabilities for popular Apple apps, here’s what’s new. more…",
+   "title_ar": ""
+  },
+  "9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update": {
+   "at": "2026-12-10T18:45:30.781306+00:00",
+   "title": "HomeView adds ChatGPT, Claude, Gemini apps with new update",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
+   "score": 0,
+   "sources": 1,
+   "summary": "HomeView 27.3 released today as a new software update, and it introduces third-party AI chatbots to the HomeView including apps for ChatGPT, Claude, Gemini, and more.",
    "title_ar": ""
   },
   "9to5mac.com/2026/12/10/ios-27-3-adds-two-new-features-that-should-prove-instant-favorites": {
@@ -3521,17 +3543,6 @@
    "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
    "title_ar": ""
   },
-  "arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing": {
-   "at": "2026-12-03T18:45:28.386238+00:00",
-   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-   "title_ar": "Microsoft تقاضيها عائلات تضررت صحياً بسبب ضوضاء مركز بيانات المستمرة على مدار الساعة وصوته الحاد المزعج"
-  },
   "arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories": {
    "at": "2026-12-08T19:45:30.284802+00:00",
    "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
@@ -5092,6 +5103,17 @@
    "score": 0,
    "sources": 1,
    "summary": "He's worth around $120 billion, so this is largely symbolic.",
+   "title_ar": ""
+  },
+  "engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content": {
+   "at": "2026-12-10T18:45:30.781306+00:00",
+   "title": "YouTube made a dedicated hub for free audiobooks and book content",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The company is investing in the BookTube Community.",
    "title_ar": ""
   },
   "eurogamer.net/back-4-blood-2-closed-beta-steam-leak": {
@@ -10286,17 +10308,6 @@
    "summary": "\"I know a lot of the complaints have been that 'Maybe they don't care about the game' but this team of people really take pride in and love the stuff they're making.\"",
    "title_ar": ""
   },
-  "pcgamer.com/games/the-witcher/geoff-keighley-teases-a-witcher-appearance-at-the-game-awards": {
-   "at": "2026-12-03T18:45:28.386238+00:00",
-   "title": "Geoff Keighley teases a Witcher appearance at The Game Awards",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/the-witcher/geoff-keighley-teases-a-witcher-appearance-at-the-game-awards/",
-   "score": 0,
-   "sources": 1,
-   "summary": "But which?",
-   "title_ar": ""
-  },
   "pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players": {
    "at": "2026-12-08T23:15:28.095705+00:00",
    "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
@@ -13349,7 +13360,7 @@
   "AI": "2026-12-10T17:30:41.435991+00:00",
   "Anime": "2026-12-10T16:30:40.376370+00:00",
   "Games": "2026-12-10T14:00:47.082077+00:00",
-  "Tech": "2026-12-10T18:30:40.748454+00:00"
+  "Tech": "2026-12-10T18:45:30.781306+00:00"
  },
  "digest_day": "2026-12-10",
  "weekly_day": "2026-12-04"
