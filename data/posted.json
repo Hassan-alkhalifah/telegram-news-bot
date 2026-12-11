@@ -10231,6 +10231,17 @@
    "summary": "Four Disney-owned IPs have had trailers registered online ahead of The Game Awards 2026, including Marvel Rivals & KH4.",
    "title_ar": ""
   },
+  "insider-gaming.com/knights-of-the-old-republic-not-getting-xbox-game-pass-day-one-yet": {
+   "at": "2026-12-11T18:00:46.264468+00:00",
+   "title": "Knights of the Old Republic Not Getting XBOX Game Pass Day One Yet",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/knights-of-the-old-republic-not-getting-xbox-game-pass-day-one-yet/",
+   "score": 0,
+   "sources": 1,
+   "summary": "An accidental asset stated that KOTOR would release on XBOX Game Pass day one, but a new announcement clears that up.",
+   "title_ar": ""
+  },
   "insider-gaming.com/kotor-remake-trailer-leaks-online-day-one-game-pass": {
    "at": "2026-12-10T10:20:35.839194+00:00",
    "title": "KOTOR Remake Trailer Leaks Online, Reveals Day One Game Pass Launch",
@@ -14565,6 +14576,17 @@
    "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and…",
    "title_ar": "شركة الذكاء الاصطناعي للصور والفيديوهات Black Forest Labs تتوسع إلى تصنيع الروبوتات عبر الاستحواذ على mimic robotics"
   },
+  "the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code": {
+   "at": "2026-12-11T18:00:46.264468+00:00",
+   "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code.",
+   "title_ar": "فريق Qwen التابع لشركة Alibaba يكشف عن نموذج الذكاء الاصطناعي Qwen-SVG لتوليد الصور والرسوم المتحركة والنصوص والصوت كأكواد برمجية"
+  },
   "the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up": {
    "at": "2026-12-06T10:00:38.639838+00:00",
    "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
@@ -15511,6 +15533,17 @@
    "summary": "Testifying before Congress, Nvidia general counsel Tim Teter says its new GINS team will move faster than investigative reporters to \"hopefully interdict and intercept\" future stories.",
    "title_ar": "Nvidia تشكل فريق استخبارات داخلياً لمحاولة سبق الصحفيين الاستقصائيين"
   },
+  "tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin": {
+   "at": "2026-12-11T18:00:46.264468+00:00",
+   "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+   "score": 0,
+   "sources": 1,
+   "summary": "Nvidia CEO Jensen Huang says it will \"retain ownership\" of AI systems to prevent reselling to China.",
+   "title_ar": ""
+  },
   "tomshardware.com/tech-industry/computing-legend-chris-curry-passes-away-at-80-british-co-founder-of-acorn-computers-whose-engineers-would-go-on-to-develop-the-arm-architecture": {
    "at": "2026-12-11T10:45:31.803762+00:00",
    "title": "Computing legend Chris Curry passes away at 80",
@@ -16316,11 +16349,11 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-11T16:45:38.695222+00:00",
+  "AI": "2026-12-11T18:00:46.264468+00:00",
   "Anime": "2026-12-11T14:45:30.210831+00:00",
   "Games": "2026-12-11T15:15:31.173883+00:00",
   "Tech": "2026-12-11T17:45:33.427509+00:00"
  },
- "digest_day": "2026-12-10",
+ "digest_day": "2026-12-11",
  "weekly_day": "2026-12-11"
 }
