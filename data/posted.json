@@ -2421,17 +2421,6 @@
    "summary": "WANDANCE on STAGE stage play revealed its first trailer and key visual, along with five additional cast members who are professional dancers.",
    "title_ar": ""
   },
-  "animecorner.me/witch-on-the-holy-night-movie-shares-new-post-release-trailer-featuring-original-games-ending-theme": {
-   "at": "2026-12-04T12:30:38.439106+00:00",
-   "title": "Witch on the Holy Night Movie Shares New Post-Release Trailer Featuring Original Game's Ending Theme",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://animecorner.me/witch-on-the-holy-night-movie-shares-new-post-release-trailer-featuring-original-games-ending-theme/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Witch on the Holy Night anime movie shared a new trairler featuring “Hoshi ga Matataku Konna Yoru ni -movie ver.-” by supercell and Hideyuki Fukasawa.",
-   "title_ar": "فيلم Witch on the Holy Night يشارك عرضاً جديداً لما بعد الإصدار يضم أغنية النهاية للعبة الأصلية"
-  },
   "animenewsnetwork.com/daily-briefs/2026-12-10/the-fake-alchemist-anime-reveals-visuals-2027-debut/.244655": {
    "at": "2026-12-11T03:30:37.879370+00:00",
    "title": "The Fake Alchemist Anime Reveals Visuals, 2027 Debut",
@@ -14268,6 +14257,17 @@
    "summary": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries.",
    "title_ar": "Anthropic تطلق رسمياً Claude Duet في أكثر من 150 دولة بدون قائمة انتظار"
   },
+  "the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold": {
+   "at": "2026-12-11T12:30:42.803084+00:00",
+   "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold.",
+   "title_ar": "شركة Anthropic ترفع مستوى خطر أبحاث الذكاء الاصطناعي الآلية إلى \"غير مؤكد\" بعد أن تجاوز نموذجها الداخلي \"Model 7\" عتبة التحذير"
+  },
   "the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report": {
    "at": "2026-12-05T10:15:31.768571+00:00",
    "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
@@ -15291,6 +15291,17 @@
    "summary": "Over 300 companies have sent Nvidia chips into Russia, although most of them have only exported the products once.",
    "title_ar": "ما لا يقل عن 300 شركة حولت وحدات معالجة رسومات Nvidia بقيمة 108 ملايين دولار إلى روسيا على الرغم من العقوبات"
   },
+  "tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang": {
+   "at": "2026-12-11T12:30:42.803084+00:00",
+   "title": "Lawmakers say Jensen Huang should not be Nvidia CEO after another closed-door hearing",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang",
+   "score": 0,
+   "sources": 1,
+   "summary": "“While I appreciate the level of cooperation and transparency provided to the full committee, I am disappointed in his inability to answer some questions,” Rep.",
+   "title_ar": ""
+  },
   "tomshardware.com/tech-industry/policy/multiple-megaspeed-employees-at-heart-of-nvidia-chip-smuggling-scandal-report-to-chinese-intelligence-report-claims-trump-repeatedly-spoke-of-jensen-huangs-woman-problems-rather-than-national-security": {
    "at": "2026-12-09T12:15:38.801495+00:00",
    "title": "Multiple Megaspeed employees at heart of Nvidia chip smuggling scandal report to Chinese intelligence, report claims",
@@ -15986,7 +15997,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-11T01:00:53.772310+00:00",
+  "AI": "2026-12-11T12:30:42.803084+00:00",
   "Anime": "2026-12-11T08:45:28.792031+00:00",
   "Games": "2026-12-11T05:45:29.501989+00:00",
   "Tech": "2026-12-11T12:00:44.317655+00:00"
