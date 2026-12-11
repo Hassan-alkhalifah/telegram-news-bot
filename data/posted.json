@@ -617,17 +617,6 @@
    "summary": "Grok Bot is gaining the ability to connect to Apple Health on iPhone, letting its AI agents answer questions using health and fitness data you allow it to read. more…",
    "title_ar": "بوت Grok يضيف تكاملاً مع Apple Health في التحديث الأخير"
   },
-  "9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more": {
-   "at": "2026-12-04T18:45:33.261623+00:00",
-   "title": "iOS 27.3: New features, release date, more",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more/",
-   "score": 0,
-   "sources": 1,
-   "summary": "iOS 27.3 is currently in beta testing with developers and public beta users, with Apple releasing the third beta this week.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/04/three-new-apple-home-collection-accessories-now-available-to-order": {
    "at": "2026-12-05T02:15:39.699943+00:00",
    "title": "Three new Apple Home Collection accessories now available to order",
@@ -4972,17 +4961,6 @@
    "sources": 1,
    "summary": "If your iPad still feels like an oversized phone, a few simple setting changes can improve how it handles your work, notes and daily routine.",
    "title_ar": "حسن تجربة جهاز iPad الخاص بك من خلال القيام بهذه الأمور البسيطة"
-  },
-  "engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan": {
-   "at": "2026-12-04T18:45:33.261623+00:00",
-   "title": "Commodore (yes that one) just launched an old-school flip phone and a cellular service plan",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/",
-   "score": 1,
-   "sources": 1,
-   "summary": "This is the same company behind some of the most iconic, though ancient, PCs of all time.",
-   "title_ar": "Commodore (نعم تلك الشركة القديمة) أطلقت للتو هاتفاً قابلاً للطي بتصميم كلاسيكي مع باقة خدمة إنترنت خلوي"
   },
   "engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature": {
    "at": "2026-12-05T14:00:44.650611+00:00",
@@ -15005,6 +14983,17 @@
    "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and…",
    "title_ar": "OpenAI تذكر أن ChatGPT يحتوي على تدخلات جديدة للمحادثات التي تتضمن \"خطر العنف\" تجاه الآخرين"
   },
+  "theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": {
+   "at": "2026-12-11T19:00:48.760368+00:00",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
+   "title_ar": "OpenAI تعلن أن نموذج GPT-6.3 Astra يفهم الفيديو والصوت بشكل أصلي الآن"
+  },
   "theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal": {
    "at": "2026-12-09T03:30:38.893223+00:00",
    "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
@@ -16371,7 +16360,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-11T18:00:46.264468+00:00",
+  "AI": "2026-12-11T19:00:48.760368+00:00",
   "Anime": "2026-12-11T14:45:30.210831+00:00",
   "Games": "2026-12-11T15:15:31.173883+00:00",
   "Tech": "2026-12-11T18:45:29.531101+00:00"
