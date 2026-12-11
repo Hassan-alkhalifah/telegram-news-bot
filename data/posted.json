@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/04/android-18-beta-1-pixel": {
-   "at": "2026-12-04T20:00:44.750840+00:00",
-   "title": "Google rolling out Android 18 Beta 1 for Pixel",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
-   "score": 1,
-   "sources": 1,
-   "summary": "With Android 17 QPR2 launching on Pixel last month and 17 QPR3 currently being tested, Google today is rolling out Android 18 Beta 1. more…",
-   "title_ar": "Google تطرح نسخة التجربة الأولى من Android 18 لأجهزة Pixel"
-  },
   "9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep": {
    "at": "2026-12-04T23:00:46.656835+00:00",
    "title": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]",
@@ -638,17 +627,6 @@
    "sources": 1,
    "summary": "Tim Cook attended the groundbreaking ceremony for TSMC’s latest expansion in Arizona today and highlighted Apple’s growing use of US-made chips as part of the company’s American Manufacturing…",
    "title_ar": "Tim Cook يروج لإنتاج شرائح Apple في الولايات المتحدة مع بدء TSMC أعمال التوسع في أريزونا"
-  },
-  "9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient": {
-   "at": "2026-12-04T19:45:36.268043+00:00",
-   "title": "watchOS 27.2 adds new Apple Watch trick that’s very convenient",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient/",
-   "score": 1,
-   "sources": 1,
-   "summary": "watchOS 27.2 debuted earlier this fall with a variety of Siri AI upgrades for Apple Watch, but it also introduced a convenient new trick for switching quickly between apps. more…",
-   "title_ar": "تحديث watchOS 27.2 يضيف ميزة جديدة ومريحة للغاية لساعة Apple Watch"
   },
   "9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats": {
    "at": "2026-12-04T20:15:30.506213+00:00",
@@ -5446,6 +5424,17 @@
    "summary": "The latest update enables more consistent step counting, Google said.",
    "title_ar": "Google تضيف 12 تمريناً إضافياً وتتبع معدل ضربات القلب أثناء السباحة إلى سوار Fitbit Air"
   },
+  "engadget.com/2343836/apple-airpods-custom-eq-development": {
+   "at": "2026-12-11T20:00:45.061372+00:00",
+   "title": "The AirPods Custom EQ is simple. Apple says that's exactly what users wanted",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2343836/apple-airpods-custom-eq-development/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The AirPods team offers a glimpse into the development of Custom EQ.",
+   "title_ar": "ميزة Custom EQ في سماعات AirPods بسيطة، وتقول Apple إن هذا هو بالضبط ما أراده المستخدمون"
+  },
   "eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026": {
    "at": "2026-12-11T03:41:38.356224+00:00",
    "title": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
@@ -6203,17 +6192,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Image credit: Getty Images / Daniel Boczarski Legendary comic book artist Frank Miller has died, aged 69.",
-   "title_ar": ""
-  },
-  "gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault": {
-   "at": "2026-12-04T20:00:44.750840+00:00",
-   "title": "Game Informer Veterans Respond To GameStop’s Attempt To Auction Off Vault",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/",
-   "score": 0,
-   "sources": 1,
-   "summary": "GameStop announced its plans to auction off items from the Game Informer Vault on eBay on December 2 and was met with immediate backlash.",
    "title_ar": ""
   },
   "gamespot.com/articles/ghost-of-tsushima-anime-gets-first-trailer-and-it-looks-gruesome": {
@@ -16407,7 +16385,7 @@
   "AI": "2026-12-11T19:45:30.642881+00:00",
   "Anime": "2026-12-11T19:30:39.710718+00:00",
   "Games": "2026-12-11T15:15:31.173883+00:00",
-  "Tech": "2026-12-11T19:15:41.894398+00:00"
+  "Tech": "2026-12-11T20:00:45.061372+00:00"
  },
  "digest_day": "2026-12-11",
  "weekly_day": "2026-12-11"
