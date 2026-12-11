@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep": {
-   "at": "2026-12-04T23:00:46.656835+00:00",
-   "title": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery]",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google’s first Android 18 Beta is here for Pixel phones and, while there’s very little new by default, there are some features in the pipeline. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says": {
    "at": "2026-12-05T01:00:42.385194+00:00",
    "title": "Gemini 4 Neon pushes usage to ‘all time highs,’ Sundar Pichai says",
@@ -5996,17 +5985,6 @@
    "summary": "Last week, Bethesda announced World Pets for Fallout 76, which expands C.A.M.P.",
    "title_ar": ""
   },
-  "gamespot.com/articles/acclaimed-tabletop-co-op-card-game-arkham-horror-is-going-digital": {
-   "at": "2026-12-04T23:00:46.656835+00:00",
-   "title": "Acclaimed Tabletop Co-Op Card Game Arkham Horror Is Going Digital",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/acclaimed-tabletop-co-op-card-game-arkham-horror-is-going-digital/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Since its release in 2016, Arkham Horror: The Card Game has brought eldritch horror to board game nights around the world.",
-   "title_ar": ""
-  },
   "gamespot.com/articles/after-a-great-debut-this-dev-is-back-with-something-much-different": {
    "at": "2026-12-11T02:45:31.777511+00:00",
    "title": "After A Great Debut, This Dev Is Back With Something Much Different",
@@ -8229,6 +8207,17 @@
    "summary": "The Galaxy S27 series has cleared FCC certification requirements as we inch closer to the official release.",
    "title_ar": ""
   },
+  "gsmarena.com/samsung_galaxy_z_fold9_series_bigger_battery_thinner_design_tipped-news-75870.php": {
+   "at": "2026-12-11T23:15:26.307402+00:00",
+   "title": "Samsung Galaxy Z Fold9 series to have a thinner design and a bigger battery",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/samsung_galaxy_z_fold9_series_bigger_battery_thinner_design_tipped-news-75870.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Multiple reports have suggested that next year's Galaxy Z Fold9 and Galaxy Z Fold9 Ultra will have the same cameras as their predecessors.",
+   "title_ar": "سلسلة Samsung Galaxy Z Fold9 ستأتي بتصميم أنحف وبطارية أكبر"
+  },
   "gsmarena.com/samsung_is_reportedly_testing_a_bigger_battery_for_the_galaxy_s28-news-75819.php": {
    "at": "2026-12-09T02:15:28.919798+00:00",
    "title": "Samsung is reportedly testing a bigger battery for the Galaxy S28 series",
@@ -8503,17 +8492,6 @@
    "sources": 1,
    "summary": "Anthony Mackie and Simu Liu exposed one of their castmates for wearing a prosthetic bum, crediting the built-in muscles of their superhero suit for making it look like they were draggin’ a wagon IRL.",
    "title_ar": ""
-  },
-  "ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027": {
-   "at": "2026-12-04T23:00:46.656835+00:00",
-   "title": "Arkham Horror: The Card Game Is Coming to PC and Mac in 2027",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
-   "score": 2,
-   "sources": 2,
-   "summary": "Announced today during Fantasy Flight Games’ “In-Flight Report” at PAX Unplugged, the popular cooperative Arkham Horror: The Card Game is making the jump from the tabletop and bringing all the…",
-   "title_ar": "لعبة Arkham Horror: The Card Game قادمة إلى أجهزة الكمبيوتر الشخصية و Mac في عام 2027"
   },
   "ign.com/articles/astro-bot-ps-plus-catalog-mass-effect-legendary-edition-dynasty-warriors-origins": {
    "at": "2026-12-09T18:45:31.880627+00:00",
@@ -15027,6 +15005,17 @@
    "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
    "title_ar": "OpenAI تعلن أن نموذج GPT-6.3 Astra يفهم الفيديو والصوت بشكل أصلي الآن"
   },
+  "theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": {
+   "at": "2026-12-11T23:15:26.307402+00:00",
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "score": 1,
+   "sources": 1,
+   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+   "title_ar": "داعم كشف SynthID من Google يتحقق الآن من بيانات C2PA الوصفية"
+  },
   "theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal": {
    "at": "2026-12-09T03:30:38.893223+00:00",
    "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
@@ -15036,17 +15025,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Top streamer Kai Cenat has struck a multi-year agreement with Amazon, spanning Twitch, Prime Video, Amazon MGM Studios, and the company's podcasting platform, Wondery.",
-   "title_ar": ""
-  },
-  "theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm": {
-   "at": "2026-12-04T23:00:46.656835+00:00",
-   "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-   "score": 0,
-   "sources": 1,
-   "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report.",
    "title_ar": ""
   },
   "theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case": {
@@ -16382,10 +16360,10 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-11T19:45:30.642881+00:00",
+  "AI": "2026-12-11T23:15:26.307402+00:00",
   "Anime": "2026-12-11T19:30:39.710718+00:00",
   "Games": "2026-12-11T21:00:50.046592+00:00",
-  "Tech": "2026-12-11T22:15:31.361647+00:00"
+  "Tech": "2026-12-11T23:15:26.307402+00:00"
  },
  "digest_day": "2026-12-11",
  "weekly_day": "2026-12-11"
