@@ -23,17 +23,6 @@
    "summary": "As Gemini 4 Neon continues to gain popularity, Google’s Sundar Pichai says that usage has hit “all time highs” with a few interesting metrics to share. more…",
    "title_ar": ""
   },
-  "9to5google.com/2026/12/04/google-health-5-14-update-search-today": {
-   "at": "2026-12-04T21:45:28.605491+00:00",
-   "title": "Google Health 5.14 update rolling out with search function, ‘Today’ updates",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/04/google-health-5-14-update-search-today/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Rolling out now, the latest Google Health update, v5.14, is bringing some overdue updates to the “Today” dashboard as well as the ability to easily search for parts of the app you want to use. more…",
-   "title_ar": "تحديث Google Health 5.14 يُطرح مع ميزة البحث وتحديثات قسم Today"
-  },
   "9to5google.com/2026/12/05/google-antigravity-5-million-users": {
    "at": "2026-12-06T01:45:36.041000+00:00",
    "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
@@ -1683,6 +1672,17 @@
    "sources": 1,
    "summary": "The Apple Wallet app has come a long way since it first launched.",
    "title_ar": "تطبيق Apple Wallet: خمس ميزات أعجبني استخدامها مؤخراً"
+  },
+  "9to5mac.com/2026/12/11/apple-watch-air-huawei": {
+   "at": "2026-12-11T21:45:29.090622+00:00",
+   "title": "Huawei’s take on an Apple Watch Air looks great until you see the whole thing",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/11/apple-watch-air-huawei/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Impressive.",
+   "title_ar": "تصميم Huawei لساعة شبيهة بـ Apple Watch Air يبدو رائعاً حتى ترى الجهاز كاملاً"
   },
   "9to5mac.com/2026/12/11/apples-new-iphone-lineup-next-year-is-huge-heres-whats-coming": {
    "at": "2026-12-11T17:00:43.918644+00:00",
@@ -10781,6 +10781,17 @@
    "summary": "Take that",
    "title_ar": ""
   },
+  "kotaku.com/clair-obscur-expedition-33-sequel-dlc-game-awards-concert-teaser-2001007939": {
+   "at": "2026-12-11T21:45:29.090622+00:00",
+   "title": "Clair Obscur: Expedition 33 Fan Just Discovered Something Wild Hidden In A New Teaser",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/clair-obscur-expedition-33-sequel-dlc-game-awards-concert-teaser-2001007939",
+   "score": 0,
+   "sources": 1,
+   "summary": "Is Sandfall Interactive hinting toward something new for the breakout RPG?",
+   "title_ar": ""
+  },
   "kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250": {
    "at": "2026-12-05T00:45:36.670138+00:00",
    "title": "Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly",
@@ -16440,7 +16451,7 @@
   "AI": "2026-12-11T19:45:30.642881+00:00",
   "Anime": "2026-12-11T19:30:39.710718+00:00",
   "Games": "2026-12-11T21:00:50.046592+00:00",
-  "Tech": "2026-12-11T21:30:37.946122+00:00"
+  "Tech": "2026-12-11T21:45:29.090622+00:00"
  },
  "digest_day": "2026-12-11",
  "weekly_day": "2026-12-11"
