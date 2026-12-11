@@ -573,17 +573,6 @@
    "summary": "Grok Bot is gaining the ability to connect to Apple Health on iPhone, letting its AI agents answer questions using health and fitness data you allow it to read. more…",
    "title_ar": "بوت Grok يضيف تكاملاً مع Apple Health في التحديث الأخير"
   },
-  "9to5mac.com/2026/12/04/ios-27-3-adds-new-setting-that-lots-of-iphone-duo-users-will-want-to-turn-on": {
-   "at": "2026-12-04T15:15:31.105487+00:00",
-   "title": "iOS 27.3 adds new setting that lots of iPhone Duo users will want to turn on",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/04/ios-27-3-adds-new-setting-that-lots-of-iphone-duo-users-will-want-to-turn-on/",
-   "score": 1,
-   "sources": 1,
-   "summary": "iOS 27.3 is coming soon , and it’s a big update for all iPhone users, but especially iPhone Duo owners.",
-   "title_ar": "تحديث iOS 27.3 يضيف إعداداً جديداً سيرغب الكثير من مستخدمي iPhone Duo في تفعيله"
-  },
   "9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more": {
    "at": "2026-12-04T18:45:33.261623+00:00",
    "title": "iOS 27.3: New features, release date, more",
@@ -5818,6 +5807,17 @@
    "score": 0,
    "sources": 1,
    "summary": "FromSoftware has finally announced when The Duskbloods will be released.",
+   "title_ar": ""
+  },
+  "eurogamer.net/the-game-awards-2026-gta-6-award-winners": {
+   "at": "2026-12-11T15:15:31.173883+00:00",
+   "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
+   "score": 0,
+   "sources": 1,
+   "summary": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best Narrative, Best Score & Music, Best Audio…",
    "title_ar": ""
   },
   "eurogamer.net/the-game-awards-2026-live-report-news-announcements": {
@@ -12937,6 +12937,17 @@
    "summary": "Now confirmed for PS5.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/detective-rpg-silver-palace-can-be-pre-loaded-now-on-ps5-launches-next-week": {
+   "at": "2026-12-11T15:15:31.173883+00:00",
+   "title": "Detective RPG Silver Palace Can Be Pre-Loaded Now on PS5, Launches Next Week",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.pushsquare.com/news/2026/12/detective-rpg-silver-palace-can-be-pre-loaded-now-on-ps5-launches-next-week",
+   "score": 2,
+   "sources": 1,
+   "summary": "New trailer from The Game Awards.",
+   "title_ar": "يمكن مسبقاً تحميل لعبة التحقيق والتقمص RPG الكلاسيكية Silver Palace الآن على PS5، وتصدر الأسبوع القادم"
+  },
   "pushsquare.com/news/2026/12/echoes-of-spencer-is-the-prequel-dlc-to-resident-evil-requiem-out-march-2027": {
    "at": "2026-12-11T03:00:53.218165+00:00",
    "title": "Echoes of Spencer Is the Prequel DLC to Resident Evil Requiem, Out March 2027",
@@ -16076,7 +16087,7 @@
  "topic_last_posted": {
   "AI": "2026-12-11T12:30:42.803084+00:00",
   "Anime": "2026-12-11T14:45:30.210831+00:00",
-  "Games": "2026-12-11T05:45:29.501989+00:00",
+  "Games": "2026-12-11T15:15:31.173883+00:00",
   "Tech": "2026-12-11T14:30:56.795714+00:00"
  },
  "digest_day": "2026-12-10",
