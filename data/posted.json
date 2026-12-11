@@ -12,17 +12,6 @@
    "summary": "Google’s Fitbit Air is a hit, with the screenless tracker now outselling the Whoop band that launched the category, while the Pixel Watch is also growing too. more…",
    "title_ar": "سوار Fitbit Air يتفوق في المبيعات على Whoop مع ارتفاع شحنات أجهزة التتبع من Google"
   },
-  "9to5google.com/2026/12/03/metas-muse-charm-is-so-popular-its-reportedly-reviving-the-companys-smartphone-and-smartwatch-plans": {
-   "at": "2026-12-04T03:45:27.090044+00:00",
-   "title": "Meta’s Muse Charm is so popular, it’s reportedly reviving the company’s smartphone and smartwatch plans",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/03/metas-muse-charm-is-so-popular-its-reportedly-reviving-the-companys-smartphone-and-smartwatch-plans/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Meta’s Tamagotchi-like device packs a powerful personal assistant inside, two cameras, a fingerprint sensor, a display, and even Verizon connectivity. more…",
-   "title_ar": "شهرة أداة Muse Charm من Meta الواسعة تعيد إحياء خطط الشركة للهواتف الذكية والساعات الذكية وفقاً للتقارير"
-  },
   "9to5google.com/2026/12/04/android-18-beta-1-pixel": {
    "at": "2026-12-04T20:00:44.750840+00:00",
    "title": "Google rolling out Android 18 Beta 1 for Pixel",
@@ -9549,6 +9538,28 @@
    "summary": "NAKWON: Last Paradise, a zombie-based extraction game, has received a new trailer during The Game Awards showcase.",
    "title_ar": ""
   },
+  "insider-gaming.com/nekome-nazi-hunter-brutal-trailer-game-awards": {
+   "at": "2026-12-11T03:45:30.871107+00:00",
+   "title": "Nekome: Nazi Hunter Gets Brutal New Trailer at The Game Awards",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/nekome-nazi-hunter-brutal-trailer-game-awards/",
+   "score": 0,
+   "sources": 1,
+   "summary": "During The Game Awards, ProbablyMonsters' Nekome: Nazi Hunter received a violent new trailer showcasing brutal gameplay.",
+   "title_ar": ""
+  },
+  "insider-gaming.com/new-crossfire-story-trailer-debuts-game-awards": {
+   "at": "2026-12-11T03:45:30.871107+00:00",
+   "title": "New CROSSFIRE Story Trailer Debuts During The Game Awards",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/new-crossfire-story-trailer-debuts-game-awards/",
+   "score": 0,
+   "sources": 1,
+   "summary": "During The Game Awards, That's No Moon debuted a new story trailer for CROSSFIRE, expanding on the game's inherent mystery.",
+   "title_ar": ""
+  },
   "insider-gaming.com/new-fallout-game-released-on-pc-cozy-vibes": {
    "at": "2026-12-10T08:15:30.892112+00:00",
    "title": "New Fallout Game with Cozy Wasteland Vibes Released on PC",
@@ -10504,17 +10515,6 @@
    "score": 0,
    "sources": 1,
    "summary": "A week after Tidal's hardline ban, the video platform aims to introduce new tools to flag and discourage AI-made music, despite Google's investments elsewhere",
-   "title_ar": ""
-  },
-  "myanimelist.net/news/75017103?_location=rss": {
-   "at": "2026-12-04T03:45:27.090044+00:00",
-   "title": "'Senren*Banka' Reveals Production Staff, Spring 2027 Debut",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75017103?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "WWWave Corporation's Deregula animation label opened an official website for the television anime adaptation of the Senren*Banka visual novel on Friday, revealing the production staff and a teaser…",
    "title_ar": ""
   },
   "myanimelist.net/news/75017854?_location=rss": {
@@ -14290,6 +14290,17 @@
    "summary": "Jensen Huang stood in front of the U.S.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/cyber-security/north-korean-fake-job-interview-hackers-leave-keylogger-database-open-security-researchers-discover-github-containing-source-code-revealing-how-operation-worked": {
+   "at": "2026-12-11T03:45:30.871107+00:00",
+   "title": "North Korean fake job interview hackers leave keylogger database open — security researchers discover GitHub containing source code revealing how operation worked",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/north-korean-fake-job-interview-hackers-leave-keylogger-database-open-security-researchers-discover-github-containing-source-code-revealing-how-operation-worked",
+   "score": 1,
+   "sources": 1,
+   "summary": "The sophisticated North Korean hacking operation has some curious operational security lapses.",
+   "title_ar": "قراصنة مقابلات العمل الوهمية من كوريا الشمالية يتركون قاعدة بيانات لبرامج تسجيل ضربات مفاتيح مكشوفة - باحثو أمان يكتشفون مستودع GitHub يحتوي على الكود المصدري كاشفاً كيف كانت تعمل العملية."
+  },
   "tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion": {
    "at": "2026-12-07T23:00:48.478974+00:00",
    "title": "Synology NAS unit gets hacked via an exploit whose fix was only one day old — owner forced to yank out network cables a few minutes after intrusion",
@@ -14565,6 +14576,17 @@
    "summary": "BlizzCon is skipping 2027; Two major games were announced during the 2026 event",
    "title_ar": ""
   },
+  "videogameschronicle.com/news/capcom-shares-new-resident-evil-veronica-trailer-showing-more-of-the-code-veronica-remake": {
+   "at": "2026-12-11T03:45:30.871107+00:00",
+   "title": "Capcom shares new Resident Evil Veronica trailer, showing more of the Code Veronica remake",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/capcom-shares-new-resident-evil-veronica-trailer-showing-more-of-the-code-veronica-remake/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The latest Resident Evil remake is set for release next year",
+   "title_ar": ""
+  },
   "videogameschronicle.com/news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-nightdive-studios": {
    "at": "2026-12-04T09:45:33.400326+00:00",
    "title": "Classic PS1 shooter Alien Trilogy is getting a remaster by Nightdive Studios",
@@ -14618,6 +14640,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The final game in the trilogy arrives in April",
+   "title_ar": ""
+  },
+  "videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil": {
+   "at": "2026-12-11T03:45:30.871107+00:00",
+   "title": "FromSoftware reveals its next game, Armored Core: Prisoner’s Vigil",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Armored Core: Prisoner's Vigil is coming next year.",
    "title_ar": ""
   },
   "videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs": {
@@ -14977,7 +15010,7 @@
   "AI": "2026-12-11T01:00:53.772310+00:00",
   "Anime": "2026-12-11T03:30:37.879370+00:00",
   "Games": "2026-12-11T03:41:38.356224+00:00",
-  "Tech": "2026-12-11T03:00:53.218165+00:00"
+  "Tech": "2026-12-11T03:45:30.871107+00:00"
  },
  "digest_day": "2026-12-10",
  "weekly_day": "2026-12-04"
