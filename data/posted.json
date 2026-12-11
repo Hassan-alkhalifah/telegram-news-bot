@@ -5446,17 +5446,6 @@
    "summary": "The closure of BioWare and cancellation of Mass Effect 5 is bittersweet for the makers of Exodus, the developers leading the project have told me.",
    "title_ar": ""
   },
-  "eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy": {
-   "at": "2026-12-04T16:00:44.220994+00:00",
-   "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
-   "score": 2,
-   "sources": 2,
-   "summary": "The dream of remaking the internet appears to be over: PUBG creator Brendan Greene's studio PlayerUnknown Productions has declared bankruptcy.",
-   "title_ar": "استوديو PlayerUnknown Productions التابع لمبتكر لعبة PUBG برندان غرين يشهر إفلاسه"
-  },
   "eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game": {
    "at": "2026-12-11T02:30:36.168489+00:00",
    "title": "Forza Horizon veterans' story-led racing game Clutch gets a release date",
@@ -8229,6 +8218,17 @@
    "summary": "After the Sound Stickers rolled out to WhatsApp beta users some time ago, the company is officially introducing them to everyone.",
    "title_ar": ""
   },
+  "gsmarena.com/whatsapp_original_quality_media_uploads_android_beta_users-news-75869.php": {
+   "at": "2026-12-11T16:00:48.578510+00:00",
+   "title": "WhatsApp is letting some beta users on Android share media in original quality without compression",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/whatsapp_original_quality_media_uploads_android_beta_users-news-75869.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Right now, WhatsApp users can share photos and videos in \"Standard quality\" or \"HD quality,\" which compress the files when sending.",
+   "title_ar": "واتساب يتيح لبعض مستخدمي النسخة التجريبية على نظام Android مشاركة الوسائط بالجودة الأصلية دون ضغط"
+  },
   "gsmarena.com/whatsapp_scheduled_status_update_feature_development-news-75844.php": {
    "at": "2026-12-10T07:45:31.347486+00:00",
    "title": "WhatsApp is now testing the scheduled status updates feature",
@@ -10251,17 +10251,6 @@
    "score": 0,
    "sources": 1,
    "summary": "A new trailer for God of War Laufey has debuted at The Game Awards 2026, showcasing more of the upcoming title.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/playerunknown-productions-has-filed-for-bankruptcy": {
-   "at": "2026-12-04T16:00:44.220994+00:00",
-   "title": "PlayerUnknown Productions has Filed for Bankruptcy",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/playerunknown-productions-has-filed-for-bankruptcy/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A new report reveals that PlayerUnknown Productions filed for bankruptcy this summer.",
    "title_ar": ""
   },
   "insider-gaming.com/playstation-gives-publishers-until-december-2027-to-order-discs": {
@@ -14345,6 +14334,17 @@
    "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
    "title_ar": "Uber تطلق ميزات شحن سيارات كهربائية لتشجيع المزيد من السائقين على التحول إلى الطاقة الكهربائية"
   },
+  "techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress": {
+   "at": "2026-12-11T16:00:48.578510+00:00",
+   "title": "Jensen Huang had another bad day in Congress",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "score": 0,
+   "sources": 1,
+   "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep.",
+   "title_ar": ""
+  },
   "technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": {
    "at": "2026-12-07T12:00:50.295883+00:00",
    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
@@ -14928,17 +14928,6 @@
    "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker.",
    "title_ar": "Charl Laubscher، الشريك المؤسس لشركة Telepathic Instruments، يشعر بالانزعاج من اعتماده الكبير على Google"
   },
-  "theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets": {
-   "at": "2026-12-04T16:00:44.220994+00:00",
-   "title": "Sonos adds iPhone home screen widgets to its iOS app",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-   "score": 0,
-   "sources": 1,
-   "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and…",
-   "title_ar": ""
-  },
   "theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died": {
    "at": "2026-12-06T18:45:37.807493+00:00",
    "title": "The uncredited father of the CD has died",
@@ -15499,17 +15488,6 @@
    "sources": 1,
    "summary": "Despite catching 56 B300 AI servers, 74 units worth hundreds of millions of dollars were successfully smuggled into China.",
    "title_ar": "لائحة اتهام في تايوان تكشف عن توجيه 64 خادم Nvidia B300 عبر اليابان لتهريبها إلى الصين"
-  },
-  "tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered": {
-   "at": "2026-12-04T15:45:31.467172+00:00",
-   "title": "Intel Foundry customers mulling equity investments, CFO reveals",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-customers-mulling-equity-investments-cfo-reveals-we-do-not-need-to-raise-money-company-says-prepayments-also-being-considered",
-   "score": 2,
-   "sources": 1,
-   "summary": "Intel is set to tangibly increase CapEx spending on new production capacity as some customers are mulling to make equity investments in the company to secure production capacity in the future.",
-   "title_ar": "المدير المالي لشركة Intel يکشف عن تفكير عملاء قطاع المسابك في الاستثمار برأس المال"
   },
   "tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume": {
    "at": "2026-12-10T11:30:42.542790+00:00",
@@ -16154,7 +16132,7 @@
   "AI": "2026-12-11T12:30:42.803084+00:00",
   "Anime": "2026-12-11T14:45:30.210831+00:00",
   "Games": "2026-12-11T15:15:31.173883+00:00",
-  "Tech": "2026-12-11T15:45:28.279761+00:00"
+  "Tech": "2026-12-11T16:00:48.578510+00:00"
  },
  "digest_day": "2026-12-10",
  "weekly_day": "2026-12-04"
