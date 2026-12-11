@@ -45,17 +45,6 @@
    "summary": "Rolling out now, the latest Google Health update, v5.14, is bringing some overdue updates to the “Today” dashboard as well as the ability to easily search for parts of the app you want to use. more…",
    "title_ar": "تحديث Google Health 5.14 يُطرح مع ميزة البحث وتحديثات قسم Today"
   },
-  "9to5google.com/2026/12/04/phone-calls-on-my-meta-glasses-havent-been-working-and-apparently-its-a-known-bug": {
-   "at": "2026-12-04T16:15:30.150918+00:00",
-   "title": "Phone calls on my Meta glasses haven’t been working, and apparently, it’s a known bug",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/04/phone-calls-on-my-meta-glasses-havent-been-working-and-apparently-its-a-known-bug/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Meta AI Glasses are usually great for taking phone calls, but an Android 17 Bluetooth bug is breaking that for some users. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto": {
    "at": "2026-12-04T16:30:37.401061+00:00",
    "title": "YouTube finally starts rolling out for Android Auto",
@@ -7096,6 +7085,17 @@
    "summary": "Roguelite puzzle game Gunny Ascend will launch for for Xbox Series, Switch, and PC via …",
    "title_ar": ""
   },
+  "gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23": {
+   "at": "2026-12-11T16:15:43.367099+00:00",
+   "title": "Honkai: Star Rail version 4.8 update ‘Traveler from the Film Reel’ launches December 23",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/honkai-star-rail-version-4-8-update-traveler-from-the-film-reel-launches-december-23",
+   "score": 0,
+   "sources": 1,
+   "summary": "The version 4.8 update for Honkai: Star Rail, dubbed “Traveler from the Film Reel,” will …",
+   "title_ar": ""
+  },
   "gematsu.com/2026/12/honkai-star-rail-x-final-fantasy-vii-remake-series-collaboration-announced": {
    "at": "2026-12-11T06:45:28.738425+00:00",
    "title": "Honkai: Star Rail x Final Fantasy VII Remake series collaboration announced",
@@ -9736,6 +9736,17 @@
    "summary": "After its reveal at The Game Awards 2026, Crystal Dynamics has released new details for The Lord of the Rings: Legolas",
    "title_ar": ""
   },
+  "insider-gaming.com/developers-confirm-the-witcher-4-trailer-was-made-in-game": {
+   "at": "2026-12-11T16:15:43.367099+00:00",
+   "title": "Developers Confirm The Witcher 4 Trailer Was Made In-Game",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/developers-confirm-the-witcher-4-trailer-was-made-in-game/",
+   "score": 0,
+   "sources": 1,
+   "summary": "In an interview released after The Game Awards, CD Projekt Red shared that the trailer that was displayed was made in-game.",
+   "title_ar": ""
+  },
   "insider-gaming.com/ea-deletes-ai-iron-man-info": {
    "at": "2026-12-07T22:15:26.290077+00:00",
    "title": "EA Discloses AI Use in Iron Man, Then Deletes It",
@@ -10890,6 +10901,17 @@
    "sources": 2,
    "summary": "Old and busted: Mr.",
    "title_ar": "Kai Cenat يصبح التجربة التالية لظاهرة تحول المؤثرين إلى نجوم تلفزيون، بعد توقيع صفقة محتوى بقيمة 125 مليون دولار مع Amazon"
+  },
+  "kotaku.com/kingdom-hearts-4-game-awards-trailer-zootopia-haunted-mansion-leaks-persona-6-2001007845": {
+   "at": "2026-12-11T16:15:43.367099+00:00",
+   "title": "The Newest Kingdom Hearts 4 Trailer May Have Just Confirmed A Big Leak",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/kingdom-hearts-4-game-awards-trailer-zootopia-haunted-mansion-leaks-persona-6-2001007845",
+   "score": 0,
+   "sources": 1,
+   "summary": "Sora’s going to Zootopia, and that means we probably know where else he’s going",
+   "title_ar": ""
   },
   "kotaku.com/kingdom-hearts-4-gave-sora-a-fursona-ensuring-millions-of-furry-artists-remain-employed-2001007240": {
    "at": "2026-12-11T05:00:45.070323+00:00",
@@ -13377,6 +13399,17 @@
    "summary": "Hammer time.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/sony-still-takes-two-game-awards-in-softer-year-for-ps5-first-party": {
+   "at": "2026-12-11T16:15:43.367099+00:00",
+   "title": "Sony Still Takes Two Game Awards in Softer Year for PS5 First-Party",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/sony-still-takes-two-game-awards-in-softer-year-for-ps5-first-party",
+   "score": 0,
+   "sources": 1,
+   "summary": "Rockstar thanks PlayStation for partnership on GTA 6.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/sonys-new-spider-man-movie-looks-absolutely-spectacular": {
    "at": "2026-12-07T17:45:41.382605+00:00",
    "title": "Sony's New Spider-Man Movie Looks Absolutely Spectacular",
@@ -14344,6 +14377,17 @@
    "sources": 1,
    "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep.",
    "title_ar": ""
+  },
+  "techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers": {
+   "at": "2026-12-11T16:15:43.367099+00:00",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Heat pump startup Karman Industries landed a massive $320 million Series B after pivoting to data center cooling.",
+   "title_ar": "شركة ناشئة لمضخات الحرارة مستوحاة من SpaceX تجمّع 320 مليون دولار لتبريد مراكز البيانات"
   },
   "technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": {
    "at": "2026-12-07T12:00:50.295883+00:00",
@@ -16129,7 +16173,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-11T12:30:42.803084+00:00",
+  "AI": "2026-12-11T16:15:43.367099+00:00",
   "Anime": "2026-12-11T14:45:30.210831+00:00",
   "Games": "2026-12-11T15:15:31.173883+00:00",
   "Tech": "2026-12-11T16:00:48.578510+00:00"
