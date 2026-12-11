@@ -1640,6 +1640,17 @@
    "summary": "T-Mobile will tomorrow introduce add-on options for some customers, letting them upgrade to a new iPhone before they’ve paid off their existing one.",
    "title_ar": "T-Mobile تتيح لك الترقية إلى هاتف iPhone جديد مبكراً – مع بعض الشروط"
   },
+  "9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple": {
+   "at": "2026-12-11T21:15:40.584779+00:00",
+   "title": "Apple explains why the new Custom EQ feature on AirPods is so simple",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/",
+   "score": 0,
+   "sources": 1,
+   "summary": "With iOS 27 this year, Apple added a long-awaited feature for AirPods users: Custom EQ.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/11/apple-fitness-plus-gym-strength-ios-27-3": {
    "at": "2026-12-11T17:30:40.272066+00:00",
    "title": "iOS 27.3 gives you a new reason to try Apple Fitness+",
@@ -7778,17 +7789,6 @@
    "summary": "Koei Tecmo has announced horse racing simulation game Winning Post DREAMS for PlayStation 5, Switch …",
    "title_ar": ""
   },
-  "gsmarena.com/amazons_next_ai_chip_is_set_to_use_samsung_and_sk_hynix_hbm_memory-news-75781.php": {
-   "at": "2026-12-04T21:00:52.995876+00:00",
-   "title": "Amazon's next AI chip is set to use Samsung and SK Hynix HBM memory",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/amazons_next_ai_chip_is_set_to_use_samsung_and_sk_hynix_hbm_memory-news-75781.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Samsung has already been shipping HBM4 to customers since February, and it started sampling the faster, higher-capacity HBM4E in May.",
-   "title_ar": "شريحة الذكاء الاصطناعي القادمة من Amazon ستستخدم ذاكرة HBM من Samsung وSK Hynix"
-  },
   "gsmarena.com/apple_is_considering_an_app_store_for_ai_agents-news-75805.php": {
    "at": "2026-12-07T20:15:32.695234+00:00",
    "title": "Apple is considering an App Store for AI agents",
@@ -8943,17 +8943,6 @@
    "sources": 1,
    "summary": "Fortnite has broken a world record after an unbelievable 18 million players joined Drake's Out of Time concert.",
    "title_ar": "Fortnite تحطم رقماً قياسياً عالمياً بعد انضمام أكثر من 18 مليون لاعب لحفل Drake الموسيقي Out of Time"
-  },
-  "ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end": {
-   "at": "2026-12-04T21:15:29.808871+00:00",
-   "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
-   "score": 2,
-   "sources": 1,
-   "summary": "Epic Games has officially confirmed Extended Treasure Hours after Fortnite players begged for higher drop rates for the elusive Pirate Token.",
-   "title_ar": "لعبة Fortnite تؤكد تمديد ساعات الكنز بعد حملة من المعجبين للحصول على Pirate Token في نهاية الموسم"
   },
   "ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more": {
    "at": "2026-12-05T21:15:33.313849+00:00",
@@ -13915,17 +13904,6 @@
    "sources": 1,
    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
    "title_ar": "في وثيقة جديدة مقدمة لهيئة الأوراق المالية والبورصات الأمريكية، تعاتب Nvidia رؤساءها مع استمرار التحقيق مع Huang"
-  },
-  "techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says": {
-   "at": "2026-12-04T21:15:29.808871+00:00",
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "score": 1,
-   "sources": 1,
-   "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-   "title_ar": "OpenAI تقيد مسؤولي التقييم المستقلين لديها، حسبما يقول مسؤول تنفيذي في Apollo Research"
   },
   "techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b": {
    "at": "2026-12-05T00:15:32.087432+00:00",
