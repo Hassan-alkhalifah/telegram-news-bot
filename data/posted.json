@@ -573,17 +573,6 @@
    "summary": "Apple has revised its AppleCare+ pricing for several Mac models, with monthly and annual plans seeing price increases of up to $5, while several fixed-term plans are now more affordable.",
    "title_ar": "خدمة AppleCare+ لأجهزة Mac تشهد عدة زيادات في الأسعار، لكن بعض الخطط تصبح أرخص"
   },
-  "9to5mac.com/2026/12/04/bbc-iplayer-for-apple-tv-finally-supports-4k": {
-   "at": "2026-12-04T13:45:33.486783+00:00",
-   "title": "BBC iPlayer for Apple TV finally supports 4K",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/04/bbc-iplayer-for-apple-tv-finally-supports-4k/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The BBC iPlayer app for Apple TV is getting a long-awaited update today that finally brings support for 4K playback.",
-   "title_ar": "تطبيق BBC iPlayer على Apple TV يدعم أخيرًا جودة 4K"
-  },
   "9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update": {
    "at": "2026-12-05T02:45:29.012684+00:00",
    "title": "Grok Bot adding Apple Health integration in latest update",
@@ -4026,6 +4015,17 @@
    "sources": 1,
    "summary": "The play will run in Tokyo and Osaka from March to April 2027",
    "title_ar": ""
+  },
+  "crunchyroll.com/news/latest/2026/12/11/witch-on-the-holy-night-anime-movie-english-dub-cast-trailer": {
+   "at": "2026-12-11T14:00:44.547478+00:00",
+   "title": "Witch on the Holy Night Anime Movie Reveals English Dub Cast, Trailer",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://crunchyroll.com/news/latest/2026/12/11/witch-on-the-holy-night-anime-movie-english-dub-cast-trailer",
+   "score": 1,
+   "sources": 1,
+   "summary": "The movie will open on January 29, 2027 in the United States and Canada",
+   "title_ar": "فيلم الأنمي Witch on the Holy Night يكشف عن طاقم الدبلجة الإنجليزية والعرض الدعائي"
   },
   "crunchyroll.com/news/latest/2026/12/4/sotsugyo-album-no-kanojotachi-anime-adaptation-announced": {
    "at": "2026-12-04T14:30:43.596158+00:00",
@@ -16097,7 +16097,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-11T12:30:42.803084+00:00",
-  "Anime": "2026-12-11T13:00:47.089817+00:00",
+  "Anime": "2026-12-11T14:00:44.547478+00:00",
   "Games": "2026-12-11T05:45:29.501989+00:00",
   "Tech": "2026-12-11T13:00:47.089817+00:00"
  },
