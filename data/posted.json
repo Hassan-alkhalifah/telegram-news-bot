@@ -584,17 +584,6 @@
    "summary": "Apple TV celebrated multiple nominations today for the 32nd Annual Critics Choice Awards, with “ Margo’s Got Money Troubles ,” “ Shrinking ,” and “ Widow’s Bay ” accounting for 10 of its 15 nods.",
    "title_ar": "Apple TV يحصل على 15 ترشيحاً لجوائز Critics Choice Awards مع تصدر الأعمال الكوميدية"
   },
-  "9to5mac.com/2026/12/04/apple-tv-has-strong-lineup-of-tv-shows-for-2027-heres-whats-coming": {
-   "at": "2026-12-04T21:30:35.979829+00:00",
-   "title": "Apple TV has strong lineup of TV shows for 2027, here’s what’s coming",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/04/apple-tv-has-strong-lineup-of-tv-shows-for-2027-heres-whats-coming/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple TV has an exciting lineup of new and returning shows set for 2027, including many that are just a few weeks away.",
-   "title_ar": "Apple TV يمتلك مجموعة قوية من المسلسلات لعام 2027، إليكم ما سيتم عرضه"
-  },
   "9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper": {
    "at": "2026-12-04T23:30:14.278909+00:00",
    "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
@@ -1771,6 +1760,17 @@
    "sources": 1,
    "summary": "Apple Home is great at automations, but I always love having physical control over various aspects of my smart home when possible.",
    "title_ar": "أخبار HomeKit الأسبوعية: جهاز SwitchBot Hub 4 يمنح Apple Home قرص تحكم وأزراراً وشاشة"
+  },
+  "9to5mac.com/2026/12/11/whatsapp-is-working-on-a-long-requested-media-sharing-feature": {
+   "at": "2026-12-11T21:30:37.946122+00:00",
+   "title": "WhatsApp is working on a long-requested media sharing feature",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/11/whatsapp-is-working-on-a-long-requested-media-sharing-feature/",
+   "score": 1,
+   "sources": 1,
+   "summary": "WhatsApp Plus subscribers might soon get an easier way to share uncompressed photos and videos, but there are a couple of caveats.",
+   "title_ar": "واتساب يعمل على ميزة مشاركة وسائط طال انتظارها"
   },
   "animecorner.me/a-reincarnated-witch-spells-doom-anime-adaptation-announced": {
    "at": "2026-12-11T13:00:47.089817+00:00",
@@ -3838,6 +3838,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The movie will open in the United States and Canada on March 26, 2027",
+   "title_ar": ""
+  },
+  "crunchyroll.com/news/interviews/2026/12/11/yasumi-matsuno-akihiko-yoshida-lost-order-interview": {
+   "at": "2026-12-11T21:30:37.946122+00:00",
+   "title": "Final Fantasy Veterans Yasumi Matsuno and Akihiko Yoshida on Their New RPG Lost Order",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/interviews/2026/12/11/yasumi-matsuno-akihiko-yoshida-lost-order-interview",
+   "score": 0,
+   "sources": 1,
+   "summary": "The game was just announced at the Game Awards",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/10/chiikawa-the-movie-the-secret-of-the-mermaid-island-anime-film-international-film-festival-rotterdam": {
@@ -6335,17 +6346,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The Game Awards are fully underway in a night that promises plenty of shocks, surprise reveals, and close-up shots of Hideo Kojima.",
-   "title_ar": ""
-  },
-  "gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far": {
-   "at": "2026-12-04T21:30:35.979829+00:00",
-   "title": "Here’s Everything We Know Will Be At The Game Awards This Year (So Far)",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/",
-   "score": 0,
-   "sources": 1,
-   "summary": "With the holidays comes The Game Awards, the annual awards show/trailer extravaganza hosted by Geoff Keighley.",
    "title_ar": ""
   },
   "gamespot.com/articles/how-clair-obscur-expedition-33s-soundtrack-grew-from-a-solo-project-into-an-80000-seat-stadium-spectacle": {
@@ -16440,7 +16440,7 @@
   "AI": "2026-12-11T19:45:30.642881+00:00",
   "Anime": "2026-12-11T19:30:39.710718+00:00",
   "Games": "2026-12-11T21:00:50.046592+00:00",
-  "Tech": "2026-12-11T20:30:40.262473+00:00"
+  "Tech": "2026-12-11T21:30:37.946122+00:00"
  },
  "digest_day": "2026-12-11",
  "weekly_day": "2026-12-11"
