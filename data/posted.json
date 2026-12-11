@@ -12376,6 +12376,17 @@
    "summary": "Hopefully, we'll see some more wins this Thursday at The Game Awards.",
    "title_ar": ""
   },
+  "pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players": {
+   "at": "2026-12-11T21:00:50.046592+00:00",
+   "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+   "score": 3,
+   "sources": 2,
+   "summary": "The only thing better than bugs is bugs at sea—especially when they're free.",
+   "title_ar": "إضافة Sea of Sorrow تعيد Silksong إلى صدارة قائمة Steam بأكثر من 250,000 لاعب متزامن في يوم صدور التحديث"
+  },
   "pcgamer.com/games/blizzcon-wont-be-back-until-november-2028": {
    "at": "2026-12-07T22:30:39.174595+00:00",
    "title": "BlizzCon won't be back until November 2028",
@@ -13276,6 +13287,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Breakin' the limit.",
+   "title_ar": ""
+  },
+  "pushsquare.com/news/2026/12/first-hollow-knight-silksong-dlc-sea-of-sorrow-out-now-on-ps5": {
+   "at": "2026-12-11T21:00:50.046592+00:00",
+   "title": "First Hollow Knight: Silksong DLC Sea of Sorrow Out Now on PS5",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/first-hollow-knight-silksong-dlc-sea-of-sorrow-out-now-on-ps5",
+   "score": 0,
+   "sources": 1,
+   "summary": "Free download for all players.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/fortnite-live-event-breaks-concurrent-player-record-adds-fps-mode-in-new-infinite-season": {
@@ -14906,6 +14928,17 @@
    "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question.",
    "title_ar": "OpenAI تنفي ادعاء مارتن شكريلي غير المؤكد بشأن إثبات نظرية P=BQP الذي قد يهدد تشفير RSA وBitcoin"
   },
+  "the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode": {
+   "at": "2026-12-11T21:00:50.046592+00:00",
+   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+   "score": 0,
+   "sources": 1,
+   "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor.",
+   "title_ar": ""
+  },
   "the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities": {
    "at": "2026-12-09T19:00:42.673276+00:00",
    "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
@@ -16428,7 +16461,7 @@
  "topic_last_posted": {
   "AI": "2026-12-11T19:45:30.642881+00:00",
   "Anime": "2026-12-11T19:30:39.710718+00:00",
-  "Games": "2026-12-11T15:15:31.173883+00:00",
+  "Games": "2026-12-11T21:00:50.046592+00:00",
   "Tech": "2026-12-11T20:30:40.262473+00:00"
  },
  "digest_day": "2026-12-11",
