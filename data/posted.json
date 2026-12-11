@@ -3862,6 +3862,17 @@
    "summary": "New game coming to PlayStation 5, Xbox Series and PC",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/11/gacha-girls-corps-anime-ending-theme-song-trailer": {
+   "at": "2026-12-11T10:15:39.019251+00:00",
+   "title": "Gacha Girls Corps Anime Reveals Ending Theme Song in New Trailer",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/11/gacha-girls-corps-anime-ending-theme-song-trailer",
+   "score": 0,
+   "sources": 1,
+   "summary": "Crunchyroll will stream the upcoming fantasy series",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/12/11/kingdom-hearts-4-game-awards-2026-trailer": {
    "at": "2026-12-11T02:15:29.736640+00:00",
    "title": "Kingdom Hearts IV Enters Haunted Mansion, Zootopia Worlds in New Trailer",
@@ -5488,17 +5499,6 @@
    "score": 0,
    "sources": 1,
    "summary": "It looks like Capcom has got yet another big hit on its hands, as the publisher announced overnight that this year's samurai-flavoured action-adventure romp, Onimusha: Way of the Sword, has passed…",
-   "title_ar": ""
-  },
-  "eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc": {
-   "at": "2026-12-04T10:15:31.734879+00:00",
-   "title": "Dispatch Season 2 officially confirmed, and yes, your choices from the first game will affect what happens in the new story",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc",
-   "score": 0,
-   "sources": 1,
-   "summary": "Dispatch Season 2 has officially been announced.",
    "title_ar": ""
   },
   "eurogamer.net/divinity-baldurs-gate-3-choices-linear": {
@@ -13410,17 +13410,6 @@
    "summary": "Developed by Beenox.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/the-talos-principle-3-asks-the-big-questions-when-it-launches-on-ps5-in-march": {
-   "at": "2026-12-04T10:15:31.734879+00:00",
-   "title": "The Talos Principle 3 Asks the Big Questions When It Launches on PS5 in March",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/the-talos-principle-3-asks-the-big-questions-when-it-launches-on-ps5-in-march",
-   "score": 0,
-   "sources": 1,
-   "summary": "Puzzling indeed.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/the-witcher-4-welcomes-geralt-back-in-stunning-new-look-shocks-with-lady-gaga-reveal": {
    "at": "2026-12-11T04:30:39.753639+00:00",
    "title": "The Witcher 4 Welcomes Geralt Back in Stunning New Look, Shocks with Lady Gaga Reveal",
@@ -15324,6 +15313,17 @@
    "summary": "Jensen Huang stood in front of the U.S.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/cyber-security/linkedin-tracking-pixel-caught-leaking-private-backblaze-b2-file-names-and-ids-repeat-of-2021-facebook-mishap-lands-amid-tos-backlash-over-ad-sales-and-ai": {
+   "at": "2026-12-11T10:15:39.019251+00:00",
+   "title": "LinkedIn tracking pixel caught leaking private Backblaze B2 file names and IDs",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/linkedin-tracking-pixel-caught-leaking-private-backblaze-b2-file-names-and-ids-repeat-of-2021-facebook-mishap-lands-amid-tos-backlash-over-ad-sales-and-ai",
+   "score": 2,
+   "sources": 1,
+   "summary": "Backblaze gets caught with a tracking pixel leaking metadata in its user-private pages... again — an exercise in poor timing after an updated terms-of-service page raises questions about data…",
+   "title_ar": "القبض على أداة التتبع الخاصة بـ LinkedIn وهي تسرب أسماء ومق معرفات ملفات Backblaze B2 الخاصة"
+  },
   "tomshardware.com/tech-industry/cyber-security/north-korean-fake-job-interview-hackers-leave-keylogger-database-open-security-researchers-discover-github-containing-source-code-revealing-how-operation-worked": {
    "at": "2026-12-11T03:45:30.871107+00:00",
    "title": "North Korean fake job interview hackers leave keylogger database open — security researchers discover GitHub containing source code revealing how operation worked",
@@ -16121,7 +16121,7 @@
   "AI": "2026-12-11T01:00:53.772310+00:00",
   "Anime": "2026-12-11T08:45:28.792031+00:00",
   "Games": "2026-12-11T05:45:29.501989+00:00",
-  "Tech": "2026-12-11T09:45:36.189435+00:00"
+  "Tech": "2026-12-11T10:15:39.019251+00:00"
  },
  "digest_day": "2026-12-10",
  "weekly_day": "2026-12-04"
