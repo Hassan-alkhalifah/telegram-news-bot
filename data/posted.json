@@ -4940,6 +4940,17 @@
    "summary": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
    "title_ar": "OpenAI و Anthropic تؤكد أن نماذجها اكتشفت نقاط ضعف في تشفير الإنترنت"
   },
+  "engadget.com/2337925/youtube-subscriptions-not-showing-up-in-feed-try-this": {
+   "at": "2026-12-12T18:30:38.049803+00:00",
+   "title": "Try this If your YouTube subscriptions aren't showing up In your feed",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2337925/youtube-subscriptions-not-showing-up-in-feed-try-this/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Missing uploads from channels you follow on YouTube?",
+   "title_ar": "جرب هذه الطريقة إذا كانت اشتراكات YouTube لا تظهر في خلاصتك"
+  },
   "engadget.com/2337929/iphone-built-in-gyroscope-what-for": {
    "at": "2026-12-12T17:45:27.988116+00:00",
    "title": "Your iPhone has a built-in gyroscope - here's what it's for",
@@ -11056,17 +11067,6 @@
    "summary": "Patch 1.003.001 is rolling out today",
    "title_ar": ""
   },
-  "kotaku.com/teaser-suggests-brand-new-days-post-credits-scene-ties-into-upcoming-spider-verse-film-not-doomsday-2001005242": {
-   "at": "2026-12-05T18:30:35.239321+00:00",
-   "title": "Teaser Suggests Brand New Day’s Post-Credits Scene Ties Into Upcoming Spider-Verse Film, Not Doomsday",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/teaser-suggests-brand-new-days-post-credits-scene-ties-into-upcoming-spider-verse-film-not-doomsday-2001005242",
-   "score": 0,
-   "sources": 1,
-   "summary": "A new promo for Miles Morales’ next dimension-crossing animated adventure tangles its web with the MCU",
-   "title_ar": ""
-  },
   "kotaku.com/that-was-the-best-game-awards-ever-2001007453": {
    "at": "2026-12-11T05:30:39.016896+00:00",
    "title": "That Was The Best Game Awards Ever",
@@ -16187,7 +16187,7 @@
   "AI": "2026-12-12T18:00:51.455562+00:00",
   "Anime": "2026-12-12T15:15:40.018418+00:00",
   "Games": "2026-12-12T16:00:42.939436+00:00",
-  "Tech": "2026-12-12T18:15:40.332252+00:00"
+  "Tech": "2026-12-12T18:30:38.049803+00:00"
  },
  "digest_day": "2026-12-12",
  "weekly_day": "2026-12-11"
