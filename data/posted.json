@@ -551,6 +551,17 @@
    "summary": "The open beta is available to all users who want to try Android Auto’s redesign, save for a couple of restrictions. more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon": {
+   "at": "2026-12-12T16:45:40.187084+00:00",
+   "title": "Samsung gears up to bring bigger batteries to Galaxy phones following silicon carbon upgrade",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Samsung sounds like it is preparing battery upgrades for future Galaxy smartphones according to new leaks. more…",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone": {
    "at": "2026-12-05T21:00:41.941403+00:00",
    "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
@@ -1705,6 +1716,17 @@
    "sources": 1,
    "summary": "WhatsApp Plus subscribers might soon get an easier way to share uncompressed photos and videos, but there are a couple of caveats.",
    "title_ar": "واتساب يعمل على ميزة مشاركة وسائط طال انتظارها"
+  },
+  "9to5mac.com/2026/12/12/matic-home-robot-spring-2027": {
+   "at": "2026-12-12T16:45:40.187084+00:00",
+   "title": "Matic made the iPhone of robot vacuums, and now it’s giving us a look at what’s next",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Matic already made what I consider the iPhone of robot vacuum and mop combos .",
+   "title_ar": "Matic صنعت آيفون المكانس الروبوتية، وهي تمنحنا الآن لمحة عما سيأتي لاحقاً"
   },
   "9to5mac.com/2026/12/12/new-apple-watch-apps-december-2026": {
    "at": "2026-12-12T16:15:28.809959+00:00",
@@ -13674,17 +13696,6 @@
    "summary": "Secret speech discovered.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/05/jensen-huang-does-not-recall": {
-   "at": "2026-12-05T16:45:26.754479+00:00",
-   "title": "Jensen Huang does not recall",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-   "title_ar": "Jensen Huang لا يتذكر"
-  },
   "techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat": {
    "at": "2026-12-05T20:30:35.931304+00:00",
    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -16132,7 +16143,7 @@
   "AI": "2026-12-12T12:30:37.033092+00:00",
   "Anime": "2026-12-12T15:15:40.018418+00:00",
   "Games": "2026-12-12T16:00:42.939436+00:00",
-  "Tech": "2026-12-12T16:30:36.337490+00:00"
+  "Tech": "2026-12-12T16:45:40.187084+00:00"
  },
  "digest_day": "2026-12-11",
  "weekly_day": "2026-12-11"
