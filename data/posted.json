@@ -4951,6 +4951,17 @@
    "summary": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
    "title_ar": "OpenAI و Anthropic تؤكد أن نماذجها اكتشفت نقاط ضعف في تشفير الإنترنت"
   },
+  "engadget.com/2337929/iphone-built-in-gyroscope-what-for": {
+   "at": "2026-12-12T17:45:27.988116+00:00",
+   "title": "Your iPhone has a built-in gyroscope - here's what it's for",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2337929/iphone-built-in-gyroscope-what-for/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The gyroscope lets your iPhone detect whether it's being held in portrait or landscape mode, but it does a lot more than just rotate YouTube videos.",
+   "title_ar": "يحتوي هاتف iPhone الخاص بك على جيروسكوب مدمج - إليك الغرض منه"
+  },
   "engadget.com/2337936/android-text-messages-check-marks-symbols-explained": {
    "at": "2026-12-12T17:00:44.189912+00:00",
    "title": "What the check marks and symbols next to your Android text message mean",
@@ -11540,6 +11551,17 @@
    "summary": "The official website for the Neko to Ryuu (The Cat and the Dragon) television anime unveiled additional cast, staff, ending theme song, and the second promotional video for the Season 2 on Friday.",
    "title_ar": ""
   },
+  "myanimelist.net/news/75048919?_location=rss": {
+   "at": "2026-12-12T17:45:27.988116+00:00",
+   "title": "'Marronnier Oukoku no Shichinin no Kishi' Unveils Supporting Cast",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75048919?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "The official X (formerly Twitter) account for the television anime adaptation of Nao Iwamoto’s Marronnier Oukoku no Shichinin no Kishi (The Seven Knights of the Marronnier Kingdom) manga unveiled…",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales": {
    "at": "2026-12-12T11:15:32.511433+00:00",
    "title": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
@@ -16176,7 +16198,7 @@
   "AI": "2026-12-12T17:30:44.293266+00:00",
   "Anime": "2026-12-12T15:15:40.018418+00:00",
   "Games": "2026-12-12T16:00:42.939436+00:00",
-  "Tech": "2026-12-12T17:15:30.505145+00:00"
+  "Tech": "2026-12-12T17:45:27.988116+00:00"
  },
  "digest_day": "2026-12-11",
  "weekly_day": "2026-12-11"
