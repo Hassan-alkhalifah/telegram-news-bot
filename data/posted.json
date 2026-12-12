@@ -4984,6 +4984,17 @@
    "summary": "The Windows Settings app and Control Panel have always felt at odds, but there's a way to get the most useful settings in one place.",
    "title_ar": "يحتوي نظام Windows على \"وضع المطور\" (God Mode) خفي يمكنك الوصول إليه من سطح المكتب"
   },
+  "engadget.com/2338306/how-iphone-works-with-carplay-track-parking": {
+   "at": "2026-12-12T20:45:27.054374+00:00",
+   "title": "Your iPhone can work with CarPlay to track your parking spots — here's how",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2338306/how-iphone-works-with-carplay-track-parking/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Don't forget where you parked or worry about taking a picture; your iPhone can keep track of your parked car for you.",
+   "title_ar": "هاتف iPhone الخاص بك يمكنه العمل مع CarPlay لتتبع أماكن وقوف سيارتك - إليك الطريقة"
+  },
   "engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people": {
    "at": "2026-12-07T20:00:40.447437+00:00",
    "title": "Last week's DoorDash data breach reportedly impacted more than 273 million people",
@@ -16132,7 +16143,7 @@
   "AI": "2026-12-12T18:00:51.455562+00:00",
   "Anime": "2026-12-12T15:15:40.018418+00:00",
   "Games": "2026-12-12T19:00:44.528858+00:00",
-  "Tech": "2026-12-12T20:30:39.966939+00:00"
+  "Tech": "2026-12-12T20:45:27.054374+00:00"
  },
  "digest_day": "2026-12-12",
  "weekly_day": "2026-12-11"
