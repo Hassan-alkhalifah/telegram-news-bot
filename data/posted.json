@@ -9934,17 +9934,6 @@
    "summary": "Rockstar Games has published a fresh GTA 6 update, pulling more optimizations and improvements into the game a week after the last one.",
    "title_ar": ""
   },
-  "insider-gaming.com/gta-6-walking-dead-actor-role-reveal": {
-   "at": "2026-12-05T15:45:30.806712+00:00",
-   "title": "The Walking Dead Star Reveals GTA 6 Role",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/gta-6-walking-dead-actor-role-reveal/",
-   "score": 0,
-   "sources": 1,
-   "summary": "One of the most beloved actors from The Walking Dead has confirmed they provided days of voice work for GTA 6.",
-   "title_ar": ""
-  },
   "insider-gaming.com/guild-wars-2-spotlighted-at-the-game-awards-2026": {
    "at": "2026-12-11T00:45:41.427753+00:00",
    "title": "Guild Wars 2 Spotlighted at The Game Awards 2026",
@@ -14477,17 +14466,6 @@
    "summary": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR).",
    "title_ar": ""
   },
-  "the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries": {
-   "at": "2026-12-05T15:45:30.806712+00:00",
-   "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
-   "score": 0,
-   "sources": 1,
-   "summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand.",
-   "title_ar": ""
-  },
   "the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers": {
    "at": "2026-12-09T17:30:36.441773+00:00",
    "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
@@ -15169,6 +15147,17 @@
    "sources": 1,
    "summary": "Intel marks a Hyper-Threading erratum on 12th, 13th and 14th Gen Core and some Core Ultra CPUs as “No Fix.”",
    "title_ar": ""
+  },
+  "tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work": {
+   "at": "2026-12-12T15:45:39.041117+00:00",
+   "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
+   "score": 1,
+   "sources": 1,
+   "summary": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks cover in the Geekbench public benchmark database, going head-to-head with AMD's existing Ryzen 9…",
+   "title_ar": "ظهور أول شريحة مخصصة للألعاب من Intel مع ذاكرة تخزين مؤقت ضخمة من المستوى الثالث L3 في نتائج Geekbench المبكرة لتتحدى منافسة AMD بتقنية X3D"
   },
   "tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations": {
    "at": "2026-12-06T12:15:28.623865+00:00",
@@ -16099,7 +16088,7 @@
   "AI": "2026-12-12T12:30:37.033092+00:00",
   "Anime": "2026-12-12T15:15:40.018418+00:00",
   "Games": "2026-12-12T11:45:29.695614+00:00",
-  "Tech": "2026-12-12T12:00:41.822891+00:00"
+  "Tech": "2026-12-12T15:45:39.041117+00:00"
  },
  "digest_day": "2026-12-11",
  "weekly_day": "2026-12-11"
