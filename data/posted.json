@@ -4995,17 +4995,6 @@
    "summary": "A new class-action lawsuit claims a group called Inception stole 5.9 terabytes of the company's employee data.",
    "title_ar": "مقاومة باراماونت بدعوى الفشل في حماية الموظفين من اختراق البيانات"
   },
-  "engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue": {
-   "at": "2026-12-05T00:30:40.282826+00:00",
-   "title": "YouTube is cutting off AI music from subscription revenue",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
-   "score": 1,
-   "sources": 1,
-   "summary": "YouTube isn't banning AI music, but it is taking a step down that path.",
-   "title_ar": "يوتيوب تحرم الموسيقى المُولّدة بالذكاء الاصطناعي من عائدات الاشتراكات"
-  },
   "engadget.com/2337104/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault": {
    "at": "2026-12-05T18:00:43.381881+00:00",
    "title": "eBay shuts down GameStop's $100 million auction of the Game Informer Vault",
@@ -6732,6 +6721,17 @@
    "sources": 2,
    "summary": "Microsoft is rolling out changes to the Xbox account system with the aim of making it faster and easier to create an account, sign in, and start playing.",
    "title_ar": "منصة Xbox تتيح لك الآن تسجيل الدخول بالطريقة التي تستخدمها أغلب المنصات"
+  },
+  "gamespot.com/articles/zombie-games-2027": {
+   "at": "2026-12-12T00:30:47.733589+00:00",
+   "title": "Zombie Games Are So Back",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/zombie-games-2027/",
+   "score": 0,
+   "sources": 1,
+   "summary": "I've said it many times in my writing career: I'll never grow bored of zombie games.",
+   "title_ar": ""
   },
   "gematsu.com/2026/12/2d-ish-perspective-switching-adventure-game-veera-announced-for-pc": {
    "at": "2026-12-11T01:00:53.772310+00:00",
@@ -10361,6 +10361,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Rewinding Cadence, a new time-loop open-world RPG, has received a brand-new trailer and closed beta test invite.",
+   "title_ar": ""
+  },
+  "insider-gaming.com/roger-craig-smith-batman-injustice-3-april-27": {
+   "at": "2026-12-12T00:30:47.733589+00:00",
+   "title": "Roger Craig Smith Is Batman in Injustice 3, Succeeding Kevin Conroy",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/roger-craig-smith-batman-injustice-3-april-27/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Roger Craig Smith voices Batman in Injustice 3, taking over from Kevin Conroy, he confirmed.",
    "title_ar": ""
   },
   "insider-gaming.com/simpsons-hit-run-remake-trailer-registered-online": {
