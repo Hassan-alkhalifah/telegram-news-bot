@@ -14653,6 +14653,17 @@
    "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption.",
    "title_ar": ""
   },
+  "the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds": {
+   "at": "2026-12-12T12:30:37.033092+00:00",
+   "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv.",
+   "title_ar": "دراسة تكشف أن OpenAI وGoogle وAnthropic تعتمد على نفس المجموعة الصغيرة من موردي البيانات"
+  },
   "the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode": {
    "at": "2026-12-11T21:00:50.046592+00:00",
    "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
@@ -16195,7 +16206,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-12T11:30:36.038526+00:00",
+  "AI": "2026-12-12T12:30:37.033092+00:00",
   "Anime": "2026-12-12T11:15:32.511433+00:00",
   "Games": "2026-12-12T11:45:29.695614+00:00",
   "Tech": "2026-12-12T12:00:41.822891+00:00"
