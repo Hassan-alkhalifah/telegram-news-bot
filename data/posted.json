@@ -4973,6 +4973,17 @@
    "summary": "Rumors about Intel's Nova Lake desktop chips are heating up ahead of CES, and the leaked specs have PC gamers wondering what AMD will do next.",
    "title_ar": "معالجات Intel المزعومة ذات الـ 52 نواة قد تتفوق على AMD في ملعبها الخاص"
   },
+  "engadget.com/2338151/windows-god-mode-how-to-access-from-desktop": {
+   "at": "2026-12-12T20:30:39.966939+00:00",
+   "title": "Windows has a hidden \"God Mode\" you can access from your desktop",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2338151/windows-god-mode-how-to-access-from-desktop/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The Windows Settings app and Control Panel have always felt at odds, but there's a way to get the most useful settings in one place.",
+   "title_ar": "يحتوي نظام Windows على \"وضع المطور\" (God Mode) خفي يمكنك الوصول إليه من سطح المكتب"
+  },
   "engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people": {
    "at": "2026-12-07T20:00:40.447437+00:00",
    "title": "Last week's DoorDash data breach reportedly impacted more than 273 million people",
@@ -11188,17 +11199,6 @@
    "summary": "The team behind the next BioShock is also working on a big remake of the original",
    "title_ar": ""
   },
-  "kotaku.com/youtube-reportedly-planning-to-demonetize-ai-generated-music-2001005247": {
-   "at": "2026-12-05T20:30:35.931304+00:00",
-   "title": "YouTube Reportedly Planning To Demonetize AI-Generated Music",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/youtube-reportedly-planning-to-demonetize-ai-generated-music-2001005247",
-   "score": 0,
-   "sources": 1,
-   "summary": "A week after Tidal's hardline ban, the video platform aims to introduce new tools to flag and discourage AI-made music, despite Google's investments elsewhere",
-   "title_ar": ""
-  },
   "kotaku.com/zip-it-bioshock-and-knights-of-the-old-republic-need-to-be-put-back-on-the-do-not-spoil-list-2001007853": {
    "at": "2026-12-11T18:45:29.531101+00:00",
    "title": "Zip It! BioShock And Knights Of The Old Republic Need To Be Put Back On The ‘Do Not Spoil’ List",
@@ -13685,17 +13685,6 @@
    "summary": "Secret speech discovered.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat": {
-   "at": "2026-12-05T20:30:35.931304+00:00",
-   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-   "score": 0,
-   "sources": 1,
-   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes": {
    "at": "2026-12-06T20:30:32.490903+00:00",
    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
@@ -16143,7 +16132,7 @@
   "AI": "2026-12-12T18:00:51.455562+00:00",
   "Anime": "2026-12-12T15:15:40.018418+00:00",
   "Games": "2026-12-12T19:00:44.528858+00:00",
-  "Tech": "2026-12-12T20:15:40.604258+00:00"
+  "Tech": "2026-12-12T20:30:39.966939+00:00"
  },
  "digest_day": "2026-12-12",
  "weekly_day": "2026-12-11"
