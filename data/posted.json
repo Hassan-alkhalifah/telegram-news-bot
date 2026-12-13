@@ -4962,6 +4962,17 @@
    "summary": "That small label on NVIDIA's graphics cards says more than you might think.",
    "title_ar": "ماذا تعني كلمة Ti على بطاقات رسومات NVIDIA"
   },
+  "engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x": {
+   "at": "2026-12-13T01:00:46.517632+00:00",
+   "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
+   "title_ar": "أي وحدة معالجة رسومية من NVIDIA هي الأقرب لـ Xbox Series X؟ الإجابة ليست بهذه البساطة"
+  },
   "engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on": {
    "at": "2026-12-07T23:30:33.365753+00:00",
    "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
@@ -16033,7 +16044,7 @@
   "AI": "2026-12-12T21:00:44.449644+00:00",
   "Anime": "2026-12-12T15:15:40.018418+00:00",
   "Games": "2026-12-12T19:00:44.528858+00:00",
-  "Tech": "2026-12-12T23:15:27.706142+00:00"
+  "Tech": "2026-12-13T01:00:46.517632+00:00"
  },
  "digest_day": "2026-12-12",
  "weekly_day": "2026-12-11"
