@@ -4137,16 +4137,16 @@
    "summary": "Official teaser to follow on December 19",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/6/new-galaxy-express-999-anime-movie-teaser-visual": {
-   "at": "2026-12-06T18:00:40.351012+00:00",
-   "title": "New Galaxy Express 999 Anime Film Reveals Teaser Visual",
+  "crunchyroll.com/news/latest/2026/12/13/zeikin-de-katta-hon-anime-april-2027-premiere-teaser-trailer-visual": {
+   "at": "2026-12-13T18:00:51.342694+00:00",
+   "title": "Zeikin de Katta Hon Anime Reveals April 2027 Premiere in Teaser Trailer",
    "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/latest/2026/12/6/new-galaxy-express-999-anime-movie-teaser-visual",
-   "score": 1,
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/13/zeikin-de-katta-hon-anime-april-2027-premiere-teaser-trailer-visual",
+   "score": 0,
    "sources": 1,
-   "summary": "Toei Animation animates latest adaptation based on Leiji Matsumoto's manga",
-   "title_ar": "الكشف عن الملصق التشويقي لفيلم الأنمي الجديد Galaxy Express 999"
+   "summary": "Teaser art, cast and staff was also released",
+   "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/7/because-i-the-true-saint-was-banished-that-country-is-done-for-anime-january-10-2027-release-date-trailer-key-visual": {
    "at": "2026-12-07T09:45:30.576207+00:00",
@@ -4873,6 +4873,17 @@
    "sources": 1,
    "summary": "There are some obvious storage hogs on any iPhone, like photos and apps, but you might be forgetting one major source of storage-related headaches.",
    "title_ar": "الخطأ الشائع الذي يملأ مساحة تخزين هاتف iPhone الخاص بك (وكيفية إصلاحه)"
+  },
+  "engadget.com/2338810/android-device-n-icon-meaning-explained": {
+   "at": "2026-12-13T18:00:51.342694+00:00",
+   "title": "What the little 'N' icon means on your Android device",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2338810/android-device-n-icon-meaning-explained/",
+   "score": 1,
+   "sources": 1,
+   "summary": "If an N icon keeps showing up at the top of your Android phone, here's what it means, what it does for you and whether it's safe to switch it off.",
+   "title_ar": "ماذا تعني أيقونة N الصغيرة على جهاز أندرويد الخاص بك"
   },
   "engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on": {
    "at": "2026-12-07T23:30:33.365753+00:00",
@@ -15934,8 +15945,8 @@
   "AI": "2026-12-13T15:45:28.465052+00:00",
   "Anime": "2026-12-13T15:15:29.344188+00:00",
   "Games": "2026-12-13T13:45:28.020892+00:00",
-  "Tech": "2026-12-13T16:45:31.303875+00:00"
+  "Tech": "2026-12-13T18:00:51.342694+00:00"
  },
- "digest_day": "2026-12-12",
+ "digest_day": "2026-12-13",
  "weekly_day": "2026-12-11"
 }
