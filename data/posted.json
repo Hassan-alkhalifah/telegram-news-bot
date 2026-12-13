@@ -4841,6 +4841,17 @@
    "summary": "Sextortion has been cited in lawsuits against the company.",
    "title_ar": ""
   },
+  "engadget.com/2339152/downsides-switching-from-google-to-microsoft": {
+   "at": "2026-12-13T23:45:31.090449+00:00",
+   "title": "5 downsides of switching from Google to Microsoft",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2339152/downsides-switching-from-google-to-microsoft/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Moving from Google's platform to Microsoft's isn't as simple as you'd hope.",
+   "title_ar": "5 عيوب للانتقال من Google إلى Microsoft"
+  },
   "engadget.com/2339410/latest-gta-6-patch-fixes-that-weird-heat-haze-bug": {
    "at": "2026-12-08T16:45:29.036257+00:00",
    "title": "The latest GTA 6 patch fixes that weird heat haze bug, among other things",
@@ -12376,17 +12387,6 @@
    "summary": "And play as whichever Jun you fancy.",
    "title_ar": ""
   },
-  "pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it": {
-   "at": "2026-12-06T23:30:38.386380+00:00",
-   "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
-   "score": 0,
-   "sources": 1,
-   "summary": "\"I know a lot of the complaints have been that 'Maybe they don't care about the game' but this team of people really take pride in and love the stuff they're making.\"",
-   "title_ar": ""
-  },
   "pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year": {
    "at": "2026-12-11T02:45:31.777511+00:00",
    "title": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
@@ -15923,7 +15923,7 @@
   "AI": "2026-12-13T22:00:47.373484+00:00",
   "Anime": "2026-12-13T20:15:28.285431+00:00",
   "Games": "2026-12-13T23:15:29.766252+00:00",
-  "Tech": "2026-12-13T23:00:54.827823+00:00"
+  "Tech": "2026-12-13T23:45:31.090449+00:00"
  },
  "digest_day": "2026-12-13",
  "weekly_day": "2026-12-11"
