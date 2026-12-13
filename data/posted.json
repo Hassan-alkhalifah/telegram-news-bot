@@ -4522,17 +4522,6 @@
    "summary": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.",
    "title_ar": "هذا البديل مفتوح المصدر قد يمثل منافسة قوية لتقنية DLSS من NVIDIA"
   },
-  "engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch": {
-   "at": "2026-12-06T22:00:43.842132+00:00",
-   "title": "The downsides of switching from Fitbit to Apple Watch",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit.",
-   "title_ar": "عيوب الانتقال من Fitbit إلى Apple Watch"
-  },
   "engadget.com/2334468/google-pixel-best-take-camera-feature": {
    "at": "2026-12-06T22:30:40.395023+00:00",
    "title": "This Pixel Camera feature will make sure you look your best in every photo",
@@ -13498,17 +13487,6 @@
    "summary": "Secret speech discovered.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation": {
-   "at": "2026-12-06T21:45:37.677353+00:00",
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-   "title_ar": "شركة Anything الناشئة المتخصصة في الـ Vibe-coding تغلق أداة بناء التطبيقات المدعومة بالذكاء الاصطناعي الخاصة بها بعد عام من وصول تقييمها إلى 100 مليون دولار"
-  },
   "techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street": {
    "at": "2026-12-08T05:45:36.394305+00:00",
    "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
@@ -14168,6 +14146,17 @@
    "sources": 1,
    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
    "title_ar": "الطلب الأكبر لمستخدمي Claude هو أمان الذكاء الاصطناعي"
+  },
+  "techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones": {
+   "at": "2026-12-13T22:00:47.373484+00:00",
+   "title": "Next year, Apple could launch smart glasses and so many iPhones",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+   "title_ar": "في العام القادم، قد تطلق Apple نظارات ذكية والكثير من هواتف iPhone"
   },
   "technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": {
    "at": "2026-12-07T12:00:50.295883+00:00",
@@ -15887,7 +15876,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-13T19:45:28.374046+00:00",
+  "AI": "2026-12-13T22:00:47.373484+00:00",
   "Anime": "2026-12-13T20:15:28.285431+00:00",
   "Games": "2026-12-13T20:30:39.414783+00:00",
   "Tech": "2026-12-13T21:00:45.427251+00:00"
