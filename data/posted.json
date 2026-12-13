@@ -4522,17 +4522,6 @@
    "summary": "NVIDIA's DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.",
    "title_ar": "هذا البديل مفتوح المصدر قد يمثل منافسة قوية لتقنية DLSS من NVIDIA"
   },
-  "engadget.com/2334468/google-pixel-best-take-camera-feature": {
-   "at": "2026-12-06T22:30:40.395023+00:00",
-   "title": "This Pixel Camera feature will make sure you look your best in every photo",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Getting you or your friends to look your best in a photo can require a ton of retakes, but Google's Pixel phones have a clever AI-powered solution.",
-   "title_ar": "هذه الميزة في كاميرا Pixel ستضمن لك الظهور بأفضل مظهر في كل صورة"
-  },
   "engadget.com/2334559/samsung-one-ui-9-slowed-phone-down-fix": {
    "at": "2026-12-06T23:15:30.790088+00:00",
    "title": "Samsung's One UI 9 update may have slowed your phone down, but there's a fix",
@@ -4598,6 +4587,17 @@
    "sources": 1,
    "summary": "The iPhone changed phones in 2007, while the experience on today's models has evolved so much that it's barely recognizable next to the original.",
    "title_ar": "كيف تغيرت تجربة استخدام iPhone من عام 2007 حتى اليوم"
+  },
+  "engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26": {
+   "at": "2026-12-13T22:30:43.273816+00:00",
+   "title": "5 Android phones with more RAM than the Samsung Galaxy S26",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Samsung Galaxy S26's 12GB of RAM is adequate for most, but there are plenty of good reasons to need more.",
+   "title_ar": ""
   },
   "engadget.com/2337925/youtube-subscriptions-not-showing-up-in-feed-try-this": {
    "at": "2026-12-12T18:30:38.049803+00:00",
