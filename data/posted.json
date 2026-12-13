@@ -14994,17 +14994,6 @@
    "summary": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks cover in the Geekbench public benchmark database, going head-to-head with AMD's existing Ryzen 9…",
    "title_ar": "ظهور أول شريحة مخصصة للألعاب من Intel مع ذاكرة تخزين مؤقت ضخمة من المستوى الثالث L3 في نتائج Geekbench المبكرة لتتحدى منافسة AMD بتقنية X3D"
   },
-  "tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations": {
-   "at": "2026-12-06T12:15:28.623865+00:00",
-   "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
-   "score": 1,
-   "sources": 1,
-   "summary": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
-   "title_ar": "نظام Windows يحصل على تعريف Nvidia الرسومي مفتوح المصدر الذي يطلق العنان لتحسينات هائلة في الأداء وميزات مقفلة في Linux."
-  },
   "tomshardware.com/pc-components/gpus/amds-upcoming-fsr-diamond-might-compete-with-dlss-5-amd-wants-to-give-gamers-affordable-photorealism-potentially-offering-neural-rendering-to-older-gpus": {
    "at": "2026-12-07T10:15:29.516727+00:00",
    "title": "AMD’s upcoming FSR Diamond might compete with DLSS 5",
@@ -15059,6 +15048,17 @@
    "sources": 1,
    "summary": "Recent research indicates that some AIs refuse to let things like human life get in the way of being able to complete their set tasks.",
    "title_ar": ""
+  },
+  "tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3": {
+   "at": "2026-12-13T12:15:33.967174+00:00",
+   "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+   "score": 2,
+   "sources": 1,
+   "summary": "Deleted lines in GitHub posts say Baidu trained ERNIE-5.5-Omni-Flash on 768 nodes of Nvidia B300-class B30Z GPUs.",
+   "title_ar": "منشورات تقارير الأخطاء المحذوفة على GitHub تشير إلى أن Baidu دربت نماذج ذكاء اصطناعي على 6144 وحدة معالجة رسومات Nvidia B300 محظورة"
   },
   "tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training": {
    "at": "2026-12-10T14:45:29.564372+00:00",
@@ -15923,7 +15923,7 @@
   "AI": "2026-12-12T21:00:44.449644+00:00",
   "Anime": "2026-12-13T05:45:31.824230+00:00",
   "Games": "2026-12-13T01:45:29.806899+00:00",
-  "Tech": "2026-12-13T11:45:27.508188+00:00"
+  "Tech": "2026-12-13T12:15:33.967174+00:00"
  },
  "digest_day": "2026-12-12",
  "weekly_day": "2026-12-11"
