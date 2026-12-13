@@ -4555,17 +4555,6 @@
    "summary": "Test your anime knowledge with our latest puzzle collection!",
    "title_ar": "أخبار Crunchyroll: لغز الإصدار 84 - إيصالات الخداع ومكدسات الثلاثية المزدوجة"
   },
-  "engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer": {
-   "at": "2026-12-06T18:15:37.389229+00:00",
-   "title": "The reasons why you shouldn't set your video doorbell to record longer",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/",
-   "score": 1,
-   "sources": 1,
-   "summary": "It's all about the storage (and other things.)",
-   "title_ar": "الأسباب التي تجعل جرس الباب المرئي الخاص بك لا يجب أن يسجل لفترة أطول"
-  },
   "engadget.com/2334385/cloud-icons-on-mac-files-meaning": {
    "at": "2026-12-06T20:00:40.515484+00:00",
    "title": "What the different cloud icons mean on your Mac files",
@@ -4884,6 +4873,17 @@
    "sources": 1,
    "summary": "If an N icon keeps showing up at the top of your Android phone, here's what it means, what it does for you and whether it's safe to switch it off.",
    "title_ar": "ماذا تعني أيقونة N الصغيرة على جهاز أندرويد الخاص بك"
+  },
+  "engadget.com/2338817/android-auto-privileges-lost-older-phones": {
+   "at": "2026-12-13T18:30:35.061172+00:00",
+   "title": "Some older Android phones just lost Android Auto privileges",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2338817/android-auto-privileges-lost-older-phones/",
+   "score": 1,
+   "sources": 1,
+   "summary": "You'll need Android 11 or higher to use Android Auto.",
+   "title_ar": "بعض هواتف Android القديمة فقدت للتو ميزات Android Auto"
   },
   "engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on": {
    "at": "2026-12-07T23:30:33.365753+00:00",
@@ -9140,17 +9140,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Sony has reportedly given game developers until December 1, 2027 to submit their orders for physical discs before ending production in early 2028.",
-   "title_ar": ""
-  },
-  "ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms": {
-   "at": "2026-12-06T18:15:37.389229+00:00",
-   "title": "Power Rangers: Battle for the Grid Suddenly Delisting Across All Platforms",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
-   "score": 0,
-   "sources": 1,
-   "summary": "Developer nWay has announced its 2019 fighting game, Power Rangers: Battle for the Grid, will be delisted across all platforms, with online support set to end later this month.",
    "title_ar": ""
   },
   "ign.com/articles/project-sanguis-revealed-new-horror-game-from-original-resident-evil-director-shinji-mikami": {
@@ -15945,7 +15934,7 @@
   "AI": "2026-12-13T15:45:28.465052+00:00",
   "Anime": "2026-12-13T15:15:29.344188+00:00",
   "Games": "2026-12-13T13:45:28.020892+00:00",
-  "Tech": "2026-12-13T18:00:51.342694+00:00"
+  "Tech": "2026-12-13T18:30:35.061172+00:00"
  },
  "digest_day": "2026-12-13",
  "weekly_day": "2026-12-11"
