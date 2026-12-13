@@ -5402,6 +5402,17 @@
    "summary": "It looks like Capcom has got yet another big hit on its hands, as the publisher announced overnight that this year's samurai-flavoured action-adventure romp, Onimusha: Way of the Sword, has passed…",
    "title_ar": ""
   },
+  "eurogamer.net/eve-online-data-breach-fenris-creations-character-names": {
+   "at": "2026-12-13T13:45:28.020892+00:00",
+   "title": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
+   "score": 3,
+   "sources": 2,
+   "summary": "Eve Online developer Fenris Creations has confirmed a data breach that exposed player account information, including, in some cases, details that link characters to the people who play them.",
+   "title_ar": "اختراق بيانات في لعبة Eve Online يكشف عن أسماء الشخصيات ولبعض اللاعبين \"اسم الشخص الحقيقي خلفها\""
+  },
   "eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026": {
    "at": "2026-12-09T18:45:31.880627+00:00",
    "title": "Here's everything announced in December's big Day of the Devs showcase",
@@ -12211,6 +12222,17 @@
    "summary": "Casey Hudson and Konrad Tomaszkiewicz both had nice things to say about the groundbreaking RPG giant closed by Electronic Arts earlier this year.",
    "title_ar": ""
   },
+  "pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours": {
+   "at": "2026-12-13T13:45:28.020892+00:00",
+   "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Passwords and payment information remain secure, according to developer Fenris Creations.",
+   "title_ar": ""
+  },
   "pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games": {
    "at": "2026-12-11T03:00:53.218165+00:00",
    "title": "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'",
@@ -15933,7 +15955,7 @@
  "topic_last_posted": {
   "AI": "2026-12-12T21:00:44.449644+00:00",
   "Anime": "2026-12-13T05:45:31.824230+00:00",
-  "Games": "2026-12-13T13:15:27.642024+00:00",
+  "Games": "2026-12-13T13:45:28.020892+00:00",
   "Tech": "2026-12-13T13:30:47.487006+00:00"
  },
  "digest_day": "2026-12-12",
