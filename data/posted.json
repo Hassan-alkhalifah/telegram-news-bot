@@ -11452,6 +11452,17 @@
    "summary": "Production company TOHO animation announced a television anime adaptation of Shouichi Usui's Exorcist no Kiyoshi-kun (Ultimate Exorcist Kiyoshi) manga on Monday, revealing an announcement visual…",
    "title_ar": ""
   },
+  "myanimelist.net/news/75052059?_location=rss": {
+   "at": "2026-12-13T15:45:28.465052+00:00",
+   "title": "'Zeikin de Katta Hon' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75052059?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "Production company NBCUniversal Entertainment Japan opened an official website for the Zeikin de Katta Hon (Books Bought with Tax) television anime on Monday, revealing the main cast, staff, teaser…",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales": {
    "at": "2026-12-12T11:15:32.511433+00:00",
    "title": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
@@ -14488,6 +14499,17 @@
    "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress.",
    "title_ar": "تقريبا كل سيناريو في ورقة Anthropic الجديدة ينتهي بانفجار للذكاء الاصطناعي بحلول عام 2029"
   },
+  "the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch": {
+   "at": "2026-12-13T15:45:28.465052+00:00",
+   "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality.",
+   "title_ar": "نظام Nanolize من Nvidia يستخدم وكلاء الذكاء الاصطناعي لإعادة بناء الأكواد البرمجية الضخمة من الصفر"
+  },
   "the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts": {
    "at": "2026-12-12T18:45:29.685432+00:00",
    "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
@@ -15997,7 +16019,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-13T14:45:30.011751+00:00",
+  "AI": "2026-12-13T15:45:28.465052+00:00",
   "Anime": "2026-12-13T15:15:29.344188+00:00",
   "Games": "2026-12-13T13:45:28.020892+00:00",
   "Tech": "2026-12-13T15:30:38.575669+00:00"
