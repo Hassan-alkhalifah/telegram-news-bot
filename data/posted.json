@@ -1717,6 +1717,17 @@
    "summary": "As Apple ramps up work on iOS 28 , the company is reportedly focusing on improving the multitasking experience for iPhone users.",
    "title_ar": "تقرير: نظام iOS 28 قد يُجري تعديلات جذرية على ميزة تعدد المهام في iPhone"
   },
+  "9to5mac.com/2026/12/14/apple-announces-new-fitness-program-for-glp-1-users-and-more": {
+   "at": "2026-12-14T19:30:41.578820+00:00",
+   "title": "Apple announces new Fitness+ program for GLP-1 users and more",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/14/apple-announces-new-fitness-program-for-glp-1-users-and-more/",
+   "score": 2,
+   "sources": 1,
+   "summary": "iOS 27.3 launched today, and it includes a new Gym Strength program for Apple Fitness+.",
+   "title_ar": "Apple تعلن عن برنامج Fitness+ جديد لمستخدمي GLP-1 والمزيد"
+  },
   "9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch": {
    "at": "2026-12-14T19:15:31.021931+00:00",
    "title": "Apple delaying the launch of Siri Recap and Live Rewind for Apple Watch",
@@ -1803,6 +1814,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Apple has released its full lineup of 27.3 software updates, including HomePod 27.3 and visionOS 27.3.",
+   "title_ar": ""
+  },
+  "9to5mac.com/2026/12/14/ios-27-3-new-iphone-features": {
+   "at": "2026-12-14T19:30:41.578820+00:00",
+   "title": "iOS 27.3 is out, and some of its most useful changes are easy to miss",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/14/ios-27-3-new-iphone-features/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple has released iOS 27.3 for iPhone.",
    "title_ar": ""
   },
   "9to5mac.com/2026/12/14/ios-27-3-release-notes": {
@@ -16264,7 +16286,7 @@
   "AI": "2026-12-14T19:15:31.021931+00:00",
   "Anime": "2026-12-14T19:00:48.344633+00:00",
   "Games": "2026-12-14T18:45:33.071807+00:00",
-  "Tech": "2026-12-14T18:30:44.448768+00:00"
+  "Tech": "2026-12-14T19:30:41.578820+00:00"
  },
  "digest_day": "2026-12-14",
  "weekly_day": "2026-12-11"
