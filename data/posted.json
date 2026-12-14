@@ -6282,6 +6282,17 @@
    "summary": "After some premature leakage today, the long-in-development remake of Star Wars: Knights of the Old Republic was officially revealed.",
    "title_ar": ""
   },
+  "gamespot.com/articles/super-mario-galaxy-movie-helps-universal-reach-a-box-office-milestone-for-only-the-second-time": {
+   "at": "2026-12-14T15:45:32.699904+00:00",
+   "title": "Super Mario Galaxy Movie Helps Universal Reach A Box Office Milestone For Only The Second Time",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gamespot.com/articles/super-mario-galaxy-movie-helps-universal-reach-a-box-office-milestone-for-only-the-second-time/",
+   "score": 2,
+   "sources": 1,
+   "summary": "The year is coming to a close, and one film studio is doing better than the rest: Universal, thanks in part to Nintendo's The Super Mario Galaxy Movie .",
+   "title_ar": "فيلم Super Mario Galaxy يساعد Universal في الوصول إلى إنجاز في شباك التذاكر للمرة الثانية فقط"
+  },
   "gamespot.com/articles/the-best-mobile-games-of-2026-for-ios-and-android": {
    "at": "2026-12-11T17:30:40.272066+00:00",
    "title": "The Best Mobile Games Of 2026 For iOS And Android",
@@ -11452,6 +11463,17 @@
    "summary": "The official website for the television anime adaptation of Mai Matsuda's Houkago Kitaku Biyori (Journey Home After School) manga revealed main cast, staff, a second teaser visual (pictured), and a…",
    "title_ar": ""
   },
+  "myanimelist.net/news/75055758?_location=rss": {
+   "at": "2026-12-14T15:45:32.699904+00:00",
+   "title": "Manga 'Haru no Arashi to Monster' Gets TV Anime in 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75055758?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "Production company Kadokawa opened an official website for a television anime adaptation of Mitsubachi Miyuki's Haru no Arashi to Monster (Spring Storm and Monster) manga on Tuesday, revealing the…",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales": {
    "at": "2026-12-12T11:15:32.511433+00:00",
    "title": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
@@ -12660,6 +12682,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Remake releasing worldwide in May.",
+   "title_ar": ""
+  },
+  "pushsquare.com/news/2026/12/2026s-best-ps5-fighting-game-gets-a-big-update-before-avengers-doomsday": {
+   "at": "2026-12-14T15:45:32.699904+00:00",
+   "title": "2026's Best PS5 Fighting Game Gets a Big Update Before Avengers: Doomsday",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/2026s-best-ps5-fighting-game-gets-a-big-update-before-avengers-doomsday",
+   "score": 0,
+   "sources": 1,
+   "summary": "Balance changes and new costumes.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/9-ps-plus-extra-premium-games-for-december-2026-announced": {
@@ -14267,17 +14300,6 @@
    "sources": 1,
    "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining.",
    "title_ar": "نموذج Anthropic الداخلي غير الصادر استنتج كيف ستتغير إجاباته في تحديثات التدريب المستقبلية حتى قبل أن يبدأ التدريب اللاحق"
-  },
-  "the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check": {
-   "at": "2026-12-07T15:45:31.225938+00:00",
-   "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At…",
-   "title_ar": "الشركة البناءة لبرج خليفة تراهن على وكلاء الذكاء الاصطناعي وتحذر المختبرات من مواجهة دعاوى قضائية إن لم تتمكن من ضبط نماذجها"
   },
   "the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data": {
    "at": "2026-12-10T16:45:34.715031+00:00",
@@ -15911,7 +15933,7 @@
  "topic_last_posted": {
   "AI": "2026-12-14T15:15:47.107367+00:00",
   "Anime": "2026-12-14T15:00:55.962963+00:00",
-  "Games": "2026-12-14T14:45:34.622768+00:00",
+  "Games": "2026-12-14T15:45:32.699904+00:00",
   "Tech": "2026-12-14T15:30:46.058851+00:00"
  },
  "digest_day": "2026-12-13",
