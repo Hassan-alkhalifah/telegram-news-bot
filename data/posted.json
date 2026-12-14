@@ -573,17 +573,6 @@
    "summary": "Besides the Gemini agent , Google is announcing agentic capabilities for Gemini Live on Android and iOS today. more…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing": {
-   "at": "2026-12-07T21:45:29.547274+00:00",
-   "title": "Apple launches new way to buy iPhone with ‘Managed Financing’",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Today Apple revealed that it’s rolling out a new way to buy an iPhone in some countries and regions via ‘Managed Financing.’ Here’s how it works. more…",
-   "title_ar": "أبل تطلق طريقة جديدة لشراء iPhone عبر التمويل المدار"
-  },
   "9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints": {
    "at": "2026-12-08T04:45:26.813751+00:00",
    "title": "Apple reportedly looking into touchscreen MacBook Pro eye discomfort complaints",
@@ -4753,17 +4742,6 @@
    "summary": "Don't forget where you parked or worry about taking a picture; your iPhone can keep track of your parked car for you.",
    "title_ar": "هاتف iPhone الخاص بك يمكنه العمل مع CarPlay لتتبع أماكن وقوف سيارتك - إليك الطريقة"
   },
-  "engadget.com/2338693/amazon-is-beta-testing-author-notes-in-the-kindle-app": {
-   "at": "2026-12-07T21:45:29.547274+00:00",
-   "title": "Amazon is beta testing Author Notes in the Kindle app",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2338693/amazon-is-beta-testing-author-notes-in-the-kindle-app/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Think directors' commentaries in films, but for your ebooks.",
-   "title_ar": ""
-  },
   "engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages": {
    "at": "2026-12-08T11:00:45.635384+00:00",
    "title": "WhatsApp adds 'Scam Alert' feature that can flag fraudulent messages",
@@ -5335,6 +5313,17 @@
    "sources": 1,
    "summary": "Project Vellum shows Meta's wide-ranging efforts to buy and scan published works.",
    "title_ar": "وثائق قضائية تفصل خطط Meta لشراء كتب بملايين الدولارات لتدريب الذكاء الاصطناعي"
+  },
+  "engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices": {
+   "at": "2026-12-14T22:00:52.002260+00:00",
+   "title": "Claude can build widgets for iOS and Android devices",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The feature is in beta, but its utility may vary depending on your plan's usage limits.",
+   "title_ar": "Claude قادرة على بناء أدوات تفاعلية (Widgets) لأجهزة iOS و Android"
   },
   "eurogamer.net/007-first-light-5-million-copies-sold": {
    "at": "2026-12-12T11:15:32.511433+00:00",
@@ -6401,17 +6390,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Nintendo has seemingly updated its content guidelines for developers with the aim of cracking down on copycat games on the eShop.",
-   "title_ar": ""
-  },
-  "gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations": {
-   "at": "2026-12-07T22:00:41.010040+00:00",
-   "title": "Obsession Star Inde Navarrette Played GTA 6 To “Calm Down” Ahead Of Golden Globe Nominations",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Actor Inde Navarrette received her first-ever Golden Globe nomination for her starring role in the indie horror hit Obsession, and the night before the nominations were revealed, she turned to video…",
    "title_ar": ""
   },
   "gamespot.com/articles/playstation-plus-game-catalog-games-for-december-2026": {
@@ -9306,17 +9284,6 @@
    "sources": 2,
    "summary": "Nvidia re-hired CEO Jensen Huang after he resigned amid a scandal involving multiple affairs and export controls.",
    "title_ar": "مستثمر يقاضي مجلس إدارة Nvidia بسبب إعادة تعيين Jensen Huang رئيساً تنفيذياً"
-  },
-  "ign.com/articles/obsession-star-inde-navarrette-reveals-she-played-gta-6-to-calm-down-before-golden-globes-nomination": {
-   "at": "2026-12-07T22:00:41.010040+00:00",
-   "title": "Obsession Star Inde Navarrette Reveals She Played GTA 6 to 'Calm Down' Before Golden Globes Nomination",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/obsession-star-inde-navarrette-reveals-she-played-gta-6-to-calm-down-before-golden-globes-nomination",
-   "score": 4,
-   "sources": 2,
-   "summary": "Inde Navarrette revealed that she played GTA 6 to help herself “calm down” in the lead-up to the Golden Globes nominees getting revealed.",
-   "title_ar": "النجمة Inde Navarrette تكشف أنها لعبت GTA 6 لـ \"تهدئة أعصابها\" قبل ترشيحها لجوائز Golden Globes"
   },
   "ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026": {
    "at": "2026-12-11T06:00:43.944846+00:00",
@@ -13850,17 +13817,6 @@
    "summary": "Ready or not, here I come.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/what-year-is-it-colossal-ps5-rpg-where-winds-meet-reveals-collaboration-with-2018s-detroit-become-human": {
-   "at": "2026-12-07T21:45:29.547274+00:00",
-   "title": "'What Year Is It?': Colossal PS5 RPG Where Winds Meet Reveals Collaboration with 2018's Detroit: Become Human",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/what-year-is-it-colossal-ps5-rpg-where-winds-meet-reveals-collaboration-with-2018s-detroit-become-human",
-   "score": 0,
-   "sources": 1,
-   "summary": "Michelle Yeoh joining project in 2027.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/without-devs-there-are-no-games-rayman-legends-remake-includes-anti-ai-message": {
    "at": "2026-12-07T22:45:28.931594+00:00",
    "title": "'Without Devs, There Are No Games': Rayman Legends Remake Includes Anti-AI Message",
@@ -16275,7 +16231,7 @@
   "AI": "2026-12-14T21:30:38.098101+00:00",
   "Anime": "2026-12-14T21:00:48.269879+00:00",
   "Games": "2026-12-14T21:45:29.051093+00:00",
-  "Tech": "2026-12-14T21:15:32.784977+00:00"
+  "Tech": "2026-12-14T22:00:52.002260+00:00"
  },
  "digest_day": "2026-12-14",
  "weekly_day": "2026-12-11"
