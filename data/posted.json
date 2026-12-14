@@ -34,17 +34,6 @@
    "summary": "New leaks closer to the source claim that Samsung plans to increase the price of its Galaxy S27 Pro and Ultra models, but only minimally. more…",
    "title_ar": "تسريبات Galaxy S27 تشير إلى زيادة طفيفة في سعر نسخة Ultra مع إبقاء الإصدارات الأساسية دون تغيير"
   },
-  "9to5google.com/2026/12/07/google-photos-recap-2026": {
-   "at": "2026-12-07T14:00:45.079719+00:00",
-   "title": "Google Photos Recap 2026 rolling out on Android & iOS",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/07/google-photos-recap-2026/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The 2026 Google Photos Recap marks the app’s third annual edition and is beginning to roll out today. more…",
-   "title_ar": "بدء إطلاق ملخص Google Photos لعام 2026 على أجهزة Android و iOS"
-  },
   "9to5google.com/2026/12/07/google-pixel-6-updates-end": {
    "at": "2026-12-08T04:00:50.180815+00:00",
    "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
@@ -1782,6 +1771,17 @@
    "sources": 1,
    "summary": "Apple’s UK campus at Battersea Power Station is now being lit up with baubles drawn on iPads by some of the company’s customers, and if you’re in the UK there’s still time to submit your own.",
    "title_ar": "حرم شركة Apple في المملكة المتحدة يُضاء بكرات الزينة الخاصة بالعملاء - لا يزال هناك وقت لتقديم مشاركتكم"
+  },
+  "9to5mac.com/2026/12/14/new-macbook-pros-coming-next-year-details": {
+   "at": "2026-12-14T14:00:56.465792+00:00",
+   "title": "Apple to release three new MacBook Pro models next year, per report",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/14/new-macbook-pros-coming-next-year-details/",
+   "score": 0,
+   "sources": 1,
+   "summary": "It’s been an exciting year for the MacBook Pro.",
+   "title_ar": ""
   },
   "9to5mac.com/2026/12/14/watch-the-iphone-duo-hit-a-million-folds-still-looking-feeling-like-new": {
    "at": "2026-12-14T12:15:29.447490+00:00",
@@ -7215,17 +7215,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Spyro: A Realm Beyond will launch for PlayStation 5, Xbox Series, Switch 2, and PC …",
-   "title_ar": ""
-  },
-  "gematsu.com/2026/12/star-wars-galactic-racer-speed-legends-update-now-available": {
-   "at": "2026-12-07T13:45:32.879989+00:00",
-   "title": "Star Wars: Galactic Racer ‘Speed Legends’ update now available",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/star-wars-galactic-racer-speed-legends-update-now-available",
-   "score": 0,
-   "sources": 1,
-   "summary": "Publisher Secret Mode and developer Fuse Games have released the Star Wars: Galactic Racer “Speed …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots": {
@@ -15125,17 +15114,6 @@
    "sources": 1,
    "summary": "Synology published a fix for the exploit just a day before one user's NAS was hacked and had a backdoor installed.",
    "title_ar": "اختراق وحدة Synology NAS عبر ثغرة أمنية صدر إصلاحها قبل يوم واحد فقط - المالك يُجبر على فصل كابلات الشبكة بعد دقائق قليلة من الاختراق"
-  },
-  "tomshardware.com/tech-industry/elon-musk-says-unannounced-starlink-v4-satellites-will-beat-undersea-cables-jpmorgan-ceo-jamie-dimon-eager-to-test-spacex-network-amid-russia-china-and-iran-cable-threats": {
-   "at": "2026-12-07T13:45:32.879989+00:00",
-   "title": "Elon Musk says unannounced Starlink V4 satellites will 'beat' undersea cables",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/elon-musk-says-unannounced-starlink-v4-satellites-will-beat-undersea-cables-jpmorgan-ceo-jamie-dimon-eager-to-test-spacex-network-amid-russia-china-and-iran-cable-threats",
-   "score": 1,
-   "sources": 1,
-   "summary": "SpaceX will be able to \"beat\" undersea cables with future V4 satellites, according to Elon Musk, after JPMorgan Chase CEO Jamie Dimon shared his concerns about the security of the data cables…",
-   "title_ar": "Elon Musk يقول إن أقمار Starlink V4 غير المصرح عنها ستتغلب على الكابلات البحرية"
   },
   "tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges": {
    "at": "2026-12-07T23:45:29.206093+00:00",
