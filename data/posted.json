@@ -727,17 +727,6 @@
    "summary": "iOS 27.3 is expected to launch very soon , adding lots of iPhone features including one of my personal favorites: Adaptive Dark Mode. more…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/07/iphone-duo-apple-watch-unlock-more-iphones": {
-   "at": "2026-12-07T15:15:30.068412+00:00",
-   "title": "Apple might add this iPhone Duo feature to more devices, leak says",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/07/iphone-duo-apple-watch-unlock-more-iphones/",
-   "score": 2,
-   "sources": 1,
-   "summary": "One of the many unique things about iPhone Duo is that you can instantly unlock it with your Apple Watch.",
-   "title_ar": "التسريبات تشير إلى أن Apple قد تضيف ميزة iPhone Duo إلى المزيد من الأجهزة"
-  },
   "9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release": {
    "at": "2026-12-07T20:30:37.223571+00:00",
    "title": "Meta just expanded its Muse AI agent",
@@ -12684,17 +12673,6 @@
    "summary": "Big games included.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/a-dream-come-true-bethesda-gives-terminally-ill-fan-a-chance-to-play-the-elder-scrolls-6-sentinel": {
-   "at": "2026-12-07T15:15:30.068412+00:00",
-   "title": "'A Dream Come True': Bethesda Gives Terminally Ill Fan a Chance to Play The Elder Scrolls 6: Sentinel",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/a-dream-come-true-bethesda-gives-terminally-ill-fan-a-chance-to-play-the-elder-scrolls-6-sentinel",
-   "score": 0,
-   "sources": 1,
-   "summary": "\"It was amazing\".",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/after-gta-6-ananta-reveals-enormous-open-world-in-8-minutes-of-ps5-gameplay": {
    "at": "2026-12-08T02:15:26.557429+00:00",
    "title": "After GTA 6, Ananta Reveals Enormous Open World in 8 Minutes of PS5 Gameplay",
@@ -14521,6 +14499,17 @@
    "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries.",
    "title_ar": ""
   },
+  "the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt": {
+   "at": "2026-12-14T15:15:47.107367+00:00",
+   "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+   "score": 2,
+   "sources": 1,
+   "summary": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT.",
+   "title_ar": "كوريا الجنوبية تطلق خدمة ذكاء اصطناعي مجانية مدعومة من الحكومة لمنافسة ChatGPT"
+  },
   "the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity": {
    "at": "2026-12-08T09:00:43.808837+00:00",
    "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
@@ -15920,7 +15909,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-14T14:30:43.865723+00:00",
+  "AI": "2026-12-14T15:15:47.107367+00:00",
   "Anime": "2026-12-14T15:00:55.962963+00:00",
   "Games": "2026-12-14T14:45:34.622768+00:00",
   "Tech": "2026-12-14T14:30:43.865723+00:00"
