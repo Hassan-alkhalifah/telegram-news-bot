@@ -705,17 +705,6 @@
    "summary": "iOS 27.3 is full of new features for iPhone users, such as the redesigned Health app, new Siri AI and Apple Intelligence features, and a revamped StandBy experience.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak": {
-   "at": "2026-12-07T19:00:43.053455+00:00",
-   "title": "iOS 27.3 to add ChatGPT, Claude, more to Apple HomeView per leak",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak/",
-   "score": 2,
-   "sources": 1,
-   "summary": "The iOS 27.3 RC is here , and leaker pdfu discovered that it enables support for third-party AI chatbots like ChatGPT and Claude on Apple’s HomeView—when paired with HomeView 27.3 software. more…",
-   "title_ar": "تسريبات تشير إلى إضافة ChatGPT و Claude وغيرها إلى Apple HomeView في تحديث iOS 27.3"
-  },
   "9to5mac.com/2026/12/07/ios-27-3-upgrades-dark-mode-with-new-feature-ive-been-really-loving": {
    "at": "2026-12-07T19:45:31.440628+00:00",
    "title": "iOS 27.3 upgrades dark mode with new feature I’ve been really loving",
@@ -1748,6 +1737,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Following three betas and one release candidate, Apple is now rolling out macOS 27.3 officially to all users.",
+   "title_ar": ""
+  },
+  "9to5mac.com/2026/12/14/apple-releases-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4": {
+   "at": "2026-12-14T19:00:48.344633+00:00",
+   "title": "Apple releases macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/14/apple-releases-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4/",
+   "score": 0,
+   "sources": 1,
+   "summary": "In addition to macOS 27.3 Golden Gate , Apple is also rolling out system updates to older macOS versions.",
    "title_ar": ""
   },
   "9to5mac.com/2026/12/14/apples-uk-campus-lit-up-with-customer-baubles-still-time-to-submit-yours": {
@@ -3509,6 +3509,17 @@
    "sources": 1,
    "summary": "KENN, Ai Kayano, Katsuyuki Konishi star in April comedy about librarians",
    "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-14/kocca-survey-reveals-72.7-percent-of-koreans-read-webtoons-at-least-once-a-week/.244768": {
+   "at": "2026-12-14T19:00:48.344633+00:00",
+   "title": "KOCCA Survey Reveals 72.7% of Koreans Read Webtoons at Least Once a Week",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/kocca-survey-reveals-72.7-percent-of-koreans-read-webtoons-at-least-once-a-week/.244768",
+   "score": 1,
+   "sources": 1,
+   "summary": "Share of respondents who read print comics at least once a week also rose from last year to 38.3%",
+   "title_ar": "استطلاع KOCCA يكشف أن 72.7% من الكوريين يقرأون Webtoons مرة واحدة على الأقل أسبوعياً"
   },
   "animenewsnetwork.com/news/2026-12-14/spring-storm-and-monster-manga-gets-tv-anime/.244777": {
    "at": "2026-12-14T16:30:40.071547+00:00",
@@ -5468,17 +5479,6 @@
    "summary": "The Mass Effect -like sci-fi role-playing game Exodus, made by a team of former BioWare veterans, has just received a playable demo.",
    "title_ar": ""
   },
-  "eurogamer.net/gen-ai-may-have-been-used-ea-iron-man": {
-   "at": "2026-12-07T18:45:38.668130+00:00",
-   "title": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
-   "score": 0,
-   "sources": 1,
-   "summary": "UPDATE 07/12/2026 18:40pm: EA has seemingly scrubbed any mention of generative AI from Iron Man's Steam page.",
-   "title_ar": ""
-  },
   "eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes": {
    "at": "2026-12-08T12:30:39.046296+00:00",
    "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
@@ -6007,17 +6007,6 @@
    "summary": "Dead Rising has returned with its first new entry since 2016.",
    "title_ar": ""
   },
-  "gamespot.com/articles/eas-iron-man-may-have-used-generative-ai": {
-   "at": "2026-12-07T18:45:38.668130+00:00",
-   "title": "EA’s Iron Man “May Have” Used Generative AI",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/",
-   "score": 3,
-   "sources": 2,
-   "summary": "EA's upcoming Iron Man game from Motive Studio \"may have\" been developed in part using generative AI technologies.",
-   "title_ar": "لعبة Iron Man من EA \"قد تكون\" استخدمت الذكاء الاصطناعي التوليدي"
-  },
   "gamespot.com/articles/exodus-tga-trailer-shows-off-more-interstellar-action-demo-and-preorders-available-now": {
    "at": "2026-12-11T02:30:36.168489+00:00",
    "title": "Exodus TGA Trailer Shows Off More Interstellar Action, Demo And Preorders Available Now",
@@ -6335,6 +6324,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Mech fans have reasons to be happy as From Software has announced Armored Core: Prisoner's Vigil, the next installment in its long-running mech series and the first since 2023's Armored Core 6…",
+   "title_ar": ""
+  },
+  "gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo": {
+   "at": "2026-12-14T19:00:48.344633+00:00",
+   "title": "Nintendo To Copycat Games On The eShop: GTFO",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/nintendo-to-copycat-games-on-the-eshop-gtfo/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Nintendo has seemingly updated its content guidelines for developers with the aim of cracking down on copycat games on the eShop.",
    "title_ar": ""
   },
   "gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations": {
@@ -9417,6 +9417,17 @@
    "summary": "The KOTOR Remake is finally happened, but its story and characters are still relegated to the Star Wars Legends universe.",
    "title_ar": ""
   },
+  "ign.com/articles/star-wars-kotor-remake-will-have-mostly-real-time-combat-directors-confirm": {
+   "at": "2026-12-14T19:00:48.344633+00:00",
+   "title": "Star Wars: KOTOR Remake Will Have (Mostly) Real-Time Combat, Directors Confirm",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/star-wars-kotor-remake-will-have-mostly-real-time-combat-directors-confirm",
+   "score": 0,
+   "sources": 1,
+   "summary": "Even if you only begin at 2003's Star Wars: Knights of the Old Republic, it's fascinating to look back on the evolution of the combat system in BioWare's role-playing games.",
+   "title_ar": ""
+  },
   "ign.com/articles/sword-fairy-the-twin-blades-coming-to-playstation-and-pc-in-2027": {
    "at": "2026-12-11T06:00:43.944846+00:00",
    "title": "Sword & Fairy: The Twin Blades Coming to PlayStation and PC in 2027",
@@ -10605,17 +10616,6 @@
    "summary": "Trails of vehicular destruction tell their own stories",
    "title_ar": ""
   },
-  "kotaku.com/elder-scrolls-6-cancer-patient-play-early-bethesda-todd-howard-2001005571": {
-   "at": "2026-12-07T18:45:38.668130+00:00",
-   "title": "Cancer Patient Worries He Won’t Get To Play Elder Scrolls VI: Sentinel, So Bethesda Lets Him Play It Early",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/elder-scrolls-6-cancer-patient-play-early-bethesda-todd-howard-2001005571",
-   "score": 0,
-   "sources": 1,
-   "summary": "‘I just want to live as happily as I can and video gaming is how I do that’",
-   "title_ar": ""
-  },
   "kotaku.com/escape-from-tarkov-offline-servers-down-indefinite-battlestate-extraction-shooter-2001008487": {
    "at": "2026-12-14T12:45:38.841903+00:00",
    "title": "Escape From Tarkov Has Been Offline For Almost A Day, With Downtime ‘Extended Indefinitely’",
@@ -10977,6 +10977,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Indie studio House House has pulled its popular games from the platform",
+   "title_ar": ""
+  },
+  "kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525": {
+   "at": "2026-12-14T19:00:48.344633+00:00",
+   "title": "Nintendo Makes A Big Move In Its Ongoing War With eShop Slop",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525",
+   "score": 0,
+   "sources": 1,
+   "summary": "New guidelines are seemingly designed to stop asset flips and low-effort garbage from flooding the Switch 2's store",
    "title_ar": ""
   },
   "kotaku.com/nobody-got-permission-from-sega-to-put-ugly-sonic-in-the-chip-n-dale-movie-every-single-sentence-he-says-has-to-be-something-the-real-sonic-would-never-say-2001005587": {
@@ -14510,17 +14521,6 @@
    "summary": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours.",
    "title_ar": "Claude يساعد باحثاً في اكتشاف مرشح لكوكب قزم مخفٍ للعيان في البيانات العامة"
   },
-  "the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks": {
-   "at": "2026-12-07T19:00:43.053455+00:00",
-   "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
-   "score": 0,
-   "sources": 1,
-   "summary": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR).",
-   "title_ar": ""
-  },
   "the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control": {
    "at": "2026-12-14T16:15:41.639340+00:00",
    "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
@@ -14574,6 +14574,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files.",
+   "title_ar": ""
+  },
+  "the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant": {
+   "at": "2026-12-14T19:00:48.344633+00:00",
+   "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google is turning Gemini into an everyday assistant that can act on its own.",
    "title_ar": ""
   },
   "the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes": {
@@ -15146,6 +15157,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The big Android Auto redesign that Google first teased in May is finally starting to roll out.",
+   "title_ar": ""
+  },
+  "theverge.com/tech/1055610/apple-ios-27-3-update-availability": {
+   "at": "2026-12-14T19:00:48.344633+00:00",
+   "title": "Apple’s iOS 27.3 update expands Siri AI",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones.",
    "title_ar": ""
   },
   "theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview": {
@@ -16152,7 +16174,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-14T18:15:32.580282+00:00",
-  "Anime": "2026-12-14T18:00:46.559142+00:00",
+  "Anime": "2026-12-14T19:00:48.344633+00:00",
   "Games": "2026-12-14T18:45:33.071807+00:00",
   "Tech": "2026-12-14T18:30:44.448768+00:00"
  },
