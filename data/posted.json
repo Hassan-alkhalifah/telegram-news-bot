@@ -13421,17 +13421,6 @@
    "summary": "Getting Twin Peaks vibes from this.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/ubisoft-even-supporting-its-rayman-ps5-remake-with-new-content": {
-   "at": "2026-12-07T12:15:31.521403+00:00",
-   "title": "Ubisoft Even Supporting Its Rayman PS5 Remake with New Content",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.pushsquare.com/news/2026/12/ubisoft-even-supporting-its-rayman-ps5-remake-with-new-content",
-   "score": 2,
-   "sources": 1,
-   "summary": "New levels, costumes, and updates to come.",
-   "title_ar": "Ubisoft تدعم حتى نسخة الألعاب القادمة Rayman PS5 Remake بمحتوى جديد"
-  },
   "pushsquare.com/news/2026/12/until-dawn-2-gives-us-a-glimpse-of-its-ps5-horrors-in-latest-reveal": {
    "at": "2026-12-11T05:30:39.016896+00:00",
    "title": "Until Dawn 2 Gives Us a Glimpse of Its PS5 Horrors in Latest Reveal",
@@ -14906,17 +14895,6 @@
    "summary": "The big Android Auto redesign that Google first teased in May is finally starting to roll out.",
    "title_ar": ""
   },
-  "theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger": {
-   "at": "2026-12-07T12:15:31.521403+00:00",
-   "title": "Tesla and SpaceX give up on their mega merger",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/transportation/1051133/tesla-and-spacex-give-up-on-their-mega-merger",
-   "score": 1,
-   "sources": 1,
-   "summary": "Tesla and SpaceX have ended talks on a possible merger, leaving Elon Musk's two companies separate for now.",
-   "title_ar": "Tesla و SpaceX تتخليان عن اندماجهما الضخم"
-  },
   "theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict": {
    "at": "2026-12-07T16:15:28.653327+00:00",
    "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
@@ -15004,6 +14982,17 @@
    "sources": 1,
    "summary": "Open-IOV-RS, a Rust fork of Open-IOV, lets four VMs share one GeForce RTX 3090 with stock Nvidia drivers and no vGPU license.",
    "title_ar": "مشروع مفتوح المصدر يقسم بطاقة GeForce RTX 3090 واحدة بين أربعة أجهزة افتراضية بدون ترخيص vGPU من Nvidia"
+  },
+  "tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team": {
+   "at": "2026-12-14T12:30:38.533016+00:00",
+   "title": "Sapphire Japan warns that AMD Radeon graphics card prices will get another hike soon",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpus/sapphire-japan-warns-that-amd-radeon-graphics-card-prices-will-get-another-hike-soon-dont-wait-too-long-recommends-the-firms-social-media-team",
+   "score": 1,
+   "sources": 1,
+   "summary": "Sapphire Japan has dropped a heavy hint to suggest that its Radeon graphics card prices are set to rise again soon.",
+   "title_ar": "Sapphire Japan تحذر من أن أسعار بطاقات الرسوميات AMD Radeon ستشهد زيادة أخرى قريباً"
   },
   "tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser": {
    "at": "2026-12-13T11:45:27.508188+00:00",
@@ -15610,6 +15599,17 @@
    "summary": "Before Conker's Bad Fur Day, Rare was working on a more family-friendly platformer",
    "title_ar": "مؤسس شركة Rare المشارك Tim Stamper يشارك ساعة من اللعب من لعبة Twelve Tales: Conker 64 الملغاة"
   },
+  "videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events": {
+   "at": "2026-12-14T12:30:38.533016+00:00",
+   "title": "Sega is asking fans to vote for its 10 ‘Selected Titles’ for 2027, to decide which classic IPs get new merch and events",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events/",
+   "score": 0,
+   "sources": 1,
+   "summary": "2026's Selected Titles included Out Run, Streets of Rage and Nights",
+   "title_ar": ""
+  },
   "videogameschronicle.com/news/shinji-mikamis-studio-unbound-and-shift-up-announce-three-new-games-at-the-game-awards": {
    "at": "2026-12-11T02:30:36.168489+00:00",
    "title": "Shinji Mikami’s studio Unbound and Shift Up announce three new games at The Game Awards",
@@ -15890,7 +15890,7 @@
   "AI": "2026-12-14T11:30:43.941524+00:00",
   "Anime": "2026-12-14T09:30:54.321598+00:00",
   "Games": "2026-12-14T12:00:47.662366+00:00",
-  "Tech": "2026-12-14T11:45:38.142167+00:00"
+  "Tech": "2026-12-14T12:30:38.533016+00:00"
  },
  "digest_day": "2026-12-13",
  "weekly_day": "2026-12-11"
