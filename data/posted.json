@@ -573,6 +573,17 @@
    "summary": "The Android Auto redesign is here in beta , but you might lose one thing in this first release, as the weather card has vanished. more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/14/gemini-live-agentic-google-messages": {
+   "at": "2026-12-14T17:15:32.269312+00:00",
+   "title": "Gemini agent will soon get Google Messages access as Gemini Live goes agentic",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Besides the Gemini agent , Google is announcing agentic capabilities for Gemini Live on Android and iOS today. more…",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing": {
    "at": "2026-12-07T21:45:29.547274+00:00",
    "title": "Apple launches new way to buy iPhone with ‘Managed Financing’",
@@ -737,17 +748,6 @@
    "sources": 1,
    "summary": "Meta is bringing its Muse personal AI agent to the European Union today.",
    "title_ar": ""
-  },
-  "9to5mac.com/2026/12/07/next-years-iphone-pro-adding-titanium-with-two-benefits-per-leak": {
-   "at": "2026-12-07T17:15:31.924463+00:00",
-   "title": "Next year’s iPhone Pro adding titanium with two benefits, per leak",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/07/next-years-iphone-pro-adding-titanium-with-two-benefits-per-leak/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Rumors indicate next year’s iPhone Pro models will incorporate titanium into the special 20th anniversary design, and a new leak reveals two key benefits. more…",
-   "title_ar": "التسريبات تشير إلى أن آيفون Pro العام القادم سيضيف التيتانيوم بميزتين"
   },
   "9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac": {
    "at": "2026-12-08T01:15:27.220408+00:00",
@@ -6546,17 +6546,6 @@
    "summary": "One of the big reveals at The Game Awards was that Lady Gaga, Travis Fimmel, and Matthew Lewis have roles in the highly anticipated role-playing game The Witcher 4 .",
    "title_ar": ""
   },
-  "gamespot.com/articles/why-this-totally-unrealistic-gta-6-feature-is-in-the-game": {
-   "at": "2026-12-07T17:15:31.924463+00:00",
-   "title": "Why This Totally Unrealistic GTA 6 Feature Is In The Game",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/why-this-totally-unrealistic-gta-6-feature-is-in-the-game/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The attention to detail in Rockstar's Grand Theft Auto 6 is, in many instances, frankly absurd--but the game also takes some creative liberties in areas.",
-   "title_ar": ""
-  },
   "gamespot.com/articles/wow-a-save-mass-effect-at-the-game-awards": {
    "at": "2026-12-11T05:45:29.501989+00:00",
    "title": "Wow, A “Save Mass Effect” At The Game Awards",
@@ -11023,6 +11012,17 @@
    "summary": "Miles’ greatest foe will be himself in the third Spider-Verse movie",
    "title_ar": ""
   },
+  "kotaku.com/star-wars-knights-of-the-old-republic-dev-on-genai-we-love-droids-but-we-dont-use-ai-2001008523": {
+   "at": "2026-12-14T17:15:32.269312+00:00",
+   "title": "Star Wars: Knights Of The Old Republic Dev On GenAI: ‘We Love Droids, But We Don’t Use AI’",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/star-wars-knights-of-the-old-republic-dev-on-genai-we-love-droids-but-we-dont-use-ai-2001008523",
+   "score": 0,
+   "sources": 1,
+   "summary": "Game director says that extends to coding as well",
+   "title_ar": ""
+  },
   "kotaku.com/star-wars-knights-of-the-old-republic-remake-looks-incredible-after-seemingly-resurfacing-in-leaked-trailer-ahead-of-the-game-awards-2001007030": {
    "at": "2026-12-10T13:30:39.123062+00:00",
    "title": "Star Wars: Knights Of The Old Republic Remake Looks Incredible After Seemingly Resurfacing In Leaked Trailer Ahead Of The Game Awards",
@@ -14268,6 +14268,17 @@
    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
    "title_ar": "في العام القادم، قد تطلق Apple نظارات ذكية والكثير من هواتف iPhone"
   },
+  "techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct": {
+   "at": "2026-12-14T17:15:32.269312+00:00",
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library": {
    "at": "2026-12-14T16:30:40.071547+00:00",
    "title": "This iPhone app recreates the iPod — and turns the Duo into an iTunes library",
@@ -15698,6 +15709,17 @@
    "summary": "Square Enix says the game will be released in late 2027",
    "title_ar": ""
   },
+  "videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game": {
+   "at": "2026-12-14T17:15:32.269312+00:00",
+   "title": "Larian sets Divinity gameplay reveal, says it ‘makes Baldur’s Gate 3 look like a linear game’",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
+   "score": 0,
+   "sources": 1,
+   "summary": "90 minutes of Divinity gameplay will be shown at PAX East",
+   "title_ar": ""
+  },
   "videogameschronicle.com/news/playstations-game-of-the-year-winner-is-coming-to-playstation-plus": {
    "at": "2026-12-09T16:45:29.247911+00:00",
    "title": "PlayStation’s Game of the Year winner is coming to PlayStation Plus",
@@ -15929,6 +15951,17 @@
    "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing.",
    "title_ar": "باحث سابق في Anthropic يريد إصلاح اختبارات الأمان المعطلة في الذكاء الاصطناعي"
   },
+  "wired.com/story/google-takes-on-metas-muse-with-gemini-agent": {
+   "at": "2026-12-14T17:15:32.269312+00:00",
+   "title": "Google Takes on Meta’s Muse With Gemini Agent",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+   "score": 5,
+   "sources": 3,
+   "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+   "title_ar": "Google تنافس Muse من Meta بواسطة Gemini Agent"
+  },
   "wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort": {
    "at": "2026-12-09T01:15:25.685155+00:00",
    "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
@@ -16008,7 +16041,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-14T16:15:41.639340+00:00",
+  "AI": "2026-12-14T17:15:32.269312+00:00",
   "Anime": "2026-12-14T17:00:59.800131+00:00",
   "Games": "2026-12-14T16:45:31.076581+00:00",
   "Tech": "2026-12-14T16:30:40.071547+00:00"
