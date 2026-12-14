@@ -1684,6 +1684,17 @@
    "summary": "Apple has released its full lineup of 27.3 software updates, including HomePod 27.3 and visionOS 27.3.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/14/in-scotus-reply-apple-argues-epic-injunction-never-barred-its-27-commission": {
+   "at": "2026-12-14T23:45:42.757586+00:00",
+   "title": "In SCOTUS reply, Apple argues Epic injunction never barred its 27% commission",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/14/in-scotus-reply-apple-argues-epic-injunction-never-barred-its-27-commission/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple today filed its reply brief with the Supreme Court as part of its attempt to overturn a civil contempt ruling in its fight against Epic Games.",
+   "title_ar": "في ردها أمام المحكمة العليا، Apple تدعي أن أمر Epic القضائي لم يحظر قط عمولتها البالغة 27 بالمئة"
+  },
   "9to5mac.com/2026/12/14/ios-27-3-gives-shortcuts-app-these-new-and-improved-features": {
    "at": "2026-12-14T20:45:34.470267+00:00",
    "title": "iOS 27.3 gives Shortcuts app these new and improved features",
@@ -9230,17 +9241,6 @@
    "summary": "Forza Horizon 6: Racers Paradise features three new Time Attack circuits and the largest map for a Forza expansion to date.",
    "title_ar": ""
   },
-  "ign.com/articles/nvidia-board-sued-by-investor-for-rehiring-jensen-huang-as-ceo": {
-   "at": "2026-12-07T23:45:29.206093+00:00",
-   "title": "Nvidia Board Sued by Investor for Rehiring Jensen Huang as CEO",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/nvidia-board-sued-by-investor-for-rehiring-jensen-huang-as-ceo",
-   "score": 3,
-   "sources": 2,
-   "summary": "Nvidia re-hired CEO Jensen Huang after he resigned amid a scandal involving multiple affairs and export controls.",
-   "title_ar": "مستثمر يقاضي مجلس إدارة Nvidia بسبب إعادة تعيين Jensen Huang رئيساً تنفيذياً"
-  },
   "ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026": {
    "at": "2026-12-11T06:00:43.944846+00:00",
    "title": "‘People Still Want Great Single-Player Experiences’ Says Rockstar’s Rob Nelson as GTA 6 Wins GOTY at The Game Awards 2026",
@@ -15401,17 +15401,6 @@
    "summary": "The sophisticated North Korean hacking operation has some curious operational security lapses.",
    "title_ar": "قراصنة مقابلات العمل الوهمية من كوريا الشمالية يتركون قاعدة بيانات لبرامج تسجيل ضربات مفاتيح مكشوفة - باحثو أمان يكتشفون مستودع GitHub يحتوي على الكود المصدري كاشفاً كيف كانت تعمل العملية."
   },
-  "tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges": {
-   "at": "2026-12-07T23:45:29.206093+00:00",
-   "title": "Investor reportedly sues Nvidia over Jensen Huang’s reinstatement, claiming he lied to the board for a year",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges",
-   "score": 0,
-   "sources": 1,
-   "summary": "An investor has filed a complaint against Nvidia's board, claiming they acted under pressure from the Trump administration and Jensen Huang's own wishes.",
-   "title_ar": ""
-  },
   "tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp": {
    "at": "2026-12-12T11:15:32.511433+00:00",
    "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
@@ -16143,7 +16132,7 @@
   "AI": "2026-12-14T23:15:37.678074+00:00",
   "Anime": "2026-12-14T22:30:41.125475+00:00",
   "Games": "2026-12-14T23:30:46.574706+00:00",
-  "Tech": "2026-12-14T23:00:45.443048+00:00"
+  "Tech": "2026-12-14T23:45:42.757586+00:00"
  },
  "digest_day": "2026-12-14",
  "weekly_day": "2026-12-11"
