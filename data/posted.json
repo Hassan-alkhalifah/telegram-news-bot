@@ -8086,17 +8086,6 @@
    "summary": "Last week, Apple announced the winners of its 2026 App Store Awards, and now the company has shared which apps and games were downloaded the most by iPhone and iPad users in 2026.",
    "title_ar": ""
   },
-  "gsmarena.com/this_is_when_the_oneplus_pad_go_2r_is_launching_in_india-news-75796.php": {
-   "at": "2026-12-07T11:15:27.490348+00:00",
-   "title": "OnePlus Pad Go 2r launch date confirmed",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/this_is_when_the_oneplus_pad_go_2r_is_launching_in_india-news-75796.php",
-   "score": 2,
-   "sources": 1,
-   "summary": "After recently appearing on Google Play Console and Geekbench, the OnePlus Pad Go 2r has now been officially confirmed by the company.",
-   "title_ar": "التأكيد على موعد إطلاق جهاز OnePlus Pad Go 2r"
-  },
   "gsmarena.com/tmobile_brings_back_early_upgrades_for_tmix_plans_with_a_catch-news-75854.php": {
    "at": "2026-12-10T22:15:35.231405+00:00",
    "title": "T-Mobile brings back early upgrades for T-Mix plans, with a catch",
@@ -14972,6 +14961,17 @@
    "summary": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks cover in the Geekbench public benchmark database, going head-to-head with AMD's existing Ryzen 9…",
    "title_ar": "ظهور أول شريحة مخصصة للألعاب من Intel مع ذاكرة تخزين مؤقت ضخمة من المستوى الثالث L3 في نتائج Geekbench المبكرة لتتحدى منافسة AMD بتقنية X3D"
   },
+  "tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare": {
+   "at": "2026-12-14T11:15:31.436512+00:00",
+   "title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
+   "score": 1,
+   "sources": 1,
+   "summary": "Kamil Skowron’s open-source VRAMShare lets Nvidia and AMD Radeon GPUs in one Linux PC share VRAM directly, skipping system RAM.",
+   "title_ar": "برنامج مفتوح المصدر من مطور يتيح لبطاقات Nvidia و AMD الرسومية مشاركة الذاكرة العشوائية للرسومات (VRAM) مباشرة في حاسوب واحد"
+  },
   "tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance": {
    "at": "2026-12-14T10:15:31.935184+00:00",
    "title": "Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia’s vGPU license",
@@ -15879,7 +15879,7 @@
   "AI": "2026-12-13T22:00:47.373484+00:00",
   "Anime": "2026-12-14T09:30:54.321598+00:00",
   "Games": "2026-12-14T09:00:49.014762+00:00",
-  "Tech": "2026-12-14T10:15:31.935184+00:00"
+  "Tech": "2026-12-14T11:15:31.436512+00:00"
  },
  "digest_day": "2026-12-13",
  "weekly_day": "2026-12-11"
