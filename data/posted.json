@@ -6744,6 +6744,17 @@
    "summary": "Publisher Bandai Namco and developer Media.Vision have released the story trailer for Digimon Story: Time …",
    "title_ar": "توسعة Digimon Story: Time Stranger بعنوان 'A Hero’s Eternal Legacy' - عرض القصة"
   },
+  "gematsu.com/2026/12/divinity-gameplay-reveal-set-for-pax-east-2027": {
+   "at": "2026-12-14T14:45:34.622768+00:00",
+   "title": "Divinity gameplay reveal set for PAX East 2027",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gematsu.com/2026/12/divinity-gameplay-reveal-set-for-pax-east-2027",
+   "score": 3,
+   "sources": 2,
+   "summary": "Larian Studios will reveal over an hour of live Divinity gameplay at PAX East 2027 …",
+   "title_ar": "الكشف عن أسلوب لعب لعبة Divinity في معرض PAX East 2027"
+  },
   "gematsu.com/2026/12/dungeons-of-dusk-launches-in-early-access-for-pc-in-february-2027": {
    "at": "2026-12-10T21:15:31.498448+00:00",
    "title": "Dungeons of DUSK launches in Early Access for PC in February 2027",
@@ -9692,6 +9703,17 @@
    "summary": "The minimum, recommended, and ultra PC specs for Final Fantasy 7 Revelation has been revealed ahead of its April launch.",
    "title_ar": ""
   },
+  "insider-gaming.com/first-divinity-gameplay-look-coming-april-2027": {
+   "at": "2026-12-14T14:45:34.622768+00:00",
+   "title": "First Divinity Gameplay Look Coming April 2027",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/first-divinity-gameplay-look-coming-april-2027/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A date has been given for when fans can expect to see the first glimpse of Divinity gameplay, with over an hour planned for the reveal.",
+   "title_ar": ""
+  },
   "insider-gaming.com/free-pokemon-pokopia-dlc-stream-pack-released": {
    "at": "2026-12-10T20:45:29.065395+00:00",
    "title": "Free Pokémon Pokopia DLC Stream Pack Released",
@@ -10385,6 +10407,17 @@
    "summary": "Is Sandfall Interactive hinting toward something new for the breakout RPG?",
    "title_ar": ""
   },
+  "kotaku.com/driving-in-gta-6-2001008502": {
+   "at": "2026-12-14T14:45:34.622768+00:00",
+   "title": "Driving In GTA 6",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/driving-in-gta-6-2001008502",
+   "score": 0,
+   "sources": 1,
+   "summary": "Trails of vehicular destruction tell their own stories",
+   "title_ar": ""
+  },
   "kotaku.com/elder-scrolls-6-cancer-patient-play-early-bethesda-todd-howard-2001005571": {
    "at": "2026-12-07T18:45:38.668130+00:00",
    "title": "Cancer Patient Worries He Won’t Get To Play Elder Scrolls VI: Sentinel, So Bethesda Lets Him Play It Early",
@@ -10471,17 +10504,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Plus, the game's director explains the decade-long silence between the game's announcement and today's Game Awards showing",
-   "title_ar": ""
-  },
-  "kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514": {
-   "at": "2026-12-07T14:45:26.766607+00:00",
-   "title": "As New Fortnite Skins Slammed With AI Accusations, Tim Sweeney Says Tough Sh*t",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/fortnite-skins-ai-shakira-drake-tim-sweeney-epic-games-thor-event-2001005514",
-   "score": 0,
-   "sources": 1,
-   "summary": "'Epic is all in on AI' said the boss in response to the suggestion it might not be helping",
    "title_ar": ""
   },
   "kotaku.com/four-years-after-it-was-announced-ken-levines-judas-finally-has-a-release-date-2001007371": {
@@ -13509,17 +13531,6 @@
    "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
    "title_ar": "شركة Blue Origin التابعة لـ Bezos تجمع 10 مليارات دولار من نخبة شركات وادي السيلكون وول ستريت"
   },
-  "techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version": {
-   "at": "2026-12-07T14:45:26.766607+00:00",
-   "title": "Cohere updates its open-source transcription model, launches a nano version",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
-   "title_ar": "Cohere تحدث نموذج التنسوخ مفتوح المصدر الخاص بها وتطلق نسخة nano"
-  },
   "techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses": {
    "at": "2026-12-07T20:00:40.447437+00:00",
    "title": "DoorDash data breach leaks over 273M users’ addresses",
@@ -15878,7 +15889,7 @@
  "topic_last_posted": {
   "AI": "2026-12-14T14:30:43.865723+00:00",
   "Anime": "2026-12-14T09:30:54.321598+00:00",
-  "Games": "2026-12-14T12:00:47.662366+00:00",
+  "Games": "2026-12-14T14:45:34.622768+00:00",
   "Tech": "2026-12-14T14:30:43.865723+00:00"
  },
  "digest_day": "2026-12-13",
