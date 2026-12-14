@@ -2597,17 +2597,6 @@
    "summary": "Iori Noguchi, Asuna Tomari, Aimi Ozawa join cast; Mori Calliope performs ending song \"revive\"",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-12-07/mapollo-3-launches-new-romantic-comedy-manga-on-december-14/.244562": {
-   "at": "2026-12-07T22:15:26.290077+00:00",
-   "title": "Mapollo 3 Launches New Romantic Comedy Manga on December 14",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-07/mapollo-3-launches-new-romantic-comedy-manga-on-december-14/.244562",
-   "score": 1,
-   "sources": 1,
-   "summary": "Series to debut on Shonen Jump+",
-   "title_ar": "Mapollo 3 يطلق مانغا كوميديا رومانسية جديدة في 14 ديسمبر"
-  },
   "animenewsnetwork.com/news/2026-12-07/maya-miyazaki-not-a-serious-relationship-manga-gets-live-action-series/.244571": {
    "at": "2026-12-08T01:45:28.693668+00:00",
    "title": "Maya Miyazaki's Not a Serious Relationship Manga Gets Live-Action Series",
@@ -9868,17 +9857,6 @@
    "summary": "In an interview released after The Game Awards, CD Projekt Red shared that the trailer that was displayed was made in-game.",
    "title_ar": ""
   },
-  "insider-gaming.com/ea-deletes-ai-iron-man-info": {
-   "at": "2026-12-07T22:15:26.290077+00:00",
-   "title": "EA Discloses AI Use in Iron Man, Then Deletes It",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/ea-deletes-ai-iron-man-info/",
-   "score": 0,
-   "sources": 1,
-   "summary": "In an odd series of events, EA disclosed AI usage in the Steam page for the upcoming Iron Man game, but then deleted the information.",
-   "title_ar": ""
-  },
   "insider-gaming.com/exclusive-injustice-3-story-synopsis-reveals-first-game-details": {
    "at": "2026-12-09T11:00:44.032608+00:00",
    "title": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details",
@@ -15236,6 +15214,17 @@
    "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the…",
    "title_ar": ""
   },
+  "theverge.com/tech/1055733/google-gemini-ai-agent": {
+   "at": "2026-12-14T22:15:32.032677+00:00",
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse.",
+   "title_ar": "الذكاء الاصطناعي Gemini يحصل على تحديث وكيل مشابه لـ Muse"
+  },
   "theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview": {
    "at": "2026-12-14T18:15:32.580282+00:00",
    "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
@@ -16228,7 +16217,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-14T21:30:38.098101+00:00",
+  "AI": "2026-12-14T22:15:32.032677+00:00",
   "Anime": "2026-12-14T21:00:48.269879+00:00",
   "Games": "2026-12-14T21:45:29.051093+00:00",
   "Tech": "2026-12-14T22:00:52.002260+00:00"
