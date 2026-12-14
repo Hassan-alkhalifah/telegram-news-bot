@@ -595,28 +595,6 @@
    "summary": "Apple is reportedly reaching out to owners of the new MacBook Pro with PROLED XDR Display following complaints of eye strain and other symptoms experienced while using the device.",
    "title_ar": "تقرير: شركة Apple تبحث شكاوى عدم الراحة في العين بسبب حواسيب MacBook Pro المزودة بشاشات تعمل باللمس"
   },
-  "9to5mac.com/2026/12/07/apple-tv-has-best-drama-golden-globe-nominee-two-in-best-comedy": {
-   "at": "2026-12-07T21:00:43.357970+00:00",
-   "title": "Apple TV has ‘Best Drama’ Golden Globe nominee, two in ‘Best Comedy’",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/07/apple-tv-has-best-drama-golden-globe-nominee-two-in-best-comedy/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The 84th Annual Golden Globe Awards announced nominees today, and Apple TV scored 16 nominations total —including three series competing for the top awards of Best Drama and Best Musical or Comedy…",
-   "title_ar": ""
-  },
-  "9to5mac.com/2026/12/07/apple-watch-keeps-getting-smarter-with-six-popular-app-launches": {
-   "at": "2026-12-07T21:00:43.357970+00:00",
-   "title": "Apple Watch keeps getting smarter with six popular app launches",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/07/apple-watch-keeps-getting-smarter-with-six-popular-app-launches/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Since summer, Apple Watch ( currently on sale from $199) has picked up new ways to talk to AI assistants, capture meeting notes, and keep up with connections.",
-   "title_ar": "Apple Watch يزداد ذكاءً مع إطلاق 6 تطبيقات شهيرة"
-  },
   "9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse": {
    "at": "2026-12-07T21:30:37.631305+00:00",
    "title": "CarPlay’s growing AI app lineup now includes Muse",
@@ -3542,6 +3520,17 @@
    "sources": 1,
    "summary": "Band performed theme songs for Yu-Gi-Oh!",
    "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-manga-gets-6th-stage-play-in-april-2027/.244765": {
+   "at": "2026-12-14T21:00:48.269879+00:00",
+   "title": "Jujutsu Kaisen Manga Gets 6th Stage Play in April 2027",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-manga-gets-6th-stage-play-in-april-2027/.244765",
+   "score": 1,
+   "sources": 1,
+   "summary": "Sequel of \"Shibuya Incident\" arc stage play to run in Osaka, Tokyo",
+   "title_ar": "مانغا Jujutsu Kaisen تحصل على مسرحية سادسة في أبريل 2027"
   },
   "animenewsnetwork.com/news/2026-12-14/kocca-survey-reveals-72.7-percent-of-koreans-read-webtoons-at-least-once-a-week/.244768": {
    "at": "2026-12-14T19:00:48.344633+00:00",
@@ -10429,6 +10418,17 @@
    "summary": "During The Game Awards, Sword & Fairy: The Twin Blades was revealed and given a release date of May 28, 2027.",
    "title_ar": ""
   },
+  "insider-gaming.com/tarkov-back-online-after-outage-maintenance": {
+   "at": "2026-12-14T21:00:48.269879+00:00",
+   "title": "Escape from Tarkov Comes Back Online Quietly After 28-Hour Outage",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/tarkov-back-online-after-outage-maintenance/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Escape from Tarkov seems to have quietly come back online after more than a day of maintenance, but Battlestate has yet to confirm.",
+   "title_ar": ""
+  },
   "insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate": {
    "at": "2026-12-14T11:45:38.142167+00:00",
    "title": "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation (UPDATED)",
@@ -10900,17 +10900,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Artwork of NetherRealm's worst kept secret—featuring Batman, Batwoman and Superman—has leaked",
-   "title_ar": ""
-  },
-  "kotaku.com/iron-mans-steam-page-has-nuked-its-gen-ai-disclosure-2001005584": {
-   "at": "2026-12-07T21:00:43.357970+00:00",
-   "title": "Iron Man’s Steam Page Has Nuked Its Gen-AI Disclosure",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/iron-mans-steam-page-has-nuked-its-gen-ai-disclosure-2001005584",
-   "score": 0,
-   "sources": 1,
-   "summary": "Jarvis, what the hell is going on?",
    "title_ar": ""
   },
   "kotaku.com/jennifer-hale-kotor-ben-starr-alex-wilton-regan-smash-lightsaber-2001008514": {
@@ -16207,7 +16196,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-14T20:45:34.470267+00:00",
-  "Anime": "2026-12-14T20:00:52.469566+00:00",
+  "Anime": "2026-12-14T21:00:48.269879+00:00",
   "Games": "2026-12-14T20:30:48.256284+00:00",
   "Tech": "2026-12-14T20:15:32.885250+00:00"
  },
