@@ -562,17 +562,6 @@
    "summary": "Besides the Gemini agent , Google is announcing agentic capabilities for Gemini Live on Android and iOS today. more…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints": {
-   "at": "2026-12-08T04:45:26.813751+00:00",
-   "title": "Apple reportedly looking into touchscreen MacBook Pro eye discomfort complaints",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple is reportedly reaching out to owners of the new MacBook Pro with PROLED XDR Display following complaints of eye strain and other symptoms experienced while using the device.",
-   "title_ar": "تقرير: شركة Apple تبحث شكاوى عدم الراحة في العين بسبب حواسيب MacBook Pro المزودة بشاشات تعمل باللمس"
-  },
   "9to5mac.com/2026/12/08/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store-more": {
    "at": "2026-12-09T01:15:25.685155+00:00",
    "title": "Apple confirms ongoing outage affecting Apple TV, Apple Music, App Store, more",
@@ -4278,17 +4267,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Three gods join the battle in “Godly Aid”",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/8/free-fire-daybreak-anime-main-cast-members": {
-   "at": "2026-12-08T04:30:39.397630+00:00",
-   "title": "Free Fire: Daybreak Anime Announces 3 Main Cast Members",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/8/free-fire-daybreak-anime-main-cast-members",
-   "score": 0,
-   "sources": 1,
-   "summary": "The anime streams free on YouTube worldwide starting April 2027",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/8/game-creator-screenwriter-jun-maeda-passes-away-at-51": {
@@ -8063,17 +8041,6 @@
    "sources": 1,
    "summary": "Samsung has been scaling back its smartphone production in recent months because of high memory prices, and a report from late October said the company would also make at least 10% fewer Galaxy A…",
    "title_ar": "سامسونگ تتقلص خطة إنتاج الهواتف الذكية لعام 2027 وسلسلة A الأكثر تضررًا"
-  },
-  "gsmarena.com/samsung_galaxy_a58_renders_leak-news-75808.php": {
-   "at": "2026-12-08T04:30:39.397630+00:00",
-   "title": "Samsung Galaxy A58 renders leak",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a58_renders_leak-news-75808.php",
-   "score": 2,
-   "sources": 1,
-   "summary": "Samsung launched the Galaxy A57 in March, and released it in April, and now it's working on its successor, the Galaxy A58.",
-   "title_ar": "تسريب صور تصميم Samsung Galaxy A58"
   },
   "gsmarena.com/samsung_galaxy_s26_defence_edition_features_price_sale_date-news-75830.php": {
    "at": "2026-12-09T15:45:27.852053+00:00",
@@ -14323,6 +14290,17 @@
    "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
    "title_ar": "Kara تجمع 8.2 مليون دولار لتبريد شرائح AI باستخدام الماس المزروع في المختبر"
   },
+  "techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams": {
+   "at": "2026-12-15T04:45:28.707537+00:00",
+   "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+   "title_ar": "تتحرى Microsoft عن عطل جديد يؤثر على خدمات Microsoft 365، بما في ذلك Teams"
+  },
   "techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use": {
    "at": "2026-12-14T19:45:33.029666+00:00",
    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
@@ -16099,7 +16077,7 @@
   "AI": "2026-12-14T23:15:37.678074+00:00",
   "Anime": "2026-12-15T04:15:31.368901+00:00",
   "Games": "2026-12-15T02:00:54.539597+00:00",
-  "Tech": "2026-12-15T04:30:38.906221+00:00"
+  "Tech": "2026-12-15T04:45:28.707537+00:00"
  },
  "digest_day": "2026-12-14",
  "weekly_day": "2026-12-11"
