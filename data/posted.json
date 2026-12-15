@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/07/december-2026-google-system-updates": {
-   "at": "2026-12-08T00:00:43.793573+00:00",
-   "title": "What’s new in Android’s December 2026 Google System Updates",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/07/december-2026-google-system-updates/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/07/google-pixel-6-updates-end": {
    "at": "2026-12-08T04:00:50.180815+00:00",
    "title": "Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates",
@@ -4587,17 +4576,6 @@
    "sources": 1,
    "summary": "Test your anime knowledge with our latest puzzle collection!",
    "title_ar": "أخبار Crunchyroll: ألغاز الإصدار 85: افتح البوابات واصنع التقاطع المرجعي"
-  },
-  "engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot": {
-   "at": "2026-12-08T00:00:43.793573+00:00",
-   "title": "You no longer need to brace yourself for a reboot after a Windows 11 update",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2335263/no-long-brace-yourself-for-windows-11-reboot/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Why does Windows 11 still force a reboot after major updates?",
-   "title_ar": "لم تعد بحاجة للاستعداد لإعادة التشغيل بعد تحديث لنظام Windows 11"
   },
   "engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone": {
    "at": "2026-12-08T03:15:28.720260+00:00",
@@ -13410,6 +13388,17 @@
    "summary": "New characters and weapons are here.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/new-spyro-ps5-has-received-a-mixed-reception-since-gameplay-reveal": {
+   "at": "2026-12-15T00:00:52.163613+00:00",
+   "title": "New Spyro PS5 Has Received a Mixed Reception Since Gameplay Reveal",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.pushsquare.com/news/2026/12/new-spyro-ps5-has-received-a-mixed-reception-since-gameplay-reveal",
+   "score": 2,
+   "sources": 1,
+   "summary": "Not my Spyro.",
+   "title_ar": "لعبة Spyro الجديدة على PS5 تحصل على استقبال متبادل منذ الكشف عن طريقة اللعب"
+  },
   "pushsquare.com/news/2026/12/path-of-exile-2s-1-0-release-reaches-ridiculous-player-count-across-ps5-and-other-platforms": {
    "at": "2026-12-14T14:15:33.695613+00:00",
    "title": "Path of Exile 2's 1.0 Release Reaches Ridiculous Player Count Across PS5 and Other Platforms",
@@ -16131,7 +16120,7 @@
  "topic_last_posted": {
   "AI": "2026-12-14T23:15:37.678074+00:00",
   "Anime": "2026-12-14T22:30:41.125475+00:00",
-  "Games": "2026-12-14T23:30:46.574706+00:00",
+  "Games": "2026-12-15T00:00:52.163613+00:00",
   "Tech": "2026-12-14T23:45:42.757586+00:00"
  },
  "digest_day": "2026-12-14",
