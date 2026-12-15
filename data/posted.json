@@ -5237,6 +5237,17 @@
    "summary": "Capcom dropped what may be The Game Awards 2026's first major surprise reveal: a new Dead Rising.",
    "title_ar": ""
   },
+  "eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai": {
+   "at": "2026-12-15T11:30:37.018941+00:00",
+   "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+   "score": 0,
+   "sources": 1,
+   "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling…",
+   "title_ar": ""
+  },
   "eurogamer.net/escape-from-tarkov-servers-down-indefinitely": {
    "at": "2026-12-14T11:30:43.941524+00:00",
    "title": "Escape from Tarkov still unplayable as sudden maintenance \"extended indefinitely\"",
@@ -5576,6 +5587,17 @@
    "score": 0,
    "sources": 1,
    "summary": "We finally have a release date for Spyro: A Realm Beyond.",
+   "title_ar": ""
+  },
+  "eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai": {
+   "at": "2026-12-15T11:30:37.018941+00:00",
+   "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
+   "score": 0,
+   "sources": 1,
+   "summary": "Developers of the upcoming Star Wars: Knights of The Old Republic Remake have said they're not using generative-AI in making the game, which includes art and asset-creation, and even extends to code.",
    "title_ar": ""
   },
   "eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots": {
@@ -11441,6 +11463,17 @@
    "summary": "Toei Animation opened an official website for a new television anime adaptation of the Digimon anime franchise, titled Digimon Ao no Akashii (Digimon Crest Azul) on Tuesday, revealing the main cast…",
    "title_ar": ""
   },
+  "myanimelist.net/news/75058237?_location=rss": {
+   "at": "2026-12-15T11:30:37.018941+00:00",
+   "title": "'Juuheisou-gata Joshikousei' Reveals Main Cast, Staff, Opening Theme, Promo, Spring 2027 Debut",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75058237?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "The official website for the television anime adaptation of illustrator neco's Juuheisou-gata Joshikousei (Heavily Armed High School Girls) multimedia franchise revealed main cast, additional staff…",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales": {
    "at": "2026-12-12T11:15:32.511433+00:00",
    "title": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
@@ -15115,6 +15148,17 @@
    "summary": "Recent research indicates that some AIs refuse to let things like human life get in the way of being able to complete their set tasks.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor": {
+   "at": "2026-12-15T11:30:37.018941+00:00",
+   "title": "China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
+   "score": 1,
+   "sources": 1,
+   "summary": "DeepSeek says V4.1-Flash-1214 was jointly trained on Nvidia and Huawei Ascend 950DT GPUs and adds computer use at the same price.",
+   "title_ar": "شركة DeepSeek الصينية تدرب ذكاءها الاصطناعي الأحدث على شرائح Ascend 950DT من Huawei إلى جانب وحدات معالجة الرسومات من Nvidia"
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3": {
    "at": "2026-12-13T12:15:33.967174+00:00",
    "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
@@ -15956,7 +16000,7 @@
   "AI": "2026-12-15T10:15:31.535772+00:00",
   "Anime": "2026-12-15T06:30:36.635292+00:00",
   "Games": "2026-12-15T11:15:36.719432+00:00",
-  "Tech": "2026-12-15T11:00:45.264410+00:00"
+  "Tech": "2026-12-15T11:30:37.018941+00:00"
  },
  "digest_day": "2026-12-14",
  "weekly_day": "2026-12-11"
