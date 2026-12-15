@@ -56,17 +56,6 @@
    "summary": "Gemini Notebook on Android has been redesigned with Neural Expressive to match the Gemini app, while Nano Banana 3 today brings a comics generator. more…",
    "title_ar": ""
   },
-  "9to5google.com/2026/12/08/motorola-razr-flex-gets-leaked-again-with-fast-charging-and-a-stylus-support": {
-   "at": "2026-12-08T16:30:37.362345+00:00",
-   "title": "Motorola Razr Flex gets leaked again with fast charging and stylus support",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/08/motorola-razr-flex-gets-leaked-again-with-fast-charging-and-a-stylus-support/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Chronic tech leaker Evan Blass just spilled the beans on Motorola’s upcoming wide foldable, and it packs a few pleasant...",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/08/nano-banana-3-launch": {
    "at": "2026-12-08T17:30:43.183655+00:00",
    "title": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor",
@@ -6709,17 +6698,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Publisher 2K has released a free “Legacy Edition” update for BioShock: The Collection, renaming it …",
-   "title_ar": ""
-  },
-  "gematsu.com/2026/12/cairn-coming-to-xbox-series-in-spring-2027": {
-   "at": "2026-12-08T16:30:37.362345+00:00",
-   "title": "Cairn coming to Xbox Series in spring 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/cairn-coming-to-xbox-series-in-spring-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Game Bakers will release survival climbing adventure game Cairn for Xbox Series and PC …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/camouflaj-returns-as-independent-studio": {
@@ -14752,6 +14730,17 @@
    "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the…",
    "title_ar": "OpenAI تدعي أن ChatGPT سيستخدم حاسوبك أسرع منك باستخدام Skydive"
   },
+  "theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch": {
+   "at": "2026-12-15T16:30:39.285492+00:00",
+   "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+   "score": 1,
+   "sources": 1,
+   "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini.",
+   "title_ar": "المدير التنفيذي السابق لشركة Microsoft جو بيلفيوري يعود بتطبيق ذكاء اصطناعي جديد"
+  },
   "theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal": {
    "at": "2026-12-09T03:30:38.893223+00:00",
    "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
@@ -15103,17 +15092,6 @@
    "sources": 1,
    "summary": "HP confirmed its EliteBook G3a will launch with a next-gen AMD CPU in the summer, finally putting a timeline for AMD's highly-anticipated Zen 6 rollout.",
    "title_ar": "HP تؤكد أن معالجات AMD Zen 6 المحمولة من الجيل القادم ستصل بحلول صيف العام القادم"
-  },
-  "tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release": {
-   "at": "2026-12-08T16:30:37.362345+00:00",
-   "title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release",
-   "score": 2,
-   "sources": 1,
-   "summary": "Intel's upcoming Core Ultra 9 4950K from the Nova Lake family has popped up on Geekbench, showing an NPU that's multiple times faster than Arrow Lake.",
-   "title_ar": "معالج Intel Core Ultra 9 4950K استعرض وحدة المعالجة العصبتية (NPU) الكبيرة الخاصة به في تسريب على Geekbench AI"
   },
   "tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu": {
    "at": "2026-12-15T02:30:45.080879+00:00",
@@ -16074,7 +16052,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-15T14:45:33.225523+00:00",
+  "AI": "2026-12-15T16:30:39.285492+00:00",
   "Anime": "2026-12-15T16:01:01.386246+00:00",
   "Games": "2026-12-15T15:00:50.116343+00:00",
   "Tech": "2026-12-15T16:15:39.563387+00:00"
