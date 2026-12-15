@@ -1794,6 +1794,17 @@
    "summary": "OpenAI is teasing a mysterious livestream announcement for today at 11 am PT.",
    "title_ar": "OpenAI تشوق لإعلان غامض تحت عنوان Skydive اليوم: \"اقفز للداخل\""
   },
+  "9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago": {
+   "at": "2026-12-15T03:15:41.105799+00:00",
+   "title": "Report: Apple’s enforcement of EU sanctions hits developers who left Russia years ago",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Ars Technica reports that several developers who left Russia years ago have had their Apple Developer accounts suspended as part of the company’s efforts to comply with new European Union sanctions.",
+   "title_ar": "تقرير: تطبيق Apple للعقوبات الأوروبية يضر بمطورين غادروا روسيا قبل سنوات"
+  },
   "9to5mac.com/2026/12/14/there-are-now-more-than-half-a-million-iphone-duo-ready-apps": {
    "at": "2026-12-15T02:30:45.080879+00:00",
    "title": "There are now more than half a million iPhone Duo-ready apps",
@@ -2342,17 +2353,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The Apothecary Diaries: The Late Lady’s Treasure anime movie has officially announced international release dates starting in March 2027.",
-   "title_ar": ""
-  },
-  "animecorner.me/the-apothecary-diaries-xiaolan-spin-off-manga-artist-draws-new-illustration-ahead-of-movie": {
-   "at": "2026-12-08T03:15:28.720260+00:00",
-   "title": "The Apothecary Diaries Xiaolan Spin-Off Manga Artist Draws New Illustration Ahead of Movie",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/the-apothecary-diaries-xiaolan-spin-off-manga-artist-draws-new-illustration-ahead-of-movie/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Apothecary Diaries: Xiaolan's Story artist Itsuki Nanao drew a special support illustration for The Apothecary Diaries: The Late Lady’s Treasure.",
    "title_ar": ""
   },
   "animecorner.me/the-cat-and-the-dragon-season-2-reveals-new-trailer-ending-song-additional-cast": {
@@ -4565,17 +4565,6 @@
    "sources": 1,
    "summary": "Test your anime knowledge with our latest puzzle collection!",
    "title_ar": "أخبار Crunchyroll: ألغاز الإصدار 85: افتح البوابات واصنع التقاطع المرجعي"
-  },
-  "engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone": {
-   "at": "2026-12-08T03:15:28.720260+00:00",
-   "title": "One WhatsApp setting could be slowly filling up your phone",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone/",
-   "score": 1,
-   "sources": 1,
-   "summary": "You really don't need all those memes your friends send you.",
-   "title_ar": "إعداد واحد في WhatsApp قد يمتلئ به هاتفك ببطء"
   },
   "engadget.com/2335613/improve-ipad-experience-doing-simple-things": {
    "at": "2026-12-09T01:45:29.044610+00:00",
@@ -16154,7 +16143,7 @@
   "AI": "2026-12-14T23:15:37.678074+00:00",
   "Anime": "2026-12-15T01:45:29.477331+00:00",
   "Games": "2026-12-15T02:00:54.539597+00:00",
-  "Tech": "2026-12-15T03:00:49.141944+00:00"
+  "Tech": "2026-12-15T03:15:41.105799+00:00"
  },
  "digest_day": "2026-12-14",
  "weekly_day": "2026-12-11"
