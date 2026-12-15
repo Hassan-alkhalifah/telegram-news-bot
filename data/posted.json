@@ -1816,6 +1816,17 @@
    "summary": "Apple today announced that the first Mac mini units assembled in its Houston, Texas facility have begun shipping and will be delivered to customers starting next week.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans": {
+   "at": "2026-12-15T22:00:45.563742+00:00",
+   "title": "Spotify expands Audiobooks+ with unlimited listening catalog, new plans",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans/",
+   "score": 0,
+   "sources": 1,
+   "summary": "After expanding access to audiobooks to 180 markets a few weeks ago, Spotify today announced a series of updates to its Audiobooks+ add-on, including new subscription options and a catalog of 10,000…",
+   "title_ar": ""
+  },
   "animecorner.me/a-reincarnated-witch-spells-doom-anime-adaptation-announced": {
    "at": "2026-12-11T13:00:47.089817+00:00",
    "title": "A Reincarnated Witch Spells Doom Anime Adaptation Announced",
@@ -5070,6 +5081,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The multiyear agreement lets the search giant display real-time summaries and short excerpts from the newspaper.",
+   "title_ar": ""
+  },
+  "engadget.com/2347301/you-can-now-edit-your-bluesky-posts": {
+   "at": "2026-12-15T22:00:45.563742+00:00",
+   "title": "You can now edit your Bluesky posts",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Images and videos can't be added to or removed from posts, but alt text can be edited.",
    "title_ar": ""
   },
   "eurogamer.net/007-first-light-5-million-copies-sold": {
@@ -14532,6 +14554,17 @@
    "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro…",
    "title_ar": "Lyria 4 من Google يُحدد بنية الأغنية قبل توليدها"
   },
+  "theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": {
+   "at": "2026-12-15T22:00:45.563742+00:00",
+   "title": "Gemini’s computer use is now free on Mac",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
+   "title_ar": ""
+  },
   "theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal": {
    "at": "2026-12-09T03:30:38.893223+00:00",
    "title": "Kai Cenat signs Amazon deal that spans Twitch and Prime Video",
@@ -14817,6 +14850,17 @@
    "sources": 2,
    "summary": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week.",
    "title_ar": "أبل تبدأ شحن أجهزة Mac Mini المجمعة في هيوستن"
+  },
+  "theverge.com/tech/1056900/bluesky-post-edit-button": {
+   "at": "2026-12-15T22:00:45.563742+00:00",
+   "title": "Bluesky gets an edit button",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+   "score": 2,
+   "sources": 2,
+   "summary": "Bluesky is now testing a way to edit posts.",
+   "title_ar": "تطبيق Bluesky يحصل على زر تعديل"
   },
   "theverge.com/tech/1056950/nyt-google-ai-licensing-deal": {
    "at": "2026-12-15T21:30:43.587997+00:00",
@@ -15780,7 +15824,7 @@
   "AI": "2026-12-15T21:30:43.587997+00:00",
   "Anime": "2026-12-15T18:30:37.889904+00:00",
   "Games": "2026-12-15T21:45:30.547790+00:00",
-  "Tech": "2026-12-15T21:15:34.745432+00:00"
+  "Tech": "2026-12-15T22:00:45.563742+00:00"
  },
  "digest_day": "2026-12-15",
  "weekly_day": "2026-12-11"
