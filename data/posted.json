@@ -12,17 +12,6 @@
    "summary": "The upcoming Android Auto redesign is clearly right around the corner, but it comes with a huge asterisk.",
    "title_ar": "أدوات Android Auto لن تعمل لعدم العديد من السائقين، وتتطلب نظام Android 17 أو أحدث"
   },
-  "9to5google.com/2026/12/08/batman-arkham-shadows-developer-returns-plus-20-more-announcements-from-the-vr-games-showcase": {
-   "at": "2026-12-08T21:00:42.914894+00:00",
-   "title": "Batman Arkham Shadow’s developer returns, plus 20 more announcements from the VR Games Showcase",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/08/batman-arkham-shadows-developer-returns-plus-20-more-announcements-from-the-vr-games-showcase/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The list includes names like Postal 2 VR, Guardians Planetfall, Hellsplit Labarinth, Two Point Hospital, FlatOut 4 VR, Gunman Contracts, Lumines Arise, and more. more…",
-   "title_ar": "عودة مطور لعبة Batman Arkham Shadow، بالإضافة إلى 20 إعلاناً آخر من مؤتمر VR Games Showcase"
-  },
   "9to5google.com/2026/12/08/samsung-galaxy-watch-8-44mm-is-down-to-207-in-this-electronics-liquidation-sale": {
    "at": "2026-12-09T05:00:45.258657+00:00",
    "title": "Samsung Galaxy Watch 8 44mm is down to $207 in this electronics liquidation sale",
@@ -1695,6 +1684,17 @@
    "summary": "iOS 27.3 launched this week with a pair of Apple Music upgrades , including the new Selfie Sing feature.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3": {
+   "at": "2026-12-15T21:00:46.050233+00:00",
+   "title": "iOS 27.3 gives Apple Notes a powerful new advantage",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3/",
+   "score": 0,
+   "sources": 1,
+   "summary": "There’s no shortage of note-taking apps on the App Store, but Apple Notes has long been my favorite, and in iOS 27.3 it gains a new advantage: extensive app controls via Siri AI. more…",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/15/apple-releases-beta-1-for-ipados-27-4-watchos-27-4-more": {
    "at": "2026-12-15T18:15:31.954244+00:00",
    "title": "Apple releases beta 1 for iPadOS 27.4, watchOS 27.4, more",
@@ -2529,28 +2529,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Game launches for Switch, PS4, PS5, PC with digital Switch 2 release on same day",
-   "title_ar": ""
-  },
-  "animenewsnetwork.com/news/2026-12-08/ghost-of-tsushima-legends-anime-reveals-teaser-trailer-new-cast-member/.244584": {
-   "at": "2026-12-08T21:00:42.914894+00:00",
-   "title": "Ghost of Tsushima: Legends Anime Reveals Teaser Trailer, New Cast Member",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-08/ghost-of-tsushima-legends-anime-reveals-teaser-trailer-new-cast-member/.244584",
-   "score": 0,
-   "sources": 1,
-   "summary": "Kappei Yamaguchi joins cast of 2028 anime",
-   "title_ar": ""
-  },
-  "animenewsnetwork.com/news/2026-12-08/godzilla-x-kong-supernova-film-unveils-teaser-trailer/.244605": {
-   "at": "2026-12-08T21:00:42.914894+00:00",
-   "title": "Godzilla x Kong: Supernova Film Unveils Teaser Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-08/godzilla-x-kong-supernova-film-unveils-teaser-trailer/.244605",
-   "score": 0,
-   "sources": 1,
-   "summary": "Film opens on March 26, 2027",
    "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-12-08/good-smile-company-partially-restores-account-logins-following-data-breach-of-online-store/.244566": {
@@ -5732,6 +5710,17 @@
    "summary": "Xbox employees feel less like they belong at the company and have less confidence in its leadership than they did earlier this year, according to the results of an internal Microsoft survey.",
    "title_ar": "تراجع ثقة موظفي Xbox بالقيادة وفقاً لاستطلاع داخلي مسرب"
   },
+  "gamespot.com/articles/a-new-halo-movie-is-on-the-way-but-its-not-what-you-think": {
+   "at": "2026-12-15T21:00:46.050233+00:00",
+   "title": "A New Halo Movie Is On The Way, But It’s Not What You Think",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/a-new-halo-movie-is-on-the-way-but-its-not-what-you-think/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A new Halo movie has been announced, but it's not the kind of movie that Peter Jackson tried to make decades ago .",
+   "title_ar": ""
+  },
   "gamespot.com/articles/a-wasteland-full-of-cats-puts-a-feline-spin-on-fallout": {
    "at": "2026-12-09T16:15:28.504124+00:00",
    "title": "A Wasteland Full Of Cats Puts A Feline Spin On Fallout",
@@ -5917,17 +5906,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The Unknown Journey is nearly at its end, with Final Fantasy 7 Revelation set to launch next year on PC and console.",
-   "title_ar": ""
-  },
-  "gamespot.com/articles/first-trailer-for-fallout-reality-show-has-30-people-competing-to-win-1-million": {
-   "at": "2026-12-08T20:45:30.811799+00:00",
-   "title": "First Trailer For Fallout Reality Show Has 30 People Competing To Win $1 Million",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/first-trailer-for-fallout-reality-show-has-30-people-competing-to-win-1-million/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Prime Video has released the first trailer for Fallout Shelter: The Experiment, an upcoming reality competition series where 30 people take part in various post-apocalyptic drills until one person…",
    "title_ar": ""
   },
   "gamespot.com/articles/god-bless-the-ring-tifa-is-bringing-ehrgeiz-back-in-street-fighter-6": {
@@ -9384,6 +9362,17 @@
    "summary": "We have finally received the first trailer for The Lord of the Rings: The Hunt for Gollum, revealing a first look at a young Aragorn, Gandalf, and more.",
    "title_ar": "إعلان The Lord of the Rings: The Hunt for Gollum يكشف عن النظرة الأولى لشخصيات Aragorn وGandalf الشابة والمزيد"
   },
+  "ign.com/articles/the-making-of-halo-gets-satirical-comedy-movie-starring-god-of-wars-lafur-darri-lafsson": {
+   "at": "2026-12-15T21:00:46.050233+00:00",
+   "title": "The Making of Halo Gets 'Satirical Comedy' Movie Starring God of War's Ólafur Darri Ólafsson",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/the-making-of-halo-gets-satirical-comedy-movie-starring-god-of-wars-lafur-darri-lafsson",
+   "score": 4,
+   "sources": 2,
+   "summary": "Halo is finally getting a feature film — well, sort of.",
+   "title_ar": "قصة صنع Halo تحول إلى فيلم كوميدي ساخر من بطولة Ólafur Darri Ólafsson نجم God of War"
+  },
   "ign.com/articles/the-simpsons-hit-run-remaster-announced-for-ps5-xbox-series-xs-nintendo-switch-2-and-pc": {
    "at": "2026-12-11T03:00:53.218165+00:00",
    "title": "The Simpsons: Hit & Run Remaster Announced for PS5, Xbox Series X|S, Nintendo Switch 2, and PC",
@@ -12816,17 +12805,6 @@
    "summary": "Big games included.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/amazons-new-fallout-show-is-the-most-un-fallout-the-franchise-has-ever-been": {
-   "at": "2026-12-08T20:45:30.811799+00:00",
-   "title": "Amazon's New Fallout Show Is the Most Un-Fallout the Franchise Has Ever Been",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/amazons-new-fallout-show-is-the-most-un-fallout-the-franchise-has-ever-been",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Experiment is an experiment.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/armored-core-prisoners-vigil-is-the-next-fromsoftware-game-on-ps5": {
    "at": "2026-12-11T03:41:38.356224+00:00",
    "title": "Armored Core: Prisoner's Vigil Is the Next FromSoftware Game on PS5",
@@ -13519,17 +13497,6 @@
    "sources": 1,
    "summary": "Ready or not, here I come.",
    "title_ar": ""
-  },
-  "techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption": {
-   "at": "2026-12-08T20:45:30.811799+00:00",
-   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-   "title_ar": "شركة Anthropic تحظر استخدام Claude للبحث عن الثغرات في التشفير واسع الانتشار"
   },
   "techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers": {
    "at": "2026-12-08T21:45:26.936823+00:00",
@@ -15944,7 +15911,7 @@
  "topic_last_posted": {
   "AI": "2026-12-15T20:45:30.245895+00:00",
   "Anime": "2026-12-15T18:30:37.889904+00:00",
-  "Games": "2026-12-15T20:15:30.844303+00:00",
+  "Games": "2026-12-15T21:00:46.050233+00:00",
   "Tech": "2026-12-15T20:30:45.630340+00:00"
  },
  "digest_day": "2026-12-15",
