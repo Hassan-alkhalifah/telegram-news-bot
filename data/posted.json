@@ -5622,17 +5622,6 @@
    "summary": "It looks like the Nintendo Switch 2 has been using some dedicated upscaling tech to make the games you play look and feel better.",
    "title_ar": "تقرير جديد يكشف على ما يبدو أن Nintendo تستخدم تقنية \"NDSR\" في جهاز Switch 2، وهي تقنية رفع دقة مشابهة لتقنية \"PSSR\" الرائعة في PlayStation 5"
   },
-  "eurogamer.net/overwatch-bethesda-fallout-collaboration": {
-   "at": "2026-12-08T00:45:28.096528+00:00",
-   "title": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
-   "score": 0,
-   "sources": 1,
-   "summary": "Overwatch is continuing its hot streak of unexpected collaborations, this time with an upcoming Fallout crossover that should be landing during the shooter's Season 6: Chasing Shadows.",
-   "title_ar": ""
-  },
   "eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam": {
    "at": "2026-12-14T10:15:31.935184+00:00",
    "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
@@ -8185,17 +8174,6 @@
    "summary": "Rising memory prices have already been pushing up the cost of building smartphones, and now mobile chipset prices are climbing as well.",
    "title_ar": "قد تستخدم Samsung شريحة Exynos بشكل أكبر مع ارتفاع أسعار شرائح Qualcomm و MediaTek"
   },
-  "gsmarena.com/samsung_now_has_to_pay_more_to_make_its_own_memory_chips-news-75806.php": {
-   "at": "2026-12-08T00:45:28.096528+00:00",
-   "title": "Samsung now has to pay more to make its own memory chips",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/samsung_now_has_to_pay_more_to_make_its_own_memory_chips-news-75806.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Surging memory prices have already made phones more expensive, and they've put smartphone shipments on course for a record drop this year.",
-   "title_ar": "سامسونغ باتت مجبرة على دفع تكاليف أعلى لإنتاج شرائح الذاكرة الخاصة بها"
-  },
   "gsmarena.com/samsung_one_ui_9_5_whatsapp_call_recording-news-75893.php": {
    "at": "2026-12-13T03:15:28.355437+00:00",
    "title": "Here's how Samsung One UI 9.5's WhatsApp voice call recording feature works",
@@ -9141,6 +9119,17 @@
    "sources": 3,
    "summary": "Magic: The Gathering has been going hard with its crossovers over the last few years, and now, Wizards of the Coast has finally announced the inevitable: Star Wars is coming to MTG.",
    "title_ar": "لعبة Magic the Gathering تحظى بعدة مجموعات من Star Wars بدءاً من عام 2027"
+  },
+  "ign.com/articles/mark-meer-hasnt-finished-mass-effect-trilogy": {
+   "at": "2026-12-15T00:45:43.979840+00:00",
+   "title": "Commander Shepard Voice Actor Mark Meer Never Finished the Mass Effect Trilogy Because All His Save Files Are at BioWare",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/mark-meer-hasnt-finished-mass-effect-trilogy",
+   "score": 2,
+   "sources": 2,
+   "summary": "Mark Meer is a huge Mass Effect fan, but he still hasn't beaten the third game.",
+   "title_ar": "مؤدي صوت Commander Shepard الممثل Mark Meer لم يننهِ ثلاثية Mass Effect قط لأن جميع ملفات حفظه موجودة لدى BioWare"
   },
   "ign.com/articles/marvels-nova-movie-finds-its-director-in-michael-waldron": {
    "at": "2026-12-09T01:00:45.781665+00:00",
@@ -11936,17 +11925,6 @@
    "summary": "Free update, graphics quality options, DLC and much more.",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/12/rayman-legends-retold-cheat-code-unlocks-hidden-anti-ai-message": {
-   "at": "2026-12-08T00:45:28.096528+00:00",
-   "title": "Rayman Legends Retold Cheat Code Unlocks \"Hidden Anti-AI\" Message",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-cheat-code-unlocks-hidden-anti-ai-message",
-   "score": 0,
-   "sources": 1,
-   "summary": "\"Devs are people, and without devs, there are no games\".",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2": {
    "at": "2026-12-09T11:00:44.032608+00:00",
    "title": "Report Sheds Light On Nintendo's 'NDSR' Upscaler For Switch 2",
@@ -12442,6 +12420,17 @@
    "summary": "Casey Hudson and Konrad Tomaszkiewicz both had nice things to say about the groundbreaking RPG giant closed by Electronic Arts earlier this year.",
    "title_ar": ""
   },
+  "pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare": {
+   "at": "2026-12-15T00:45:43.979840+00:00",
+   "title": "Mass Effect actor Mark Meer hasn't finished the series because he left his saves at BioWare: 'I will do a complete trilogy playthrough when I have 300 hours to spare'",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Meer also hasn't experienced the DLC because he 'didn't have those' when he first played the games.",
+   "title_ar": ""
+  },
   "pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours": {
    "at": "2026-12-13T13:45:28.020892+00:00",
    "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
@@ -12847,17 +12836,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The suit says Huang and the Nvidia board breached their fiduciary duty by lying about his affair with a suspected Chinese intelligence asset, and then hiring him back without a proper investigation.",
-   "title_ar": ""
-  },
-  "pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game": {
-   "at": "2026-12-08T00:45:28.096528+00:00",
-   "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The hidden message is unlocked with a complex cheat code and delivered via the text-to-speech accessibility feature.",
    "title_ar": ""
   },
   "pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died": {
@@ -16098,7 +16076,7 @@
  "topic_last_posted": {
   "AI": "2026-12-14T23:15:37.678074+00:00",
   "Anime": "2026-12-15T00:15:30.968569+00:00",
-  "Games": "2026-12-15T00:00:52.163613+00:00",
+  "Games": "2026-12-15T00:45:43.979840+00:00",
   "Tech": "2026-12-15T00:30:40.913734+00:00"
  },
  "digest_day": "2026-12-14",
