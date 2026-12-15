@@ -2069,6 +2069,17 @@
    "summary": "Square Enix and Disney & Pixar Games revealed a new trailer for Kingdom Hearts…",
    "title_ar": ""
   },
+  "animecorner.me/love-live-nijigasaki-high-school-idol-club-final-chapter-movie-reveals-main-trailer": {
+   "at": "2026-12-15T13:45:31.532033+00:00",
+   "title": "Love Live! Nijigasaki High School Idol Club Final Chapter Movie Reveals Main Trailer",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/love-live-nijigasaki-high-school-idol-club-final-chapter-movie-reveals-main-trailer/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The upcoming Love Live!",
+   "title_ar": ""
+  },
   "animecorner.me/magic-knight-rayearth-2026-reveals-cour-2-visual-january-6-premiere": {
    "at": "2026-12-09T15:45:27.852053+00:00",
    "title": "Magic Knight Rayearth 2026 Reveals Cour 2 Visual, January 6 Premiere",
@@ -6029,17 +6040,6 @@
    "summary": "Rockstar's GTA 6 won eight total awards at The Game Awards , including overall Game of the Year.",
    "title_ar": ""
   },
-  "gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues": {
-   "at": "2026-12-08T13:45:28.307392+00:00",
-   "title": "GTA 6’s New Update Fixes Several Mission-Breaking Bugs And Other Issues",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
-   "score": 0,
-   "sources": 1,
-   "summary": "As impressive as GTA 6 is out of the box, an open-world game this size isn't without a few glitches.",
-   "title_ar": ""
-  },
   "gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says": {
    "at": "2026-12-10T17:30:41.435991+00:00",
    "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
@@ -8008,17 +8008,6 @@
    "sources": 1,
    "summary": "Samsung has announced the Galaxy S26 Defence Edition designed in consultation with European defense ministries for Europe's armed forces.",
    "title_ar": "الإعلان عن هاتف Samsung Galaxy S26 Defence Edition المخصص للقوات المسلحة"
-  },
-  "gsmarena.com/samsung_galaxy_s27_series_clears_fcc_certification-news-75811.php": {
-   "at": "2026-12-08T13:45:28.307392+00:00",
-   "title": "Samsung Galaxy S27 series clears FCC certification",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_clears_fcc_certification-news-75811.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "The Galaxy S27 series has cleared FCC certification requirements as we inch closer to the official release.",
-   "title_ar": ""
   },
   "gsmarena.com/samsung_galaxy_xcover8_and_galaxy_a18_5g_get_fcc_certified-news-75887.php": {
    "at": "2026-12-14T04:45:32.578026+00:00",
@@ -15357,6 +15346,17 @@
    "summary": "Despite catching 56 B300 AI servers, 74 units worth hundreds of millions of dollars were successfully smuggled into China.",
    "title_ar": "لائحة اتهام في تايوان تكشف عن توجيه 64 خادم Nvidia B300 عبر اليابان لتهريبها إلى الصين"
   },
+  "tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins": {
+   "at": "2026-12-15T13:45:31.532033+00:00",
+   "title": "Rapidus bets on Nvidia-powered digital twins to accelerate production amid 2nm production delays — virtual fab simulations compress development cycles before volume production begins",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins",
+   "score": 2,
+   "sources": 1,
+   "summary": "Rapidus enlists Nvidia's Omniverse to accelerate chip production as its 2nm challenges reportedly call it to delay mass production of sophisticated processors.",
+   "title_ar": "شركة Rapidus تراهن على التوائم الرقمية المدعومة من Nvidia لتسريع الإنتاج وسط تأخيرات في إنتاج تقنية 2 نانومتر - محاكاة المصانع الافتراضية تضغط دورات التطوير قبل بدء الإنتاج التجاري"
+  },
   "tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume": {
    "at": "2026-12-10T11:30:42.542790+00:00",
    "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
@@ -15978,7 +15978,7 @@
   "AI": "2026-12-15T13:30:46.672559+00:00",
   "Anime": "2026-12-15T13:15:32.568084+00:00",
   "Games": "2026-12-15T13:00:47.021361+00:00",
-  "Tech": "2026-12-15T12:45:33.971048+00:00"
+  "Tech": "2026-12-15T13:45:31.532033+00:00"
  },
  "digest_day": "2026-12-14",
  "weekly_day": "2026-12-11"
