@@ -584,17 +584,6 @@
    "summary": "Apple Music is my go-to music streaming service, and it just keeps getting better.",
    "title_ar": "Apple Music: ميزات جديدة استمتعت بها مؤخراً"
   },
-  "9to5mac.com/2026/12/08/apple-opens-first-european-developer-center-with-research-facility-to-follow": {
-   "at": "2026-12-08T13:00:45.778607+00:00",
-   "title": "Apple opens first European Developer Center, with research facility to follow",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/08/apple-opens-first-european-developer-center-with-research-facility-to-follow/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple has today opened its first European Developer Center following the introduction of others in Cupertino and three other cities.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/08/apple-tv-4k-got-better-in-2026-with-these-new-apps": {
    "at": "2026-12-09T05:45:30.289260+00:00",
    "title": "Apple TV 4K got better in 2026 with these new apps",
@@ -7063,6 +7052,17 @@
    "summary": "Hand-drawn adventure game sequel Machinarium 2 will launch for PC via Steam, Epic Games Store, …",
    "title_ar": ""
   },
+  "gematsu.com/2026/12/mago-hyperdelicious-edition-for-ps5-switch-launches-january-28-2027": {
+   "at": "2026-12-15T13:00:47.021361+00:00",
+   "title": "Mago: Hyperdelicious Edition for PS5, Switch launches January 28, 2027",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gematsu.com/2026/12/mago-hyperdelicious-edition-for-ps5-switch-launches-january-28-2027",
+   "score": 2,
+   "sources": 1,
+   "summary": "Retro 2D platformer Mago: Hyperdelicious Edition will launch for PlayStation 5 and Switch on January …",
+   "title_ar": "إطلاق لعبة Mago: Hyperdelicious Edition على PS5 و Switch في 28 يناير 2027"
+  },
   "gematsu.com/2026/12/midnight-horde-launches-in-early-access-on-february-15-2027": {
    "at": "2026-12-09T18:00:43.339901+00:00",
    "title": "Midnight Horde launches in Early Access on February 15, 2027",
@@ -9791,17 +9791,6 @@
    "summary": "GTA 6 is now playable on supported Samsung Smart TVs through Xbox Cloud Gaming, giving players another way to experience Rockstar's blockbuster",
    "title_ar": ""
   },
-  "insider-gaming.com/gta-6-update-fixes-notorious-wall-clipping-glitch": {
-   "at": "2026-12-08T13:00:45.778607+00:00",
-   "title": "GTA 6 Update Fixes Notorious Wall-Clipping Glitch",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/gta-6-update-fixes-notorious-wall-clipping-glitch/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A GTA 6 glitch that allowed players to clip through walls has been fixed, and it undoes several key exploits.",
-   "title_ar": ""
-  },
   "insider-gaming.com/guild-wars-2-spotlighted-at-the-game-awards-2026": {
    "at": "2026-12-11T00:45:41.427753+00:00",
    "title": "Guild Wars 2 Spotlighted at The Game Awards 2026",
@@ -12045,6 +12034,17 @@
    "sources": 2,
    "summary": "The only thing better than bugs is bugs at sea—especially when they're free.",
    "title_ar": "إضافة Sea of Sorrow تعيد Silksong إلى صدارة قائمة Steam بأكثر من 250,000 لاعب متزامن في يوم صدور التحديث"
+  },
+  "pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat": {
+   "at": "2026-12-15T13:00:47.021361+00:00",
+   "title": "Spyro: A Realm Beyond was made in 2 years without generative AI: 'We move like a speedboat'",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/action/spyro-a-realm-beyond-was-made-in-2-years-without-generative-ai-we-move-like-a-speedboat/",
+   "score": 0,
+   "sources": 1,
+   "summary": "\"We do things the way we do them.\"",
+   "title_ar": ""
   },
   "pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too": {
    "at": "2026-12-13T23:15:29.766252+00:00",
@@ -15944,7 +15944,7 @@
  "topic_last_posted": {
   "AI": "2026-12-15T10:15:31.535772+00:00",
   "Anime": "2026-12-15T12:15:34.847323+00:00",
-  "Games": "2026-12-15T12:30:41.279017+00:00",
+  "Games": "2026-12-15T13:00:47.021361+00:00",
   "Tech": "2026-12-15T12:45:33.971048+00:00"
  },
  "digest_day": "2026-12-14",
