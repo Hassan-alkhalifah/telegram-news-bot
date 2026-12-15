@@ -573,17 +573,6 @@
    "summary": "Apple is reportedly reaching out to owners of the new MacBook Pro with PROLED XDR Display following complaints of eye strain and other symptoms experienced while using the device.",
    "title_ar": "تقرير: شركة Apple تبحث شكاوى عدم الراحة في العين بسبب حواسيب MacBook Pro المزودة بشاشات تعمل باللمس"
   },
-  "9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation": {
-   "at": "2026-12-08T02:00:47.539422+00:00",
-   "title": "Former Apple executive named CEO of Laurene Powell Jobs’s climate foundation",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The New York Times reports (via Daring Fireball ) that Lisa Jackson, Apple’s former vice president of Environment, Policy and Social Initiatives, will take over as CEO of the Waverley Street…",
-   "title_ar": "تعيين تنفيذي سابق في Apple في منصب الرئيس التنفيذي لمؤسسة المناخ التابعة لـ Laurene Powell Jobs"
-  },
   "9to5mac.com/2026/12/07/whatsapp-testing-new-analytics-tools-for-channel-admins": {
    "at": "2026-12-08T02:45:29.578970+00:00",
    "title": "WhatsApp testing new analytics tools for channel admins",
@@ -7503,6 +7492,17 @@
    "summary": "The winners of the 2026 edition of The Game Awards have been announced.",
    "title_ar": ""
   },
+  "gematsu.com/2026/12/the-invincible-now-available-for-switch": {
+   "at": "2026-12-15T02:00:54.539597+00:00",
+   "title": "The Invincible now available for Switch",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gematsu.com/2026/12/the-invincible-now-available-for-switch",
+   "score": 2,
+   "sources": 2,
+   "summary": "A Switch version of philosophical science-fiction adventure game The Invincible is now available via Nintendo …",
+   "title_ar": "لعبة The Invincible متوفرة الآن على Switch"
+  },
   "gematsu.com/2026/12/the-precinct-coming-to-switch-2-on-december-17": {
    "at": "2026-12-09T01:15:25.685155+00:00",
    "title": "The Precinct coming to Switch 2 on December 17",
@@ -9503,6 +9503,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The Simpsons: Hit & Run, the fan-favorite game starring everyone's favorite Springfield nuclear family that originally released for PS2 ,the original Xbox, and the Nintendo GameCube 25 years ago in…",
+   "title_ar": ""
+  },
+  "ign.com/articles/the-walking-dead-dead-city-canceled-by-amc-negan-will-return-in-one-of-several-new-spin-off-projects": {
+   "at": "2026-12-15T02:00:54.539597+00:00",
+   "title": "The Walking Dead: Dead City Canceled by AMC, Negan Will Return in One of Several New Spinoff Projects",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/the-walking-dead-dead-city-canceled-by-amc-negan-will-return-in-one-of-several-new-spin-off-projects",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Walking Dead: Dead City has been canceled by AMC after three seasons, but Negan will return in another new spinoff series.",
    "title_ar": ""
   },
   "ign.com/articles/the-witcher-4-brings-back-fan-favourite-witcher-2-character": {
@@ -11956,6 +11967,17 @@
    "score": 0,
    "sources": 1,
    "summary": "A familiar face returns.",
+   "title_ar": ""
+  },
+  "nintendolife.com/news/2026/12/sci-fi-mystery-the-invincible-shadow-drops-on-switch-today": {
+   "at": "2026-12-15T02:00:54.539597+00:00",
+   "title": "Sci-Fi Mystery 'The Invincible' Shadow Drops On Switch Today",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/sci-fi-mystery-the-invincible-shadow-drops-on-switch-today",
+   "score": 0,
+   "sources": 1,
+   "summary": "Invincible think.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/sea-of-stars-devs-next-game-is-a-nostalgic-throwback-to-n64-3d-adventures": {
@@ -16098,7 +16120,7 @@
  "topic_last_posted": {
   "AI": "2026-12-14T23:15:37.678074+00:00",
   "Anime": "2026-12-15T01:45:29.477331+00:00",
-  "Games": "2026-12-15T01:15:38.552619+00:00",
+  "Games": "2026-12-15T02:00:54.539597+00:00",
   "Tech": "2026-12-15T01:30:40.692880+00:00"
  },
  "digest_day": "2026-12-14",
