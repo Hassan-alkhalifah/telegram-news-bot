@@ -2553,17 +2553,6 @@
    "summary": "Store reopens logins after unauthorized 3rd party gained access to users' information on October 23",
    "title_ar": "شركة Good Smile Company تستعيد جزئياً عمليات تسجيل الدخول إلى الحسابات في أعقاب خرق بيانات متجرها الإلكتروني"
   },
-  "animenewsnetwork.com/news/2026-12-08/live-action-one-piece-series-season-2-nominated-for-multiple-awards-at-children-and-family-emmys/.244596": {
-   "at": "2026-12-08T19:45:30.284802+00:00",
-   "title": "Live-Action One Piece Series Season 2 Nominated for Multiple Awards at Children's & Family Emmys",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-08/live-action-one-piece-series-season-2-nominated-for-multiple-awards-at-children-and-family-emmys/.244596",
-   "score": 2,
-   "sources": 1,
-   "summary": "Iñaki Godoy, \"Am I Enough (Tony Tony Chopper)\" song also earn nominations for series' 2nd season",
-   "title_ar": "الموسم الثاني من مسلسل One Piece الحي يحظى بعدة ترشيحات لجوائز Children's & Family Emmys"
-  },
   "animenewsnetwork.com/news/2026-12-08/the-invisible-man-and-his-soon-to-be-wife-iwatobineko-launches-new-manga/.244579": {
    "at": "2026-12-09T00:00:49.750329+00:00",
    "title": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga",
@@ -3563,17 +3552,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-   "title_ar": ""
-  },
-  "arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories": {
-   "at": "2026-12-08T19:45:30.284802+00:00",
-   "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-   "score": 0,
-   "sources": 1,
-   "summary": "NYT wants all Grok models trained on its articles destroyed.",
    "title_ar": ""
   },
   "arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china": {
@@ -7811,6 +7789,17 @@
    "summary": "Meta's Muse AI agent has been available inside WhatsApp for a while, where you can chat with it like you can with any other contact.",
    "title_ar": ""
   },
+  "gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php": {
+   "at": "2026-12-15T19:45:32.507440+00:00",
+   "title": "Ming-Chi Kuo: OpenAI's first hardware device delayed to Q2",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php",
+   "score": 2,
+   "sources": 1,
+   "summary": "Back in February, we got our first set of details on OpenAI’s camera-equipped smart speaker.",
+   "title_ar": "Ming-Chi Kuo: تأجيل أول جهاز عتادي لشركة OpenAI إلى الربع الثاني"
+  },
   "gsmarena.com/more_details_about_apples_upcoming_robotic_homeview_have_emerged_today-news-75826.php": {
    "at": "2026-12-09T13:30:38.332775+00:00",
    "title": "More details about Apple's upcoming robotic HomeView have emerged",
@@ -10394,6 +10383,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Is Sandfall Interactive hinting toward something new for the breakout RPG?",
+   "title_ar": ""
+  },
+  "kotaku.com/danganronpa-2x2-spoilers-leak-survivors-killers-murders-chapters-2001009418": {
+   "at": "2026-12-15T19:45:32.507440+00:00",
+   "title": "Danganronpa 2×2 Is Leaking A Month Ahead Of Launch",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/danganronpa-2x2-spoilers-leak-survivors-killers-murders-chapters-2001009418",
+   "score": 0,
+   "sources": 1,
+   "summary": "Spike Chunsoft’s long-awaited return to the murder mystery series is floating around the internet",
    "title_ar": ""
   },
   "kotaku.com/divinity-community-update-larian-studios-pax-east-baldurs-gate-3-2001008547": {
@@ -14708,17 +14708,6 @@
    "summary": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted.",
    "title_ar": "هذه هي خلفية Windows 11 الجديدة من Microsoft"
   },
-  "theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs": {
-   "at": "2026-12-08T19:45:30.284802+00:00",
-   "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-   "score": 0,
-   "sources": 1,
-   "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs.",
-   "title_ar": ""
-  },
   "theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals": {
    "at": "2026-12-10T10:00:50.278696+00:00",
    "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
@@ -15934,7 +15923,7 @@
   "AI": "2026-12-15T19:15:32.615313+00:00",
   "Anime": "2026-12-15T18:30:37.889904+00:00",
   "Games": "2026-12-15T19:30:40.008620+00:00",
-  "Tech": "2026-12-15T19:00:50.703190+00:00"
+  "Tech": "2026-12-15T19:45:32.507440+00:00"
  },
  "digest_day": "2026-12-15",
  "weekly_day": "2026-12-11"
