@@ -10880,17 +10880,6 @@
    "summary": "Amy joins the fight and Shadow's still the best part of the whole thing",
    "title_ar": ""
   },
-  "kotaku.com/sonic-the-hedgehog-4-trailer-agent-stone-nick-offerman-teaser-2001006168": {
-   "at": "2026-12-08T14:45:31.016249+00:00",
-   "title": "Sonic The Hedgehog 4 Gets A Trailer Tomorrow, But Its Teaser Debunks A Fan Theory About Big The Cat",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://kotaku.com/sonic-the-hedgehog-4-trailer-agent-stone-nick-offerman-teaser-2001006168",
-   "score": 3,
-   "sources": 2,
-   "summary": "Agent Stone, my beloved",
-   "title_ar": "عرض دعائي لـ Sonic The Hedgehog 4 غداً، ولكن التشويق يدحض نظرية للمعجبين حول Big The Cat"
-  },
   "kotaku.com/sony-file-two-patents-for-ai-driven-lighting-solutions-for-future-gaming-hardware-2001008738": {
    "at": "2026-12-15T11:45:29.379323+00:00",
    "title": "Sony Files Patents That Could Reveal The PS6’s AI-Driven Future",
@@ -11813,17 +11802,6 @@
    "score": 0,
    "sources": 1,
    "summary": "\"Come on, I'm being replaced with AI?\".",
-   "title_ar": ""
-  },
-  "nintendolife.com/news/2026/12/sonic-the-hedgehog-4-official-clip-released-full-trailer-coming-tomorrow": {
-   "at": "2026-12-08T14:45:31.016249+00:00",
-   "title": "Sonic The Hedgehog 4 Official Clip Released, Full Trailer Coming Tomorrow",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/sonic-the-hedgehog-4-official-clip-released-full-trailer-coming-tomorrow",
-   "score": 0,
-   "sources": 1,
-   "summary": "Get your first glimpse now.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/spyro-a-realm-beyond-takes-flight-on-switch-2-in-april-2027": {
@@ -14213,6 +14191,17 @@
    "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools": {
+   "at": "2026-12-15T14:45:33.225523+00:00",
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+   "title_ar": "شركة Freebuff تجمع 15 مليون دولار مراهنة على أن الإعلانات يمكن أن تمول أدوات الذكاء الاصطناعي المجانية"
+  },
   "techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct": {
    "at": "2026-12-15T12:45:33.971048+00:00",
    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
@@ -15997,7 +15986,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-15T13:30:46.672559+00:00",
+  "AI": "2026-12-15T14:45:33.225523+00:00",
   "Anime": "2026-12-15T14:15:30.191621+00:00",
   "Games": "2026-12-15T14:00:49.186148+00:00",
   "Tech": "2026-12-15T14:30:41.208669+00:00"
