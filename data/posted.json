@@ -5281,6 +5281,17 @@
    "summary": "The feature is in beta, but its utility may vary depending on your plan's usage limits.",
    "title_ar": "Claude قادرة على بناء أدوات تفاعلية (Widgets) لأجهزة iOS و Android"
   },
+  "engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents": {
+   "at": "2026-12-15T02:59:02.353959+00:00",
+   "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
+   "title_ar": "المملكة المتحدة تأمر شركة Meta بفتح تطبيق WhatsApp أمام وكلاء الذكاء الاصطناعي من الأطراف الثالثة"
+  },
   "eurogamer.net/007-first-light-5-million-copies-sold": {
    "at": "2026-12-12T11:15:32.511433+00:00",
    "title": "007 First Light tops 5 million sales",
@@ -16154,7 +16165,7 @@
   "AI": "2026-12-14T23:15:37.678074+00:00",
   "Anime": "2026-12-15T01:45:29.477331+00:00",
   "Games": "2026-12-15T02:00:54.539597+00:00",
-  "Tech": "2026-12-15T02:45:30.655915+00:00"
+  "Tech": "2026-12-15T02:59:02.353959+00:00"
  },
  "digest_day": "2026-12-14",
  "weekly_day": "2026-12-11"
