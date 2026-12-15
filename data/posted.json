@@ -441,6 +441,17 @@
    "summary": "Besides the Gemini agent , Google is announcing agentic capabilities for Gemini Live on Android and iOS today. more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/15/android-canary-2612": {
+   "at": "2026-12-15T22:55:40.468078+00:00",
+   "title": "Android Canary 2612 rolling out with new Color filter",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/15/android-canary-2612/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google is following this month’s Android 18 Beta launch with Android Canary 2612 for Pixel devices. more…",
+   "title_ar": "إطلاق تحديث Android Canary 2612 مع مرشح ألوان جديد"
+  },
   "9to5google.com/2026/12/15/gemini-mac-messages-mail": {
    "at": "2026-12-15T17:45:29.944574+00:00",
    "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free",
@@ -5103,6 +5114,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Images and videos can't be added to or removed from posts, but alt text can be edited.",
+   "title_ar": ""
+  },
+  "engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027": {
+   "at": "2026-12-15T22:55:40.468078+00:00",
+   "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
+   "score": 0,
+   "sources": 1,
+   "summary": "It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.",
    "title_ar": ""
   },
   "eurogamer.net/007-first-light-5-million-copies-sold": {
@@ -15769,7 +15791,7 @@
   "AI": "2026-12-15T22:45:30.207895+00:00",
   "Anime": "2026-12-15T18:30:37.889904+00:00",
   "Games": "2026-12-15T21:45:30.547790+00:00",
-  "Tech": "2026-12-15T22:30:36.810159+00:00"
+  "Tech": "2026-12-15T22:55:40.468078+00:00"
  },
  "digest_day": "2026-12-15",
  "weekly_day": "2026-12-11"
