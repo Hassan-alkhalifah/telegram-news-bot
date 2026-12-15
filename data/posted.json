@@ -584,17 +584,6 @@
    "summary": "The New York Times reports (via Daring Fireball ) that Lisa Jackson, Apple’s former vice president of Environment, Policy and Social Initiatives, will take over as CEO of the Waverley Street…",
    "title_ar": "تعيين تنفيذي سابق في Apple في منصب الرئيس التنفيذي لمؤسسة المناخ التابعة لـ Laurene Powell Jobs"
   },
-  "9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac": {
-   "at": "2026-12-08T01:15:27.220408+00:00",
-   "title": "Raycast can now automate tasks across websites and your Mac",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac/",
-   "score": 1,
-   "sources": 1,
-   "summary": "In a recent update, Raycast’s browser extension got the ability to take control of browser tabs and carry out multi-step workflows on the user’s behalf.",
-   "title_ar": "تطبيق Raycast يمكنه الآن أتمتة المهام عبر مواقع الويب وجهاز Mac الخاص بك"
-  },
   "9to5mac.com/2026/12/07/whatsapp-testing-new-analytics-tools-for-channel-admins": {
    "at": "2026-12-08T02:45:29.578970+00:00",
    "title": "WhatsApp testing new analytics tools for channel admins",
@@ -2531,6 +2520,17 @@
    "summary": "Kadokawa announced on Friday that the television anime of storywriter Jirō Sugiura and artist Umemaru's The Fake Alchemist (Nisemono no Renkinjutsushi)...",
    "title_ar": ""
   },
+  "animenewsnetwork.com/daily-briefs/2026-12-14/jujutsu-kaisen-one-piece-manga-rank-on-nyt-december-bestseller-list/.244779": {
+   "at": "2026-12-15T01:15:38.552619+00:00",
+   "title": "Jujutsu Kaisen, One Piece Manga Rank on NYT December Bestseller List",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/daily-briefs/2026-12-14/jujutsu-kaisen-one-piece-manga-rank-on-nyt-december-bestseller-list/.244779",
+   "score": 0,
+   "sources": 1,
+   "summary": "The first volume of Gege Akutami's Jujutsu Kaisen manga ranked at #7 on The New York Times' monthly Graphic Books and Manga bestseller list released in...",
+   "title_ar": ""
+  },
   "animenewsnetwork.com/news/2026-12-07/gachiakuta-anime-new-season-2-video-confirms-2027-debut/.244574": {
    "at": "2026-12-08T03:45:36.281745+00:00",
    "title": "Gachiakuta Anime's New Season 2 Video Confirms 2027 Debut",
@@ -4258,6 +4258,17 @@
    "summary": "New teaser art published for adaptation based on Mai Matsuda's manga",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/15/the-apothecary-diaries-the-late-ladys-treasure-number-2-debut-japan-box-office": {
+   "at": "2026-12-15T01:15:38.552619+00:00",
+   "title": "Japan Box Office: The Apothecary Diaries: The Late Lady's Treasure Debuts at No. 2",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/15/the-apothecary-diaries-the-late-ladys-treasure-number-2-debut-japan-box-office",
+   "score": 0,
+   "sources": 1,
+   "summary": "Chiikawa the Movie's total earning reaches 19.54 billion yen",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/12/8/fire-emblem-fortunes-weave-expansion-pass-wave-2-dlc-launch-date": {
    "at": "2026-12-08T17:15:27.185671+00:00",
    "title": "Fire Emblem: Fortune’s Weave Expansion Pass Wave 2 DLC Launches December 16",
@@ -4278,17 +4289,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The anime streams free on YouTube worldwide starting April 2027",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/8/gachiakuta-season-2-anime-2027-premiere-new-trailer": {
-   "at": "2026-12-08T01:15:27.220408+00:00",
-   "title": "Gachiakuta Season 2 Anime Announces 2027 Premiere in New Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/8/gachiakuta-season-2-anime-2027-premiere-new-trailer",
-   "score": 0,
-   "sources": 1,
-   "summary": "Crunchyroll will stream the new season as it airs",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/8/game-creator-screenwriter-jun-maeda-passes-away-at-51": {
@@ -10726,6 +10726,17 @@
    "summary": "Ryan Cohen is having too much fun",
    "title_ar": "GameStop تعرض أرشيف Game Informer Vault للبيع مجدداً على eBay بعد انتهاك للسياسات، ليصل سعره الفوري إلى 100 مليون دولار مرة أخرى"
   },
+  "kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621": {
+   "at": "2026-12-15T01:15:38.552619+00:00",
+   "title": "Epic COO Claims Grand Theft Auto 6’s Features Are Not ‘Out Of Reach Of AI’",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Fortnite company leadership’s AI psychosis continues",
+   "title_ar": ""
+  },
   "kotaku.com/grand-theft-auto-6-is-game-about-dealing-with-terrible-landlords-2001006722": {
    "at": "2026-12-09T21:45:29.442523+00:00",
    "title": "Grand Theft Auto 6 Is Actually A Game About Dealing With Terrible Landlords",
@@ -11296,17 +11307,6 @@
    "score": 0,
    "sources": 1,
    "summary": "With remakes of both games due around 2028, we need to allow a new generation to enjoy the games as we did",
-   "title_ar": ""
-  },
-  "myanimelist.net/news/75032533?_location=rss": {
-   "at": "2026-12-08T01:15:27.220408+00:00",
-   "title": "'Wanpaku! Touken Ranbu' Unveils Cast Members, First Promo",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75032533?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "The official X account for the Wanpaku!",
    "title_ar": ""
   },
   "myanimelist.net/news/75032712?_location=rss": {
@@ -11925,6 +11925,17 @@
    "summary": "Free update, graphics quality options, DLC and much more.",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down": {
+   "at": "2026-12-15T01:15:38.552619+00:00",
+   "title": "Power Rangers: Battle For The Grid Developer nWay Shuts Down",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down",
+   "score": 0,
+   "sources": 1,
+   "summary": "The game was delisted from digital stores last week. : After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch eShop and…",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/report-sheds-light-on-nintendos-ndsr-upscaler-for-switch-2": {
    "at": "2026-12-09T11:00:44.032608+00:00",
    "title": "Report Sheds Light On Nintendo's 'NDSR' Upscaler For Switch 2",
@@ -12265,6 +12276,17 @@
    "sources": 1,
    "summary": "A Wasteland Full of Cats is here.",
    "title_ar": ""
+  },
+  "pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down": {
+   "at": "2026-12-15T01:15:38.552619+00:00",
+   "title": "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
+   "score": 3,
+   "sources": 2,
+   "summary": "The closure was announced by the company's CEO on LinkedIn.",
+   "title_ar": "بعد التحول إلى ألعاب Web3 والرموز غير القابلة للاستبدال NFTs، مطور لعبة Power Rangers: Battle for the Grid، شركة nWay، تغلق أبوابها"
   },
   "pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards": {
    "at": "2026-12-10T05:15:29.078768+00:00",
@@ -16087,7 +16109,7 @@
  "topic_last_posted": {
   "AI": "2026-12-14T23:15:37.678074+00:00",
   "Anime": "2026-12-15T00:15:30.968569+00:00",
-  "Games": "2026-12-15T00:45:43.979840+00:00",
+  "Games": "2026-12-15T01:15:38.552619+00:00",
   "Tech": "2026-12-15T01:00:47.927320+00:00"
  },
  "digest_day": "2026-12-14",
