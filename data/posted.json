@@ -551,17 +551,6 @@
    "summary": "Apple’s System Status page confirms an ongoing outage affecting some of its services, although the company notes that not all users are affected.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more": {
-   "at": "2026-12-08T15:45:27.520191+00:00",
-   "title": "Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple updated its Self Service Repair Store today with parts and tools for multiple products, including peripherals such as the Magic Keyboard and Magic Trackpad, as well as the A20 iPad mini, the…",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/08/apple-intelligence-has-20-brand-new-features-in-ios-27-heres-the-full-list": {
    "at": "2026-12-08T21:45:26.936823+00:00",
    "title": "Apple Intelligence has 20+ brand new features in iOS 27, here’s the full list",
@@ -6533,17 +6522,6 @@
    "score": 0,
    "sources": 1,
    "summary": "It's been a while since we last saw Lara Croft exploring ancient ruins, but The Game Awards dropped a new trailer for Tomb Raider: Legacy of Atlantis that shows the relic hunter in action.",
-   "title_ar": ""
-  },
-  "gamespot.com/articles/unexpected-sequel-inspired-by-left-4-dead-leaks-ahead-of-the-game-awards": {
-   "at": "2026-12-08T15:45:27.520191+00:00",
-   "title": "This Left 4 Dead Spiritual Successor Might Be Back For More Blood",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/unexpected-sequel-inspired-by-left-4-dead-leaks-ahead-of-the-game-awards/",
-   "score": 0,
-   "sources": 1,
-   "summary": "It appears Back 4 Blood --a spiritual successor of sorts to Left 4 Dead--is getting a sequel, as evidence for the unannounced game has arrived just before The Game Awards .",
    "title_ar": ""
   },
   "gamespot.com/articles/vindictus-defying-fate-gets-first-gameplay-trailer-open-beta-coming-in-january": {
@@ -14873,17 +14851,6 @@
    "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app.",
    "title_ar": "ممولد الصور بالذكاء الاصطناعي Nano Banana 3 من Google يمكنه مطابقة أسلوبك المخصص"
   },
-  "theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr": {
-   "at": "2026-12-08T15:45:27.520191+00:00",
-   "title": "Amazon’s testing delivery robots that will carry packages to your door",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
-   "score": 3,
-   "sources": 2,
-   "summary": "Amazon already uses drones to deliver packages to customers' yards, but the company is now field testing a four-legged robot that brings packages from a vehicle parked on the curb to a home's front…",
-   "title_ar": "أمازون تختبر روبوتات توصيل لنقل الطرود إلى باب منزلك"
-  },
   "theverge.com/tech/1052003/canva-cora-ai-agent-launch": {
    "at": "2026-12-08T18:15:32.590619+00:00",
    "title": "Canva’s new AI agent can design across its entire platform",
@@ -15060,6 +15027,17 @@
    "summary": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week.",
    "title_ar": "أبل تبدأ شحن أجهزة Mac Mini المجمعة في هيوستن"
   },
+  "tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september": {
+   "at": "2026-12-15T15:45:43.089705+00:00",
+   "title": "US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september",
+   "score": 1,
+   "sources": 1,
+   "summary": "A report from Fox News has put a spotlight on the use of Bambu Lab 3D printers inside “important research institutions” as the deadline looms for a Pentagon ban on Chinese-made tech.",
+   "title_ar": "مختبر أسلحة نووية أمريكي يستخدم طابعات Bambu Lab ثلاثية الأبعاد صينية الصنع قبيل حظر البنتاغون"
+  },
   "tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027": {
    "at": "2026-12-10T15:15:32.209545+00:00",
    "title": "HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year",
@@ -15169,17 +15147,6 @@
    "sources": 1,
    "summary": "Microsoft has admitted that the Windows preview update KB5132057 has distorted Task Manager's CPU speed reporting.",
    "title_ar": "مايكروسوفت تقر بأن مدير المهام (Task Manager) قد يعرض سرعات معالجة خاطئة بعد تحديث ويندوز لشهر نوفمبر"
-  },
-  "tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire": {
-   "at": "2026-12-08T15:45:27.520191+00:00",
-   "title": "AI delivery robots with guns shoot a door-blocking protester in 21 of 30 simulated delivery runs",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire",
-   "score": 0,
-   "sources": 1,
-   "summary": "Recent research indicates that some AIs refuse to let things like human life get in the way of being able to complete their set tasks.",
-   "title_ar": ""
   },
   "tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor": {
    "at": "2026-12-15T11:30:37.018941+00:00",
@@ -16055,7 +16022,7 @@
   "AI": "2026-12-15T14:45:33.225523+00:00",
   "Anime": "2026-12-15T15:30:47.342768+00:00",
   "Games": "2026-12-15T15:00:50.116343+00:00",
-  "Tech": "2026-12-15T15:15:30.844390+00:00"
+  "Tech": "2026-12-15T15:45:43.089705+00:00"
  },
  "digest_day": "2026-12-14",
  "weekly_day": "2026-12-11"
