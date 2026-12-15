@@ -45,17 +45,6 @@
    "summary": "Samsung’s newest Galaxy Watch normally sits at $379, but the current Galaxy Watch 9 deal brings it down to $254 with an additional $50 Samsung credit – a genuine steal. more…",
    "title_ar": "ساعة Samsung من طراز Galaxy Watch 9 بسعر 254 دولاراً قبل العطلات مع إضافات أخرى"
   },
-  "9to5google.com/2026/12/07/xreal-auras-included-travel-case-is-a-perfect-cherry-on-top-for-the-android-xr-glasses": {
-   "at": "2026-12-08T00:15:31.902111+00:00",
-   "title": "Xreal Aura’s included travel case is a perfect cherry on top for the Android XR glasses",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/07/xreal-auras-included-travel-case-is-a-perfect-cherry-on-top-for-the-android-xr-glasses/",
-   "score": 1,
-   "sources": 1,
-   "summary": "One handy travel case is included with every pair of Xreal Aura glasses, and it sells the purpose of the device absurdly well. more…",
-   "title_ar": "حقيبة السفر المرفقة مع نظارات Xreal Aura هي اللمسة الأخيرة المثالية لنظارات Android XR"
-  },
   "9to5google.com/2026/12/08/android-airdrop-expansion-list-of-devices": {
    "at": "2026-12-08T17:30:43.183655+00:00",
    "title": "Google expands AirDrop support on Android, now available on these 70+ devices",
@@ -539,6 +528,17 @@
    "sources": 1,
    "summary": "The Android Auto redesign is here in beta , but you might lose one thing in this first release, as the weather card has vanished. more…",
    "title_ar": ""
+  },
+  "9to5google.com/2026/12/14/december-2026-google-system-updates": {
+   "at": "2026-12-15T00:30:40.913734+00:00",
+   "title": "What’s new in Android’s December 2026 Google System Updates [U]",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/14/december-2026-google-system-updates/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
+   "title_ar": "ما الجديد في تحديثات نظام Google لشهر ديسمبر 2026 لنظام Android [تحديث]"
   },
   "9to5google.com/2026/12/14/gemini-app-agent": {
    "at": "2026-12-14T17:30:40.923891+00:00",
@@ -9835,17 +9835,6 @@
    "summary": "The march toward Exodus is on, and before its 2027 release, The Game Awards showcased another epic trailer.",
    "title_ar": ""
   },
-  "insider-gaming.com/fallout-overwatch-season-6": {
-   "at": "2026-12-08T00:30:34.553439+00:00",
-   "title": "Fallout Seems to Be Coming to Overwatch in Season 6",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://insider-gaming.com/fallout-overwatch-season-6/",
-   "score": 2,
-   "sources": 1,
-   "summary": "In Overwatch's latest Season 6 update trailer, there's some extreme teasing going on regarding an upcoming Fallout crossover.",
-   "title_ar": "لعبة Fallout تبدو في طريقها إلى Overwatch في الموسم 6"
-  },
   "insider-gaming.com/final-fantasy-7-revelation-featured-at-the-game-awards-2026": {
    "at": "2026-12-11T01:45:30.103155+00:00",
    "title": "Final Fantasy 7 Revelation Featured at The Game Awards 2026",
@@ -15181,17 +15170,6 @@
    "summary": "HP confirmed its EliteBook G3a will launch with a next-gen AMD CPU in the summer, finally putting a timeline for AMD's highly-anticipated Zen 6 rollout.",
    "title_ar": "HP تؤكد أن معالجات AMD Zen 6 المحمولة من الجيل القادم ستصل بحلول صيف العام القادم"
   },
-  "tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips": {
-   "at": "2026-12-08T00:15:31.902111+00:00",
-   "title": "Intel Core 2000 'Raptor Lake Next' desktop and mobile SKU leak reveals almost identical specs to older Raptor Lake CPUs — chips said to offer affordable DDR4-compatible alternatives to Nova Lake chips",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/pc-components/cpus/intel-core-2000-raptor-lake-next-desktop-and-mobile-sku-leak-reveals-almost-identical-specs-to-older-raptor-lake-cpus-chips-said-to-offer-affordable-ddr4-compatible-alternatives-to-nova-lake-chips",
-   "score": 0,
-   "sources": 1,
-   "summary": "Leaks of the Intel Core 2000 line up looks like it's a very slightly upgraded and rebranded 13th- and 14th-gen Raptor Lake CPUs.",
-   "title_ar": ""
-  },
   "tomshardware.com/pc-components/cpus/intel-core-ultra-9-4950k-shows-off-its-large-npu-in-geekbench-ai-leak-28-core-nova-lake-cpu-surfaces-in-benchmark-rankings-ahead-of-release": {
    "at": "2026-12-08T16:30:37.362345+00:00",
    "title": "Intel Core Ultra 9 4950K shows off its large NPU in Geekbench AI leak",
@@ -16121,7 +16099,7 @@
   "AI": "2026-12-14T23:15:37.678074+00:00",
   "Anime": "2026-12-15T00:15:30.968569+00:00",
   "Games": "2026-12-15T00:00:52.163613+00:00",
-  "Tech": "2026-12-14T23:45:42.757586+00:00"
+  "Tech": "2026-12-15T00:30:40.913734+00:00"
  },
  "digest_day": "2026-12-14",
  "weekly_day": "2026-12-11"
