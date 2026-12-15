@@ -1805,6 +1805,17 @@
    "summary": "Back in August, security researchers discovered that Apple’s iCloud Private Relay feature had a serious flaw, leading it to reveal your real IP address to many websites.",
    "title_ar": "عودة مشكلة الخصوصية في ميزة iCloud Private Relay في تحديث iOS 17.3"
   },
+  "9to5mac.com/2026/12/15/ios-27-3-adds-all-new-apple-health-app-details-here": {
+   "at": "2026-12-15T16:01:01.386246+00:00",
+   "title": "iOS 27.3 adds all-new Apple Health app, details here",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/15/ios-27-3-adds-all-new-apple-health-app-details-here/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple released iOS 27.3 this week to all users, and it introduces the all-new Health app that was first previewed back in September.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/15/ios-27-3-gives-siri-ai-these-30-new-app-actions-as-revealed-by-apple": {
    "at": "2026-12-15T15:15:30.844390+00:00",
    "title": "iOS 27.3 gives Siri AI these 30+ new app actions, as revealed by Apple",
@@ -4224,6 +4235,17 @@
    "sources": 1,
    "summary": "The series also inspired a popular line of figurines",
    "title_ar": ""
+  },
+  "crunchyroll.com/news/latest/2026/12/15/kia-asamiya-40th-anniversary-art-exhibition": {
+   "at": "2026-12-15T16:01:01.386246+00:00",
+   "title": "Kia Asamiya Announces 40th Anniversary Art Exhibition",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://crunchyroll.com/news/latest/2026/12/15/kia-asamiya-40th-anniversary-art-exhibition",
+   "score": 1,
+   "sources": 1,
+   "summary": "The exhibit will run December 18-27 at Sekaido Shinjuku",
+   "title_ar": "Kia Asamiya يعلن عن معرض فني بمناسبة الذكرى السنوية الـ 40"
   },
   "crunchyroll.com/news/latest/2026/12/15/love-live-nijigasaki-high-school-idol-club-anime-film-final-part-official-trailer": {
    "at": "2026-12-15T14:00:49.186148+00:00",
@@ -10000,6 +10022,17 @@
    "summary": "Marvel Rivals has revealed its roadmap for Season 11.5, and there's a ton of content coming to the hero shooter over the next month.",
    "title_ar": ""
   },
+  "insider-gaming.com/metroid-ravenous-direct-coming-january-7": {
+   "at": "2026-12-15T16:01:01.386246+00:00",
+   "title": "Metroid Ravenous Direct Coming January 7",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/metroid-ravenous-direct-coming-january-7/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Nintendo is hosting a direct specifically for Metroid Ravenous to show \"new information about the game\" on January 7.",
+   "title_ar": ""
+  },
   "insider-gaming.com/microsoft-reacts-to-xbox-boycott-following-big-walks-tga-speech": {
    "at": "2026-12-11T11:45:42.473137+00:00",
    "title": "Microsoft Reacts To XBOX ‘Boycott’ Following Big Walk’s TGA Speech",
@@ -13663,17 +13696,6 @@
    "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
    "title_ar": "Nori تطلق عميلاً ذكياً لمساعدة العائلات في إدارة حياتهم اليومية"
   },
-  "techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists": {
-   "at": "2026-12-08T16:00:44.894453+00:00",
-   "title": "Nvidia keeps finding out about chip diversion from journalists",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-   "title_ar": "Nvidia تستمر في معرفة معلومات حول تحويل مسار الرقاقات من خلال الصحفيين"
-  },
   "techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round": {
    "at": "2026-12-09T03:15:28.654153+00:00",
    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
@@ -16020,7 +16042,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-15T14:45:33.225523+00:00",
-  "Anime": "2026-12-15T15:30:47.342768+00:00",
+  "Anime": "2026-12-15T16:01:01.386246+00:00",
   "Games": "2026-12-15T15:00:50.116343+00:00",
   "Tech": "2026-12-15T15:45:43.089705+00:00"
  },
