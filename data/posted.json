@@ -34,17 +34,6 @@
    "summary": "Nomad, maker of our favorite leather Pixel Watch band, just launched its first Android cases in years with new Galaxy S26 Ultra options, and says that this is “only the beginning.” more…",
    "title_ar": "هاتف Galaxy S26 Ultra يحصل على حافظات جلدية من Nomad وهالمزيد في الطريق"
   },
-  "9to5google.com/2026/12/08/gemini-notebook-redesign": {
-   "at": "2026-12-08T19:00:44.047452+00:00",
-   "title": "Gemini Notebook for Android gets Neural Expressive redesign & ‘Comics’ generation",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Gemini Notebook on Android has been redesigned with Neural Expressive to match the Gemini app, while Nano Banana 3 today brings a comics generator. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/08/samsung-galaxy-2027-plans-report": {
    "at": "2026-12-08T19:30:36.617839+00:00",
    "title": "Samsung’s smartphone plans for 2027 include wide Galaxy Z Fold 9 focus, ‘aggressive’ targets",
@@ -1816,6 +1805,17 @@
    "summary": "iOS 27.3 is officially here , with big upgrades for Siri AI including many new actions for Apple apps.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari": {
+   "at": "2026-12-15T19:00:50.703190+00:00",
+   "title": "iOS 27.4 adds new Image Search feature to Safari",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple today rolled out the first beta of iOS 27.4 for developers.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers": {
    "at": "2026-12-15T14:30:41.208669+00:00",
    "title": "The first Mac minis built in the US are now shipping to customers",
@@ -3531,6 +3531,17 @@
    "sources": 1,
    "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
    "title_ar": "مايكروسوفت تستجيب أخيراً لسنوات من الشكاوي بشأن Windows Search"
+  },
+  "arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices": {
+   "at": "2026-12-15T19:00:50.703190+00:00",
+   "title": "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+   "title_ar": ""
   },
   "arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control": {
    "at": "2026-12-15T18:15:31.954244+00:00",
@@ -14191,6 +14202,17 @@
    "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog": {
+   "at": "2026-12-15T19:00:50.703190+00:00",
+   "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu": {
    "at": "2026-12-15T18:00:46.612278+00:00",
    "title": "Tesla gets green light to sell its assisted driving software across the EU",
@@ -14310,6 +14332,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android.",
+   "title_ar": ""
+  },
+  "the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price": {
+   "at": "2026-12-15T19:00:50.703190+00:00",
+   "title": "Deepseek's newest model beat rivals on hacking performance and price",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard.",
    "title_ar": ""
   },
   "the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control": {
@@ -14686,6 +14719,17 @@
    "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI.",
    "title_ar": ""
   },
+  "theverge.com/games/1056824/meta-muse-windows-app": {
+   "at": "2026-12-15T19:00:50.703190+00:00",
+   "title": "Muse AI now has a Windows app",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+   "score": 0,
+   "sources": 1,
+   "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store.",
+   "title_ar": ""
+  },
   "theverge.com/news/1035358/microsoft-new-windows-11-wallpaper": {
    "at": "2026-12-11T18:30:40.945351+00:00",
    "title": "This is Microsoft’s new Windows 11 wallpaper",
@@ -14751,17 +14795,6 @@
    "sources": 2,
    "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices.",
    "title_ar": "أبل تؤجل ميزة Siri Recap و Live Rewind"
-  },
-  "theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety": {
-   "at": "2026-12-08T19:00:44.047452+00:00",
-   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-   "score": 1,
-   "sources": 1,
-   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he…",
-   "title_ar": "مايكروسوفت تقول إن \"البشرية فقدت السيطرة\" على الذكاء الاصطناعي، وقد حان الوقت لفعل حيال ذلك"
   },
   "theverge.com/policy/1053752/fcc-brendan-carr-china-bans": {
    "at": "2026-12-10T20:00:44.402598+00:00",
@@ -14949,6 +14982,17 @@
    "sources": 2,
    "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems…",
    "title_ar": "رئيس شركة Apple التنفيذي جون تيرنوس يقول إنه يستخدم الذكاء الاصطناعي \"عدم مرات في اليوم\"، وليس سيري فقط"
+  },
+  "theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening": {
+   "at": "2026-12-15T19:00:50.703190+00:00",
+   "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+   "score": 3,
+   "sources": 2,
+   "summary": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on…",
+   "title_ar": "Spotify تعلن عن خطة Audiobooks Plus الجديدة مع 30 ساعة إضافية للاستماع"
   },
   "theverge.com/tech/1056353/apple-mac-mini-assembly-houston": {
    "at": "2026-12-15T14:30:41.208669+00:00",
@@ -15945,7 +15989,7 @@
   "AI": "2026-12-15T18:15:31.954244+00:00",
   "Anime": "2026-12-15T18:30:37.889904+00:00",
   "Games": "2026-12-15T18:45:31.927625+00:00",
-  "Tech": "2026-12-15T18:00:46.612278+00:00"
+  "Tech": "2026-12-15T19:00:50.703190+00:00"
  },
  "digest_day": "2026-12-15",
  "weekly_day": "2026-12-11"
