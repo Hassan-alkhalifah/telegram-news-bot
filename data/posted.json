@@ -529,17 +529,6 @@
    "summary": "It’s not every day that a familiar app makes the jump to Apple TV.",
    "title_ar": "تطبيق Apple TV 4K يصبح أفضل في 2026 مع هذه التطبيقات الجديدة"
   },
-  "9to5mac.com/2026/12/08/apple-tv-lands-32-emmy-nominations-for-its-kids-and-family-programming": {
-   "at": "2026-12-09T00:45:27.256688+00:00",
-   "title": "Apple TV lands 32 Emmy nominations for its kids and family programming",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/08/apple-tv-lands-32-emmy-nominations-for-its-kids-and-family-programming/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple TV today celebrated a record-breaking 32 nominations for the 5th Annual Children’s & Family Emmy Awards, set to take place in 2027 on a yet-to-be-announced date.",
-   "title_ar": "Apple TV يحصل على 32 ترشيحاً لجائزة Emmy عن برامجه المخصصة للأطفال والعائلة"
-  },
   "9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required": {
    "at": "2026-12-09T03:45:31.421392+00:00",
    "title": "Firefox expands its free built-in VPN to iOS, no account required",
@@ -13938,6 +13927,17 @@
    "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders": {
+   "at": "2026-12-16T00:45:30.884773+00:00",
+   "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+   "title_ar": "ثلاثة مستثمرين سابقين في شركة Sequoia يجمعون 335 مليون دولار للاستثمار في 20 مؤسساً هندياً"
+  },
   "techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct": {
    "at": "2026-12-15T12:45:33.971048+00:00",
    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
@@ -15681,7 +15681,7 @@
   "AI": "2026-12-15T23:45:31.128619+00:00",
   "Anime": "2026-12-15T18:30:37.889904+00:00",
   "Games": "2026-12-16T00:15:30.435882+00:00",
-  "Tech": "2026-12-16T00:30:39.730351+00:00"
+  "Tech": "2026-12-16T00:45:30.884773+00:00"
  },
  "digest_day": "2026-12-15",
  "weekly_day": "2026-12-11"
