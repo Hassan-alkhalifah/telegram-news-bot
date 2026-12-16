@@ -5017,6 +5017,17 @@
    "summary": "You'll have to choose between Meta's two AI assistants on the company's smartglasses.",
    "title_ar": ""
   },
+  "engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity": {
+   "at": "2026-12-16T21:45:31.504104+00:00",
+   "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.",
+   "title_ar": "دعوى قضائية جديدة ضد شركات الذكاء الاصطناعي تدعي أن النماذج المتطورة قد تسبب نشاطاً شديد الخطورة"
+  },
   "eurogamer.net/007-first-light-5-million-copies-sold": {
    "at": "2026-12-12T11:15:32.511433+00:00",
    "title": "007 First Light tops 5 million sales",
@@ -10066,6 +10077,17 @@
    "summary": "'World Premiere'",
    "title_ar": ""
   },
+  "kotaku.com/google-says-it-wont-force-schools-to-use-ai-that-can-spy-on-kids-after-agreeing-to-1-billion-ftc-settlement-2001010014": {
+   "at": "2026-12-16T21:45:31.504104+00:00",
+   "title": "Google Says It Won’t Force Schools To Use AI That Can Spy On Kids After Agreeing To $1 Billion FTC Settlement",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/google-says-it-wont-force-schools-to-use-ai-that-can-spy-on-kids-after-agreeing-to-1-billion-ftc-settlement-2001010014",
+   "score": 0,
+   "sources": 1,
+   "summary": "Well that's nice",
+   "title_ar": ""
+  },
   "kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621": {
    "at": "2026-12-15T01:15:38.552619+00:00",
    "title": "Epic COO Claims Grand Theft Auto 6’s Features Are Not ‘Out Of Reach Of AI’",
@@ -10075,17 +10097,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The Fortnite company leadership’s AI psychosis continues",
-   "title_ar": ""
-  },
-  "kotaku.com/grand-theft-auto-6-is-game-about-dealing-with-terrible-landlords-2001006722": {
-   "at": "2026-12-09T21:45:29.442523+00:00",
-   "title": "Grand Theft Auto 6 Is Actually A Game About Dealing With Terrible Landlords",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/grand-theft-auto-6-is-game-about-dealing-with-terrible-landlords-2001006722",
-   "score": 0,
-   "sources": 1,
-   "summary": "In Rockstar's latest open world adventure you never get to own a home and instead live on other people's couches",
    "title_ar": ""
   },
   "kotaku.com/grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-thats-fine-2001007945": {
@@ -14818,17 +14829,6 @@
    "summary": "“While I appreciate the level of cooperation and transparency provided to the full committee, I am disappointed in his inability to answer some questions,” Rep.",
    "title_ar": ""
   },
-  "tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting": {
-   "at": "2026-12-09T21:45:29.442523+00:00",
-   "title": "Nvidia admits company didn’t follow policy reporting relationships as Ajay Puri marriage to Supermicro executive scrutinized",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting",
-   "score": 1,
-   "sources": 1,
-   "summary": "Nvidia also delayed the filing of its December quarterly financial report because of 'material weaknesses in its internal control over financial reporting.'",
-   "title_ar": "Nvidia تعترف بأن الشركة لم تتبع سياسة الإبلاغ عن علاقات العمل وسط تدقيق في زواج Ajay Puri من مسؤولة تنفيذية في Supermicro"
-  },
   "tomshardware.com/tech-industry/policy/nvidia-smuggling-whistleblower-claims-they-were-fired-by-supermicro-a-month-after-raising-export-control-concerns-former-sales-director-was-fired-because-of-subpar-performance-company-claims": {
    "at": "2026-12-10T13:45:28.279414+00:00",
    "title": "Nvidia smuggling whistleblower claims they were fired by Supermicro a month after raising export control concerns",
@@ -15439,7 +15439,7 @@
   "AI": "2026-12-16T20:30:38.238039+00:00",
   "Anime": "2026-12-16T21:00:48.980247+00:00",
   "Games": "2026-12-16T20:15:32.104174+00:00",
-  "Tech": "2026-12-16T21:30:37.182061+00:00"
+  "Tech": "2026-12-16T21:45:31.504104+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
