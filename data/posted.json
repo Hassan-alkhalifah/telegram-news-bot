@@ -496,6 +496,17 @@
    "summary": "Last year’s Material 3 Expressive redesign of the Phone by Google app removed the Contacts tab, but it’s now coming back. more…",
    "title_ar": "تطبيق Google Phone يعيد أخيراً تبويب شريط الأسفل للجهات الاتصال [تحديث]"
   },
+  "9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade": {
+   "at": "2026-12-16T19:58:09.289233+00:00",
+   "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Muse has been a big hit for Meta, and the fuzzy little companion is now available on lots of different Ray-Ban and Oakley Meta glasses. more…",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work": {
    "at": "2026-12-10T05:30:37.760870+00:00",
    "title": "Anthropic launches Explore for sharing Claude creations, claim your username",
@@ -3377,6 +3388,17 @@
    "sources": 1,
    "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
    "title_ar": "جوجل تعلن عن الذكاء الاصطناعي الموسيقي Lyria 4 مع \"تحكم إبداعي\" أكبر"
+  },
+  "arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools": {
+   "at": "2026-12-16T19:58:09.289233+00:00",
+   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "score": 0,
+   "sources": 1,
+   "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+   "title_ar": ""
   },
   "arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence": {
    "at": "2026-12-16T12:30:39.093168+00:00",
@@ -12200,6 +12222,17 @@
    "summary": "Daniel Vogel, chief operating officer at Epic, believes the recent release of OpenAI's GPT-6.3 Astra model represents \"a fundamental shift in artistic expression.\"",
    "title_ar": ""
   },
+  "pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine": {
+   "at": "2026-12-16T19:58:09.289233+00:00",
+   "title": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google reverses decision to disable search for schools that reject its AI tools after FTC hits it with a $1 billion fine.",
+   "title_ar": ""
+  },
   "pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding": {
    "at": "2026-12-15T16:45:33.585771+00:00",
    "title": "KOTOR Remake devs say they aren't using AI, even for coding",
@@ -14070,6 +14103,17 @@
    "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
    "title_ar": ""
   },
+  "theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": {
+   "at": "2026-12-16T19:58:09.289233+00:00",
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "score": 1,
+   "sources": 1,
+   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of…",
+   "title_ar": "OpenAI ترى أن وكلاء الذكاء الاصطناعي بحاجة إلى أن يصبحوا أبسط"
+  },
   "theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": {
    "at": "2026-12-16T13:15:30.139977+00:00",
    "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
@@ -15337,7 +15381,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-16T19:30:41.306859+00:00",
+  "AI": "2026-12-16T19:58:09.289233+00:00",
   "Anime": "2026-12-16T18:45:44.283779+00:00",
   "Games": "2026-12-16T19:15:37.265601+00:00",
   "Tech": "2026-12-16T19:45:57.817318+00:00"
