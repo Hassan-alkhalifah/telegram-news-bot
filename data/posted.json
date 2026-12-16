@@ -4335,6 +4335,17 @@
    "summary": "The video features many never-before-seen scenes",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/16/gundam-manga-artist-kazuhisa-kondo-passes-away": {
+   "at": "2026-12-16T03:30:36.523218+00:00",
+   "title": "Gundam Manga Artist Kazuhisa Kondo Passes Away at 67",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/16/gundam-manga-artist-kazuhisa-kondo-passes-away",
+   "score": 0,
+   "sources": 1,
+   "summary": "An exhibit on Kondo's work also opened in Japan on December 11",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/12/9/are-you-a-landmine-chihara-san-anime-trailer-cast-theme-song-info": {
    "at": "2026-12-09T12:00:47.920418+00:00",
    "title": "Are You a Landmine, Chihara-san? Anime Reveals New Trailer, Cast, Theme Song Info",
@@ -5103,6 +5114,17 @@
    "score": 0,
    "sources": 1,
    "summary": "It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.",
+   "title_ar": ""
+  },
+  "engadget.com/2347493/google-gemini-computer-use-mac-app-free-users": {
+   "at": "2026-12-16T03:30:36.523218+00:00",
+   "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google Gemini's 'Computer Use' feature on Mac doesn't require a paid subscription anymore.",
    "title_ar": ""
   },
   "eurogamer.net/007-first-light-5-million-copies-sold": {
@@ -7425,6 +7447,17 @@
    "sources": 1,
    "summary": "Siri Recap and Live Rewind, two of the Audio Intelligence features Apple announced for the Apple Watch Series 12 and Apple Watch Ultra 4, arrived in the first watchOS 27.3 developer beta back in…",
    "title_ar": ""
+  },
+  "gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php": {
+   "at": "2026-12-16T03:30:36.523218+00:00",
+   "title": "Apple rumored to start mass production of iPhone 18, 18e and Air 2 by the end of March",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple’s first order of business for 2027 is to fill out the iPhone 18 generation with the vanilla and affordable “e” models, plus launching the new Air.",
+   "title_ar": "شائعات عن بدء آبل الإنتاج الضخم لهواتف iPhone 18 و 18e و Air 2 بحلول نهاية مارس"
   },
   "gsmarena.com/entire_iphone_20_pro_lineup_tipped_to_be_esim_only-news-75913.php": {
    "at": "2026-12-15T11:00:45.264410+00:00",
@@ -15615,7 +15648,7 @@
   "AI": "2026-12-15T23:45:31.128619+00:00",
   "Anime": "2026-12-16T03:15:32.158291+00:00",
   "Games": "2026-12-16T01:30:38.737771+00:00",
-  "Tech": "2026-12-16T03:00:47.971674+00:00"
+  "Tech": "2026-12-16T03:30:36.523218+00:00"
  },
  "digest_day": "2026-12-15",
  "weekly_day": "2026-12-11"
