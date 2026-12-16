@@ -518,6 +518,17 @@
    "summary": "Google is following Gemini 4 Live and Nano Banana 3 with its latest music model.",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/15/nest-wifi-pro-firmware-update-dec-26": {
+   "at": "2026-12-16T02:45:33.002028+00:00",
+   "title": "New Nest Wifi Pro and Google Home Speaker updates roll out [U: Firmware versions]",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/15/nest-wifi-pro-firmware-update-dec-26/",
+   "score": 1,
+   "sources": 1,
+   "summary": "With the latest Google Home release notes , there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and Nest Protect. more…",
+   "title_ar": "إطلاق تحديثات جديدة لـ Nest Wifi Pro ومكبر الصوت Google Home (تحديث: إصدارات البرامج الثابتة)"
+  },
   "9to5google.com/2026/12/15/someone-put-android-xr-on-an-htc-vive-headset-and-i-have-a-lot-of-questions": {
    "at": "2026-12-15T21:15:34.745432+00:00",
    "title": "Someone put Android XR on an HTC Vive headset and I have a lot of questions",
@@ -4698,17 +4709,6 @@
    "summary": "AI seal locks personal AI data in a hardware vault.",
    "title_ar": "ميزة الخصوصية هذه في Android 17 تحمي نشاط الذكاء الاصطناعي الخاص بك، ولكن لمستخدمين محددين فقط"
   },
-  "engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature": {
-   "at": "2026-12-09T02:45:28.265524+00:00",
-   "title": "Anyone with a YouTube account can now enroll in its deepfake detection feature",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/",
-   "score": 1,
-   "sources": 1,
-   "summary": "You can now enroll in YouTube's deepfake detection feature via the mobile app.",
-   "title_ar": "يمكن لأي شخص لديه حساب على YouTube الآن التسجيل في ميزة اكتشاف التزييف العميق الخاصة به"
-  },
   "engadget.com/2340479/people-buying-fewer-pcs-amd-memory-servers-ram-prices": {
    "at": "2026-12-12T18:15:40.332252+00:00",
    "title": "People are buying fewer PCs, and AMD is actually happy about this",
@@ -7028,6 +7028,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Sony Interactive Entertainment has announced the December 2026 Game Catalog lineup for PlayStation Plus Extra …",
+   "title_ar": ""
+  },
+  "gematsu.com/2026/12/pragmata-sales-top-three-million": {
+   "at": "2026-12-16T02:45:33.002028+00:00",
+   "title": "PRAGMATA sales top three million",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million",
+   "score": 0,
+   "sources": 1,
+   "summary": "Total sales for science-fiction hacking action adventure game PRAGMATA have surpassed three million units, Capcom …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/puzzle-adventure-game-the-fall-of-sil-myrrha-announced-for-ps5-xbox-series-switch-2-and-pc": {
@@ -15604,7 +15615,7 @@
   "AI": "2026-12-15T23:45:31.128619+00:00",
   "Anime": "2026-12-16T02:15:30.850825+00:00",
   "Games": "2026-12-16T01:30:38.737771+00:00",
-  "Tech": "2026-12-16T02:30:36.793201+00:00"
+  "Tech": "2026-12-16T02:45:33.002028+00:00"
  },
  "digest_day": "2026-12-15",
  "weekly_day": "2026-12-11"
