@@ -34,17 +34,6 @@
    "summary": "Best Buy announced yesterday that it is adding new “dedicated in-store spaces” for hardware with Google Gemini. more…",
    "title_ar": "مختبر Gemini قادم إلى متاجر Best Buy مع أجهزة Pixel و Samsung و Googlebook وغيرها"
   },
-  "9to5google.com/2026/12/09/gemini-side-panel-chat": {
-   "at": "2026-12-09T19:00:42.673276+00:00",
-   "title": "Gemini app streamlines side panel, getting new ‘Live’ icon & ‘Search Google’ tool",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/09/gemini-side-panel-chat/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Besides the new Nano Banana 3 image editor , the Gemini app is getting a handful of tweaks this week. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/09/google-ai-ultra-gemini-agents": {
    "at": "2026-12-09T23:00:47.140389+00:00",
    "title": "Google letting AI Ultra subscribers use Gemini 4 in other coding agents",
@@ -4927,6 +4916,17 @@
    "score": 0,
    "sources": 1,
    "summary": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.",
+   "title_ar": ""
+  },
+  "engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women": {
+   "at": "2026-12-16T19:00:52.444259+00:00",
+   "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
+   "score": 3,
+   "sources": 2,
+   "summary": "It appears he may have had at least two other affairs that he didn't disclose to Congress.",
    "title_ar": ""
   },
   "eurogamer.net/007-first-light-5-million-copies-sold": {
@@ -13883,17 +13883,6 @@
    "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal.",
    "title_ar": "تقرير: OpenAI تخفق في تحقيقเกือบ جميع أهداف نوفمبر مع الاستمرار في التطلع لطرح عام أول عام 2027"
   },
-  "the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities": {
-   "at": "2026-12-09T19:00:42.673276+00:00",
-   "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
-   "score": 1,
-   "sources": 1,
-   "summary": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics.",
-   "title_ar": "OpenAI تقول إن القفزة المدفوعة بقوة الحوسبة لنموذجها الداخلي تطلق \"قدرات رائدة ومثيرة\""
-  },
   "the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding": {
    "at": "2026-12-16T16:30:44.025027+00:00",
    "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
@@ -14675,6 +14664,17 @@
    "summary": "The MATCH Act has ASML concerned that it will lose control of its equipment deployed in China.",
    "title_ar": "ASML تحذر من \"عواقب غير مقصودة\" إذا أقرت أمريكا قيود تصدير أكثر تشدداً - المسؤولون الهولنديون يتعهدون ببذل \"كل ما يتطلبه الأمر\" لإحباط حظر الأجهزة والخدمات من نوع DUV المقترح من قبل أمريكا"
   },
+  "tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says": {
+   "at": "2026-12-16T19:00:52.444259+00:00",
+   "title": "Jensen Huang admits to more affairs with foreign during Intelligence Committee hearing",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-admits-to-more-affairs-with-foreign-women-during-intelligence-committee-hearing-embattled-ceo-will-struggle-to-survive-as-nvidia-chief-in-the-long-run-us-ambassador-says",
+   "score": 0,
+   "sources": 1,
+   "summary": "These relationships highlighted the risks that Jensen Huang put on his security clearances.",
+   "title_ar": ""
+  },
   "tomshardware.com/tech-industry/policy/lawmakers-say-jensen-huang-should-not-be-nvidia-ceo-after-another-closed-door-hearing-house-permanent-select-committee-on-intelligence-reps-saddened-and-concerned-by-answers-to-questions-on-national-security-alice-huang": {
    "at": "2026-12-11T12:30:42.803084+00:00",
    "title": "Lawmakers say Jensen Huang should not be Nvidia CEO after another closed-door hearing",
@@ -15307,7 +15307,7 @@
   "AI": "2026-12-16T18:30:42.896964+00:00",
   "Anime": "2026-12-16T18:45:44.283779+00:00",
   "Games": "2026-12-16T18:15:34.763323+00:00",
-  "Tech": "2026-12-16T18:00:49.113033+00:00"
+  "Tech": "2026-12-16T19:00:52.444259+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
