@@ -56,17 +56,6 @@
    "summary": "The latest Google Home update is now rolling out with more Gemini, Nest, and app updates, with two notable inclusions being saved information in Gemini as well as fixes for the all-too-common “Live…",
    "title_ar": "تحديث Google Home الجديد يعالج أخطاء \"البث المباشر غير متوفر\" ويتيح لـ Gemini تذكر اسم كلبك"
   },
-  "9to5google.com/2026/12/09/google-nest-doorbell-extreme-temperature-bug": {
-   "at": "2026-12-09T19:15:28.333765+00:00",
-   "title": "Google Nest Doorbells throwing unwarranted ‘extreme temperature’ error",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/09/google-nest-doorbell-extreme-temperature-bug/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A number of Google Nest Doorbells are failing due to what Google Home thinks are “extreme temperatures.",
-   "title_ar": "جرس باب Google Nest يظهر خطأ غير مبرر بسبب \"درجة الحرارة القصوى\""
-  },
   "9to5google.com/2026/12/09/nest-wifi-pro-firmware-update-dec-26": {
    "at": "2026-12-10T04:15:31.839333+00:00",
    "title": "New Google Home Speaker and Nest Wifi Pro firmware updates rolling out",
@@ -5259,6 +5248,17 @@
    "summary": "Lord of the Rings: Legolas has been announced, and it's being developed by Tomb Raider: Legacy of Atlantis and Marvel's Avengers studio Crystal Dynamics.",
    "title_ar": ""
   },
+  "eurogamer.net/marathon-free-starter-edition-reveal": {
+   "at": "2026-12-16T19:15:37.265601+00:00",
+   "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
+   "score": 3,
+   "sources": 2,
+   "summary": "Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game.",
+   "title_ar": "بونجي تكشف عن إطلاق نسخة البداية المجانية من Marathon العام القادم لتمنح اللاعبين نقطة دخول سهلة"
+  },
   "eurogamer.net/nintendo-guidelines-switch-eshop-shovelware": {
    "at": "2026-12-14T18:45:33.071807+00:00",
    "title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
@@ -5489,17 +5489,6 @@
    "sources": 4,
    "summary": "Another slick looking trailer has been shown off at The Game Awards, this time for Tomb Raider: Legacy of Atlantis.",
    "title_ar": "لعبة Tomb Raider: Legacy of Atlantis تحصل على عرض دعائي جديد يبرز المظهر الجديد لـ Lara Croft"
-  },
-  "eurogamer.net/twin-peaks-the-game-announced": {
-   "at": "2026-12-09T19:15:28.333765+00:00",
-   "title": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/twin-peaks-the-game-announced",
-   "score": 0,
-   "sources": 1,
-   "summary": "Almost ten years after Twin Peaks: The Return gave us perhaps the most extraordinary 18 hours of television ever made, Mark Frost and David Lynch's seminal TV series is being turned into a…",
-   "title_ar": ""
   },
   "eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro": {
    "at": "2026-12-16T11:30:38.131018+00:00",
@@ -6777,6 +6766,17 @@
    "summary": "Retro 2D platformer Mago: Hyperdelicious Edition will launch for PlayStation 5 and Switch on January …",
    "title_ar": "إطلاق لعبة Mago: Hyperdelicious Edition على PS5 و Switch في 28 يناير 2027"
   },
+  "gematsu.com/2026/12/marathon-free-starter-edition-announced": {
+   "at": "2026-12-16T19:15:37.265601+00:00",
+   "title": "Marathon ‘Free Starter Edition’ announced",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced",
+   "score": 0,
+   "sources": 1,
+   "summary": "Bungie has announced a “Free Starter Edition” of Marathon, which will launch alongside the game’s …",
+   "title_ar": ""
+  },
   "gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027": {
    "at": "2026-12-15T14:15:30.191621+00:00",
    "title": "Metroid Ravenous Direct set for January 7, 2027",
@@ -6819,17 +6819,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Single-player, third-person action combat game Nekome: Nazi Hunter will launch for PlayStation 5, Xbox Series, …",
-   "title_ar": ""
-  },
-  "gematsu.com/2026/12/new-dokev-gameplay-to-premiere-on-december-16-teaser-trailer": {
-   "at": "2026-12-09T19:15:28.333765+00:00",
-   "title": "New DokeV gameplay to premiere on December 16; teaser trailer",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/new-dokev-gameplay-to-premiere-on-december-16-teaser-trailer",
-   "score": 0,
-   "sources": 1,
-   "summary": "Pearl Abyss will premiere new gameplay for open-world action adventure game DokeV on December 16 …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/persona-6-protagonist-appearance-teased": {
@@ -7138,17 +7127,6 @@
    "score": 0,
    "sources": 1,
    "summary": "CD Projekt RED has released a new cinematic trailer for The Witcher IV dubbed “World …",
-   "title_ar": ""
-  },
-  "gematsu.com/2026/12/twin-peaks-the-game-announced-for-ps5-xbox-series-switch-2-and-pc": {
-   "at": "2026-12-09T19:15:28.333765+00:00",
-   "title": "Twin Peaks: The Game announced for PS5, Xbox Series, Switch 2, and PC",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/twin-peaks-the-game-announced-for-ps5-xbox-series-switch-2-and-pc",
-   "score": 0,
-   "sources": 1,
-   "summary": "Publisher PM Studios and developer Observer Interactive have announced Twin Peaks: The Game, a retro-style …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/vampire-survivors-final-updates-roadmap-announced-including-terraria-collaboration": {
@@ -8107,17 +8085,6 @@
    "sources": 2,
    "summary": "Control Resonant just got a new update, adding a bunch of welcome features to Remedy’s Manhattan-based hack ‘n’ slash.",
    "title_ar": "لعبة Control Resonant تحصل على وضع التصوير، ووضع القصة، وعناصر تجميلية جديدة، وميزة QSSR لجهاز PS5 في التحديث 1.5"
-  },
-  "ign.com/articles/crimson-desert-dev-teases-dokev-gameplay-2026": {
-   "at": "2026-12-09T19:15:28.333765+00:00",
-   "title": "Crimson Desert Dev's Cutesy Open World Creature Collecting Game DokeV Reemerges With Gameplay Teaser Reveal",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/crimson-desert-dev-teases-dokev-gameplay-2026",
-   "score": 6,
-   "sources": 3,
-   "summary": "Pearl Abyss is almost ready to show more of DokeV, its cutesy open world creature collecting sim it announced seven years ago, but it won’t be at The Game Awards.",
-   "title_ar": "لعبة جمع المخلوقات اللطيفة في عالم مفتوح DokeV من مطوري Crimson Desert تعود للظهور مع مقطع دعوي لعرض طريقة اللعب"
   },
   "ign.com/articles/dead-rising-wreckoning-announced-frank-west-returns": {
    "at": "2026-12-11T03:00:53.218165+00:00",
@@ -9107,6 +9074,17 @@
    "score": 0,
    "sources": 1,
    "summary": "A Bioshock remake has been announced at The Game Awards 2026, and is scheduled to be released in early 2028.",
+   "title_ar": ""
+  },
+  "insider-gaming.com/bungie-announces-marathon-free-starter-edition-march": {
+   "at": "2026-12-16T19:15:37.265601+00:00",
+   "title": "Marathon Free Starter Edition Launches March 2027",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/bungie-announces-marathon-free-starter-edition-march/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Bungie revealed Marathon Free Starter Edition, arriving in March with the Evolved update to give players an accessible, free entry point.",
    "title_ar": ""
   },
   "insider-gaming.com/cdpr-lady-gaga-witcher-4-character-comes-first": {
@@ -10218,6 +10196,17 @@
    "score": 0,
    "sources": 1,
    "summary": "New guidelines are seemingly designed to stop asset flips and low-effort garbage from flooding the Switch 2's store",
+   "title_ar": ""
+  },
+  "kotaku.com/nvidia-stock-plummets-18-month-low-jensen-huang-more-affairs-2001009864": {
+   "at": "2026-12-16T19:15:37.265601+00:00",
+   "title": "Nvidia Stock Plummets Even Further After Reports Jensen Huang Had Yet More Affairs",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/nvidia-stock-plummets-18-month-low-jensen-huang-more-affairs-2001009864",
+   "score": 0,
+   "sources": 1,
+   "summary": "The chipmaker's shares hits their lowest point in over 18 months, and are expected to tumble further",
    "title_ar": ""
   },
   "kotaku.com/playstation-5-plus-2026-games-physical-discs-wolverine-2001009956": {
@@ -12343,17 +12332,6 @@
    "summary": "Update 1.5 also adds Photo Mode, Story Mode, and outfits.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/crimson-desert-devs-pokemon-rival-dokev-to-get-new-gameplay-next-week": {
-   "at": "2026-12-09T19:15:28.333765+00:00",
-   "title": "Crimson Desert Dev's Pokémon Rival DokeV to Get New Gameplay Next Week",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/crimson-desert-devs-pokemon-rival-dokev-to-get-new-gameplay-next-week",
-   "score": 0,
-   "sources": 1,
-   "summary": "Gotta catch 'em all?",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/crossfire-looks-like-a-stupidly-good-single-player-shooter-coming-to-ps5-in-2027": {
    "at": "2026-12-11T17:45:33.427509+00:00",
    "title": "Crossfire Looks Like a Stupidly Good Single Player Shooter, Coming to PS5 in 2027",
@@ -13520,6 +13498,17 @@
    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
    "title_ar": "شركة Cognition تستحوذ على Zellic، وهي صفقة الأمن السيبراني الثانية لها في غضون شهرين"
   },
+  "techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b": {
+   "at": "2026-12-16T19:15:37.265601+00:00",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement": {
    "at": "2026-12-16T15:45:38.894972+00:00",
    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
@@ -13695,6 +13684,17 @@
    "sources": 1,
    "summary": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster.",
    "title_ar": "تحديث DeepSeek لنسخة V4.1-Flash-1214 يسرع الوكلاء باستدعاءات الأدوات المتوازية والتحكم الموسع بالحاسوب"
+  },
+  "the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden": {
+   "at": "2026-12-16T19:15:37.265601+00:00",
+   "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense.",
+   "title_ar": ""
   },
   "the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users": {
    "at": "2026-12-15T19:30:40.008620+00:00",
@@ -15306,7 +15306,7 @@
  "topic_last_posted": {
   "AI": "2026-12-16T18:30:42.896964+00:00",
   "Anime": "2026-12-16T18:45:44.283779+00:00",
-  "Games": "2026-12-16T18:15:34.763323+00:00",
+  "Games": "2026-12-16T19:15:37.265601+00:00",
   "Tech": "2026-12-16T19:00:52.444259+00:00"
  },
  "digest_day": "2026-12-16",
