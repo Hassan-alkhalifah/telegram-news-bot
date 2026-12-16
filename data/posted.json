@@ -12,17 +12,6 @@
    "summary": "Google today published an Android Scam Detection Feedback survey to help improve capabilities across the OS, Google Messages, and the Phone app. more…",
    "title_ar": "Google تريد رأيك في ميزة كشف الاحتيال في Android عبر تطبيق Messages وتطبيق Phone"
   },
-  "9to5google.com/2026/12/09/galaxy-s27-camera-ui-changes-zoom-options": {
-   "at": "2026-12-09T21:30:36.097719+00:00",
-   "title": "Galaxy S27 Ultra’s camera app might ditch familiar zoom option",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/09/galaxy-s27-camera-ui-changes-zoom-options/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Without the Camera Assistant app, the Galaxy S27 might lose the 3x zoom option by default. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/09/gemini-lab-best-buy": {
    "at": "2026-12-10T01:30:37.960212+00:00",
    "title": "The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, & more",
@@ -3487,17 +3476,6 @@
    "sources": 1,
    "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
    "title_ar": "ChatGPT ساعد رجلاً في مقاضاة Airbnb، لكن استخدام الذكاء الاصطناعي قد يكلفه ثمنًا باهظًا."
-  },
-  "arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china": {
-   "at": "2026-12-09T21:30:36.097719+00:00",
-   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-   "score": 0,
-   "sources": 1,
-   "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-   "title_ar": ""
   },
   "crunchyroll.com/news/announcements/2026/12/11/crunchyroll-game-vault-epic-games-store-pc-denshattack-vivarium": {
    "at": "2026-12-11T04:15:33.012257+00:00",
@@ -13091,17 +13069,6 @@
    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots": {
-   "at": "2026-12-09T21:30:36.097719+00:00",
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-   "title_ar": "إطلاق شركة World Mechanics بتمويل قدره 30 مليون دولار للتعرف على خبايا الذكاء الاصطناعي الذي يشغل الروبوتات"
-  },
   "techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all": {
    "at": "2026-12-10T03:30:37.205303+00:00",
    "title": "You might be able to get an iPhone Duo for the holidays after all",
@@ -14543,6 +14510,17 @@
    "summary": "A report from Fox News has put a spotlight on the use of Bambu Lab 3D printers inside “important research institutions” as the deadline looms for a Pentagon ban on Chinese-made tech.",
    "title_ar": "مختبر أسلحة نووية أمريكي يستخدم طابعات Bambu Lab ثلاثية الأبعاد صينية الصنع قبيل حظر البنتاغون"
   },
+  "tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles": {
+   "at": "2026-12-16T21:30:37.182061+00:00",
+   "title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
+   "score": 2,
+   "sources": 1,
+   "summary": "Leaked multi-core benchmarks show Intel’s Core Ultra 7 4850K beating the Core Ultra 7 270K Plus by 10%, while an early Core Ultra 5 4650KF sample lags behind.",
+   "title_ar": "معالجة Intel القادمة Nova Lake Core Ultra 7 4850K تتفوق على الطراز الرائد للجيل السابق 270K Plus بنسبة 10% في اختبار متعدد النوى مسرب"
+  },
   "tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027": {
    "at": "2026-12-10T15:15:32.209545+00:00",
    "title": "HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year",
@@ -15461,7 +15439,7 @@
   "AI": "2026-12-16T20:30:38.238039+00:00",
   "Anime": "2026-12-16T21:00:48.980247+00:00",
   "Games": "2026-12-16T20:15:32.104174+00:00",
-  "Tech": "2026-12-16T21:15:30.493399+00:00"
+  "Tech": "2026-12-16T21:30:37.182061+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
