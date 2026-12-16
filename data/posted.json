@@ -34,17 +34,6 @@
    "summary": "Pressure from the massive costs of RAM may force Samsung to bring back the 128GB option for its Galaxy S27 lineup a year after elevating the minimum storage option. more…",
    "title_ar": ""
   },
-  "9to5google.com/2026/12/09/gemini-agent-google-workspace": {
-   "at": "2026-12-09T14:45:27.596538+00:00",
-   "title": "‘Gemini agent’ and ‘minis’ for business are coming to Google Workspace",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google Cloud in October announced “Gemini agent” as a universal enterprise agent.",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/09/gemini-lab-best-buy": {
    "at": "2026-12-10T01:30:37.960212+00:00",
    "title": "The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, & more",
@@ -4279,17 +4268,6 @@
    "sources": 1,
    "summary": "New storyline launches along with new ally Mito on December 18",
    "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/9/golden-kamuy-anime-runaway-train-arc-theatrical-run-tv-special": {
-   "at": "2026-12-09T14:45:27.596538+00:00",
-   "title": "Golden Kamuy Anime Runaway Train Arc Confirms Theatrical Run, TV Special",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/latest/2026/12/9/golden-kamuy-anime-runaway-train-arc-theatrical-run-tv-special",
-   "score": 1,
-   "sources": 1,
-   "summary": "Plus, two key visuals and a teaser trailer",
-   "title_ar": "أنمي Golden Kamuy وقوس القطار الهارب يؤكد عرضاً سينمائياً وحلقة خاصة تلفزيونية"
   },
   "crunchyroll.com/news/latest/2026/12/9/j-novel-club-print-titles-july-2027": {
    "at": "2026-12-10T00:15:29.227265+00:00",
@@ -10110,6 +10088,17 @@
    "summary": "Trails of vehicular destruction tell their own stories",
    "title_ar": ""
   },
+  "kotaku.com/ea-will-merge-with-saudi-arabias-pif-backed-savvy-games-group-to-form-savvy-entertainment-2001009907": {
+   "at": "2026-12-16T14:45:29.708945+00:00",
+   "title": "EA Will Merge With Saudi Arabia’s PIF-Backed Savvy Games Group To Form Savvy Entertainment",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/ea-will-merge-with-saudi-arabias-pif-backed-savvy-games-group-to-form-savvy-entertainment-2001009907",
+   "score": 0,
+   "sources": 1,
+   "summary": "EA's Andrew Wilson to stay on as CEO",
+   "title_ar": ""
+  },
   "kotaku.com/escape-from-tarkov-offline-servers-down-indefinite-battlestate-extraction-shooter-2001008487": {
    "at": "2026-12-14T12:45:38.841903+00:00",
    "title": "Escape From Tarkov Has Been Offline For Almost A Day, With Downtime ‘Extended Indefinitely’",
@@ -11175,6 +11164,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The major expansion arrives in 2027.",
+   "title_ar": ""
+  },
+  "nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group": {
+   "at": "2026-12-16T14:45:29.708945+00:00",
+   "title": "EA Is Set To Merge With Saudi Arabia's Savvy Games Group",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group",
+   "score": 0,
+   "sources": 1,
+   "summary": "Proposal is subject to regulatory approval.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/final-fantasy-resonance-update-lands-on-switch-soon-here-are-the-full-patch-notes": {
@@ -13729,6 +13729,17 @@
    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
    "title_ar": ""
   },
+  "technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": {
+   "at": "2026-12-16T14:45:29.708945+00:00",
+   "title": "Bots have taken over the internet. The data confirms it",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there.",
+   "title_ar": "الروبوتات سيطرت على الإنترنت والبيانات تؤكد ذلك"
+  },
   "the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics": {
    "at": "2026-12-10T12:15:30.747521+00:00",
    "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
@@ -15458,7 +15469,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-16T14:15:30.163417+00:00",
+  "AI": "2026-12-16T14:45:29.708945+00:00",
   "Anime": "2026-12-16T09:45:31.189458+00:00",
   "Games": "2026-12-16T13:45:30.275070+00:00",
   "Tech": "2026-12-16T14:30:47.750947+00:00"
