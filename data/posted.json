@@ -13036,17 +13036,6 @@
    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
    "title_ar": "مدير المنتجات السابق في X يطلق شركة ناشئة للبنية التحتية للثقة تحمل اسم Foil"
   },
-  "techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1": {
-   "at": "2026-12-09T21:58:49.988270+00:00",
-   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-   "score": 0,
-   "sources": 1,
-   "summary": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business": {
    "at": "2026-12-10T01:00:51.818035+00:00",
    "title": "Nvidia just issued a slew of new warnings about problems with its business",
@@ -13068,17 +13057,6 @@
    "sources": 2,
    "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
    "title_ar": "السيناتور هاولي يطرح مشروع قانون لوقف إنشاء مراكز البيانات، وهو الأول من نوعه من قبل جمهوري"
-  },
-  "techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots": {
-   "at": "2026-12-09T21:58:49.988270+00:00",
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-   "title_ar": ""
   },
   "techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all": {
    "at": "2026-12-10T03:30:37.205303+00:00",
@@ -13629,6 +13607,17 @@
    "sources": 1,
    "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
    "title_ar": ""
+  },
+  "techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x": {
+   "at": "2026-12-16T22:00:46.431757+00:00",
+   "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+   "title_ar": "مشاريع كبرى، أموال، والعقول وراء أكبر رهانات وادي السليكون: StrictlyVC في Google X"
   },
   "techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us": {
    "at": "2026-12-16T20:45:33.041500+00:00",
@@ -15390,17 +15379,6 @@
    "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
    "title_ar": ""
   },
-  "wired.com/story/openai-power-users-water-and-energy-use": {
-   "at": "2026-12-09T21:58:49.988270+00:00",
-   "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
-   "title_ar": "مستخدمو OpenAI المتميزون يدفعون نحو زيادة استهلاك المياه والطاقة"
-  },
   "wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china": {
    "at": "2026-12-11T00:15:31.182050+00:00",
    "title": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China",
@@ -15439,7 +15417,7 @@
   "AI": "2026-12-16T20:30:38.238039+00:00",
   "Anime": "2026-12-16T21:00:48.980247+00:00",
   "Games": "2026-12-16T20:15:32.104174+00:00",
-  "Tech": "2026-12-16T21:45:31.504104+00:00"
+  "Tech": "2026-12-16T22:00:46.431757+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
