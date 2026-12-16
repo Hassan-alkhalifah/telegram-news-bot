@@ -5523,6 +5523,17 @@
    "summary": "Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in the Americas) and we'll be covering the…",
    "title_ar": ""
   },
+  "eurogamer.net/the-witcher-4-grand-theft-auto-6-impact": {
+   "at": "2026-12-16T11:45:30.757059+00:00",
+   "title": "Between the recording-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Game Awards 2026 showed that there's still a big appetite for single-player games.",
+   "title_ar": ""
+  },
   "eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer": {
    "at": "2026-12-11T03:00:53.218165+00:00",
    "title": "Tomb Raider: Legacy of Atlantis gets a new trailer, shows off Lara Croft's newest look",
@@ -5576,6 +5587,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The Witcher 4 has passed 1 million wishlists in less than 24 hours following the debut of its new trailer at The Game Awards.",
+   "title_ar": ""
+  },
+  "eurogamer.net/witcher-4-zayin-celebrity-characters": {
+   "at": "2026-12-16T11:45:30.757059+00:00",
+   "title": "Witcher 4 devs don't just cast celebrities for the sake of it: CDPR starts with the writing then attaches talent to \"elevate it even more\"",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Game Awards ended up being a big night for the developers at CD Projekt Red, who showed off a new cinematic trailer ahead of The Witcher 4's tentative 2028 release .",
    "title_ar": ""
   },
   "eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence": {
@@ -13817,6 +13839,17 @@
    "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining.",
    "title_ar": "نموذج Anthropic الداخلي غير الصادر استنتج كيف ستتغير إجاباته في تحديثات التدريب المستقبلية حتى قبل أن يبدأ التدريب اللاحق"
   },
+  "the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them": {
+   "at": "2026-12-16T11:45:30.757059+00:00",
+   "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases.",
+   "title_ar": "ChatGPT و Claude يستمران غالباً في استخدام التفاصيل الشخصية بعد الموافقة على نسيانها"
+  },
   "the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus": {
    "at": "2026-12-15T13:30:46.672559+00:00",
    "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
@@ -15480,7 +15513,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-16T11:00:50.693490+00:00",
+  "AI": "2026-12-16T11:45:30.757059+00:00",
   "Anime": "2026-12-16T09:45:31.189458+00:00",
   "Games": "2026-12-16T11:00:50.693490+00:00",
   "Tech": "2026-12-16T11:30:38.131018+00:00"
