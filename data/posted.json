@@ -23,17 +23,6 @@
    "summary": "Best Buy announced yesterday that it is adding new “dedicated in-store spaces” for hardware with Google Gemini. more…",
    "title_ar": "مختبر Gemini قادم إلى متاجر Best Buy مع أجهزة Pixel و Samsung و Googlebook وغيرها"
   },
-  "9to5google.com/2026/12/09/google-ai-ultra-gemini-agents": {
-   "at": "2026-12-09T23:00:47.140389+00:00",
-   "title": "Google letting AI Ultra subscribers use Gemini 4 in other coding agents",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google today announced a pilot program to let AI Ultra subscribers “use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents.” more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors": {
    "at": "2026-12-10T04:00:52.351358+00:00",
    "title": "New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name",
@@ -461,6 +450,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Following last week’s patch , Google is rolling out Android 17 QPR3 Beta 6 to Pixel devices today. more…",
+   "title_ar": ""
+  },
+  "9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance": {
+   "at": "2026-12-16T23:00:51.751830+00:00",
+   "title": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google rolled out Android 17 QPR3 Beta 6 today with a handful of fixes, while introducing a new Proactive Assistance privacy toggle. more…",
    "title_ar": ""
   },
   "9to5google.com/2026/12/16/gemini-for-home-concise": {
@@ -1836,6 +1836,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Apple’s Calendar app gets better in iOS 27.3 thanks to two welcome upgrades: design changes and new Siri AI powers.",
+   "title_ar": ""
+  },
+  "9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app": {
+   "at": "2026-12-16T23:00:51.751830+00:00",
+   "title": "iPadOS 27.3 gives you a new reason to open the Camera app",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app/",
+   "score": 0,
+   "sources": 1,
+   "summary": "On Monday, Apple released iPadOS 27.3 with multiple new features across Safari, Apple TV, Health, and more.",
    "title_ar": ""
   },
   "9to5mac.com/2026/12/16/seven-apple-home-collection-products-now-available-including-smart-lock": {
@@ -4631,17 +4642,6 @@
    "sources": 1,
    "summary": "The CMA might force the company to let rival AI agents run on the app at least until the investigation wraps up.",
    "title_ar": "Meta تواجه تحقيقاً احتكارياً في المملكة المتحدة بسبب منع وكلاء الذكاء الاصطناعي التابعين لجهات خارجية من WhatsApp"
-  },
-  "engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court": {
-   "at": "2026-12-09T23:00:47.140389+00:00",
-   "title": "Apple takes its $2 billion EU fine to court",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Apple's lawyer argued streaming services like Spotify are \"thriving\" under its rules.",
-   "title_ar": "Apple تطعن في غرامتها البالغ قدرها 2 مليار دولار في الاتحاد الأوروبي أمام القضاء"
   },
   "engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction": {
    "at": "2026-12-10T00:30:37.629805+00:00",
@@ -13058,17 +13058,6 @@
    "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early…",
    "title_ar": "شركة البحث المعزز بالذكاء الاصطناعي Exa تجمع 500 مليون دولار بقيمة سوقية تبلغ 7 مليارات دولار، بزيادة قدرها 3 أضعاف في 7 أشهر"
   },
-  "techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil": {
-   "at": "2026-12-09T22:45:29.408841+00:00",
-   "title": "Former product chief at X launches trust infrastructure startup called Foil",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-   "title_ar": "مدير المنتجات السابق في X يطلق شركة ناشئة للبنية التحتية للثقة تحمل اسم Foil"
-  },
   "techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business": {
    "at": "2026-12-10T01:00:51.818035+00:00",
    "title": "Nvidia just issued a slew of new warnings about problems with its business",
@@ -13684,6 +13673,17 @@
    "sources": 1,
    "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
    "title_ar": "Tesla تبدأ مساعيها التنظيمية لجلب خدمة robotaxi إلى كاليفورنيا"
+  },
+  "techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age": {
+   "at": "2026-12-16T23:00:51.751830+00:00",
+   "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+   "title_ar": "أستاذ في جامعة UC Berkeley يطلق منصة لمساعدة الأكاديميين على حماية ونشر أعمالهم في عصر الذكاء الاصطناعي"
   },
   "technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": {
    "at": "2026-12-16T14:45:29.708945+00:00",
@@ -15412,17 +15412,6 @@
    "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
    "title_ar": "Mira Murati تعلق على بناء منافس لـ OpenAI وتجسيدها في هوليوود: \"لم أخُن أحداً\""
   },
-  "wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal": {
-   "at": "2026-12-09T23:00:47.140389+00:00",
-   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-   "score": 0,
-   "sources": 1,
-   "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-   "title_ar": ""
-  },
   "wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china": {
    "at": "2026-12-11T00:15:31.182050+00:00",
    "title": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China",
@@ -15461,7 +15450,7 @@
   "AI": "2026-12-16T20:30:38.238039+00:00",
   "Anime": "2026-12-16T21:00:48.980247+00:00",
   "Games": "2026-12-16T20:15:32.104174+00:00",
-  "Tech": "2026-12-16T22:45:27.373596+00:00"
+  "Tech": "2026-12-16T23:00:51.751830+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
