@@ -2410,17 +2410,6 @@
    "summary": "Toei Animation has released a mysterious teaser video for a new Digimon anime project set at a school, with more information coming on December 15.",
    "title_ar": "Toei Animation تشوق لمسلسل أنمي Digimon جديد تدور أحداثه في مدرسة، والكشف الكامل في 15 ديسمبر"
   },
-  "animecorner.me/tsumiki-ogamis-not-so-ordinary-life-tv-anime-by-a-1-pictures-announced-for-2027": {
-   "at": "2026-12-09T23:15:30.954919+00:00",
-   "title": "Tsumiki Ogami’s Not-So-Ordinary Life TV Anime by A-1 Pictures Announced for 2027",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://animecorner.me/tsumiki-ogamis-not-so-ordinary-life-tv-anime-by-a-1-pictures-announced-for-2027/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Tsumiki Ogami’s Not-So-Ordinary Life manga is officially getting a TV anime adaptation in 2027, with studio A-1 Pictures animating.",
-   "title_ar": "الإعلان عن أنمي Tsumiki Ogami’s Not-So-Ordinary Life من إنتاج استوديو A-1 Pictures والمقرر عرضه في عام 2027"
-  },
   "animecorner.me/ultimate-exorcist-kiyoshi-tv-anime-announced-trailer-scheduled-for-december-19": {
    "at": "2026-12-13T15:15:29.344188+00:00",
    "title": "Ultimate Exorcist Kiyoshi TV Anime Announced, Trailer Scheduled for December 19",
@@ -3388,6 +3377,17 @@
    "sources": 1,
    "summary": "Artists Ena Shirakaba, Butakara work on Gacha kara Hajimeru Gendai Dungeon manga",
    "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872": {
+   "at": "2026-12-16T23:15:31.885955+00:00",
+   "title": "Taiyo Matsumoto Launches New Mukashi no Hanashi Manga",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872",
+   "score": 1,
+   "sources": 1,
+   "summary": "Mukashi no Hanashi Series: Ai no Eigatachi launched on December 11",
+   "title_ar": "Taiyo Matsumoto يطلق مانغا Mukashi no Hanashi جديدة"
   },
   "animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861": {
    "at": "2026-12-16T17:15:37.524021+00:00",
@@ -9956,6 +9956,17 @@
    "summary": "Is Sandfall Interactive hinting toward something new for the breakout RPG?",
    "title_ar": ""
   },
+  "kotaku.com/classic-halo-lead-is-now-helping-build-activisions-new-halo-2001010042": {
+   "at": "2026-12-16T23:15:31.885955+00:00",
+   "title": "Classic Halo Lead Is Now Helping Build Activision’s New Halo",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/classic-halo-lead-is-now-helping-build-activisions-new-halo-2001010042",
+   "score": 0,
+   "sources": 1,
+   "summary": "Meanwhile what remains of Halo Studios now has two new leaders as boss Pierre Hintze exits",
+   "title_ar": ""
+  },
   "kotaku.com/danganronpa-2x2-spoilers-leak-survivors-killers-murders-chapters-2001009418": {
    "at": "2026-12-15T19:45:32.507440+00:00",
    "title": "Danganronpa 2×2 Is Leaking A Month Ahead Of Launch",
@@ -12750,6 +12761,17 @@
    "summary": "Bank on it.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set": {
+   "at": "2026-12-16T23:15:31.885955+00:00",
+   "title": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
+   "score": 0,
+   "sources": 1,
+   "summary": "That's mega, man.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/monster-jam-mania-looks-like-goofy-ps5-fun": {
    "at": "2026-12-16T02:00:52.067477+00:00",
    "title": "Monster Jam Mania Looks Like Goofy PS5 Fun",
@@ -15448,7 +15470,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-16T20:30:38.238039+00:00",
-  "Anime": "2026-12-16T21:00:48.980247+00:00",
+  "Anime": "2026-12-16T23:15:31.885955+00:00",
   "Games": "2026-12-16T20:15:32.104174+00:00",
   "Tech": "2026-12-16T23:00:51.751830+00:00"
  },
