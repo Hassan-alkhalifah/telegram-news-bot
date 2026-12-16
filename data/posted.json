@@ -8306,17 +8306,6 @@
    "summary": "CD Projekt Red explained to IGN why “larger than life” Lady Gaga is a perfect fit for The Witcher 4.",
    "title_ar": ""
   },
-  "ign.com/articles/cd-projekt-red-wants-to-buy-new-ip": {
-   "at": "2026-12-09T13:00:54.408248+00:00",
-   "title": "CD Projekt Interested in Acquiring Existing Intellectual Property and Franchises, So Fans Are Sharing Their Wishlists",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/cd-projekt-red-wants-to-buy-new-ip",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Witcher and Cyberpunk developer CD Projekt Red has revealed it is interested in acquiring existing intellectual property and franchises, so fans are sharing their wishlists.",
-   "title_ar": ""
-  },
   "ign.com/articles/control-resonant-update-1-5-photo-mode": {
    "at": "2026-12-10T14:00:47.082077+00:00",
    "title": "Control Resonant Gets Photo Mode, Story Mode, New Cosmetics, and QSSR for PS5 in 1.5 Update",
@@ -14224,6 +14213,17 @@
    "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
    "title_ar": ""
   },
+  "theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": {
+   "at": "2026-12-16T13:15:30.139977+00:00",
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "score": 1,
+   "sources": 1,
+   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that…",
+   "title_ar": "ولايات تقاضي عمالقة الذكاء الاصطناعي لوقف تطوير أنظمة \"فائقة الخطورة\""
+  },
   "theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban": {
    "at": "2026-12-14T10:45:32.736163+00:00",
    "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
@@ -14619,17 +14619,6 @@
    "sources": 1,
    "summary": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
    "title_ar": "مطور شجاع يُصدر نسخة من Microsoft Word 1.0 تعمل بالكامل على مُظلِّل وحدة معالجة الرسوميات GPU"
-  },
-  "tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features": {
-   "at": "2026-12-09T13:00:54.408248+00:00",
-   "title": "Classic Windows games like Minesweeper were secretly used to train users on its operating system, legendary developer reveals",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features",
-   "score": 2,
-   "sources": 1,
-   "summary": "Ex-Microsoft developer Dave Plummer explains that games like Solitaire, Hearts Pinball and Minesweeper were secretly used to train users and showcase new features.",
-   "title_ar": "مطور أسطوري يكشف أن ألعاب ويندوز الكلاسيكية مثل Minesweeper استُخدمت سرًا لتدريب المستخدمين على نظام التشغيل"
   },
   "tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled": {
    "at": "2026-12-12T16:30:36.337490+00:00",
@@ -15082,17 +15071,6 @@
    "summary": "Nearly 60 announcements were made during the show: here's all of them",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards": {
-   "at": "2026-12-09T13:00:54.408248+00:00",
-   "title": "Injustice 3 art and screenshots appear to have leaked before a potential reveal at The Game Awards",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Reports last year suggested a third Injustice game was in development",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date": {
    "at": "2026-12-11T04:00:45.101323+00:00",
    "title": "Injustice 3 has been officially confirmed, with an April 2027 release date",
@@ -15469,7 +15447,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-16T12:30:39.093168+00:00",
+  "AI": "2026-12-16T13:15:30.139977+00:00",
   "Anime": "2026-12-16T09:45:31.189458+00:00",
   "Games": "2026-12-16T11:00:50.693490+00:00",
   "Tech": "2026-12-16T13:00:48.550392+00:00"
