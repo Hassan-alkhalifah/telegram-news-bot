@@ -4665,6 +4665,17 @@
    "summary": "From snow buildup to dish placement, here are some tips to improve your Starlink connection.",
    "title_ar": "5 من أكثر المشاكل شيوعاً مع إنترنت Starlink"
   },
+  "engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal": {
+   "at": "2026-12-16T02:00:52.067477+00:00",
+   "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
+   "score": 1,
+   "sources": 1,
+   "summary": "AI seal locks personal AI data in a hardware vault.",
+   "title_ar": "ميزة الخصوصية هذه في Android 17 تحمي نشاط الذكاء الاصطناعي الخاص بك، ولكن لمستخدمين محددين فقط"
+  },
   "engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature": {
    "at": "2026-12-09T02:45:28.265524+00:00",
    "title": "Anyone with a YouTube account can now enroll in its deepfake detection feature",
@@ -9736,17 +9747,6 @@
    "summary": "Doctor Doom has been revealed as an upcoming playable character for Marvel Rivals.",
    "title_ar": ""
   },
-  "insider-gaming.com/marvel-rivals-season-11-5-patch-notes-all-buffs-nerfs": {
-   "at": "2026-12-09T02:00:50.398922+00:00",
-   "title": "Marvel Rivals Season 11.5 Patch Notes—All Buffs & Nerfs",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://insider-gaming.com/marvel-rivals-season-11-5-patch-notes-all-buffs-nerfs/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Season 11.5 is almost here for Marvel Rivals, and with it comes a brand new sweep of buffs and nerfs for a host of characters.",
-   "title_ar": "ملاحظات تحديث الموسم 11.5 لـ Marvel Rivals: جميع التعديلات والتحسينات والتخفيضات"
-  },
   "insider-gaming.com/marvel-rivals-season-11-5-roadmap-revealed": {
    "at": "2026-12-09T16:15:28.504124+00:00",
    "title": "Marvel Rivals Season 11.5 Roadmap Revealed",
@@ -12915,6 +12915,17 @@
    "summary": "Bank on it.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/monster-jam-mania-looks-like-goofy-ps5-fun": {
+   "at": "2026-12-16T02:00:52.067477+00:00",
+   "title": "Monster Jam Mania Looks Like Goofy PS5 Fun",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/monster-jam-mania-looks-like-goofy-ps5-fun",
+   "score": 0,
+   "sources": 1,
+   "summary": "Keep on truckin'.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/mortal-kombat-dev-netherrealms-next-game-leaked-ahead-of-the-game-awards": {
    "at": "2026-12-09T13:45:29.686110+00:00",
    "title": "Mortal Kombat Dev NetherRealm's Next Game Leaked Ahead of The Game Awards",
@@ -15615,7 +15626,7 @@
   "AI": "2026-12-15T23:45:31.128619+00:00",
   "Anime": "2026-12-15T18:30:37.889904+00:00",
   "Games": "2026-12-16T01:30:38.737771+00:00",
-  "Tech": "2026-12-16T01:45:31.477910+00:00"
+  "Tech": "2026-12-16T02:00:52.067477+00:00"
  },
  "digest_day": "2026-12-15",
  "weekly_day": "2026-12-11"
