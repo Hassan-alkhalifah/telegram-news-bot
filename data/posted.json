@@ -4918,6 +4918,28 @@
    "summary": "It appears he may have had at least two other affairs that he didn't disclose to Congress.",
    "title_ar": ""
   },
+  "engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy": {
+   "at": "2026-12-16T19:45:57.817318+00:00",
+   "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+   "score": 2,
+   "sources": 1,
+   "summary": "It will also let parents and schools use its search engine without Gemini and overviews.",
+   "title_ar": "غوغل توافق على دفع مليار دولار لتسوية قضية تتعلق بالذكاء الاصطناعي خصوصية الأطفال مع لجنة التجارة الفدرالية"
+  },
+  "engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on": {
+   "at": "2026-12-16T19:45:57.817318+00:00",
+   "title": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
+   "score": 0,
+   "sources": 1,
+   "summary": "That's 30 hours of listening for subscribers, in addition to access to the platform's Unlimited Listening Catalog.",
+   "title_ar": ""
+  },
   "eurogamer.net/007-first-light-5-million-copies-sold": {
    "at": "2026-12-12T11:15:32.511433+00:00",
    "title": "007 First Light tops 5 million sales",
@@ -8283,17 +8305,6 @@
    "sources": 1,
    "summary": "Sony's Santa Monica Studio made an appearance at The Game Awards 2026 to show off a new story trailer for God of War Laufey.",
    "title_ar": ""
-  },
-  "ign.com/articles/gta-6-chapter-2-originally-started-very-differently-rockstar-reveals": {
-   "at": "2026-12-09T19:45:29.698704+00:00",
-   "title": "GTA 6 Chapter 2 Originally Started Very Differently, Rockstar Reveals",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/gta-6-chapter-2-originally-started-very-differently-rockstar-reveals",
-   "score": 2,
-   "sources": 1,
-   "summary": "Rockstar has revealed that GTA 6 Chapter 2 originally started very differently.",
-   "title_ar": "Rockstar تكشف أن الفصل الثاني من GTA 6 بدأ في الأصل بشكل مختلف تماماً"
   },
   "ign.com/articles/gta-6-exploit-flying-physics-broken": {
    "at": "2026-12-14T17:45:30.389842+00:00",
@@ -12915,17 +12926,6 @@
    "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early…",
    "title_ar": "شركة البحث المعزز بالذكاء الاصطناعي Exa تجمع 500 مليون دولار بقيمة سوقية تبلغ 7 مليارات دولار، بزيادة قدرها 3 أضعاف في 7 أشهر"
   },
-  "techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues": {
-   "at": "2026-12-09T19:30:41.625672+00:00",
-   "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Anthropic is also releasing a curated page of public artifacts.",
-   "title_ar": "صفحة الاستكشاف الجديدة في Claude تتيح لك العثور على الأدوات والملفات التي أنشأها زملاؤك"
-  },
   "techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil": {
    "at": "2026-12-09T22:45:29.408841+00:00",
    "title": "Former product chief at X launches trust infrastructure startup called Foil",
@@ -13518,6 +13518,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+   "title_ar": ""
+  },
+  "techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement": {
+   "at": "2026-12-16T19:45:57.817318+00:00",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
    "title_ar": ""
   },
   "techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement": {
@@ -15329,7 +15340,7 @@
   "AI": "2026-12-16T19:30:41.306859+00:00",
   "Anime": "2026-12-16T18:45:44.283779+00:00",
   "Games": "2026-12-16T19:15:37.265601+00:00",
-  "Tech": "2026-12-16T19:00:52.444259+00:00"
+  "Tech": "2026-12-16T19:45:57.817318+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
