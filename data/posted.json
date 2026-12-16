@@ -474,6 +474,17 @@
    "summary": "The latest Google Home release notes ( December 16, 2026 ) are all about Gemini for Home, including a new concise response style. more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/16/gemini-live-duplex-1": {
+   "at": "2026-12-16T20:45:33.041500+00:00",
+   "title": "Google launches upgraded ‘Gemini Live 1’ just 14 days after its last audio model",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+   "score": 2,
+   "sources": 1,
+   "summary": "After announcing Gemini 4 Live on December 2, Google is replacing it with a new audio model called Gemini Live 1.",
+   "title_ar": "Google تطلق نموذج Gemini Live 1 المحدّث بعد 14 يوماً فقط من إطلاق نموذجها الصوتي السابق"
+  },
   "9to5google.com/2026/12/16/gemini-titanium": {
    "at": "2026-12-16T16:00:47.616973+00:00",
    "title": "Gemini Titanium is Google’s new frontier cybersecurity model",
@@ -4576,17 +4587,6 @@
    "sources": 1,
    "summary": "The film is inexplicably not titled The Search for More Money.",
    "title_ar": "لدينا أخيراً عُرض ترويجي لفيلم Spaceballs 2 وهو يضم الكثير من Rick Moranis"
-  },
-  "engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah": {
-   "at": "2026-12-09T20:30:49.506037+00:00",
-   "title": "Polymarket is mounting a First Amendment defense against a ban in Utah",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The prediction market platform argues it is actually a publisher.",
-   "title_ar": "منصة Polymarket تتجه نحو الدفاع عن التعديل الأول للدستور ضد حظر في ولاية يوتا"
   },
   "engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp": {
    "at": "2026-12-10T03:00:45.179449+00:00",
@@ -13641,6 +13641,17 @@
    "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us": {
+   "at": "2026-12-16T20:45:33.041500+00:00",
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+   "title_ar": ""
+  },
   "technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": {
    "at": "2026-12-16T14:45:29.708945+00:00",
    "title": "Bots have taken over the internet. The data confirms it",
@@ -15450,7 +15461,7 @@
   "AI": "2026-12-16T20:30:38.238039+00:00",
   "Anime": "2026-12-16T20:15:32.104174+00:00",
   "Games": "2026-12-16T20:15:32.104174+00:00",
-  "Tech": "2026-12-16T20:00:44.369298+00:00"
+  "Tech": "2026-12-16T20:45:33.041500+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
