@@ -2509,17 +2509,6 @@
    "summary": "Yūichi Katō's comedy about boy meets trendy, attractive gal in class",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-12-09/daiju-yanauchi-launches-new-gaaaaaap-manga/.244606": {
-   "at": "2026-12-09T22:30:39.000856+00:00",
-   "title": "Daiju Yanauchi Launches New Gaaaaaap!!! Manga",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-09/daiju-yanauchi-launches-new-gaaaaaap-manga/.244606",
-   "score": 1,
-   "sources": 1,
-   "summary": "Gaaaaaap!!! debuts on December 9",
-   "title_ar": "Daiju Yanauchi يطلق مانغا Gaaaaaap!!! الجديدة"
-  },
   "animenewsnetwork.com/news/2026-12-09/j-novel-club-announces-print-releases-for-the-oblivious-saint-cant-contain-her-power-nia-liston-/.244629": {
    "at": "2026-12-10T00:00:49.748432+00:00",
    "title": "J-Novel Club Announces Print Releases for The Oblivious Saint Can't Contain Her Power, Nia Liston, More Titles",
@@ -11815,6 +11804,17 @@
    "summary": "That's the first big award for Grand Theft Auto 6 of what will probably be many.",
    "title_ar": ""
   },
+  "pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game": {
+   "at": "2026-12-16T22:30:48.451911+00:00",
+   "title": "Activision's new Halo studio brings back an old Halo veteran to help 'shape the next Halo game'",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/halo/activisions-new-halo-studio-brings-back-an-old-halo-veteran-to-help-shape-the-next-halo-game/",
+   "score": 0,
+   "sources": 1,
+   "summary": "CJ Cowan worked on several early Halo games, and also held a key narrative role on Destiny and The Taken King.",
+   "title_ar": ""
+  },
   "pcgamer.com/games/mass-effect/bioware-gets-tributes-from-the-presenter-and-the-winner-of-best-rpg-at-the-game-awards": {
    "at": "2026-12-11T04:45:31.385583+00:00",
    "title": "BioWare gets tributes from the presenter and the winner of Best RPG at The Game Awards",
@@ -13652,6 +13652,17 @@
    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california": {
+   "at": "2026-12-16T22:30:48.451911+00:00",
+   "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+   "title_ar": "Tesla تبدأ مساعيها التنظيمية لجلب خدمة robotaxi إلى كاليفورنيا"
+  },
   "technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": {
    "at": "2026-12-16T14:45:29.708945+00:00",
    "title": "Bots have taken over the internet. The data confirms it",
@@ -15428,7 +15439,7 @@
   "AI": "2026-12-16T20:30:38.238039+00:00",
   "Anime": "2026-12-16T21:00:48.980247+00:00",
   "Games": "2026-12-16T20:15:32.104174+00:00",
-  "Tech": "2026-12-16T22:15:56.151153+00:00"
+  "Tech": "2026-12-16T22:30:48.451911+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
