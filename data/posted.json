@@ -562,17 +562,6 @@
    "summary": "It’s not every day that a familiar app makes the jump to Apple TV.",
    "title_ar": "تطبيق Apple TV 4K يصبح أفضل في 2026 مع هذه التطبيقات الجديدة"
   },
-  "9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required": {
-   "at": "2026-12-09T03:45:31.421392+00:00",
-   "title": "Firefox expands its free built-in VPN to iOS, no account required",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Mozilla today announced that it has started rolling out its free built-in VPN to Firefox users on iOS, offering 5GB of free VPN browsing per month without requiring an account.",
-   "title_ar": "متصفح Firefox يوسع نطاق شبكته الافتراضية الخاصة (VPN) المجانية المدمجة لتشمل نظام iOS دون الحاجة لإنشاء حساب"
-  },
   "9to5mac.com/2026/12/08/lgs-new-apple-home-indoor-camera-does-something-clever-to-protect-your-privacy": {
    "at": "2026-12-09T04:30:38.615879+00:00",
    "title": "LG’s new Apple Home indoor camera does something clever to protect your privacy",
@@ -7503,17 +7492,6 @@
    "summary": "Google's screenless fitness tracker, the Fitbit Air, is getting several new sports modes and improved activity tracking with its latest software update.",
    "title_ar": ""
   },
-  "gsmarena.com/google_launches_nano_banana_3_with_precise_object_editing_and_layered_images-news-75823.php": {
-   "at": "2026-12-09T04:00:44.936742+00:00",
-   "title": "Google launches Nano Banana 3 with precise object editing and layered images",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/google_launches_nano_banana_3_with_precise_object_editing_and_layered_images-news-75823.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google last updated its Nano Banana image model back in October with Nano Banana 2.1, and the company has been bringing the AI image generator to more of its products throughout the year.",
-   "title_ar": ""
-  },
   "gsmarena.com/gta_vi_comes_to_samsung_smart_tvs_via_xbox_cloud_gaming-news-75831.php": {
    "at": "2026-12-09T18:00:43.339901+00:00",
    "title": "GTA VI comes to Samsung Smart TVs via Xbox Cloud Gaming",
@@ -10836,6 +10814,17 @@
    "summary": "'You can never find a horn when you're mad'",
    "title_ar": ""
   },
+  "kotaku.com/the-state-of-xbox-and-game-pass-in-2026-2001009391": {
+   "at": "2026-12-16T04:00:45.910474+00:00",
+   "title": "The State Of Xbox And Game Pass In 2026",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://kotaku.com/the-state-of-xbox-and-game-pass-in-2026-2001009391",
+   "score": 3,
+   "sources": 2,
+   "summary": "Microsoft ripped the Band-Aid off, leaving just as many questions as answers",
+   "title_ar": "وضع Xbox و Game Pass في عام 2026"
+  },
   "kotaku.com/the-witcher-4-fandom-is-eating-itself-alive-over-lady-gagas-casting-2001008610": {
    "at": "2026-12-14T23:15:37.678074+00:00",
    "title": "The Witcher 4 Fandom Is Eating Itself Alive Over Lady Gaga’s Casting",
@@ -13267,17 +13256,6 @@
    "summary": "Ready or not, here I come.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027": {
-   "at": "2026-12-09T04:00:44.936742+00:00",
-   "title": "Vevo is shutting down in 2027",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
-   "title_ar": "Vevo سيغلق أبوابه في عام 2027"
-  },
   "techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers": {
    "at": "2026-12-09T15:30:39.324066+00:00",
    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
@@ -14752,6 +14730,17 @@
    "summary": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks cover in the Geekbench public benchmark database, going head-to-head with AMD's existing Ryzen 9…",
    "title_ar": "ظهور أول شريحة مخصصة للألعاب من Intel مع ذاكرة تخزين مؤقت ضخمة من المستوى الثالث L3 في نتائج Geekbench المبكرة لتتحدى منافسة AMD بتقنية X3D"
   },
+  "tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment": {
+   "at": "2026-12-16T04:00:45.910474+00:00",
+   "title": "The state of CXL in 2026: What’s in production, and what isn’t",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/pc-components/dram/the-cxl-state-of-play-in-2026-ddr4-returns-to-servers-no-certified-switches-yet-and-memory-pooling-limited-to-one-confirmed-deployment",
+   "score": 0,
+   "sources": 1,
+   "summary": "CXL memory expansion is in production at Meta and in preview at Microsoft, while Alibaba Cloud’s pooled memory is in limited release.",
+   "title_ar": ""
+  },
   "tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare": {
    "at": "2026-12-14T11:15:31.436512+00:00",
    "title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
@@ -15636,7 +15625,7 @@
  "topic_last_posted": {
   "AI": "2026-12-15T23:45:31.128619+00:00",
   "Anime": "2026-12-16T03:15:32.158291+00:00",
-  "Games": "2026-12-16T01:30:38.737771+00:00",
+  "Games": "2026-12-16T04:00:45.910474+00:00",
   "Tech": "2026-12-16T03:45:29.770250+00:00"
  },
  "digest_day": "2026-12-15",
