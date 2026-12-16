@@ -4269,6 +4269,17 @@
    "summary": "Chiikawa the Movie's total earning reaches 19.54 billion yen",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/16/expelled-from-paradise-resonance-of-the-heart-anime-film-theme-song-music-video": {
+   "at": "2026-12-16T01:45:31.477910+00:00",
+   "title": "Expelled from Paradise: Resonance of the Heart Anime Film Streams Theme Song Music Video",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/16/expelled-from-paradise-resonance-of-the-heart-anime-film-theme-song-music-video",
+   "score": 0,
+   "sources": 1,
+   "summary": "The video features many never-before-seen scenes",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/12/9/are-you-a-landmine-chihara-san-anime-trailer-cast-theme-song-info": {
    "at": "2026-12-09T12:00:47.920418+00:00",
    "title": "Are You a Landmine, Chihara-san? Anime Reveals New Trailer, Cast, Theme Song Info",
@@ -4400,17 +4411,6 @@
    "sources": 1,
    "summary": "The Guy She Was Interested In Wasn’t a Guy at All, Sekiro: No Defeat and more join Crunchyroll's new anime season",
    "title_ar": "الإعلان عن قائمة مسلسلات أنمي موسم شتاء 2027 على منصة Crunchyroll!"
-  },
-  "engadget.com/2335613/improve-ipad-experience-doing-simple-things": {
-   "at": "2026-12-09T01:45:29.044610+00:00",
-   "title": "Improve your iPad experience by doing these simple things",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2335613/improve-ipad-experience-doing-simple-things/",
-   "score": 1,
-   "sources": 1,
-   "summary": "If your iPad still feels like an oversized phone, a few simple setting changes can improve how it handles your work, notes and daily routine.",
-   "title_ar": "حسن تجربة جهاز iPad الخاص بك من خلال القيام بهذه الأمور البسيطة"
   },
   "engadget.com/2337719/iphone-2007-vs-2026-user-experience-changes": {
    "at": "2026-12-13T13:30:47.487006+00:00",
@@ -7822,17 +7822,6 @@
    "summary": "Realme officially confirmed the Realme 17 Ultra a couple of days ago, and a leak from the same day pointed to a January 2027 India launch for the standard Realme 17 5G.",
    "title_ar": "تسريب أسعار ومعالجات سلسلة Realme 17 بالكامل"
   },
-  "gsmarena.com/realme_17_5g_reportedly_set_for_a_january_2027_launch-news-75814.php": {
-   "at": "2026-12-09T01:45:29.044610+00:00",
-   "title": "Realme 17 5G reportedly set for a January 2027 launch",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/realme_17_5g_reportedly_set_for_a_january_2027_launch-news-75814.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "We've been hearing about the Realme 17 Pro and Realme 17T for the past couple of weeks, and the company just confirmed that it will also unveil a Realme 17 Ultra.",
-   "title_ar": ""
-  },
   "gsmarena.com/realme_17_ultra_design_and_color_options_revealed-news-75899.php": {
    "at": "2026-12-14T11:45:38.142167+00:00",
    "title": "Realme 17 Ultra design and color options revealed",
@@ -7909,6 +7898,17 @@
    "sources": 1,
    "summary": "Samsung has kept the batteries in its Galaxy S and Galaxy A phones at 5,000 mAh or less for years, with only a few Galaxy M models going past that.",
    "title_ar": "تقارير تفيد بأن Samsung تختبر بطارية أكبر لسلسلة Galaxy S28"
+  },
+  "gsmarena.com/samsung_may_be_putting_its_paid_galaxy_ai_premium_plan_on_hold-news-75920.php": {
+   "at": "2026-12-16T01:45:31.477910+00:00",
+   "title": "Samsung may be putting its paid Galaxy AI Premium plan on hold",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/samsung_may_be_putting_its_paid_galaxy_ai_premium_plan_on_hold-news-75920.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung has long hinted that some Galaxy AI features would eventually cost money, and back in November a detailed leak laid out its plans for a paid Galaxy AI Premium tier.",
+   "title_ar": "قد تقوم Samsung بتأجيل خططها لإطلاق اشتراك Galaxy AI Premium المدفوع"
   },
   "gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php": {
    "at": "2026-12-12T08:45:29.735204+00:00",
@@ -15615,7 +15615,7 @@
   "AI": "2026-12-15T23:45:31.128619+00:00",
   "Anime": "2026-12-15T18:30:37.889904+00:00",
   "Games": "2026-12-16T01:30:38.737771+00:00",
-  "Tech": "2026-12-16T01:15:30.849524+00:00"
+  "Tech": "2026-12-16T01:45:31.477910+00:00"
  },
  "digest_day": "2026-12-15",
  "weekly_day": "2026-12-11"
