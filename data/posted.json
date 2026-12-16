@@ -1849,6 +1849,17 @@
    "summary": "On Monday, Apple released iPadOS 27.3 with multiple new features across Safari, Apple TV, Health, and more.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update": {
+   "at": "2026-12-16T23:30:40.712497+00:00",
+   "title": "Plexamp brings a great Apple Music feature to CarPlay in its biggest update in years",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Plexamp is out with what it calls its biggest update in years, and there’s a lot that’s new for iPhone and iPad users.",
+   "title_ar": "تطبيق Plexamp يضيف ميزة رائعة من Apple Music إلى CarPlay في أكبر تحديث له منذ سنوات"
+  },
   "9to5mac.com/2026/12/16/seven-apple-home-collection-products-now-available-including-smart-lock": {
    "at": "2026-12-16T14:30:47.750947+00:00",
    "title": "Seven ‘Apple Home Collection’ products now available, including smart lock",
@@ -10671,17 +10682,6 @@
    "summary": "With remakes of both games due around 2028, we need to allow a new generation to enjoy the games as we did",
    "title_ar": ""
   },
-  "myanimelist.net/news/75039391?_location=rss": {
-   "at": "2026-12-09T23:30:39.047475+00:00",
-   "title": "Manga 'Ogami Tsumiki to Kinichijou.' Receives TV Anime Adaptation in 2027",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75039391?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "Production company Aniplex opened an official website for a television anime adaptation of Miyu Morishita's Ogami Tsumiki to Kinichijou.",
-   "title_ar": ""
-  },
   "myanimelist.net/news/75040162?_location=rss": {
    "at": "2026-12-10T04:15:31.839333+00:00",
    "title": "Light Novel 'Maydare Tensei Monogatari' Receives Anime Adaptation",
@@ -14147,17 +14147,6 @@
    "summary": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys.",
    "title_ar": "فخاخ ألعاب الفيديو يمكنها تأخير قراصنة الذكاء الاصطناعي المستقلين، على الرغم من أن النماذج الأحدث تجد بالفعل طرقاً لتجاوزها"
   },
-  "theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": {
-   "at": "2026-12-09T23:30:39.047475+00:00",
-   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-   "score": 1,
-   "sources": 1,
-   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and…",
-   "title_ar": "OpenAI تذكر أن ChatGPT يحتوي على تدخلات جديدة للمحادثات التي تتضمن \"خطر العنف\" تجاه الآخرين"
-  },
   "theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": {
    "at": "2026-12-11T19:00:48.760368+00:00",
    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
@@ -15472,7 +15461,7 @@
   "AI": "2026-12-16T20:30:38.238039+00:00",
   "Anime": "2026-12-16T23:15:31.885955+00:00",
   "Games": "2026-12-16T20:15:32.104174+00:00",
-  "Tech": "2026-12-16T23:00:51.751830+00:00"
+  "Tech": "2026-12-16T23:30:40.712497+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
