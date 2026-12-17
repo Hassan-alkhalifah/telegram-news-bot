@@ -4555,17 +4555,6 @@
    "summary": "The film is inexplicably not titled The Search for More Money.",
    "title_ar": "لدينا أخيراً عُرض ترويجي لفيلم Spaceballs 2 وهو يضم الكثير من Rick Moranis"
   },
-  "engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp": {
-   "at": "2026-12-10T03:00:45.179449+00:00",
-   "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The CMA might force the company to let rival AI agents run on the app at least until the investigation wraps up.",
-   "title_ar": "Meta تواجه تحقيقاً احتكارياً في المملكة المتحدة بسبب منع وكلاء الذكاء الاصطناعي التابعين لجهات خارجية من WhatsApp"
-  },
   "engadget.com/2341735/the-game-awards-2026-live-blog": {
    "at": "2026-12-10T15:15:32.209545+00:00",
    "title": "The Game Awards 2026: Live updates on winners and whether GTA 6 will nab GOTY",
@@ -6358,6 +6347,17 @@
    "sources": 1,
    "summary": "The Switch 2 version of cooperative third-person shooter sequel Aliens: Fireteam Elite 2 will launch …",
    "title_ar": ""
+  },
+  "gematsu.com/2026/12/anime-rilakkuma-goyururi-chara-cross-announced-for-switch-2-switch": {
+   "at": "2026-12-17T03:00:49.951912+00:00",
+   "title": "Anime Rilakkuma Goyururi Chara Cross announced for Switch 2, Switch",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gematsu.com/2026/12/anime-rilakkuma-goyururi-chara-cross-announced-for-switch-2-switch",
+   "score": 2,
+   "sources": 1,
+   "summary": "Imagineer has announced Anime Rilakkuma Goyururi Chara Cross, a picture crossword puzzle game for Switch …",
+   "title_ar": "الإعلان عن لعبة Anime Rilakkuma Goyururi Chara Cross لمنصتي Switch 2 و Switch"
   },
   "gematsu.com/2026/12/arcade-archives-ridge-racer-2-launches-december-17": {
    "at": "2026-12-16T12:45:43.062233+00:00",
@@ -15416,7 +15416,7 @@
  "topic_last_posted": {
   "AI": "2026-12-17T00:30:48.324717+00:00",
   "Anime": "2026-12-17T01:15:31.793014+00:00",
-  "Games": "2026-12-16T20:15:32.104174+00:00",
+  "Games": "2026-12-17T03:00:49.951912+00:00",
   "Tech": "2026-12-17T02:45:41.590917+00:00"
  },
  "digest_day": "2026-12-16",
