@@ -3356,6 +3356,17 @@
    "summary": "Game announced to commemorate franchise's 40th anniversary",
    "title_ar": "شركة Koei Tecmo تععلن عن لعبة Romance of the Three Kingdoms 15"
   },
+  "animenewsnetwork.com/news/2026-12-16/mari-okazaki-suppli-manga-gets-crossover-sequel-1-shot-with-uber-eats/.244785": {
+   "at": "2026-12-17T00:30:48.324717+00:00",
+   "title": "Mari Okazaki's Suppli Manga Gets Crossover Sequel 1-Shot with Uber Eats",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-16/mari-okazaki-suppli-manga-gets-crossover-sequel-1-shot-with-uber-eats/.244785",
+   "score": 0,
+   "sources": 1,
+   "summary": "Manga set after events of original story",
+   "title_ar": ""
+  },
   "animenewsnetwork.com/news/2026-12-16/midori-no-makibao-gets-new-anime-project-in-spring-2027/.244863": {
    "at": "2026-12-16T16:30:44.025027+00:00",
    "title": "Midori no Makibao Gets New Anime Project in Spring 2027",
@@ -4642,17 +4653,6 @@
    "sources": 1,
    "summary": "The CMA might force the company to let rival AI agents run on the app at least until the investigation wraps up.",
    "title_ar": "Meta تواجه تحقيقاً احتكارياً في المملكة المتحدة بسبب منع وكلاء الذكاء الاصطناعي التابعين لجهات خارجية من WhatsApp"
-  },
-  "engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction": {
-   "at": "2026-12-10T00:30:37.629805+00:00",
-   "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
-   "score": 0,
-   "sources": 1,
-   "summary": "It's the first Republican-led federal proposal to limit new data center builds.",
-   "title_ar": ""
   },
   "engadget.com/2341735/the-game-awards-2026-live-blog": {
    "at": "2026-12-10T15:15:32.209545+00:00",
@@ -13080,17 +13080,6 @@
    "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
    "title_ar": "Nvidia تصدر للتو سلسلة من التحذيرات الجديدة حول مشكلات في أعمالها"
   },
-  "techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican": {
-   "at": "2026-12-10T00:30:37.629805+00:00",
-   "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-   "score": 2,
-   "sources": 2,
-   "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-   "title_ar": "السيناتور هاولي يطرح مشروع قانون لوقف إنشاء مراكز البيانات، وهو الأول من نوعه من قبل جمهوري"
-  },
   "techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all": {
    "at": "2026-12-10T03:30:37.205303+00:00",
    "title": "You might be able to get an iPhone Duo for the holidays after all",
@@ -13618,6 +13607,17 @@
    "sources": 1,
    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
    "title_ar": ""
+  },
+  "techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive": {
+   "at": "2026-12-17T00:30:48.324717+00:00",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’…",
+   "title_ar": "باحثو ذكاء اصطناعي سابقون يدعون أن OpenAI و Anthropic تخنتا معايير الأمان للحفاظ على تنافسيتهما"
   },
   "techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model": {
    "at": "2026-12-16T22:15:56.151153+00:00",
@@ -15447,7 +15447,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-16T20:30:38.238039+00:00",
+  "AI": "2026-12-17T00:30:48.324717+00:00",
   "Anime": "2026-12-17T00:00:58.820248+00:00",
   "Games": "2026-12-16T20:15:32.104174+00:00",
   "Tech": "2026-12-17T00:15:34.288182+00:00"
