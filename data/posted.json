@@ -23,17 +23,6 @@
    "summary": "A number of Google Nest Doorbells are failing due to what Google Home thinks are “extreme temperatures.",
    "title_ar": ""
   },
-  "9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music": {
-   "at": "2026-12-10T18:45:30.781306+00:00",
-   "title": "YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Music generated with AI will no longer be eligible for subscription payouts on YouTube and YouTube Music.",
-   "title_ar": "يوتيوب يجعل الموسيقى المولدة بالذكاء الاصطناعي غير مؤهلة للأرباح ويضيف أداة لكشف تشابه الأصوات"
-  },
   "9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out": {
    "at": "2026-12-11T00:01:03.476556+00:00",
    "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
@@ -573,17 +562,6 @@
    "summary": "Though Apple didn’t highlight it in the release notes, today’s HomeView Software 27.3 update brings support for Brazilian Portuguese, Japanese, Korean, and more.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update": {
-   "at": "2026-12-10T18:45:30.781306+00:00",
-   "title": "HomeView adds ChatGPT, Claude, Gemini apps with new update",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
-   "score": 0,
-   "sources": 1,
-   "summary": "HomeView 27.3 released today as a new software update, and it introduces third-party AI chatbots to the HomeView including apps for ChatGPT, Claude, Gemini, and more.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/10/metas-muse-is-now-the-top-free-app-store-app-in-all-27-eu-countries": {
    "at": "2026-12-11T00:30:40.253856+00:00",
    "title": "Meta’s Muse is now the top free App Store app in all 27 EU countries",
@@ -616,17 +594,6 @@
    "sources": 1,
    "summary": "Earlier today, a very surprising report claimed that Apple is developing four new ‘iPhone 20 Pro’ models for iPhone’s 20th anniversary next year.",
    "title_ar": "تسريب جديد لهاتف iPhone 20 يثير سؤالاً كبيراً حول تشكيلة أجهزة Apple"
-  },
-  "9to5mac.com/2026/12/10/new-soundscapes-app-now-available-with-homeview-27-3": {
-   "at": "2026-12-10T19:00:47.542604+00:00",
-   "title": "New Soundscapes app now available with HomeView 27.3",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/10/new-soundscapes-app-now-available-with-homeview-27-3/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Today Apple released a new HomeView 27.3 software update, which adds support for third-party AI apps and also introduces a new Soundscapes app.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/10/supply-chain-report-claims-there-will-be-four-iphone-pro-models-next-year": {
    "at": "2026-12-10T21:15:31.498448+00:00",
@@ -4533,17 +4500,6 @@
    "summary": "Xiaomi may not be a big household, but its lineup of gadgets is impressive, leaving some to wonder how it's able to keep up with the broad inventory of tech.",
    "title_ar": "الهواتف، السيارات، أجهزة الطهي والمزيد: كيف تستطيع Xiaomi صنع هذا العدد الهائل من المنتجات المختلفة"
   },
-  "engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content": {
-   "at": "2026-12-10T18:45:30.781306+00:00",
-   "title": "YouTube made a dedicated hub for free audiobooks and book content",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The company is investing in the BookTube Community.",
-   "title_ar": ""
-  },
   "engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent": {
    "at": "2026-12-10T20:00:44.402598+00:00",
    "title": "Adobe announces integration with Meta's Muse AI agent",
@@ -4972,6 +4928,17 @@
    "sources": 1,
    "summary": "These things are showing up just about everywhere.",
    "title_ar": ""
+  },
+  "engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces": {
+   "at": "2026-12-17T19:00:53.157762+00:00",
+   "title": "Samsung revealed some techy kitchen appliances ahead of CES",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/",
+   "score": 2,
+   "sources": 1,
+   "summary": "There's an induction cooktop that automatically detects boiling.",
+   "title_ar": "سامسونج تكشف عن بعض الأجهزة المنزلية الذكية قبل معرض CES"
   },
   "eurogamer.net/007-first-light-5-million-copies-sold": {
    "at": "2026-12-12T11:15:32.511433+00:00",
@@ -6645,6 +6612,17 @@
    "summary": "Turn-based dungeon RPG Dungeons of DUSK will launch in Early Access for PC via Steam …",
    "title_ar": ""
   },
+  "gematsu.com/2026/12/everholm-coming-to-ps5-xbox-series-and-switch-on-january-7-2027": {
+   "at": "2026-12-17T19:00:53.157762+00:00",
+   "title": "Everholm coming to PS5, Xbox Series, and Switch on January 7, 2027",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/everholm-coming-to-ps5-xbox-series-and-switch-on-january-7-2027",
+   "score": 0,
+   "sources": 1,
+   "summary": "Publisher indie.io and developer Chonky Loaf will release cozy life simulation game Everholm for PlayStation …",
+   "title_ar": ""
+  },
   "gematsu.com/2026/12/exodus-demo-now-available": {
    "at": "2026-12-11T02:15:29.736640+00:00",
    "title": "EXODUS demo now available",
@@ -8195,6 +8173,17 @@
    "sources": 1,
    "summary": "China bans plenty of games, but players often find workarounds to get hold of them.",
    "title_ar": "الصين تحظر لعبة GTA 6 تماماً على مواقع البث المباشر، لكن اللاعبين ما زالوا يجدون طرقاً للالتفاف على الحظر"
+  },
+  "ign.com/articles/clair-obscur-the-game-awards-sequel-tease": {
+   "at": "2026-12-17T19:00:53.157762+00:00",
+   "title": "Expedition 33 Fans Think the Next Clair Obscur Title Was Teased During The Game Awards",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/clair-obscur-the-game-awards-sequel-tease",
+   "score": 0,
+   "sources": 1,
+   "summary": "Sandfall Interactive teased one big sendoff, a final concert for music from Clair Obscur: Expedition 33 during The Game Awards.",
+   "title_ar": ""
   },
   "ign.com/articles/dead-rising-wreckoning-announced-frank-west-returns": {
    "at": "2026-12-11T03:00:53.218165+00:00",
@@ -13058,6 +13047,17 @@
    "summary": "K-pop Demon Hunters.",
    "title_ar": "لعبة Until Dawn 2 تقدم لنا لمحة عن رعب أجهزة PS5 في أحدث الكشف عنها"
   },
+  "pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month": {
+   "at": "2026-12-17T19:00:53.157762+00:00",
+   "title": "Until Dawn 2 Has Gone Gold, Meaning It's Ready for Prime Time on PS5 Next Month",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
+   "score": 0,
+   "sources": 1,
+   "summary": "Dead True.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/until-dawn-2-is-a-30fps-only-game-on-base-ps5-and-ps5-pro": {
    "at": "2026-12-15T15:00:50.116343+00:00",
    "title": "Until Dawn 2 Is a 30fps-Only Game on Base PS5 and PS5 Pro",
@@ -13134,17 +13134,6 @@
    "sources": 1,
    "summary": "Rep.",
    "title_ar": "مسؤول تشريعي يقول إن اختراق بيانات مكتب التحقيقات الفيدرالي كشف عن معلومات شخصية لـ 100 ألف شخص"
-  },
-  "techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills": {
-   "at": "2026-12-10T19:00:47.542604+00:00",
-   "title": "Gemini in Chrome can now automatically apply saved AI skills",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-   "score": 1,
-   "sources": 1,
-   "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-   "title_ar": "تحديث Gemini في Chrome يتيح الآن تطبيق مهارات الذكاء الاصطناعي المحفوظة تلقائياً"
   },
   "techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development": {
    "at": "2026-12-10T21:15:31.498448+00:00",
@@ -14356,6 +14345,17 @@
    "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
    "title_ar": "يمكنك الآن التحدث إلى Muse على نظارات Meta الذكية المزودة بالذكاء الاصطناعي"
   },
+  "theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": {
+   "at": "2026-12-17T19:00:53.157762+00:00",
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "score": 0,
+   "sources": 1,
+   "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to…",
+   "title_ar": ""
+  },
   "theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban": {
    "at": "2026-12-14T10:45:32.736163+00:00",
    "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
@@ -15566,6 +15566,17 @@
    "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
    "title_ar": "Mira Murati تعلق على بناء منافس لـ OpenAI وتجسيدها في هوليوود: \"لم أخُن أحداً\""
   },
+  "wired.com/story/mistral-nano-flash-5-ai-models-china": {
+   "at": "2026-12-17T19:00:53.157762+00:00",
+   "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+   "title_ar": ""
+  },
   "wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china": {
    "at": "2026-12-11T00:15:31.182050+00:00",
    "title": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China",
@@ -15604,7 +15615,7 @@
   "AI": "2026-12-17T18:30:44.589447+00:00",
   "Anime": "2026-12-17T17:00:49.909002+00:00",
   "Games": "2026-12-17T18:45:29.194004+00:00",
-  "Tech": "2026-12-17T18:15:30.303348+00:00"
+  "Tech": "2026-12-17T19:00:53.157762+00:00"
  },
  "digest_day": "2026-12-17",
  "weekly_day": "2026-12-11"
