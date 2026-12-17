@@ -474,17 +474,6 @@
    "summary": "Adobe today announced a new connector for Meta’s Muse personal AI agent, bringing tools from Photoshop, Lightroom, Adobe Express, and Acrobat into conversations. more…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update": {
-   "at": "2026-12-10T18:30:40.748454+00:00",
-   "title": "Apple releases HomeView 27.3 software update",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple today released HomeView Software 27.3.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring": {
    "at": "2026-12-10T22:45:34.110080+00:00",
    "title": "Apple should bring the actual iPhone Duo experience to iPhone Mirroring",
@@ -1814,6 +1803,17 @@
    "score": 0,
    "sources": 1,
    "summary": "iOS 27.3 launched this week with many new features , including a powerful Apple Photos upgrade that’s become an instant favorite for me. more…",
+   "title_ar": ""
+  },
+  "9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers": {
+   "at": "2026-12-17T18:30:44.589447+00:00",
+   "title": "Meta opens up the voice behind Muse to other apps",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Meta announced today that developers can now use the same speech-to-speech model in their own apps. more…",
    "title_ar": ""
   },
   "9to5mac.com/2026/12/17/vision-pro-may-be-dead-but-i-believe-the-tech-still-has-a-future": {
@@ -7855,17 +7855,6 @@
    "summary": "Last month, we learned that One UI 9.5 could allow Samsung smartphone users to record voice calls in third-party VoIP apps such as WhatsApp and Telegram.",
    "title_ar": ""
   },
-  "gsmarena.com/samsungs_intelligent_eyewear_glasses_are_available_in_the_us_and_korea_again-news-75847.php": {
-   "at": "2026-12-10T18:30:40.748454+00:00",
-   "title": "Samsung's Intelligent Eyewear glasses are available in the US and Korea again",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/samsungs_intelligent_eyewear_glasses_are_available_in_the_us_and_korea_again-news-75847.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Samsung’s Intelligent Eyewear glasses are now on sale in South Korea and are available for pre-order in the US.",
-   "title_ar": "نظارات Intelligent Eyewear من Samsung تتوفر مجدداً في أمريكا وكوريا"
-  },
   "gsmarena.com/the_samsung_galaxy_s26_is_down_to_705-news-75883.php": {
    "at": "2026-12-12T19:45:31.192974+00:00",
    "title": "The Samsung Galaxy S26 is down to $705",
@@ -13674,6 +13663,17 @@
    "summary": "The same model powering Muse's voice interactions is now available to developers.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models": {
+   "at": "2026-12-17T18:30:44.589447+00:00",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "score": 1,
+   "sources": 1,
+   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+   "title_ar": "Mistral تستهدف هيمنة الصين على الذكاء الاصطناعي المفتوح بنموذجين جديدين"
+  },
   "techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year": {
    "at": "2026-12-17T17:45:30.784425+00:00",
    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
@@ -15546,7 +15546,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-17T17:45:30.784425+00:00",
+  "AI": "2026-12-17T18:30:44.589447+00:00",
   "Anime": "2026-12-17T17:00:49.909002+00:00",
   "Games": "2026-12-17T18:00:51.672676+00:00",
   "Tech": "2026-12-17T18:15:30.303348+00:00"
