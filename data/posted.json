@@ -2102,17 +2102,6 @@
    "summary": "HoYoverse announced that its space fanatasy RPG Honkai: Star Rail will have an upcoming…",
    "title_ar": ""
   },
-  "animecorner.me/jojos-bizarre-adventure-anime-announces-15th-anniversary-project-for-2027-reveals-trailer-and-logo": {
-   "at": "2026-12-10T01:45:28.302821+00:00",
-   "title": "JoJo's Bizarre Adventure Anime Announces 15th Anniversary Project for 2027, Reveals Trailer and Logo",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://animecorner.me/jojos-bizarre-adventure-anime-announces-15th-anniversary-project-for-2027-reveals-trailer-and-logo/",
-   "score": 1,
-   "sources": 1,
-   "summary": "JoJo’s Bizarre Adventure anime has officially launched its 15th anniversary project ahead of the milestone in 2027.",
-   "title_ar": "أنمي JoJo's Bizarre Adventure يعلن عن مشروع الذكرى السنوية الـ 15 لعام 2027، ويكشف عن عرض تشويقي وشعار"
-  },
   "animecorner.me/kenshi-yonezu-personally-draws-maomao-for-his-the-apothecary-diaries-movie-theme-song": {
    "at": "2026-12-10T09:00:56.803968+00:00",
    "title": "Kenshi Yonezu Personally Draws Maomao for His The Apothecary Diaries Movie Theme Song",
@@ -8867,6 +8856,17 @@
    "summary": "FromSoftware invaded The Game Awards 2026 to reveal The Duskbloods March 2027 release date.",
    "title_ar": ""
   },
+  "ign.com/articles/the-ea-of-movies-marvel-fans-arent-happy-with-avengers-doomsdays-exclusive-infinity-vision-post-credits-scene": {
+   "at": "2026-12-17T01:45:38.024107+00:00",
+   "title": "'The EA of Movies' — Marvel Fans Aren't Happy With Avengers: Doomsday's Exclusive Infinity Vision Post-Credits Scene",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/the-ea-of-movies-marvel-fans-arent-happy-with-avengers-doomsdays-exclusive-infinity-vision-post-credits-scene",
+   "score": 0,
+   "sources": 1,
+   "summary": "Disney confirmed to IGN that the post-credits scene in Avengers: Doomsday is limited to Infinity Vision screenings only, and it’s safe to say that fans aren’t exactly happy about this news.",
+   "title_ar": ""
+  },
   "ign.com/articles/the-game-awards-2026-everything-announced": {
    "at": "2026-12-11T06:00:43.944846+00:00",
    "title": "The Game Awards 2026: Everything Announced",
@@ -14840,6 +14840,17 @@
    "summary": "The sophisticated North Korean hacking operation has some curious operational security lapses.",
    "title_ar": "قراصنة مقابلات العمل الوهمية من كوريا الشمالية يتركون قاعدة بيانات لبرامج تسجيل ضربات مفاتيح مكشوفة - باحثو أمان يكتشفون مستودع GitHub يحتوي على الكود المصدري كاشفاً كيف كانت تعمل العملية."
   },
+  "tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium": {
+   "at": "2026-12-17T01:45:38.024107+00:00",
+   "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
+   "score": 1,
+   "sources": 1,
+   "summary": "Canada's largest city passed a one-year moratorium on data centers larger than 54,000 square feet.",
+   "title_ar": "تورونتو تقر حظراً لمدة عام على مراكز بيانات الذكاء الاصطناعي وسط مخاوف بشأن فواتير الكهرباء والضوضاء وغيرها"
+  },
   "tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp": {
    "at": "2026-12-12T11:15:32.511433+00:00",
    "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
@@ -15472,7 +15483,7 @@
   "AI": "2026-12-17T00:30:48.324717+00:00",
   "Anime": "2026-12-17T01:15:31.793014+00:00",
   "Games": "2026-12-16T20:15:32.104174+00:00",
-  "Tech": "2026-12-17T01:30:53.260407+00:00"
+  "Tech": "2026-12-17T01:45:38.024107+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
