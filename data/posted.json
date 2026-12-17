@@ -441,6 +441,17 @@
    "summary": "The US Google Store has introduced last-minute deals on the Fitbit Edge and Fitbit Air that serve as their first-ever discounts. more…",
    "title_ar": "الحصول على أولى خصومات Fitbit Air و Fitbit Edge في متجر Google و Amazon"
   },
+  "9to5google.com/2026/12/17/gemini-live-voice-speed": {
+   "at": "2026-12-17T19:45:39.416512+00:00",
+   "title": "You can now speed up or slow down Gemini Live’s voice on Android, iOS",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/17/gemini-live-voice-speed/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Gemini app updates continue this week with Google adding the ability to speed up the Gemini Live voice on Android and iOS. more…",
+   "title_ar": ""
+  },
   "9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers": {
    "at": "2026-12-17T12:00:46.018399+00:00",
    "title": "NVIDIA’s rumored Shield TV 2 is a rare product for people, not data centers",
@@ -5644,17 +5655,6 @@
    "summary": "The Game Awards' Games For Impact award may have felt a bit hollow over the years where nominees might have a message or just make gamers emotional.",
    "title_ar": ""
   },
-  "gamespot.com/articles/bioshock-legacy-updates-expand-the-trilogy-with-new-collectibles-and-more": {
-   "at": "2026-12-10T19:30:45.234917+00:00",
-   "title": "BioShock Legacy Updates Expand The Trilogy With New Collectibles And More",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/bioshock-legacy-updates-expand-the-trilogy-with-new-collectibles-and-more/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Out of nowhere, publisher 2K dropped a new BioShock bundle that comes with some welcome quality-of-life improvements, such as 4K visuals and a 60fps option for all three games.",
-   "title_ar": ""
-  },
   "gamespot.com/articles/bioshock-remake-announced-launching-in-2028": {
    "at": "2026-12-11T02:00:43.883032+00:00",
    "title": "BioShock Remake Announced, Launching In 2028",
@@ -8603,6 +8603,17 @@
    "summary": "The New York Game Awards Critics Circle has officially revealed the nominees for the 16th annual New York Game Awards.",
    "title_ar": ""
   },
+  "ign.com/articles/nexus-mods-encourages-gta-6-pc-patience": {
+   "at": "2026-12-17T19:45:39.416512+00:00",
+   "title": "'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/nexus-mods-encourages-gta-6-pc-patience",
+   "score": 3,
+   "sources": 2,
+   "summary": "Nexus Mods has encouraged users to wait for an official GTA 6 PC port instead of messing with unofficial AI-generated ports of Rockstar’s open-world crime-’em-up.",
+   "title_ar": "\"انتظروا نسخة الحاسوب الرسمية\".. موقع Nexus Mods يدعو إلى الصبر بينما تنتشر مقاطع تعديلات GTA 6 كالنار في الهشيم على وسائل التواصل الاجتماعي"
+  },
   "ign.com/articles/nvidia-ceo-jensen-huang-reportedly-had-even-more-affairs-with-foreign-nationals": {
    "at": "2026-12-16T20:15:32.104174+00:00",
    "title": "Nvidia CEO Jensen Huang Reportedly Had Even More Affairs With Foreign Nationals",
@@ -9173,17 +9184,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Geoff Keighley has handed out the award for Best Performance at The Game Awards, and it went just as everyone predicted.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/bioshock-legacy-collection-updates-free-for-collection-owners": {
-   "at": "2026-12-10T19:30:45.234917+00:00",
-   "title": "BioShock: Legacy Collection Updates Free For Collection Owners",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/bioshock-legacy-collection-updates-free-for-collection-owners/",
-   "score": 0,
-   "sources": 1,
-   "summary": "BioShock is getting an update with the BioShock: Legacy Collection.",
    "title_ar": ""
   },
   "insider-gaming.com/bioshock-memento-mori-revealed-at-the-game-awards-2026": {
@@ -11892,6 +11892,17 @@
    "summary": "Sevenfold was paid by Rockstar for music and likeness, but \"it hasn't shown up yet\".",
    "title_ar": ""
   },
+  "pcgamer.com/games/grand-theft-auto/gta-6-mods": {
+   "at": "2026-12-17T19:45:39.416512+00:00",
+   "title": "The first 10 GTA 6 mods we want when it comes to PC",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch.",
+   "title_ar": ""
+  },
   "pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives": {
    "at": "2026-12-11T01:45:30.103155+00:00",
    "title": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual artists, real people, real creatives'",
@@ -13167,17 +13178,6 @@
    "sources": 1,
    "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
    "title_ar": "مهندس في Google يستقيل بسبب \"وتيرة التطوير المتهورة للذكاء الاصطناعي\""
-  },
-  "techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads": {
-   "at": "2026-12-10T19:30:45.234917+00:00",
-   "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
-   "title_ar": "جوجل تحدث بروتوكول التسوق الخاص بها للسماح للمستخدمين بالشراء مباشرة من إعلانات YouTube"
   },
   "techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion": {
    "at": "2026-12-10T21:30:44.410004+00:00",
@@ -15669,7 +15669,7 @@
  "topic_last_posted": {
   "AI": "2026-12-17T19:30:37.843866+00:00",
   "Anime": "2026-12-17T17:00:49.909002+00:00",
-  "Games": "2026-12-17T18:45:29.194004+00:00",
+  "Games": "2026-12-17T19:45:39.416512+00:00",
   "Tech": "2026-12-17T19:25:02.554470+00:00"
  },
  "digest_day": "2026-12-17",
