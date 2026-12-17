@@ -2487,17 +2487,6 @@
    "summary": "English-subbed trailer streamed for omnibus film with 3 stories",
    "title_ar": "Netflix تبث فيلم الأنمي Grotesqqque عالمياً في 25 ديسمبر"
   },
-  "animenewsnetwork.com/news/2026-12-10/pole-princess-croix-du-nord-cg-theatrical-anime-reveals-trailer-more-cast/.244650": {
-   "at": "2026-12-10T10:45:28.869728+00:00",
-   "title": "Pole Princess!!: Croix du Nord CG Theatrical Anime Reveals Trailer, More Cast",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-10/pole-princess-croix-du-nord-cg-theatrical-anime-reveals-trailer-more-cast/.244650",
-   "score": 1,
-   "sources": 1,
-   "summary": "Ruriko Noguchi voices new character Luchika Himeori",
-   "title_ar": "أنمي CG السينمائي Pole Princess!!: Croix du Nord يكشف عن عرض دعائي ومزيد من طاقم الممثلين"
-  },
   "animenewsnetwork.com/news/2026-12-10/resident-evil-fragments-animated-anthology-series-announced-featuring-episodes-by-mappa-wit-studio-/.244676": {
    "at": "2026-12-11T04:00:45.101323+00:00",
    "title": "Resident Evil Fragments Animated Anthology Series Announced Featuring Episodes by MAPPA, Wit Studio, Orange",
@@ -9373,17 +9362,6 @@
    "summary": "A Kingdom Hearts 4 trailer was registered before TGA 2026, and that came to fruition during the show with a new look at the sequel.",
    "title_ar": ""
   },
-  "insider-gaming.com/kingdom-hearts-4-marvel-rivals-trailers-registered-ahead-of-the-game-awards": {
-   "at": "2026-12-10T10:45:28.869728+00:00",
-   "title": "Kingdom Hearts 4 & Marvel Rivals Trailers Registered Ahead Of The Game Awards",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/kingdom-hearts-4-marvel-rivals-trailers-registered-ahead-of-the-game-awards/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Four Disney-owned IPs have had trailers registered online ahead of The Game Awards 2026, including Marvel Rivals & KH4.",
-   "title_ar": ""
-  },
   "insider-gaming.com/knights-of-the-old-republic-not-getting-xbox-game-pass-day-one-yet": {
    "at": "2026-12-11T18:00:46.264468+00:00",
    "title": "Knights of the Old Republic Not Getting XBOX Game Pass Day One Yet",
@@ -11143,17 +11121,6 @@
    "sources": 2,
    "summary": "But it appears to be skipping Switch 2.",
    "title_ar": "انطلاق الاختبار التجريبي المفتوح للعبة Monster Hunter Wilds: Ascendance عطلة نهاية الأسبوع الحالية"
-  },
-  "nintendolife.com/news/2026/12/mr-records-looks-like-itll-be-our-new-rhythm-obsession-in-march-2027": {
-   "at": "2026-12-10T10:45:28.869728+00:00",
-   "title": "'Mr. Records' Looks Like It'll Be Our New Rhythm Obsession In March 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/mr-records-looks-like-itll-be-our-new-rhythm-obsession-in-march-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Look how the turntables.",
-   "title_ar": ""
   },
   "nintendolife.com/news/2026/12/new-video-reveals-extended-gameplay-for-cancelled-conker-game": {
    "at": "2026-12-10T13:15:34.265789+00:00",
@@ -13982,6 +13949,17 @@
    "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries.",
    "title_ar": ""
   },
+  "the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china": {
+   "at": "2026-12-17T10:45:32.239575+00:00",
+   "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a…",
+   "title_ar": "تقارير تفصل خط إمداد في تايوان بقيمة 1.2 مليار دولار يمرر شرائح Nvidia Blackwell Ultra المحظورة إلى الصين"
+  },
   "the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt": {
    "at": "2026-12-14T15:15:47.107367+00:00",
    "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
@@ -15326,7 +15304,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-17T00:30:48.324717+00:00",
+  "AI": "2026-12-17T10:45:32.239575+00:00",
   "Anime": "2026-12-17T10:15:34.831261+00:00",
   "Games": "2026-12-17T03:00:49.951912+00:00",
   "Tech": "2026-12-17T08:15:31.935173+00:00"
