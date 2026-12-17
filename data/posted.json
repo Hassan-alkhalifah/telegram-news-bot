@@ -12,17 +12,6 @@
    "summary": "Following the last release at the start of December, Android 17 QPR3 Beta 5.1 is rolling out to Pixel devices as a patch update. more…",
    "title_ar": "غوغل تطرح تحديث Android 17 QPR3 Beta 5.1 لأجهزة Pixel"
   },
-  "9to5google.com/2026/12/10/android-auto-gemini-redesign-test": {
-   "at": "2026-12-10T17:15:29.021416+00:00",
-   "title": "Android Auto update tests redesign for when you talk to Gemini, and you might not like it",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/10/android-auto-gemini-redesign-test/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google is giving Android Auto a new look for when you’re talking to Gemini, with a new waveform popping up to show the assistant hears you. more…",
-   "title_ar": "تحديث Android Auto تختبر تصميماً جديداً عند التحدث مع Gemini وقد لا يعجبك"
-  },
   "9to5google.com/2026/12/10/google-nest-doorbell-extreme-temperature-bug": {
    "at": "2026-12-10T20:00:44.402598+00:00",
    "title": "Google will fix Nest Doorbells throwing unwarranted ‘extreme temperature’ errors [U]",
@@ -572,17 +561,6 @@
    "sources": 1,
    "summary": "Bitrig, the AI app development tool from co-creators of SwiftUI, is bringing Bitrig Remote to the Mac , giving the Mac mini more work to do. more…",
    "title_ar": "Bitrig يمنحك سبباً آخر للتعاون مع جهاز Mac mini"
-  },
-  "9to5mac.com/2026/12/10/carplay-gets-better-in-ios-27-3-with-convenient-new-upgrade": {
-   "at": "2026-12-10T17:00:51.425777+00:00",
-   "title": "CarPlay gets better in iOS 27.3 with convenient new upgrade",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/10/carplay-gets-better-in-ios-27-3-with-convenient-new-upgrade/",
-   "score": 0,
-   "sources": 1,
-   "summary": "CarPlay in iOS 27.3 benefits from a big expansion of Siri’s capabilities for popular Apple apps, here’s what’s new. more…",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries": {
    "at": "2026-12-10T20:30:40.802647+00:00",
@@ -4225,6 +4203,17 @@
    "summary": "The series follows a traveler with the Planetarium Ghost Travel company",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/17/the-fable-season-2-anime-trailer-okamotos-ending-song": {
+   "at": "2026-12-17T17:15:37.249281+00:00",
+   "title": "The Fable Season 2 Anime Trailer Previews OKAMOTO’s Ending Song",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/17/the-fable-season-2-anime-trailer-okamotos-ending-song",
+   "score": 0,
+   "sources": 1,
+   "summary": "Episodes will close out to the tune of “DIAMOND”",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-season-2-anime-july-2027-release-date-teaser-trailer-visual": {
    "at": "2026-12-17T11:15:34.003423+00:00",
    "title": "The Wrong Way to Use Healing Magic Season 2 Anime Premieres in July 2027",
@@ -5720,6 +5709,17 @@
    "sources": 2,
    "summary": "The bar for open-world games rose with the release of Grand Theft Auto 6 this year, but if any studio is ready to meet that challenge head-on, it's The Witcher 4 developer CD Projekt Red.",
    "title_ar": "CD Projekt Red ترغب في أن تكون لعبة The Witcher 4 أضخم بكل الطرق الصحيحة"
+  },
+  "gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy": {
+   "at": "2026-12-17T17:15:37.249281+00:00",
+   "title": "China’s GTA 6 Ban Expands After Taiwan Flag Controversy",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
+   "score": 2,
+   "sources": 1,
+   "summary": "GTA 6 might be banned in China, but that doesn't mean that it's impossible to purchase.",
+   "title_ar": "حظر لعبة GTA 6 في الصين يتسع بعد أزمة علم تايوان"
   },
   "gamespot.com/articles/crossfire-is-more-than-just-a-military-shooter-turns-out": {
    "at": "2026-12-11T04:15:33.012257+00:00",
@@ -8008,17 +8008,6 @@
    "sources": 1,
    "summary": "Earlier this month, Qualcomm CEO Cristiano Amon revealed that the company will announce a dedicated AI coprocessor for phones and tablets at Mobile World Congress in March.",
    "title_ar": "شاومي لتكون الأولى في استخدام معالج الذكاء الاصطناعي المساعد Firewheel من Qualcomm"
-  },
-  "gsmarena.com/xiaomi_watch_6_unveiled_with_1200mah_battery_xiaomi_ai_glasses_also_launch-news-75861.php": {
-   "at": "2026-12-10T17:00:51.425777+00:00",
-   "title": "Xiaomi Watch 6 unveiled with 1,200mAh battery, Xiaomi AI Glasses also launch",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/xiaomi_watch_6_unveiled_with_1200mah_battery_xiaomi_ai_glasses_also_launch-news-75861.php",
-   "score": 2,
-   "sources": 1,
-   "summary": "Today, Xiaomi unveiled the Xiaomi 18, but that’s not all that the company had to show – it also launched its next Wear OS smartwatch, which has an insane 1,200mAh battery.",
-   "title_ar": "الإعلان عن Xiaomi Watch 6 ببطارية سعة 1200 ميللي أمبير، وإطلاق نظارات Xiaomi AI Glasses أيضاً"
   },
   "gsmarena.com/youtube_premium_adds_custom_app_icons_tv_queues_and_more_new_features-news-75942.php": {
    "at": "2026-12-17T08:15:31.935173+00:00",
@@ -15504,7 +15493,7 @@
  "topic_last_posted": {
   "AI": "2026-12-17T17:00:49.909002+00:00",
   "Anime": "2026-12-17T17:00:49.909002+00:00",
-  "Games": "2026-12-17T15:15:30.582934+00:00",
+  "Games": "2026-12-17T17:15:37.249281+00:00",
   "Tech": "2026-12-17T16:45:29.914310+00:00"
  },
  "digest_day": "2026-12-16",
