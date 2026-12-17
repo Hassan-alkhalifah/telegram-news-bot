@@ -11210,6 +11210,17 @@
    "summary": "A familiar face returns.",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed": {
+   "at": "2026-12-17T11:30:46.900386+00:00",
+   "title": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
+   "score": 0,
+   "sources": 1,
+   "summary": "A reverse Castlevania?",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/sci-fi-mystery-the-invincible-shadow-drops-on-switch-today": {
    "at": "2026-12-15T02:00:54.539597+00:00",
    "title": "Sci-Fi Mystery 'The Invincible' Shadow Drops On Switch Today",
@@ -14389,6 +14400,17 @@
    "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead.",
    "title_ar": "تشير التقارير إلى أن توفر جهاز Apple Vision Pro قد نفد في معظم متاجر شركة Apple"
   },
+  "theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in": {
+   "at": "2026-12-17T11:30:46.900386+00:00",
+   "title": "Google is limiting Search results for users who aren’t signed in",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google is limiting access to Search for people who aren't signed into a Google account.",
+   "title_ar": "Google تقيد نتائج البحث للمستخدمين غير المسجلين"
+  },
   "tomshardware.com/3d-printing/us-nuclear-weapons-lab-is-using-china-made-bambu-lab-3d-printers-ahead-of-pentagon-ban-raises-questions-about-3d-printer-maker-bambu-lab-at-los-alamos-ahead-of-pentagon-ban-dod-also-sought-75-chinese-3d-printers-in-september": {
    "at": "2026-12-15T15:45:43.089705+00:00",
    "title": "US nuclear weapons lab is using China-made Bambu Lab 3D printers ahead of Pentagon ban",
@@ -14762,17 +14784,6 @@
    "sources": 1,
    "summary": "Rapidus enlists Nvidia's Omniverse to accelerate chip production as its 2nm challenges reportedly call it to delay mass production of sophisticated processors.",
    "title_ar": "شركة Rapidus تراهن على التوائم الرقمية المدعومة من Nvidia لتسريع الإنتاج وسط تأخيرات في إنتاج تقنية 2 نانومتر - محاكاة المصانع الافتراضية تضغط دورات التطوير قبل بدء الإنتاج التجاري"
-  },
-  "tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume": {
-   "at": "2026-12-10T11:30:42.542790+00:00",
-   "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
-   "score": 1,
-   "sources": 1,
-   "summary": "The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.",
-   "title_ar": "Rapidus تتعاون مع Nvidia لتحدي TSMC: شركة ناشئة مدعومة من اليابان تركز على السرعة بدلاً من الحجم"
   },
   "tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration": {
    "at": "2026-12-12T12:00:41.822891+00:00",
@@ -15274,7 +15285,7 @@
   "AI": "2026-12-17T10:45:32.239575+00:00",
   "Anime": "2026-12-17T11:00:49.300875+00:00",
   "Games": "2026-12-17T03:00:49.951912+00:00",
-  "Tech": "2026-12-17T08:15:31.935173+00:00"
+  "Tech": "2026-12-17T11:30:46.900386+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
