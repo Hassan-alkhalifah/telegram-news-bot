@@ -3312,6 +3312,17 @@
    "summary": "Tooling and permissions issues led to a delay in automated recovery.",
    "title_ar": "بعد شهر من إعلان \"حالة الطوارئ القصوى\"، تعرضت Microsoft لعطل جديد"
   },
+  "arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use": {
+   "at": "2026-12-17T22:30:40.608316+00:00",
+   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "score": 2,
+   "sources": 1,
+   "summary": "OpenAI canceled plans to unveil the gadget this year.",
+   "title_ar": "OpenAI تؤجل مكبر الصوت الذكي حسب التقارير بينما تدرس استخداماته التجارية المحتملة"
+  },
   "arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices": {
    "at": "2026-12-15T19:00:50.703190+00:00",
    "title": "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
@@ -15601,7 +15612,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-17T21:45:37.154869+00:00",
+  "AI": "2026-12-17T22:30:40.608316+00:00",
   "Anime": "2026-12-17T17:00:49.909002+00:00",
   "Games": "2026-12-17T22:00:57.863935+00:00",
   "Tech": "2026-12-17T22:15:38.229900+00:00"
