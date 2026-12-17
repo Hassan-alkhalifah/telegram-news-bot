@@ -573,17 +573,6 @@
    "summary": "Apple TV’s YouTube channel published a lovely holiday video today that takes viewers on a tour of a handcrafted miniature winter village filled with nods to some of its most popular series and films.",
    "title_ar": "فيديو Apple TV الجديد بمناسبة العطلة مليء بالإشارات الخفية من 30 عرضاً وفلمأ"
   },
-  "9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup": {
-   "at": "2026-12-10T21:00:45.083299+00:00",
-   "title": "New ‘iPhone 20’ leak raises a very big question about Apple’s lineup",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Earlier today, a very surprising report claimed that Apple is developing four new ‘iPhone 20 Pro’ models for iPhone’s 20th anniversary next year.",
-   "title_ar": "تسريب جديد لهاتف iPhone 20 يثير سؤالاً كبيراً حول تشكيلة أجهزة Apple"
-  },
   "9to5mac.com/2026/12/10/supply-chain-report-claims-there-will-be-four-iphone-pro-models-next-year": {
    "at": "2026-12-10T21:15:31.498448+00:00",
    "title": "Supply chain report claims there will be four iPhone Pro models next year",
@@ -10440,6 +10429,17 @@
    "summary": "The iZombie and Carrie actor says that he feels TV and film’s audience is ‘more forward thinking’",
    "title_ar": ""
   },
+  "kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376": {
+   "at": "2026-12-17T21:00:50.013486+00:00",
+   "title": "Sony CEO Says AI May ‘Reduce Costs,’ But The Company Won’t Rely On The Tech As It’s Not ‘Distinctive’ And ‘There’s Already More Than Enough Content’",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376",
+   "score": 0,
+   "sources": 1,
+   "summary": "Hiroki Totoki doesn't seem concerned that AI will 'disrupt' creative industries in the future, as there's already 'an enormous amount of music, games, films, and shows out there'",
+   "title_ar": ""
+  },
   "kotaku.com/sony-file-two-patents-for-ai-driven-lighting-solutions-for-future-gaming-hardware-2001008738": {
    "at": "2026-12-15T11:45:29.379323+00:00",
    "title": "Sony Files Patents That Could Reveal The PS6’s AI-Driven Future",
@@ -13674,6 +13674,28 @@
    "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china": {
+   "at": "2026-12-17T21:00:50.013486+00:00",
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "score": 3,
+   "sources": 2,
+   "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+   "title_ar": "لوتنِك يقول إنه سيشترط تقنية \"لتعطيل\" الرقاقات ووحدات معالجة الرسوميات المهربة إلى الصين"
+  },
+  "techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang": {
+   "at": "2026-12-17T21:00:50.013486+00:00",
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "score": 0,
+   "sources": 1,
+   "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when": {
    "at": "2026-12-17T14:30:48.446755+00:00",
    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
@@ -15005,6 +15027,17 @@
    "summary": "“While I appreciate the level of cooperation and transparency provided to the full committee, I am disappointed in his inability to answer some questions,” Rep.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed": {
+   "at": "2026-12-17T21:00:50.013486+00:00",
+   "title": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+   "score": 0,
+   "sources": 1,
+   "summary": "He also partially put the blame of export control failures to other members of the Trump administration.",
+   "title_ar": ""
+  },
   "tomshardware.com/tech-industry/policy/nvidia-suspends-china-shipments-of-ai-chips-permitted-under-us-export-rules-cancels-planned-rtx-pro-5500-servers-move-comes-amid-heightened-scrutiny-on-firms-china-business": {
    "at": "2026-12-15T12:00:54.786733+00:00",
    "title": "Nvidia suspends China shipments of AI chips permitted under US export rules, cancels planned RTX Pro 5500 servers",
@@ -15612,7 +15645,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-17T20:16:01.595079+00:00",
+  "AI": "2026-12-17T21:00:50.013486+00:00",
   "Anime": "2026-12-17T17:00:49.909002+00:00",
   "Games": "2026-12-17T20:30:39.019881+00:00",
   "Tech": "2026-12-17T20:45:34.781638+00:00"
