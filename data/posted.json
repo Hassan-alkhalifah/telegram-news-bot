@@ -4918,6 +4918,17 @@
    "summary": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
    "title_ar": "مجلس الشيوخ الأمريكي يوافق على حظر السيارات المصنعة من قبل شركات صناعة السيارات الصينية"
   },
+  "engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action": {
+   "at": "2026-12-17T15:00:46.474605+00:00",
+   "title": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
+   "score": 2,
+   "sources": 2,
+   "summary": "Anna's Archive ran afoul of rights holders after distributing copyrighted works.",
+   "title_ar": "محرك بحث المكتبات الظلية Anna's Archive يتوقف عن العمل بعد إجراء تنفيذي ظاهر"
+  },
   "engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design": {
    "at": "2026-12-17T13:15:34.717575+00:00",
    "title": "TikTok fined $2 billion by the EU over its 'addictive design'",
@@ -14609,6 +14620,17 @@
    "summary": "Police managed to catch the first Nvidia-filled trailer after tracking its run from Ontario.",
    "title_ar": ""
   },
+  "tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation": {
+   "at": "2026-12-17T15:00:46.474605+00:00",
+   "title": "‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
+   "score": 0,
+   "sources": 1,
+   "summary": "Anna's Archive might have been mortally wounded by the latest in a string of legal actions against it.",
+   "title_ar": ""
+  },
   "tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser": {
    "at": "2026-12-13T11:45:27.508188+00:00",
    "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
@@ -15362,7 +15384,7 @@
   "AI": "2026-12-17T14:30:48.446755+00:00",
   "Anime": "2026-12-17T11:00:49.300875+00:00",
   "Games": "2026-12-17T03:00:49.951912+00:00",
-  "Tech": "2026-12-17T14:45:31.388810+00:00"
+  "Tech": "2026-12-17T15:00:46.474605+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
