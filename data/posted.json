@@ -474,6 +474,17 @@
    "summary": "Google is rolling back previous restrictions as part of a $1 billion settlement with the FTC and adopting an optional Guided Learning AI mode instead. more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/17/googlebook-better-together-updates": {
+   "at": "2026-12-17T22:45:30.701065+00:00",
+   "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
+   "title_ar": "تحديثات Googlebook المسمى 'Better Together' تحسن مزامنة الإشعارات في Android وميزة Cast My Apps"
+  },
   "9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers": {
    "at": "2026-12-17T12:00:46.018399+00:00",
    "title": "NVIDIA’s rumored Shield TV 2 is a rare product for people, not data centers",
@@ -15588,17 +15599,6 @@
    "summary": "Washington is outraged that advanced AI chips are being smuggled into China.",
    "title_ar": "فضيحة Nvidia تعطل النقاش حول ضوابط الرقائق الأمريكية على الصين"
   },
-  "wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model": {
-   "at": "2026-12-10T22:30:41.343766+00:00",
-   "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-   "title_ar": "فضيحة Nvidia تعيد صياغة نموذج أعمال صانعة الرقاقات"
-  },
   "wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on": {
    "at": "2026-12-12T10:37:24.864853+00:00",
    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
@@ -15615,7 +15615,7 @@
   "AI": "2026-12-17T22:30:40.608316+00:00",
   "Anime": "2026-12-17T17:00:49.909002+00:00",
   "Games": "2026-12-17T22:00:57.863935+00:00",
-  "Tech": "2026-12-17T22:15:38.229900+00:00"
+  "Tech": "2026-12-17T22:45:30.701065+00:00"
  },
  "digest_day": "2026-12-17",
  "weekly_day": "2026-12-11"
