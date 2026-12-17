@@ -45,17 +45,6 @@
    "summary": "With the latest Google Home release notes , there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and Nest Protect. more…",
    "title_ar": ""
   },
-  "9to5google.com/2026/12/09/pixel-camera-11-3": {
-   "at": "2026-12-10T00:45:33.641922+00:00",
-   "title": "Pixel Camera 11.3 rolling out ‘Quick access’ slider redesign, Launch mode [U]",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/09/pixel-camera-11-3/",
-   "score": 2,
-   "sources": 1,
-   "summary": "After debuting on the Pixel 11 series in August, Pixel Camera 11.x is now coming to older Google phones with a handful of new features. more…",
-   "title_ar": "تطبيق Pixel Camera 11.3 يبدأ طرح إعادة تصميم شريط الوصول السريع ووضع الإطلاق [تحديث]"
-  },
   "9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel": {
    "at": "2026-12-10T23:30:47.835009+00:00",
    "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel",
@@ -1925,6 +1914,28 @@
    "sources": 1,
    "summary": "US teenagers will soon be limited to a maximum of two hours a day on Instagram , with further limitations applied during school hours and overnight.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores": {
+   "at": "2026-12-17T01:00:45.832248+00:00",
+   "title": "Apple Vision Pro now nearly impossible to buy without long wait",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A new report from Bloomberg says that Apple is scaling back Vision Pro sales amid little consumer demand.",
+   "title_ar": ""
+  },
+  "9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay": {
+   "at": "2026-12-17T01:00:45.832248+00:00",
+   "title": "X Money expands to free accounts in the US with Apple Pay support",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/",
+   "score": 1,
+   "sources": 1,
+   "summary": "X announced today that X Money is now available to all US users.",
+   "title_ar": "تطبيق X Money يتوسع ليشمل الحسابات المجانية في الولايات المتحدة مع دعم Apple Pay"
   },
   "animecorner.me/a-reincarnated-witch-spells-doom-anime-adaptation-announced": {
    "at": "2026-12-11T13:00:47.089817+00:00",
@@ -11232,17 +11243,6 @@
    "summary": "But it appears to be skipping Switch 2.",
    "title_ar": "انطلاق الاختبار التجريبي المفتوح للعبة Monster Hunter Wilds: Ascendance عطلة نهاية الأسبوع الحالية"
   },
-  "nintendolife.com/news/2026/12/mortal-kombat-devs-next-fighting-game-seemingly-revealed": {
-   "at": "2026-12-10T00:45:33.641922+00:00",
-   "title": "Mortal Kombat Dev's Next Fighting Game Seemingly Revealed",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/mortal-kombat-devs-next-fighting-game-seemingly-revealed",
-   "score": 0,
-   "sources": 1,
-   "summary": "Key art and screenshots have reportedly leaked.",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/mr-records-looks-like-itll-be-our-new-rhythm-obsession-in-march-2027": {
    "at": "2026-12-10T10:45:28.869728+00:00",
    "title": "'Mr. Records' Looks Like It'll Be Our New Rhythm Obsession In March 2027",
@@ -12649,17 +12649,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Bow constrictor.",
-   "title_ar": ""
-  },
-  "pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while": {
-   "at": "2026-12-10T00:45:33.641922+00:00",
-   "title": "GTA 6's Online Multiplayer Mode May Not Be Ready for a While",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while",
-   "score": 0,
-   "sources": 1,
-   "summary": "Sit it out.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/guilty-gear-strive-and-blazblue-finally-clash-as-big-guest-character-is-out-now": {
@@ -15461,7 +15450,7 @@
   "AI": "2026-12-17T00:30:48.324717+00:00",
   "Anime": "2026-12-17T00:00:58.820248+00:00",
   "Games": "2026-12-16T20:15:32.104174+00:00",
-  "Tech": "2026-12-17T00:45:30.085431+00:00"
+  "Tech": "2026-12-17T01:00:45.832248+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
