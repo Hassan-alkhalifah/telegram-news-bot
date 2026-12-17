@@ -507,17 +507,6 @@
    "summary": "Good morning.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox": {
-   "at": "2026-12-10T15:45:33.899894+00:00",
-   "title": "A new Gmail app for iPhone and iPad wants to calm your inbox",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox/",
-   "score": 1,
-   "sources": 1,
-   "summary": "It’s been a while since a new email app landed on the iPhone and iPad.",
-   "title_ar": "تطبيق Gmail جديد لأجهزة iPhone و iPad يهدف إلى تهدئة صندوق الوصلات لديك"
-  },
   "9to5mac.com/2026/12/10/adobe-just-gave-metas-muse-a-useful-new-set-of-skills": {
    "at": "2026-12-10T20:15:31.044440+00:00",
    "title": "Adobe just gave Meta’s Muse a useful new set of skills",
@@ -7140,6 +7129,17 @@
    "summary": "The 9th Dragon, a narrative-driven action game set in 1980s Kowloon Walled City, will launch …",
    "title_ar": ""
   },
+  "gematsu.com/2026/12/the-detectorist-guild-launches-february-25-2027": {
+   "at": "2026-12-17T15:45:37.299990+00:00",
+   "title": "The Detectorist Guild launches February 25, 2027",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/the-detectorist-guild-launches-february-25-2027",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Detectorist Guild, a “low-pressure” detective RPG experience set in a peaceful English village in …",
+   "title_ar": ""
+  },
   "gematsu.com/2026/12/the-duskbloods-launches-march-18-2027": {
    "at": "2026-12-11T05:15:27.236543+00:00",
    "title": "The Duskbloods launches March 18, 2027",
@@ -7491,6 +7491,17 @@
    "sources": 1,
    "summary": "Huawei's star of the day is the now-globally available Pura X Max (review out now!), but Huawei also had time to tease its conventional book style foldable, the Mate X8.",
    "title_ar": "هواوي تشوق للإطلاق العالمي لهاتف Mate X8"
+  },
+  "gsmarena.com/internal_reports_suggest_apples_vision_pro_is_done_for-news-75950.php": {
+   "at": "2026-12-17T15:45:37.299990+00:00",
+   "title": "Internal reports suggest Apple's Vision Pro is done for",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/internal_reports_suggest_apples_vision_pro_is_done_for-news-75950.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple's Vision Pro eyewear was released about two years ago, and there's no refresh or upgrade on the horizon.",
+   "title_ar": ""
   },
   "gsmarena.com/ios_273_is_out_with_face_unlock_for_the_iphone_duo_and_a_new_health_app-news-75908.php": {
    "at": "2026-12-14T21:15:32.784977+00:00",
@@ -7964,17 +7975,6 @@
    "sources": 1,
    "summary": "YouTube raised the price of Premium in the US back in April, and now the subscription is getting a batch of new features.",
    "title_ar": "YouTube Premium يضيف أيقونات تطبيقات مخصصة، قوائم انتظار للتلفزيون، والمزيد من الميزات الجديدة"
-  },
-  "ign.com/articles/after-multiple-affairs-an-alleged-china-spy-scandal-and-a-temporary-resignation-nvidia-cuts-jensen-huangs-salary-to-1": {
-   "at": "2026-12-10T15:45:33.899894+00:00",
-   "title": "After Multiple Affairs, an Alleged China Spy Scandal, and a Temporary Resignation, Nvidia Cuts Jensen Huang's Salary to $1",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/after-multiple-affairs-an-alleged-china-spy-scandal-and-a-temporary-resignation-nvidia-cuts-jensen-huangs-salary-to-1",
-   "score": 0,
-   "sources": 1,
-   "summary": "You probably earn more than Jensen Huang, if you ignore his stock, assets, and everything else he has squirreled away.",
-   "title_ar": ""
   },
   "ign.com/articles/ans-react-to-the-persona-6-tease-velvet-room": {
    "at": "2026-12-11T17:15:33.936294+00:00",
@@ -10031,6 +10031,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Well that's nice",
+   "title_ar": ""
+  },
+  "kotaku.com/google-search-breaks-more-of-the-internet-forcing-users-to-sign-in-2001010284": {
+   "at": "2026-12-17T15:45:37.299990+00:00",
+   "title": "Google Breaks Even More Of The Internet By Forcing Users To Sign In For Search Results",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/google-search-breaks-more-of-the-internet-forcing-users-to-sign-in-2001010284",
+   "score": 0,
+   "sources": 1,
+   "summary": "You now need to sign into Google to Google",
    "title_ar": ""
   },
   "kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621": {
@@ -13564,6 +13575,17 @@
    "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
    "title_ar": "أستاذ في جامعة UC Berkeley يطلق منصة لمساعدة الأكاديميين على حماية ونشر أعمالهم في عصر الذكاء الاصطناعي"
   },
+  "techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout": {
+   "at": "2026-12-17T15:45:37.299990+00:00",
+   "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
+   "title_ar": "شركة Crux تججمع 100 مليون دولار في جولة تمويلية من الفئة C للمساعدة في تمويل الطاقة المخصصة لتطوير الذكاء الاصطناعي"
+  },
   "techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when": {
    "at": "2026-12-17T14:30:48.446755+00:00",
    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
@@ -15417,7 +15439,7 @@
   "AI": "2026-12-17T14:30:48.446755+00:00",
   "Anime": "2026-12-17T11:00:49.300875+00:00",
   "Games": "2026-12-17T15:15:30.582934+00:00",
-  "Tech": "2026-12-17T15:30:59.325104+00:00"
+  "Tech": "2026-12-17T15:45:37.299990+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
