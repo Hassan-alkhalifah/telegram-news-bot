@@ -3356,6 +3356,17 @@
    "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
    "title_ar": ""
   },
+  "arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app": {
+   "at": "2026-12-17T14:45:31.388810+00:00",
+   "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+   "title_ar": "تجربة تطبيق Xbox للكمبيوتر من Microsoft الأسرع والأخف والمبني على لغة Rust"
+  },
   "arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage": {
    "at": "2026-12-15T02:45:30.655915+00:00",
    "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
@@ -7909,17 +7920,6 @@
    "sources": 1,
    "summary": "Right now, WhatsApp users can share photos and videos in \"Standard quality\" or \"HD quality,\" which compress the files when sending.",
    "title_ar": "واتساب يتيح لبعض مستخدمي النسخة التجريبية على نظام Android مشاركة الوسائط بالجودة الأصلية دون ضغط"
-  },
-  "gsmarena.com/xiaomi_18_goes_official_with_7250_mah_battery_same_chip_and_cameras_as_the_18_pro-news-75858.php": {
-   "at": "2026-12-10T14:45:29.564372+00:00",
-   "title": "Xiaomi 18 goes official with 7,250 mAh battery, same chip and cameras as the 18 Pro",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/xiaomi_18_goes_official_with_7250_mah_battery_same_chip_and_cameras_as_the_18_pro-news-75858.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "With most Android makers the vanilla “non-Pro” phones usually bring cut-down chipsets and cameras, but that’s not the case with the brand-new Xiaomi 18.",
-   "title_ar": ""
   },
   "gsmarena.com/xiaomi_18t_is_headed_to_india_certification_reveals-news-75924.php": {
    "at": "2026-12-16T00:30:39.730351+00:00",
@@ -14246,17 +14246,6 @@
    "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes…",
    "title_ar": "ميطا ستحدد قريباً وقت التصفح للمراهقين بساعتين في اليوم وتتقيد الاستخدام ليلاً وأثناء الدوام المدرسي"
   },
-  "theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info": {
-   "at": "2026-12-10T14:45:29.564372+00:00",
-   "title": "You can now ask Gemini for Home to remember things you might forget",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info",
-   "score": 0,
-   "sources": 1,
-   "summary": "The next bi-weekly update for Google Home and Gemini for Home was announced yesterday.",
-   "title_ar": ""
-  },
   "theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps": {
    "at": "2026-12-10T20:15:31.044440+00:00",
    "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
@@ -14696,17 +14685,6 @@
    "sources": 1,
    "summary": "Hygon claims its latest DCU-4G AI accelerators achieve 60% - 70% of Nvidia GB300 performance, but at 3,000W.",
    "title_ar": "شركة Hygon تكشف عن مُسَرِّع ذكاء اصطناعي يضم 290 مليار ترانزستور وتدعي أنه يقدم حتى 70% من أداء GB300 على حساب كفاءة الطاقة"
-  },
-  "tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training": {
-   "at": "2026-12-10T14:45:29.564372+00:00",
-   "title": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training",
-   "score": 1,
-   "sources": 1,
-   "summary": "Music publishers sued Anthropic after they discovered that their musical works were pirated among the millions of books Anthropic downloaded from LibGen and PiLiMi.",
-   "title_ar": "دعوى قضائية بقيمة 107 ملايين دولار تدعي أن الرئيس التنفيذي لشركة Anthropic، Dario Amodei، اعترف بالسماح باستخدام موسيقى مسروقة عبر التورنت لتدريب الذكاء الاصطناعي"
   },
   "tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin": {
    "at": "2026-12-11T18:00:46.264468+00:00",
@@ -15384,7 +15362,7 @@
   "AI": "2026-12-17T14:30:48.446755+00:00",
   "Anime": "2026-12-17T11:00:49.300875+00:00",
   "Games": "2026-12-17T03:00:49.951912+00:00",
-  "Tech": "2026-12-17T14:40:34.638053+00:00"
+  "Tech": "2026-12-17T14:45:31.388810+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
