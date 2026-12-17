@@ -1794,6 +1794,17 @@
    "summary": "iOS 27.3 launched this week with many new features , including a powerful Apple Photos upgrade that’s become an instant favorite for me. more…",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date": {
+   "at": "2026-12-17T19:15:30.898349+00:00",
+   "title": "iOS 27.4: New features, release date, more",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/",
+   "score": 0,
+   "sources": 1,
+   "summary": "iOS 27.4 is now available for developers and public beta users .",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers": {
    "at": "2026-12-17T18:30:44.589447+00:00",
    "title": "Meta opens up the voice behind Muse to other apps",
@@ -6425,17 +6436,6 @@
    "summary": "Publisher 2K and developer Certain Affinity have announced a remake of BioShock.",
    "title_ar": ""
   },
-  "gematsu.com/2026/12/bioshock-the-collection-legacy-edition-updates-now-available": {
-   "at": "2026-12-10T19:15:30.636799+00:00",
-   "title": "BioShock: The Collection ‘Legacy Edition’ updates now available",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/bioshock-the-collection-legacy-edition-updates-now-available",
-   "score": 0,
-   "sources": 1,
-   "summary": "Publisher 2K has released a free “Legacy Edition” update for BioShock: The Collection, renaming it …",
-   "title_ar": ""
-  },
   "gematsu.com/2026/12/bokura-for-ps5-ps4-now-available": {
    "at": "2026-12-16T05:15:41.670600+00:00",
    "title": "BOKURA for PS5, PS4 now available",
@@ -8074,17 +8074,6 @@
    "sources": 1,
    "summary": "Turtle Rock has announced Back 4 Blood 2 at The Game Awards 2026.",
    "title_ar": ""
-  },
-  "ign.com/articles/bioshock-legacy-collection-update-shadow-drops-adds-lore-expanding-collectibles-new-achievements-and-more": {
-   "at": "2026-12-10T19:15:30.636799+00:00",
-   "title": "BioShock: Legacy Collection Update Shadow-Drops, Adds Lore-Expanding Collectibles, New Achievements, and More",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/bioshock-legacy-collection-update-shadow-drops-adds-lore-expanding-collectibles-new-achievements-and-more",
-   "score": 2,
-   "sources": 2,
-   "summary": "A surprise update for the three-game bundle formerly titled BioShock: The Collection, originally released in 2016, has gone live.",
-   "title_ar": "إطلاق تحديث مفاجئ لمجموعة BioShock: Legacy Collection يضيف عناصر قابلة للجمع توسع القصة، وإنجازات جديدة، والمزيد"
   },
   "ign.com/articles/bioshock-remake-announced-at-the-game-awards": {
    "at": "2026-12-11T03:00:53.218165+00:00",
@@ -13685,6 +13674,17 @@
    "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
    "title_ar": "شركة Crux تججمع 100 مليون دولار في جولة تمويلية من الفئة C للمساعدة في تمويل الطاقة المخصصة لتطوير الذكاء الاصطناعي"
   },
+  "techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app": {
+   "at": "2026-12-17T19:15:30.898349+00:00",
+   "title": "Google Finance lands on iPhone with a dedicated iOS app",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when": {
    "at": "2026-12-17T14:30:48.446755+00:00",
    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
@@ -13915,6 +13915,17 @@
    "sources": 1,
    "summary": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense.",
    "title_ar": ""
+  },
+  "the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio": {
+   "at": "2026-12-17T19:15:30.898349+00:00",
+   "title": "Google Finance lands on iPhone with AI answers about your portfolio",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
+   "score": 3,
+   "sources": 2,
+   "summary": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app.",
+   "title_ar": "تطبيق Google Finance يصل إلى iPhone مع إجابات بالذكاء الاصطناعي حول محفظتك الاستثمارية"
   },
   "the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users": {
    "at": "2026-12-15T19:30:40.008620+00:00",
@@ -15104,6 +15115,17 @@
    "summary": "Video game sales rebounded after an otherwise stagnant year due to the launch of Grand Theft Auto VI and The Legend of Zelda: Ocarina of Time in November.",
    "title_ar": ""
   },
+  "tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console": {
+   "at": "2026-12-17T19:15:30.898349+00:00",
+   "title": "Retro enthusiast vibe codes prototype 3D engine for NES with GPT-6.3 Astra",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console",
+   "score": 0,
+   "sources": 1,
+   "summary": "A vibe-coded prototype 3D engine for the original Nintendo console from the 1980s appears to deliver next-next generation graphics to the ancient platform.",
+   "title_ar": ""
+  },
   "tomshardware.com/video-games/retro-gaming/modder-gets-doom-running-on-a-2014-android-touchscreen-light-switch-surprisingly-fun-project-turns-discontinued-wink-relay-into-a-wall-mounted-retro-game-machine-for-classic-shooter": {
    "at": "2026-12-16T12:15:32.626438+00:00",
    "title": "Modder gets Doom running on a 2014 Android touchscreen light switch",
@@ -15612,7 +15634,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-17T18:30:44.589447+00:00",
+  "AI": "2026-12-17T19:15:30.898349+00:00",
   "Anime": "2026-12-17T17:00:49.909002+00:00",
   "Games": "2026-12-17T18:45:29.194004+00:00",
   "Tech": "2026-12-17T19:00:53.157762+00:00"
