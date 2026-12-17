@@ -452,17 +452,6 @@
    "summary": "Good morning.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/10/adobe-just-gave-metas-muse-a-useful-new-set-of-skills": {
-   "at": "2026-12-10T20:15:31.044440+00:00",
-   "title": "Adobe just gave Meta’s Muse a useful new set of skills",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/10/adobe-just-gave-metas-muse-a-useful-new-set-of-skills/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Adobe today announced a new connector for Meta’s Muse personal AI agent, bringing tools from Photoshop, Lightroom, Adobe Express, and Acrobat into conversations. more…",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring": {
    "at": "2026-12-10T22:45:34.110080+00:00",
    "title": "Apple should bring the actual iPhone Duo experience to iPhone Mirroring",
@@ -6095,6 +6084,17 @@
    "summary": "Actor Rahul Kohli, who played the main character Arjun in this year's Saros, has said he's questioning if he wants to keep working on games, in part because of the community.",
    "title_ar": "ممثلة لعبة Saros ترد على موجة الانتقادات: \"لا أحب المجتمع\""
   },
+  "gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well": {
+   "at": "2026-12-17T20:16:01.595079+00:00",
+   "title": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The PlayStation 5 is doing \"very well,\" according to Sony CEO Hiroko Totoki, and as such, the company is not \"aggressively\" pursuing a next-generation platform.",
+   "title_ar": ""
+  },
   "gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic": {
    "at": "2026-12-11T04:15:33.012257+00:00",
    "title": "Star Wars: Knights Of The Old Republic Remake Is Real, And Looks Fantastic",
@@ -11056,17 +11056,6 @@
    "summary": "Vroom!",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2": {
-   "at": "2026-12-10T20:15:31.044440+00:00",
-   "title": "Bioshock Collection Receives Surprise Update, Now Enhanced On Switch 2",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2",
-   "score": 0,
-   "sources": 1,
-   "summary": "Would you kindly give these patch notes a read.",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/capcom-announces-ace-attorney-next-chapter-for-switch-2": {
    "at": "2026-12-11T04:30:39.753639+00:00",
    "title": "Capcom Announces Ace Attorney: Next Chapter For Switch 2",
@@ -13861,6 +13850,17 @@
    "summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat.",
    "title_ar": "خدمة Claude Enterprise تحصل على موجه نماذج تلقائي يختار بين Haiku و Sonnet و Opus"
   },
+  "the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app": {
+   "at": "2026-12-17T20:16:01.595079+00:00",
+   "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app.",
+   "title_ar": ""
+  },
   "the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os": {
    "at": "2026-12-15T12:30:41.279017+00:00",
    "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
@@ -14356,6 +14356,17 @@
    "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
    "title_ar": "يمكنك الآن التحدث إلى Muse على نظارات Meta الذكية المزودة بالذكاء الاصطناعي"
   },
+  "theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": {
+   "at": "2026-12-17T20:16:01.595079+00:00",
+   "title": "You can use Claude to dictate text in other apps and websites now",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "score": 3,
+   "sources": 2,
+   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from…",
+   "title_ar": "يمكنك الآن استخدام Claude لإملاء النصوص في التطبيقات ومواقع الويب الأخرى"
+  },
   "theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine": {
    "at": "2026-12-17T19:00:53.157762+00:00",
    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
@@ -14454,17 +14465,6 @@
    "sources": 1,
    "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes…",
    "title_ar": "ميطا ستحدد قريباً وقت التصفح للمراهقين بساعتين في اليوم وتتقيد الاستخدام ليلاً وأثناء الدوام المدرسي"
-  },
-  "theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps": {
-   "at": "2026-12-10T20:15:31.044440+00:00",
-   "title": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
-   "score": 1,
-   "sources": 1,
-   "summary": "iPhones purchased through Apple's new \"Managed Financing\" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document on its website.",
-   "title_ar": "التمويل المُدار الجديد من Apple سيعطل تطبيقات iPhone إذا لم تتخلف عن السداد في الوقت المحدد"
   },
   "theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
    "at": "2026-12-10T21:30:44.410004+00:00",
@@ -15623,7 +15623,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-17T19:30:37.843866+00:00",
+  "AI": "2026-12-17T20:16:01.595079+00:00",
   "Anime": "2026-12-17T17:00:49.909002+00:00",
   "Games": "2026-12-17T19:45:39.416512+00:00",
   "Tech": "2026-12-17T20:00:47.905067+00:00"
