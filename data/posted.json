@@ -518,17 +518,6 @@
    "summary": "Apple Watch can tell you way more than just how many hours you may have slept.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini": {
-   "at": "2026-12-10T22:15:35.231405+00:00",
-   "title": "Bitrig gives you another reason to team up with a Mac mini",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Bitrig, the AI app development tool from co-creators of SwiftUI, is bringing Bitrig Remote to the Mac , giving the Mac mini more work to do. more…",
-   "title_ar": "Bitrig يمنحك سبباً آخر للتعاون مع جهاز Mac mini"
-  },
   "9to5mac.com/2026/12/10/four-part-docuseries-timberlake-premieres-on-apple-tv": {
    "at": "2026-12-11T02:00:43.883032+00:00",
    "title": "Four-part docuseries ‘TIMBERLAKE’ premieres on Apple TV",
@@ -1750,6 +1739,17 @@
    "summary": "Elyx for Mac is out of beta today .",
    "title_ar": "مؤسسا Sketch المشاركان يطلقان Elyx، وهو تطبيق مجاني لنظام Mac للتصميم باستخدام الذكاء الاصطناعي"
   },
+  "9to5mac.com/2026/12/17/happy-hour-621": {
+   "at": "2026-12-17T22:15:38.229900+00:00",
+   "title": "iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/17/happy-hour-621/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Benjamin and Chance talk about what’s new in iOS 27.3, and the start of the 27.4 beta train.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/17/ios-27-3-1-could-launch-soon-as-next-iphone-update": {
    "at": "2026-12-17T17:30:38.962495+00:00",
    "title": "iOS 27.3.1 could launch soon as next iPhone update",
@@ -1804,6 +1804,17 @@
    "sources": 1,
    "summary": "A report yesterday gave a very strong impression that Vision Pro as a product is dead.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app": {
+   "at": "2026-12-17T22:15:38.229900+00:00",
+   "title": "WhatsApp is bringing official Harry Potter chat themes to the iPhone app",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app/",
+   "score": 1,
+   "sources": 1,
+   "summary": "As WhatsApp works to expand its chat customization options, the platform is also experimenting with themes developed in collaboration with third parties.",
+   "title_ar": "WhatsApp تجلب سمات دردشة Harry Potter الرسمية إلى تطبيق iPhone"
   },
   "animecorner.me/a-reincarnated-witch-spells-doom-anime-adaptation-announced": {
    "at": "2026-12-11T13:00:47.089817+00:00",
@@ -4499,17 +4510,6 @@
    "sources": 1,
    "summary": "Xiaomi may not be a big household, but its lineup of gadgets is impressive, leaving some to wonder how it's able to keep up with the broad inventory of tech.",
    "title_ar": "الهواتف، السيارات، أجهزة الطهي والمزيد: كيف تستطيع Xiaomi صنع هذا العدد الهائل من المنتجات المختلفة"
-  },
-  "engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china": {
-   "at": "2026-12-10T22:15:35.231405+00:00",
-   "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The company plans to maintain ownership of its systems as well as more thoroughly tracking their whereabouts.",
-   "title_ar": ""
   },
   "engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says": {
    "at": "2026-12-10T23:45:31.166862+00:00",
@@ -7426,6 +7426,17 @@
    "summary": "Google's screenless fitness tracker, the Fitbit Air, is getting several new sports modes and improved activity tracking with its latest software update.",
    "title_ar": ""
   },
+  "gsmarena.com/google_will_pay_record_1_billion_to_settle_ftc_childrens_privacy_case_over_gemini-news-75961.php": {
+   "at": "2026-12-17T22:15:38.229900+00:00",
+   "title": "Google will pay record $1 billion to settle FTC children's privacy case over Gemini",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/google_will_pay_record_1_billion_to_settle_ftc_childrens_privacy_case_over_gemini-news-75961.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Last month, Google said schools that wanted Google Search for students would have to accept its AI features too, because Search and AI were \"deeply integrated\".",
+   "title_ar": ""
+  },
   "gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php": {
    "at": "2026-12-14T12:45:38.841903+00:00",
    "title": "Gurman: Apple is kicking off 2027 with new entry-level iPhones, base iPad and updated MacBook Air and Neo models",
@@ -7909,17 +7920,6 @@
    "sources": 1,
    "summary": "For quite a while now, Samsung has been rumored to be working on a device with a rollable or slidable display.",
    "title_ar": "هذا هو الاسم المحتمل لهاتف سامسونج بشاشة قابلة لللف أو السحب"
-  },
-  "gsmarena.com/tmobile_brings_back_early_upgrades_for_tmix_plans_with_a_catch-news-75854.php": {
-   "at": "2026-12-10T22:15:35.231405+00:00",
-   "title": "T-Mobile brings back early upgrades for T-Mix plans, with a catch",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/tmobile_brings_back_early_upgrades_for_tmix_plans_with_a_catch-news-75854.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "When T-Mobile launched its T-Mix plans back in October, the big idea was choice, with each plan (except T-Mix Saver) coming with a number of \"Picks\" that you can spend on perks like streaming…",
-   "title_ar": ""
   },
   "gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php": {
    "at": "2026-12-12T03:45:28.223633+00:00",
@@ -15604,7 +15604,7 @@
   "AI": "2026-12-17T21:45:37.154869+00:00",
   "Anime": "2026-12-17T17:00:49.909002+00:00",
   "Games": "2026-12-17T22:00:57.863935+00:00",
-  "Tech": "2026-12-17T21:31:09.202556+00:00"
+  "Tech": "2026-12-17T22:15:38.229900+00:00"
  },
  "digest_day": "2026-12-17",
  "weekly_day": "2026-12-11"
