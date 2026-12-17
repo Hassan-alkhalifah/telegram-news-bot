@@ -2278,17 +2278,6 @@
    "summary": "Bandai Namco Entertainment officially announced Tales of the Abyss Reprise, a remake of the original 2005 action RPG.",
    "title_ar": ""
   },
-  "animecorner.me/the-apothecary-diaries-manga-artist-nekokurage-draws-special-illustration-ahead-of-movie-premiere": {
-   "at": "2026-12-10T03:15:36.097001+00:00",
-   "title": "The Apothecary Diaries Manga Artist Nekokurage Draws Special Illustration Ahead of Movie Premiere",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/the-apothecary-diaries-manga-artist-nekokurage-draws-special-illustration-ahead-of-movie-premiere/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Apothecary Diaries manga artist Nekokurage drew a special support illustration for The Apothecary Diaries: The Late Lady’s Treasure film.",
-   "title_ar": ""
-  },
   "animecorner.me/the-apothecary-diaries-movie-gets-anime-music-video-for-kenshi-yonezus-theme-song": {
    "at": "2026-12-14T16:00:48.804076+00:00",
    "title": "The Apothecary Diaries Movie Gets Anime Music Video for Kenshi Yonezu's Theme Song",
@@ -3410,17 +3399,6 @@
    "sources": 1,
    "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
    "title_ar": ""
-  },
-  "arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028": {
-   "at": "2026-12-10T03:15:36.097001+00:00",
-   "title": "Google will spin up quantum computer at MIT in 2028",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
-   "title_ar": "جوجل ستنشئ حاسوباً كمومياً في معهد ماساتشوستس للتكنولوجيا MIT في عام 2028"
   },
   "arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage": {
    "at": "2026-12-15T02:45:30.655915+00:00",
@@ -13003,17 +12981,6 @@
    "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early…",
    "title_ar": "شركة البحث المعزز بالذكاء الاصطناعي Exa تجمع 500 مليون دولار بقيمة سوقية تبلغ 7 مليارات دولار، بزيادة قدرها 3 أضعاف في 7 أشهر"
   },
-  "techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all": {
-   "at": "2026-12-10T03:30:37.205303+00:00",
-   "title": "You might be able to get an iPhone Duo for the holidays after all",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
-   "title_ar": "قد تتمكن من الحصول على iPhone Duo في عطلة نهاية العام بعد كل شيء"
-  },
   "techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal": {
    "at": "2026-12-11T07:45:41.565372+00:00",
    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -14719,6 +14686,17 @@
    "summary": "Daniel Vogel says that OpenAI's Astra 6.3 is powerful enough to outpace Rockstar and build a game at the scale of GTA VI in just a few months.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations": {
+   "at": "2026-12-17T03:30:43.996679+00:00",
+   "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
+   "score": 1,
+   "sources": 1,
+   "summary": "Hygon claims its latest DCU-4G AI accelerators achieve 60% - 70% of Nvidia GB300 performance, but at 3,000W.",
+   "title_ar": "شركة Hygon تكشف عن مُسَرِّع ذكاء اصطناعي يضم 290 مليار ترانزستور وتدعي أنه يقدم حتى 70% من أداء GB300 على حساب كفاءة الطاقة"
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training": {
    "at": "2026-12-10T14:45:29.564372+00:00",
    "title": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI",
@@ -15428,7 +15406,7 @@
   "AI": "2026-12-17T00:30:48.324717+00:00",
   "Anime": "2026-12-17T03:15:33.475481+00:00",
   "Games": "2026-12-17T03:00:49.951912+00:00",
-  "Tech": "2026-12-17T02:45:41.590917+00:00"
+  "Tech": "2026-12-17T03:30:43.996679+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
