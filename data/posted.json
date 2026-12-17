@@ -2432,17 +2432,6 @@
    "summary": "Game launches exclusively for Switch 2",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-12-10/godzilla-minus-zero-falls-to-no.3-chiikawa-anime-film-to-no.4-in-japan/.244590": {
-   "at": "2026-12-10T14:15:39.175060+00:00",
-   "title": "Godzilla Minus Zero Falls to #3, Chiikawa Anime Film to #4 in Japan",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-10/godzilla-minus-zero-falls-to-no.3-chiikawa-anime-film-to-no.4-in-japan/.244590",
-   "score": 1,
-   "sources": 1,
-   "summary": "Live-action My Sister's Boyfriend film opens at #5",
-   "title_ar": "فيلم Godzilla Minus Zero يتراجع إلى المركز الثالث وفيلم الأنمي Chiikawa إلى المركز الرابع في اليابان"
-  },
   "animenewsnetwork.com/news/2026-12-10/kingdom-hearts-iv-game-reveals-haunted-mansion-zootopia-worlds-in-video/.244672": {
    "at": "2026-12-11T02:30:36.168489+00:00",
    "title": "Kingdom Hearts IV Game Reveals Haunted Mansion, Zootopia Worlds in Video",
@@ -7050,6 +7039,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Nippon Ichi Software has announced Storybook Series: The Liar Princess / The Cruel King, a …",
+   "title_ar": ""
+  },
+  "gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series": {
+   "at": "2026-12-17T14:30:48.446755+00:00",
+   "title": "STRANGER THAN HEAVEN ‘Prologue Demo’ now available for PS5, Xbox Series",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series",
+   "score": 0,
+   "sources": 1,
+   "summary": "A “Prologue Demo” for 50-year action adventure saga STRANGER THAN HEAVEN is now available for …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/street-fighter-6-dlc-character-tifa-launches-january-26-2027": {
@@ -12332,17 +12332,6 @@
    "summary": "Release date revealed.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/control-resonant-enhanced-on-base-ps5-in-todays-qssr-patch": {
-   "at": "2026-12-10T14:15:39.175060+00:00",
-   "title": "Control Resonant Enhanced on Base PS5 in Today's QSSR Patch",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/control-resonant-enhanced-on-base-ps5-in-todays-qssr-patch",
-   "score": 0,
-   "sources": 1,
-   "summary": "Update 1.5 also adds Photo Mode, Story Mode, and outfits.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/crossfire-looks-like-a-stupidly-good-single-player-shooter-coming-to-ps5-in-2027": {
    "at": "2026-12-11T17:45:33.427509+00:00",
    "title": "Crossfire Looks Like a Stupidly Good Single Player Shooter, Coming to PS5 in 2027",
@@ -13036,17 +13025,6 @@
    "summary": "Jensen Huang received a hero's welcome on Nov.",
    "title_ar": "سهم Nvidia يفقد بالكامل مكاسب زيارة Huang"
   },
-  "techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai": {
-   "at": "2026-12-10T14:30:40.147025+00:00",
-   "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
-   "title_ar": "مخضرمو نظام الشحن الخارق من Tesla يجمعون 20 مليون دولار لتشغيل السيارات الكهربائية، وتكسي الروبوت، ومراكز بيانات الذكاء الاصطناعي"
-  },
   "techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress": {
    "at": "2026-12-11T16:00:48.578510+00:00",
    "title": "Jensen Huang had another bad day in Congress",
@@ -13530,6 +13508,17 @@
    "sources": 1,
    "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
    "title_ar": "أستاذ في جامعة UC Berkeley يطلق منصة لمساعدة الأكاديميين على حماية ونشر أعمالهم في عصر الذكاء الاصطناعي"
+  },
+  "techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when": {
+   "at": "2026-12-17T14:30:48.446755+00:00",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies…",
+   "title_ar": ""
   },
   "technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": {
    "at": "2026-12-16T14:45:29.708945+00:00",
@@ -15359,7 +15348,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-17T13:00:48.579535+00:00",
+  "AI": "2026-12-17T14:30:48.446755+00:00",
   "Anime": "2026-12-17T11:00:49.300875+00:00",
   "Games": "2026-12-17T03:00:49.951912+00:00",
   "Tech": "2026-12-17T14:15:33.036569+00:00"
