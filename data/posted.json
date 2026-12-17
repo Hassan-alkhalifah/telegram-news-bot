@@ -683,17 +683,6 @@
    "summary": "HomeView 27.3 released today as a new software update, and it introduces third-party AI chatbots to the HomeView including apps for ChatGPT, Claude, Gemini, and more.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/10/ios-27-3-adds-two-new-features-that-should-prove-instant-favorites": {
-   "at": "2026-12-10T15:00:50.818508+00:00",
-   "title": "iOS 27.3 adds two new features that should prove instant favorites",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/10/ios-27-3-adds-two-new-features-that-should-prove-instant-favorites/",
-   "score": 0,
-   "sources": 1,
-   "summary": "iOS 27.3 launches in the next few days, and among its many new features , there are at least two that should prove instant favorites with users.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/10/metas-muse-is-now-the-top-free-app-store-app-in-all-27-eu-countries": {
    "at": "2026-12-11T00:30:40.253856+00:00",
    "title": "Meta’s Muse is now the top free App Store app in all 27 EU countries",
@@ -1870,6 +1859,17 @@
    "sources": 1,
    "summary": "Jensen Huang may have been reinstated as Nvidia CEO last month, but the controversies surrounding the company are very far from over.",
    "title_ar": "مورد أبل Foxconn ينجر إلى فضيحة مبيعات رقاقات Nvidia الصينية"
+  },
+  "9to5mac.com/2026/12/17/vision-pro-may-be-dead-but-i-believe-the-tech-still-has-a-future": {
+   "at": "2026-12-17T15:15:30.582934+00:00",
+   "title": "Vision Pro may be dead, but I believe the tech still has a future",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/17/vision-pro-may-be-dead-but-i-believe-the-tech-still-has-a-future/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A report yesterday gave a very strong impression that Vision Pro as a product is dead.",
+   "title_ar": ""
   },
   "animecorner.me/a-reincarnated-witch-spells-doom-anime-adaptation-announced": {
    "at": "2026-12-11T13:00:47.089817+00:00",
@@ -4938,6 +4938,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The EU has fined TikTok $2 billion for its addictive design.",
+   "title_ar": ""
+  },
+  "engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop": {
+   "at": "2026-12-17T15:15:30.582934+00:00",
+   "title": "Google restricts how many Search results logged-out users can see on desktop",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/",
+   "score": 0,
+   "sources": 1,
+   "summary": "You may only see 30 search results for your query unless you're signed in to a Google Account.",
    "title_ar": ""
   },
   "eurogamer.net/007-first-light-5-million-copies-sold": {
@@ -8162,6 +8173,17 @@
    "sources": 1,
    "summary": "CD Projekt Red explained to IGN why “larger than life” Lady Gaga is a perfect fit for The Witcher 4.",
    "title_ar": ""
+  },
+  "ign.com/articles/china-bans-gta-6-livestreaming": {
+   "at": "2026-12-17T15:15:30.582934+00:00",
+   "title": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/china-bans-gta-6-livestreaming",
+   "score": 2,
+   "sources": 1,
+   "summary": "China bans plenty of games, but players often find workarounds to get hold of them.",
+   "title_ar": "الصين تحظر لعبة GTA 6 تماماً على مواقع البث المباشر، لكن اللاعبين ما زالوا يجدون طرقاً للالتفاف على الحظر"
   },
   "ign.com/articles/dead-rising-wreckoning-announced-frank-west-returns": {
    "at": "2026-12-11T03:00:53.218165+00:00",
@@ -12530,6 +12552,17 @@
    "summary": "Bow constrictor.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa": {
+   "at": "2026-12-17T15:15:30.582934+00:00",
+   "title": "GTA 6 Is Already the PS5's Best-Selling Game in USA",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/gta-6-is-already-the-ps5s-best-selling-game-in-usa",
+   "score": 0,
+   "sources": 1,
+   "summary": "Biggest November on record for American gaming industry.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/guilty-gear-strive-and-blazblue-finally-clash-as-big-guest-character-is-out-now": {
    "at": "2026-12-11T03:30:37.879370+00:00",
    "title": "Guilty Gear Strive and BlazBlue Finally Clash as Big Guest Character Is Out Now",
@@ -13047,17 +13080,6 @@
    "summary": "Meta video editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.",
    "title_ar": "ميتا تضيف باقة مدفوعة لتطبيق Edits مع مساحة تخزين أكبر وحدود أعلى للذكاء الاصطناعي"
   },
-  "techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites": {
-   "at": "2026-12-10T15:00:50.818508+00:00",
-   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
-   "title_ar": "تعليق العمل في مركز بيانات Anthropic التابع لشركة Nscale وسط تداعيات إجراءات التقشف من Nvidia"
-  },
   "techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely": {
    "at": "2026-12-11T01:00:53.772310+00:00",
    "title": "Nvidia’s stock gives back its Huang bump entirely",
@@ -13564,6 +13586,17 @@
    "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies…",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design": {
+   "at": "2026-12-17T15:15:30.582934+00:00",
+   "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
+   "title_ar": ""
+  },
   "technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": {
    "at": "2026-12-16T14:45:29.708945+00:00",
    "title": "Bots have taken over the internet. The data confirms it",
@@ -14002,6 +14035,17 @@
    "score": 1,
    "sources": 1,
    "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries.",
+   "title_ar": ""
+  },
+  "the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon": {
+   "at": "2026-12-17T15:15:30.582934+00:00",
+   "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+   "score": 0,
+   "sources": 1,
+   "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video.",
    "title_ar": ""
   },
   "the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china": {
@@ -15038,6 +15082,17 @@
    "summary": "Armored Core: Prisoner's Vigil is coming next year.",
    "title_ar": ""
   },
+  "videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record": {
+   "at": "2026-12-17T15:15:30.582934+00:00",
+   "title": "GTA 6 smashes US sales records, fuelling the games industry’s biggest November on record",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+   "score": 0,
+   "sources": 1,
+   "summary": "GTA 6 is already the best-selling console game of the generation",
+   "title_ar": ""
+  },
   "videogameschronicle.com/news/halo-campaign-evolved-is-getting-a-free-co-op-pve-firefight-update-this-week": {
    "at": "2026-12-14T17:45:30.389842+00:00",
    "title": "Halo Campaign Evolved is getting a free co-op PvE Firefight update this week",
@@ -15236,17 +15291,6 @@
    "summary": "Here's everyone who took home a prize at The Game Awards",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/the-game-awards-2026-heres-where-to-watch-tonights-big-presentation": {
-   "at": "2026-12-10T15:00:50.818508+00:00",
-   "title": "The Game Awards 2026: Here’s where to watch tonight’s big presentation",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-heres-where-to-watch-tonights-big-presentation/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A number of big reveals are expected GTA is the favourite to win Game of the Year",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/the-simpsons-hit-run-remake-has-been-confirmed-in-a-trailer-parodying-the-game-awards": {
    "at": "2026-12-11T02:45:31.777511+00:00",
    "title": "The Simpsons Hit & Run remake has been confirmed in a trailer parodying The Game Awards",
@@ -15383,7 +15427,7 @@
  "topic_last_posted": {
   "AI": "2026-12-17T14:30:48.446755+00:00",
   "Anime": "2026-12-17T11:00:49.300875+00:00",
-  "Games": "2026-12-17T03:00:49.951912+00:00",
+  "Games": "2026-12-17T15:15:30.582934+00:00",
   "Tech": "2026-12-17T15:00:46.474605+00:00"
  },
  "digest_day": "2026-12-16",
