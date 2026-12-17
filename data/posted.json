@@ -1,28 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors": {
-   "at": "2026-12-10T04:00:52.351358+00:00",
-   "title": "New Google Home update fixes ‘Live video unavailable’ errors, lets Gemini remember your dog’s name",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/09/google-home-update-gemini-memory-live-video-errors/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The latest Google Home update is now rolling out with more Gemini, Nest, and app updates, with two notable inclusions being saved information in Gemini as well as fixes for the all-too-common “Live…",
-   "title_ar": "تحديث Google Home الجديد يعالج أخطاء \"البث المباشر غير متوفر\" ويتيح لـ Gemini تذكر اسم كلبك"
-  },
-  "9to5google.com/2026/12/09/nest-wifi-pro-firmware-update-dec-26": {
-   "at": "2026-12-10T04:15:31.839333+00:00",
-   "title": "New Google Home Speaker and Nest Wifi Pro firmware updates rolling out",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/09/nest-wifi-pro-firmware-update-dec-26/",
-   "score": 0,
-   "sources": 1,
-   "summary": "With the latest Google Home release notes , there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and Nest Protect. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel": {
    "at": "2026-12-10T23:30:47.835009+00:00",
    "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel",
@@ -3563,17 +3541,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Mankyu directs the romance series at Studio Gokumi and AXsiZ SMASH",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/10/tales-of-reincarnation-in-maydare-this-worlds-worst-witch-anime-adaptation-announced": {
-   "at": "2026-12-10T04:15:31.839333+00:00",
-   "title": "Tales of Reincarnation in Maydare: This World's Worst Witch Anime Adaptation Announced",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/10/tales-of-reincarnation-in-maydare-this-worlds-worst-witch-anime-adaptation-announced",
-   "score": 0,
-   "sources": 1,
-   "summary": "The original novel is penned by the creator of Kakuriyo -Bed & Breakfast for Spirits-",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/10/though-i-am-an-inept-villainess-cour-2-anime-premiere-date-cast-trailer": {
@@ -7657,6 +7624,17 @@
    "summary": "Last week, Realme introduced a new brand slogan and confirmed plans to launch the Realme 17 Ultra.",
    "title_ar": "الكشف عن تصميم خيارات ألوان الهاتف Realme 17 Ultra"
   },
+  "gsmarena.com/redmi_pad_3_design_and_key_features_revealed_launch_set_for_december_18-news-75940.php": {
+   "at": "2026-12-17T04:15:32.615027+00:00",
+   "title": "Redmi Pad 3 design and key features revealed, launch set for December 18",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/redmi_pad_3_design_and_key_features_revealed_launch_set_for_december_18-news-75940.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Alongside the Redmi Note 18 series, Xiaomi will also unveil the Redmi Pad 3 in China next week.",
+   "title_ar": "الكشف عن تصميم والميزات الرئيسية لجهاز Redmi Pad 3 مع تحديد موعد الإطلاق في 18 ديسمبر"
+  },
   "gsmarena.com/redmi_pad_3_renders_leak_showing_a_familiar_design_and_new_colors-news-75841.php": {
    "at": "2026-12-10T05:15:29.078768+00:00",
    "title": "Redmi Pad 3 renders leak showing a familiar design and new colors",
@@ -10582,17 +10560,6 @@
    "sources": 1,
    "summary": "With remakes of both games due around 2028, we need to allow a new generation to enjoy the games as we did",
    "title_ar": ""
-  },
-  "myanimelist.net/news/75040162?_location=rss": {
-   "at": "2026-12-10T04:15:31.839333+00:00",
-   "title": "Light Novel 'Maydare Tensei Monogatari' Receives Anime Adaptation",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://myanimelist.net/news/75040162?_location=rss",
-   "score": 1,
-   "sources": 1,
-   "summary": "Production company Kadokawa announced an anime adaptation of Midori Yuuma's Maydare Tensei Monogatari (Tales of Reincarnation in Maydare: This World's Worst Witch) light novel on Thursday, revealing…",
-   "title_ar": "إعلان عن تحويل رواية الخيال الخفيف Maydare Tensei Monogatari إلى عمل أنيمي"
   },
   "myanimelist.net/news/75040710?_location=rss": {
    "at": "2026-12-10T09:45:34.545148+00:00",
@@ -15406,7 +15373,7 @@
   "AI": "2026-12-17T00:30:48.324717+00:00",
   "Anime": "2026-12-17T04:00:46.977483+00:00",
   "Games": "2026-12-17T03:00:49.951912+00:00",
-  "Tech": "2026-12-17T03:45:30.224854+00:00"
+  "Tech": "2026-12-17T04:15:32.615027+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
