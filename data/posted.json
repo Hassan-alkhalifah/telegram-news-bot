@@ -496,17 +496,6 @@
    "summary": "Good morning.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring": {
-   "at": "2026-12-10T22:45:34.110080+00:00",
-   "title": "Apple should bring the actual iPhone Duo experience to iPhone Mirroring",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring/",
-   "score": 1,
-   "sources": 1,
-   "summary": "As a frequent iPhone Mirroring user who’s not quite ready to stomach the hardware trade-offs of the iPhone Duo (nor its nearly $3,900 starting price tag in Brazil), I’d love for Apple to bring one…",
-   "title_ar": "يجب على Apple توفير تجربة iPhone Duo الفعلية في ميزة iPhone Mirroring"
-  },
   "9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives": {
    "at": "2026-12-11T01:30:45.306381+00:00",
    "title": "Apple Watch keeps getting smarter as Grok Bot arrives",
@@ -572,17 +561,6 @@
    "sources": 1,
    "summary": "Three days after its EU rollout , Meta’s Muse has climbed to the top of the App Store’s free iPhone apps chart in all 27 member states.",
    "title_ar": "تطبيق Muse من شركة Meta يتصدر الآن قائمة التطبيقات المجانية في متجر App Store في جميع دول الاتحاد الأوروبي الـ 27"
-  },
-  "9to5mac.com/2026/12/10/new-apple-tv-holiday-video-is-packed-with-easter-eggs-from-30-shows-and-movies": {
-   "at": "2026-12-10T23:00:47.712581+00:00",
-   "title": "New Apple TV holiday video is packed with Easter eggs from 30 shows and movies",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/10/new-apple-tv-holiday-video-is-packed-with-easter-eggs-from-30-shows-and-movies/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple TV’s YouTube channel published a lovely holiday video today that takes viewers on a tour of a handcrafted miniature winter village filled with nods to some of its most popular series and films.",
-   "title_ar": "فيديو Apple TV الجديد بمناسبة العطلة مليء بالإشارات الخفية من 30 عرضاً وفلمأ"
   },
   "9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple": {
    "at": "2026-12-11T21:15:40.584779+00:00",
@@ -13641,6 +13619,17 @@
    "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
    "title_ar": "أستاذ في جامعة UC Berkeley يطلق منصة لمساعدة الأكاديميين على حماية ونشر أعمالهم في عصر الذكاء الاصطناعي"
   },
+  "techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice": {
+   "at": "2026-12-17T23:00:50.911277+00:00",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Claude can also now live translate a conversation with another person",
+   "title_ar": "Claude سيتيح لك الآن تشغيل المهام وكتابة رسائل البريد الإلكتروني باستخدام الصوت"
+  },
   "techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout": {
    "at": "2026-12-17T15:45:37.299990+00:00",
    "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
@@ -15612,7 +15601,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-17T22:30:40.608316+00:00",
+  "AI": "2026-12-17T23:00:50.911277+00:00",
   "Anime": "2026-12-17T17:00:49.909002+00:00",
   "Games": "2026-12-17T22:00:57.863935+00:00",
   "Tech": "2026-12-17T22:45:30.701065+00:00"
