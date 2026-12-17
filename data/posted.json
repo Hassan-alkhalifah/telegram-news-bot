@@ -23,17 +23,6 @@
    "summary": "A number of Google Nest Doorbells are failing due to what Google Home thinks are “extreme temperatures.",
    "title_ar": ""
   },
-  "9to5google.com/2026/12/10/pixel-google-search-bar": {
-   "at": "2026-12-10T17:45:34.502132+00:00",
-   "title": "Google partially modernizes what appears after tapping the Pixel Launcher search bar",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/10/pixel-google-search-bar/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Last December , the Google app replaced Pixel Launcher device search.",
-   "title_ar": "جوجل تحدث جزئياً ما يظهر بعد النقر على شريط بحث Pixel Launcher"
-  },
   "9to5google.com/2026/12/10/youtube-adds-book-section": {
    "at": "2026-12-10T18:15:30.008037+00:00",
    "title": "YouTube has a new page entirely dedicated to books",
@@ -495,17 +484,6 @@
    "sources": 1,
    "summary": "Adobe today announced a new connector for Meta’s Muse personal AI agent, bringing tools from Photoshop, Lightroom, Adobe Express, and Acrobat into conversations. more…",
    "title_ar": ""
-  },
-  "9to5mac.com/2026/12/10/apple-ramps-up-iphone-duo-marketing-as-in-store-stock-improves": {
-   "at": "2026-12-10T18:00:50.659652+00:00",
-   "title": "Apple ramps up iPhone Duo marketing as in-store stock improves",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/10/apple-ramps-up-iphone-duo-marketing-as-in-store-stock-improves/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple has published the iPhone Duo ad from the September event, touting the device as having the largest iPhone display ever. more…",
-   "title_ar": "أبل تكثف التسويق لهاتف iPhone Duo مع تحسن المخزون في المتاجر"
   },
   "9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update": {
    "at": "2026-12-10T18:30:40.748454+00:00",
@@ -4533,17 +4511,6 @@
    "summary": "Xiaomi may not be a big household, but its lineup of gadgets is impressive, leaving some to wonder how it's able to keep up with the broad inventory of tech.",
    "title_ar": "الهواتف، السيارات، أجهزة الطهي والمزيد: كيف تستطيع Xiaomi صنع هذا العدد الهائل من المنتجات المختلفة"
   },
-  "engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028": {
-   "at": "2026-12-10T17:45:34.502132+00:00",
-   "title": "NVIDIA has cut Jensen Huang's annual salary to $1 until 2028",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2342311/nvidia-has-cut-jensen-huangs-annual-salary-to-1-until-2028/",
-   "score": 0,
-   "sources": 1,
-   "summary": "He's worth around $120 billion, so this is largely symbolic.",
-   "title_ar": ""
-  },
   "engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content": {
    "at": "2026-12-10T18:45:30.781306+00:00",
    "title": "YouTube made a dedicated hub for free audiobooks and book content",
@@ -5851,17 +5818,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Grand Theft Auto 6 being the best-selling game of the year is news as surprising as finding out water is wet, but how big was it, exactly?",
-   "title_ar": ""
-  },
-  "gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever": {
-   "at": "2026-12-10T17:45:34.502132+00:00",
-   "title": "GTA 6 Passes 60 Million Copies Sold In 21 Days, Report Says",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A new report puts GTA 6 's enormous success into further focus, claiming the game has sold about 60 million copies over its first three weeks.",
    "title_ar": ""
   },
   "gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk": {
@@ -7743,6 +7699,17 @@
    "score": 0,
    "sources": 1,
    "summary": "OnePlus is expected to unveil the Turbo 7 series in China later this month.",
+   "title_ar": ""
+  },
+  "gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php": {
+   "at": "2026-12-17T18:00:51.672676+00:00",
+   "title": "OnePlus Turbo 7 is official with a 10,000mAh battery",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "As promised, OnePlus has unveiled the Turbo 7 series in China.",
    "title_ar": ""
   },
   "gsmarena.com/oneplus_turbo_7_pro_announced_with_snapdragon_8_gen_5_and_a_case_with_a_cooling_fan-news-75956.php": {
@@ -9648,6 +9615,17 @@
    "summary": "Roger Craig Smith voices Batman in Injustice 3, taking over from Kevin Conroy, he confirmed.",
    "title_ar": ""
   },
+  "insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says": {
+   "at": "2026-12-17T18:00:51.672676+00:00",
+   "title": "Sony in No Rush to Push Next-Gen PlayStation 6, CEO Says",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says/",
+   "score": 3,
+   "sources": 2,
+   "summary": "In a new interview, Sony CEO Hiroki Totoki says that the company is in no rush to push the next-generation PlayStation 6.",
+   "title_ar": "الرئيس التنفيذي لشركة Sony يقول إن الشركة ليست في عجلة من أمرها لطرح جيل PlayStation 6 القادم"
+  },
   "insider-gaming.com/spyro-a-realm-beyond-launches-april-new-details": {
    "at": "2026-12-11T03:15:30.533213+00:00",
    "title": "Spyro: A Realm Beyond Launches In April, New Details Revealed",
@@ -11012,6 +10990,17 @@
    "summary": "Bond's mission gets underway on Switch 2 next March.",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/2026s-best-farm-sim-will-get-new-scares-and-characters-in-dlc-next-spring": {
+   "at": "2026-12-17T18:00:51.672676+00:00",
+   "title": "2026's Best Farm Sim Will Get New Scares & Characters In DLC Next Spring",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/2026s-best-farm-sim-will-get-new-scares-and-characters-in-dlc-next-spring",
+   "score": 0,
+   "sources": 1,
+   "summary": "Tilled to the bone.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/arcade-archives-adds-a-namco-classic-with-ridge-racer-2": {
    "at": "2026-12-16T11:00:50.693490+00:00",
    "title": "Arcade Archives Adds A Namco Classic With Ridge Racer 2",
@@ -11605,17 +11594,6 @@
    "sources": 2,
    "summary": "The new game from Spiderling Studios was revealed tonight at The Game Awards and is slated to launch in late 2027.",
    "title_ar": "لعبة Besiege Together تجلب فوضى اللعب التعاوني لـ 4 لاعبين إلى محاكي التدمير العبثي في العصور الوسطى"
-  },
-  "pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty": {
-   "at": "2026-12-10T17:45:34.502132+00:00",
-   "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
-   "score": 0,
-   "sources": 1,
-   "summary": "If you're not sure whether Control Resonant is the sequel you really wanted, here's your opportunity to find out.",
-   "title_ar": ""
   },
   "pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years": {
    "at": "2026-12-11T02:15:29.736640+00:00",
@@ -13058,6 +13036,17 @@
    "summary": "Ready or not, here I come.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks": {
+   "at": "2026-12-17T18:00:51.672676+00:00",
+   "title": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
+   "score": 0,
+   "sources": 1,
+   "summary": "\"PS5 is doing very well\".",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal": {
    "at": "2026-12-11T07:45:41.565372+00:00",
    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -13661,6 +13650,17 @@
    "score": 1,
    "sources": 1,
    "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies…",
+   "title_ar": ""
+  },
+  "techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app": {
+   "at": "2026-12-17T18:00:51.672676+00:00",
+   "title": "Meta’s Muse wants to be the voice of your app",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The same model powering Muse's voice interactions is now available to developers.",
    "title_ar": ""
   },
   "techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year": {
@@ -15537,9 +15537,9 @@
  "topic_last_posted": {
   "AI": "2026-12-17T17:45:30.784425+00:00",
   "Anime": "2026-12-17T17:00:49.909002+00:00",
-  "Games": "2026-12-17T17:15:37.249281+00:00",
+  "Games": "2026-12-17T18:00:51.672676+00:00",
   "Tech": "2026-12-17T17:30:38.962495+00:00"
  },
- "digest_day": "2026-12-16",
+ "digest_day": "2026-12-17",
  "weekly_day": "2026-12-11"
 }
