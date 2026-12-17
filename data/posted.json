@@ -419,6 +419,17 @@
    "summary": "A new tag on AI-generated songs is starting to appear, marking the first time it’s been possible to identify them. more…",
    "title_ar": "خدمة YouTube Music تتيح أخيرًا إمكانية التعرف على الموسيقى المُولدة بالذكاء الاصطناعي، لكننا نريد حقًا إزالتها بالكامل"
   },
+  "9to5google.com/2026/12/17/android-18-beta-2-pixel": {
+   "at": "2026-12-17T21:31:09.202556+00:00",
+   "title": "Android 18 Beta 2 for Pixel rolling out",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/17/android-18-beta-2-pixel/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google is releasing one last preview before the holidays with Android 18 Beta 2 for Pixel devices.",
+   "title_ar": ""
+  },
   "9to5google.com/2026/12/17/first-fitbit-air-edge-discounts": {
    "at": "2026-12-17T14:00:45.636221+00:00",
    "title": "Fitbit Air and Fitbit Edge get first discounts on Google Store, Amazon",
@@ -4840,6 +4851,17 @@
    "sources": 1,
    "summary": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
    "title_ar": "مجلس الشيوخ الأمريكي يوافق على حظر السيارات المصنعة من قبل شركات صناعة السيارات الصينية"
+  },
+  "engadget.com/2348907/apple-top-free-iphone-apps-2026": {
+   "at": "2026-12-17T21:31:09.202556+00:00",
+   "title": "Here are Apple's 2026 top free iPhone apps in the US",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Another year, another list from Apple covering the US' top free iPhone apps.",
+   "title_ar": "إليك أفضل تطبيقات iPhone المجانية لشركة Apple في الولايات المتحدة لعام 2026"
   },
   "engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action": {
    "at": "2026-12-17T15:00:46.474605+00:00",
@@ -13102,28 +13124,6 @@
    "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
    "title_ar": "مؤسسون من القوات الخاصة السابقة يجمعون 24.5 مليون دولار لجلب التكتيكات العسكرية إلى الكوارث"
   },
-  "techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says": {
-   "at": "2026-12-10T21:30:44.410004+00:00",
-   "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Rep.",
-   "title_ar": "مسؤول تشريعي يقول إن اختراق بيانات مكتب التحقيقات الفيدرالي كشف عن معلومات شخصية لـ 100 ألف شخص"
-  },
-  "techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion": {
-   "at": "2026-12-10T21:30:44.410004+00:00",
-   "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign": {
    "at": "2026-12-10T23:15:30.601630+00:00",
    "title": "It shouldn’t be this easy to launch an online smear campaign",
@@ -14455,17 +14455,6 @@
    "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes…",
    "title_ar": "ميطا ستحدد قريباً وقت التصفح للمراهقين بساعتين في اليوم وتتقيد الاستخدام ليلاً وأثناء الدوام المدرسي"
   },
-  "theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
-   "at": "2026-12-10T21:30:44.410004+00:00",
-   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling.",
-   "title_ar": ""
-  },
   "theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": {
    "at": "2026-12-10T22:00:48.681130+00:00",
    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
@@ -15626,7 +15615,7 @@
   "AI": "2026-12-17T21:00:50.013486+00:00",
   "Anime": "2026-12-17T17:00:49.909002+00:00",
   "Games": "2026-12-17T21:15:37.796162+00:00",
-  "Tech": "2026-12-17T20:45:34.781638+00:00"
+  "Tech": "2026-12-17T21:31:09.202556+00:00"
  },
  "digest_day": "2026-12-17",
  "weekly_day": "2026-12-11"
