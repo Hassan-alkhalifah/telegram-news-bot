@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel": {
-   "at": "2026-12-10T23:30:47.835009+00:00",
-   "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Following the last release at the start of December, Android 17 QPR3 Beta 5.1 is rolling out to Pixel devices as a patch update. more…",
-   "title_ar": "غوغل تطرح تحديث Android 17 QPR3 Beta 5.1 لأجهزة Pixel"
-  },
   "9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out": {
    "at": "2026-12-11T00:01:03.476556+00:00",
    "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
@@ -11815,17 +11804,6 @@
    "summary": "In case you've forgotten, it's been almost 20 years since the first BioShock, and technology has come a long way since then.",
    "title_ar": ""
   },
-  "pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks": {
-   "at": "2026-12-10T23:30:47.835009+00:00",
-   "title": "The Bioshock Remasters are now Bioshock Legacy Editions, updated with 'Lore-expanding Newspaper and Journal collectibles' and some quality-of-life tweaks",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Same goes for Bioshock Infinite.",
-   "title_ar": ""
-  },
   "pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards": {
    "at": "2026-12-11T01:45:30.103155+00:00",
    "title": "The next BioShock game, plus 'a complete ground-up remake' of the original, revealed at The Game Awards",
@@ -13839,6 +13817,17 @@
    "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report.",
    "title_ar": "Anthropic ترفض الطلب الثاني للبرلمان البريطاني للحصول على تقرير سلامة الذكاء الاصطناعي غير المُنقّح"
   },
+  "the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry": {
+   "at": "2026-12-17T23:30:55.947260+00:00",
+   "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation.",
+   "title_ar": "Arm و Anthropic تريدان معياراً موحداً لوكلاء الذكاء الاصطناعي في الروبوتات والصناعة"
+  },
   "the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them": {
    "at": "2026-12-16T11:45:30.757059+00:00",
    "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
@@ -15612,7 +15601,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-17T23:00:50.911277+00:00",
+  "AI": "2026-12-17T23:30:55.947260+00:00",
   "Anime": "2026-12-17T23:15:41.823875+00:00",
   "Games": "2026-12-17T23:15:41.823875+00:00",
   "Tech": "2026-12-17T23:02:49.647852+00:00"
