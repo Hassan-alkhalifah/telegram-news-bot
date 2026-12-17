@@ -551,17 +551,6 @@
    "summary": "Apple today published an interesting press release highlighting its research and development facility in Grenoble, France, and the role its engineers play in developing key iPhone hardware…",
    "title_ar": "أبل تعرض مختبر البحث والتطوير الفرنسي بينما يلتقي Ternus برائد فضاء استخدم iPhone على متن محطة الفضاء الدولية"
   },
-  "9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls": {
-   "at": "2026-12-10T02:15:33.093261+00:00",
-   "title": "OpenAI is testing a ChatGPT feature for people who avoid phone calls",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/",
-   "score": 1,
-   "sources": 1,
-   "summary": "For some people, making a phone call is the last thing they want to do with their iPhone.",
-   "title_ar": "OpenAI تختبر ميزة في ChatGPT لأشخاص يتجنبون المكالمات الهاتفية"
-  },
   "9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox": {
    "at": "2026-12-10T15:45:33.899894+00:00",
    "title": "A new Gmail app for iPhone and iPad wants to calm your inbox",
@@ -1826,6 +1815,17 @@
    "sources": 1,
    "summary": "On Monday, Apple released iPadOS 27.3 with multiple new features across Safari, Apple TV, Health, and more.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video": {
+   "at": "2026-12-17T02:15:34.016961+00:00",
+   "title": "iPhone Duo after the honeymoon: Why I can’t go back [Video]",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video/",
+   "score": 1,
+   "sources": 1,
+   "summary": "I have been using the iPhone Duo for nearly two months now, and as the honeymoon period wears off, I’m starting to see what this device truly is.",
+   "title_ar": "آيفون ديُو بعد شهر العسل: لماذا لا يمكنني العودة للوراء [فيديو]"
   },
   "9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update": {
    "at": "2026-12-16T23:30:40.712497+00:00",
@@ -3564,17 +3564,6 @@
    "sources": 1,
    "summary": "The film has earned 19.36 billion yen at Japanese box office",
    "title_ar": "اختيار فيلم الأنمي Chiikawa the Movie: The Secret of the Mermaid Island للمشاركة في مهرجان روتردام السينمائي الدولي"
-  },
-  "crunchyroll.com/news/latest/2026/12/10/jojos-bizarre-adventure-anime-15th-anniversary-project-teaser-trailer": {
-   "at": "2026-12-10T02:15:33.093261+00:00",
-   "title": "JoJo’s Bizarre Adventure Anime Launches 15th Anniversary Project with Teaser Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/10/jojos-bizarre-adventure-anime-15th-anniversary-project-teaser-trailer",
-   "score": 0,
-   "sources": 1,
-   "summary": "The anime series began airing in Japan on October 5, 2012",
-   "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/10/nabe-ni-tama-o-ukenagara-anime-premiere-date-trailer-theme-songs-visual-cast": {
    "at": "2026-12-10T13:15:34.265789+00:00",
@@ -11254,17 +11243,6 @@
    "summary": "And we welcome it.",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/12/nintendo-switch-2-system-update-23-6-0-is-now-live-here-are-the-full-patch-notes": {
-   "at": "2026-12-10T02:15:33.093261+00:00",
-   "title": "Nintendo Switch 2 System Update 23.6.0 Is Now Live, Here Are The Full Patch Notes",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-2-system-update-23-6-0-is-now-live-here-are-the-full-patch-notes",
-   "score": 0,
-   "sources": 1,
-   "summary": "Improves the \"user experience\".",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/persona-6-shows-off-its-new-protagonist-in-a-brief-teaser": {
    "at": "2026-12-11T11:15:33.686290+00:00",
    "title": "Persona 6 Shows Off Its New Protagonist In A Brief Teaser",
@@ -15461,7 +15439,7 @@
   "AI": "2026-12-17T00:30:48.324717+00:00",
   "Anime": "2026-12-17T01:15:31.793014+00:00",
   "Games": "2026-12-16T20:15:32.104174+00:00",
-  "Tech": "2026-12-17T02:01:12.317445+00:00"
+  "Tech": "2026-12-17T02:15:34.016961+00:00"
  },
  "digest_day": "2026-12-16",
  "weekly_day": "2026-12-11"
