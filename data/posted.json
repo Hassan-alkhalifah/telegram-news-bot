@@ -540,17 +540,6 @@
    "summary": "Apple has started sending emails to Apple Card users advising them on how to best protect their accounts against scammers, including four specific actions to take. more…",
    "title_ar": "شركة Apple تحذر مستخدمي Apple Card لاتخاذ هذه الخطوات الأربع لحماية حساباتهم"
   },
-  "9to5mac.com/2026/12/09/apple-showcases-french-rd-lab-as-ternus-meets-astronaut-who-used-iphone-aboard-the-iss": {
-   "at": "2026-12-10T03:45:33.651687+00:00",
-   "title": "Apple showcases French R&D lab as Ternus meets astronaut who used iPhone aboard the ISS",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/09/apple-showcases-french-rd-lab-as-ternus-meets-astronaut-who-used-iphone-aboard-the-iss/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple today published an interesting press release highlighting its research and development facility in Grenoble, France, and the role its engineers play in developing key iPhone hardware…",
-   "title_ar": "أبل تعرض مختبر البحث والتطوير الفرنسي بينما يلتقي Ternus برائد فضاء استخدم iPhone على متن محطة الفضاء الدولية"
-  },
   "9to5mac.com/2026/12/10/a-new-gmail-app-for-iphone-and-ipad-wants-to-calm-your-inbox": {
    "at": "2026-12-10T15:45:33.899894+00:00",
    "title": "A new Gmail app for iPhone and iPad wants to calm your inbox",
@@ -3344,6 +3333,17 @@
    "sources": 1,
    "summary": "Artists Ena Shirakaba, Butakara work on Gacha kara Hajimeru Gendai Dungeon manga",
    "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910": {
+   "at": "2026-12-17T04:00:46.977483+00:00",
+   "title": "Sing \"Yesterday\" for Me's Kei Toume Launches New Aranagi-sama Manga",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910",
+   "score": 1,
+   "sources": 1,
+   "summary": "Manga is serialization of earlier 1-shot published in 2016",
+   "title_ar": "كي تومي مؤلفة Sing \"Yesterday\" for Me تطلق مانغا Aranagi-sama الجديدة"
   },
   "animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872": {
    "at": "2026-12-16T23:15:31.885955+00:00",
@@ -7755,17 +7755,6 @@
    "sources": 1,
    "summary": "At the start of the Black Friday sale, the Samsung Galaxy S26 12/256GB was selling for $850.",
    "title_ar": "هاتف Samsung Galaxy S26 منخفِض إلى 705 دولارات"
-  },
-  "gsmarena.com/these_were_the_most_downloaded_iphone_and_ipad_apps_in_2026-news-75842.php": {
-   "at": "2026-12-10T03:45:33.651687+00:00",
-   "title": "These were the most downloaded iPhone and iPad apps and games in 2026",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/these_were_the_most_downloaded_iphone_and_ipad_apps_in_2026-news-75842.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Last week, Apple announced the winners of its 2026 App Store Awards, and now the company has shared which apps and games were downloaded the most by iPhone and iPad users in 2026.",
-   "title_ar": ""
   },
   "gsmarena.com/this_is_what_samsungs_rollable_slidable_display_phone_will_probably_be_called-news-75902.php": {
    "at": "2026-12-14T14:30:43.865723+00:00",
@@ -15415,7 +15404,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-17T00:30:48.324717+00:00",
-  "Anime": "2026-12-17T03:15:33.475481+00:00",
+  "Anime": "2026-12-17T04:00:46.977483+00:00",
   "Games": "2026-12-17T03:00:49.951912+00:00",
   "Tech": "2026-12-17T03:45:30.224854+00:00"
  },
