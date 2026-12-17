@@ -4137,6 +4137,17 @@
    "summary": "The super-sized series premieres on January 11, 2027",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/17/hollywood-attack-on-titan-film-director-j-a-bayona": {
+   "at": "2026-12-17T23:15:41.823875+00:00",
+   "title": "Hollywood Attack on Titan Film Taps Jurassic World: Fallen Kingdom’s J.A. Bayona to Direct",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://crunchyroll.com/news/latest/2026/12/17/hollywood-attack-on-titan-film-director-j-a-bayona",
+   "score": 2,
+   "sources": 1,
+   "summary": "Justin Kuritzkes currently rewriting the adaptation’s script",
+   "title_ar": "فيلم Attack on Titan لـ Hollywood يتعاقد مع مخرج Jurassic World: Fallen Kingdom المخرج J.A. Bayona للإخراج"
+  },
   "crunchyroll.com/news/latest/2026/12/17/makoto-shinkai-movie-window-between-us-teaser-visual-cast": {
    "at": "2026-12-17T05:15:30.717028+00:00",
    "title": "Makoto Shinkai's Next Movie \"Window between us\" Reveals Teaser Visual, Cast",
@@ -6654,17 +6665,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Square Enix has released the fourth official trailer for Final Fantasy VII Revelation, the third …",
-   "title_ar": ""
-  },
-  "gematsu.com/2026/12/ghost-haunting-launches-march-10-2027": {
-   "at": "2026-12-10T23:15:30.601630+00:00",
-   "title": "Ghost Haunting launches March 10, 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/ghost-haunting-launches-march-10-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Pixel art point-and-click adventure game Ghost Haunting will launch for PlayStation 5, Xbox Series, Switch …",
    "title_ar": ""
   },
   "gematsu.com/2026/12/god-of-war-laufey-story-trailer": {
@@ -9295,6 +9295,17 @@
    "sources": 1,
    "summary": "DokeV got a development update from Pearl Abyss showing a few gameplay aspects as well as an announcement of a 2028 release date.",
    "title_ar": ""
+  },
+  "insider-gaming.com/dwayne-johnson-would-run-towards-a-gta-movie-role": {
+   "at": "2026-12-17T23:15:41.823875+00:00",
+   "title": "Dwayne Johnson Would ‘Run Towards’ a GTA Movie Role",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://insider-gaming.com/dwayne-johnson-would-run-towards-a-gta-movie-role/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Dwayne Johnson says he would run toward the chance to star in a Grand Theft Auto movie, calling a film adaptation \"cool and badass.\"",
+   "title_ar": "Dwayne Johnson يؤكد أنه \"سيجري نحو\" تجسيد دور في فيلم GTA"
   },
   "insider-gaming.com/electronic-arts-savvy-entertainment-saudi-pif": {
    "at": "2026-12-16T13:45:30.275070+00:00",
@@ -13113,17 +13124,6 @@
    "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
    "title_ar": "مؤسسون من القوات الخاصة السابقة يجمعون 24.5 مليون دولار لجلب التكتيكات العسكرية إلى الكوارث"
   },
-  "techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign": {
-   "at": "2026-12-10T23:15:30.601630+00:00",
-   "title": "It shouldn’t be this easy to launch an online smear campaign",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The weird beef between Bitcoiners and CloudFlare on X has had some real world consequences.",
-   "title_ar": "لا ينبغي أن يكون إطلاق حملة تشهير عبر الإنترنت بهذه السهولة"
-  },
   "techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely": {
    "at": "2026-12-11T01:00:53.772310+00:00",
    "title": "Nvidia’s stock gives back its Huang bump entirely",
@@ -15613,8 +15613,8 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-17T23:00:50.911277+00:00",
-  "Anime": "2026-12-17T17:00:49.909002+00:00",
-  "Games": "2026-12-17T22:00:57.863935+00:00",
+  "Anime": "2026-12-17T23:15:41.823875+00:00",
+  "Games": "2026-12-17T23:15:41.823875+00:00",
   "Tech": "2026-12-17T23:02:49.647852+00:00"
  },
  "digest_day": "2026-12-17",
