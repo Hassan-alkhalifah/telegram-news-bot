@@ -4654,17 +4654,6 @@
    "summary": "House House co-founder and Big Walk designer Jake Strasser called for a boycott on Xbox products last night at The Game Awards 2026 ceremony, while expressing support for the Free Palestine movement.",
    "title_ar": ""
   },
-  "eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype": {
-   "at": "2026-12-11T09:00:46.587858+00:00",
-   "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
-   "score": 0,
-   "sources": 1,
-   "summary": "The closure of BioWare and cancellation of Mass Effect 5 is bittersweet for the makers of Exodus, the developers leading the project have told me.",
-   "title_ar": ""
-  },
   "eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51": {
    "at": "2026-12-12T19:00:44.528858+00:00",
    "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
@@ -6995,17 +6984,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Microsoft has issued a statement in response to a developer’s call to boycott Xbox during an acceptance speech at The Game Awards.",
-   "title_ar": ""
-  },
-  "ign.com/articles/new-forza-horizon-6-expansion-is-set-on-okinawa-introduces-free-underglow-for-all-players": {
-   "at": "2026-12-11T09:00:46.587858+00:00",
-   "title": "New Forza Horizon 6 Expansion is Set on Okinawa, Introduces Free Underglow for All Players",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/new-forza-horizon-6-expansion-is-set-on-okinawa-introduces-free-underglow-for-all-players",
-   "score": 0,
-   "sources": 1,
-   "summary": "Forza Horizon 6: Racers Paradise features three new Time Attack circuits and the largest map for a Forza expansion to date.",
    "title_ar": ""
   },
   "ign.com/articles/new-york-game-awards-2027-nominees-revealed-alongside-three-new-categories": {
@@ -10880,6 +10858,17 @@
    "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live.",
    "title_ar": ""
   },
+  "the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027": {
+   "at": "2026-12-18T09:00:54.067640+00:00",
+   "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission.",
+   "title_ar": "جوجل ستمنع وكلاء الذكاء الاصطناعي من الوصول إلى منصات الإعلانات الخاصة بها بدءاً من يناير 2027"
+  },
   "the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant": {
    "at": "2026-12-14T19:00:48.344633+00:00",
    "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
@@ -12279,7 +12268,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-18T02:12:28.493200+00:00",
+  "AI": "2026-12-18T09:00:54.067640+00:00",
   "Anime": "2026-12-18T08:15:35.664384+00:00",
   "Games": "2026-12-18T01:30:53.177356+00:00",
   "Tech": "2026-12-18T06:30:40.528530+00:00"
