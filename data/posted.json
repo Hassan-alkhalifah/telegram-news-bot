@@ -5809,6 +5809,17 @@
    "summary": "Total shipments and digital sales for Persona 3 Reload have surpassed four million units worldwide, …",
    "title_ar": "شحنات ומبيعات Persona 3 Reload الرقمية تتجاوز 4 ملايين"
   },
+  "gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available": {
+   "at": "2026-12-18T19:00:54.699021+00:00",
+   "title": "poncle announces four-player party game Vampire Party for PC, now available",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gematsu.com/2026/12/poncle-announces-four-player-party-game-vampire-party-for-pc-now-available",
+   "score": 0,
+   "sources": 1,
+   "summary": "poncle has announced Vampire Party, a four-player couch party game about throwing rocks at each …",
+   "title_ar": ""
+  },
   "gematsu.com/2026/12/pragmata-sales-top-three-million": {
    "at": "2026-12-16T02:45:33.002028+00:00",
    "title": "PRAGMATA sales top three million",
@@ -11188,17 +11199,6 @@
    "summary": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys.",
    "title_ar": "فخاخ ألعاب الفيديو يمكنها تأخير قراصنة الذكاء الاصطناعي المستقلين، على الرغم من أن النماذج الأحدث تجد بالفعل طرقاً لتجاوزها"
   },
-  "theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": {
-   "at": "2026-12-11T19:00:48.760368+00:00",
-   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-   "score": 1,
-   "sources": 1,
-   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
-   "title_ar": "OpenAI تعلن أن نموذج GPT-6.3 Astra يفهم الفيديو والصوت بشكل أصلي الآن"
-  },
   "theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video": {
    "at": "2026-12-11T23:15:26.307402+00:00",
    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
@@ -11914,6 +11914,17 @@
    "summary": "Mistral 5 Flash and Nano, pretrained with Nvidia, score 40.4 and 35.6 on Artificial Analysis’ index, and Nano runs on one H100.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership": {
+   "at": "2026-12-18T19:00:54.699021+00:00",
+   "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+   "score": 1,
+   "sources": 1,
+   "summary": "Nvidia is seeking to lend servers to data center providers instead of selling them to adopt a new business model and lower the risk of hardware smuggling to China.",
+   "title_ar": "تعتزم Nvidia تقاضي 5 دولارات لكل ساعة معالجة رسومية استئجار خوادم الذكاء الاصطناعي لعملائها بدلاً من بيعها للحد من تهريبها إلى الصين"
+  },
   "tomshardware.com/tech-industry/cryptocurrency/state-sponsored-north-korean-hackers-stole-83-of-all-crypto-taken-in-2026-a-single-heist-alone-accounts-for-usd6-36-billion": {
    "at": "2026-12-18T11:30:47.398943+00:00",
    "title": "State-sponsored North Korean hackers stole 83% of all crypto taken in 2026, or $7.4 billion",
@@ -12381,7 +12392,7 @@
   "AI": "2026-12-18T16:01:13.793226+00:00",
   "Anime": "2026-12-18T16:30:45.999228+00:00",
   "Games": "2026-12-18T18:45:41.098975+00:00",
-  "Tech": "2026-12-18T18:30:43.578082+00:00"
+  "Tech": "2026-12-18T19:00:54.699021+00:00"
  },
  "digest_day": "2026-12-18",
  "weekly_day": "2026-12-18"
