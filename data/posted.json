@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel": {
-   "at": "2026-12-11T17:45:33.427509+00:00",
-   "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Following the last release at the start of December, Android 17 QPR3 Beta 5.1 is rolling out to Pixel devices as a patch update. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets": {
    "at": "2026-12-11T18:15:32.272341+00:00",
    "title": "Google says you need these updates to use Android Auto redesign, no widgets yet",
@@ -1727,6 +1716,17 @@
    "sources": 1,
    "summary": "As WhatsApp works to expand its chat customization options, the platform is also experimenting with themes developed in collaboration with third parties.",
    "title_ar": "WhatsApp تجلب سمات دردشة Harry Potter الرسمية إلى تطبيق iPhone"
+  },
+  "9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales": {
+   "at": "2026-12-18T17:45:36.891576+00:00",
+   "title": "Apple TV changes release schedule next week for three big finales",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple TV has three hit shows airing season finales next week, and those new episodes will arrive two days earlier than usual.",
+   "title_ar": "Apple TV يغير جدول الإصدارات الأسبوع القادم لثلاث نهايات كبرى"
   },
   "9to5mac.com/2026/12/18/apple-tv-hit-greyhound-sequel-release-date": {
    "at": "2026-12-18T12:30:47.772072+00:00",
@@ -6777,17 +6777,6 @@
    "summary": "Disney has confirmed to IGN that Avengers: Doomsday’s post-credits scene is limited to Infinity Vision screenings of the film.",
    "title_ar": "مشهد ما بعد التتر في فيلم Avengers: Doomsday يقتصر على عروض Infinity Vision فقط"
   },
-  "ign.com/articles/bioshock-remake-devs-consulted-with-original-creator-ken-levine": {
-   "at": "2026-12-11T17:45:33.427509+00:00",
-   "title": "BioShock Remake Devs Consulted With Original Creator Ken Levine",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/bioshock-remake-devs-consulted-with-original-creator-ken-levine",
-   "score": 0,
-   "sources": 1,
-   "summary": "The developers behind the new BioShock remake spoke with the original game's creative director, Ken Levine, to get inspiration on what changes to make.",
-   "title_ar": ""
-  },
   "ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future": {
    "at": "2026-12-14T23:30:46.574706+00:00",
    "title": "Blizzard Delays WoW Midnight Season 3, Promises Slower Updates in the Future",
@@ -6798,17 +6787,6 @@
    "sources": 1,
    "summary": "While World of Warcraft Forever is still riding high after a record-breaking launch, the modern version of WoW has been struggling due to buggy and repetitive content.",
    "title_ar": "Blizzard تؤجل الموسم 3 من WoW Midnight وتعد بتحديثات أبطأ في المستقبل"
-  },
-  "ign.com/articles/cd-projekt-red-on-why-larger-than-life-lady-gaga-is-a-perfect-fit-for-the-witcher-4": {
-   "at": "2026-12-11T17:45:33.427509+00:00",
-   "title": "CD Projekt Red On Why “Larger Than Life” Lady Gaga is a Perfect Fit for The Witcher 4",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/cd-projekt-red-on-why-larger-than-life-lady-gaga-is-a-perfect-fit-for-the-witcher-4",
-   "score": 0,
-   "sources": 1,
-   "summary": "CD Projekt Red explained to IGN why “larger than life” Lady Gaga is a perfect fit for The Witcher 4.",
-   "title_ar": ""
   },
   "ign.com/articles/china-bans-gta-6-livestreaming": {
    "at": "2026-12-17T15:15:30.582934+00:00",
@@ -6919,17 +6897,6 @@
    "sources": 1,
    "summary": "Fortnite developer Epic Games has called an Ali-A video referencing a rumored Infinite Token \"misleading\" and confirmed it has been taken down following community outcry.",
    "title_ar": "مطور Fortnite يصف فيديو Ali-A حول Infinite Token بأنه \"مضلل\" ويؤكد إزالته"
-  },
-  "ign.com/articles/game-awards-half-life-3-no-show": {
-   "at": "2026-12-11T17:45:33.427509+00:00",
-   "title": "Another The Game Awards, Another Half-Life 3 No-Show — but the Most Determined Fans Refuse to Give Up Hope",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/game-awards-half-life-3-no-show",
-   "score": 0,
-   "sources": 1,
-   "summary": "As is the annual tradition, there were rumors in the leadup to The Game Awards about Half-Life 3 finally being revealed at the show.",
-   "title_ar": ""
   },
   "ign.com/articles/gta-6-exploit-flying-physics-broken": {
    "at": "2026-12-14T17:45:30.389842+00:00",
@@ -7294,17 +7261,6 @@
    "summary": "The internet has a lot of thoughts about the first Lord of the Rings: The Hunt for Gollum teaser – and they're actually quite happy about it.",
    "title_ar": ""
   },
-  "ign.com/articles/the-lord-of-the-rings-legolas-details-reveal-what-kind-of-game-crystal-dynamics-is-making": {
-   "at": "2026-12-11T17:45:33.427509+00:00",
-   "title": "The Lord of the Rings: Legolas Details Reveal What Kind of Game Crystal Dynamics Is Making",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/the-lord-of-the-rings-legolas-details-reveal-what-kind-of-game-crystal-dynamics-is-making",
-   "score": 0,
-   "sources": 1,
-   "summary": "Crystal Dynamics has revealed more about The Lord of the Rings: Legolas and what kind of game it's going to be.",
-   "title_ar": ""
-  },
   "ign.com/articles/the-lord-of-the-rings-the-hunt-for-gollum-trailer-reveals-first-look-at-younger-aragorn-gandalf-and-more": {
    "at": "2026-12-14T19:45:33.029666+00:00",
    "title": "The Lord of the Rings: The Hunt for Gollum Trailer Reveals First Look at Younger Aragorn, Gandalf, and More",
@@ -7381,28 +7337,6 @@
    "sources": 2,
    "summary": "In the five years since Vampire Survivors came out, developer Poncle has released an almost constant flow of new content for it.",
    "title_ar": "التحديث الأخير للعبة Vampire Survivors هو توسعة تعاونية قادمة مع Terraria ومن المقرر إطلاقها في أوائل عام 2027"
-  },
-  "ign.com/articles/we-saw-all-the-rumours-bioshock-memento-moris-trailer-deliberately-wants-to-confuse-you": {
-   "at": "2026-12-11T17:45:33.427509+00:00",
-   "title": "‘We Saw All the Rumours’ – BioShock Memento Mori's Trailer Deliberately Wants to Confuse You",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/we-saw-all-the-rumours-bioshock-memento-moris-trailer-deliberately-wants-to-confuse-you",
-   "score": 0,
-   "sources": 1,
-   "summary": "BioShock Memento Mori's trailer was designed to \"disrupt\" those rumours of an Antarctic setting.",
-   "title_ar": ""
-  },
-  "ign.com/articles/why-a-baldurs-gate-3-mod-won-at-the-game-awards": {
-   "at": "2026-12-11T17:45:33.427509+00:00",
-   "title": "Here's Why This Baldur's Gate 3 Mod Just Won The Top Prize In a New Category at The Game Awards",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/why-a-baldurs-gate-3-mod-won-at-the-game-awards",
-   "score": 0,
-   "sources": 1,
-   "summary": "A Dream of Silence: Revamped is an ambitious custom campaign for Baldur's Gate 3, and the first mod to win at The Game Awards.",
-   "title_ar": ""
   },
   "ign.com/articles/world-first-path-of-exile-2-level-100-character-comes-after-92-hours-of-grinding-and-hundreds-of-exalted-orbs": {
    "at": "2026-12-17T17:45:30.784425+00:00",
@@ -9230,17 +9164,6 @@
    "summary": "The closure was announced by the company's CEO on LinkedIn.",
    "title_ar": "بعد التحول إلى ألعاب Web3 والرموز غير القابلة للاستبدال NFTs، مطور لعبة Power Rangers: Battle for the Grid، شركة nWay، تغلق أبوابها"
   },
-  "pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february": {
-   "at": "2026-12-11T17:45:33.427509+00:00",
-   "title": "After more than 3 years in early access, Witchfire, the 'RPG shooter' where you do murders for the Vatican, is set to launch in February",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
-   "score": 0,
-   "sources": 1,
-   "summary": "It's finally time to meet the witch.",
-   "title_ar": ""
-  },
   "pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours": {
    "at": "2026-12-14T11:30:43.941524+00:00",
    "title": "Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours",
@@ -9791,17 +9714,6 @@
    "summary": "As it focuses on more natural exploration.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/crossfire-looks-like-a-stupidly-good-single-player-shooter-coming-to-ps5-in-2027": {
-   "at": "2026-12-11T17:45:33.427509+00:00",
-   "title": "Crossfire Looks Like a Stupidly Good Single Player Shooter, Coming to PS5 in 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/crossfire-looks-like-a-stupidly-good-single-player-shooter-coming-to-ps5-in-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Caught in the crossfire.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/ea-to-merge-with-saudi-arabias-savvy-games-group": {
    "at": "2026-12-16T14:00:50.732435+00:00",
    "title": "EA to Merge with Saudi Arabia's Savvy Games Group",
@@ -10065,17 +9977,6 @@
    "sources": 1,
    "summary": "\"PS5 is doing very well\".",
    "title_ar": ""
-  },
-  "techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends": {
-   "at": "2026-12-11T17:45:33.427509+00:00",
-   "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
-   "title_ar": "منصة Threads تحصل على نسختها الخاصة من ميزة Close Friends التابعة لـ Instagram"
   },
   "techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers": {
    "at": "2026-12-12T18:00:51.455562+00:00",
@@ -12447,7 +12348,7 @@
   "AI": "2026-12-18T16:01:13.793226+00:00",
   "Anime": "2026-12-18T16:30:45.999228+00:00",
   "Games": "2026-12-18T15:30:46.450776+00:00",
-  "Tech": "2026-12-18T17:30:47.895225+00:00"
+  "Tech": "2026-12-18T17:45:36.891576+00:00"
  },
  "digest_day": "2026-12-17",
  "weekly_day": "2026-12-18"
