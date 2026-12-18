@@ -8911,17 +8911,6 @@
    "summary": "A previous leak nearly derailed it.",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/12/resident-evil-fragments-tells-stories-from-the-first-nine-mainline-games": {
-   "at": "2026-12-11T12:15:30.263310+00:00",
-   "title": "Resident Evil Fragments Tells Stories From The First Nine Mainline Games",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/resident-evil-fragments-tells-stories-from-the-first-nine-mainline-games",
-   "score": 0,
-   "sources": 1,
-   "summary": "A new animated anthology.",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed": {
    "at": "2026-12-17T11:30:46.900386+00:00",
    "title": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
@@ -11837,6 +11826,17 @@
    "summary": "Hygon claims its latest DCU-4G AI accelerators achieve 60% - 70% of Nvidia GB300 performance, but at 3,000W.",
    "title_ar": "شركة Hygon تكشف عن مُسَرِّع ذكاء اصطناعي يضم 290 مليار ترانزستور وتدعي أنه يقدم حتى 70% من أداء GB300 على حساب كفاءة الطاقة"
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship": {
+   "at": "2026-12-18T12:15:46.264723+00:00",
+   "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
+   "score": 0,
+   "sources": 1,
+   "summary": "Mistral 5 Flash and Nano, pretrained with Nvidia, score 40.4 and 35.6 on Artificial Analysis’ index, and Nano runs on one H100.",
+   "title_ar": ""
+  },
   "tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin": {
    "at": "2026-12-11T18:00:46.264468+00:00",
    "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
@@ -11946,6 +11946,17 @@
    "sources": 1,
    "summary": "Shipments of L20, RTX Pro 5000, and the RTX Pro 6000D to China were quietly halted with no announcement from the company, while it also told clients that it was canceling its planned RTX Pro 5500…",
    "title_ar": "Nvidia تعلق شحن شحنات شرائح الذكاء الاصطناعي إلى الصين المسموح بها بموجب قواعد التصدير الأمريكية، وتلغي خوادم RTX Pro 5500 المخطط لها"
+  },
+  "tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony": {
+   "at": "2026-12-18T12:15:46.264723+00:00",
+   "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
+   "score": 0,
+   "sources": 1,
+   "summary": "Multiple members of the Nvidia board and its general counsel, Tim Teter, have been invited to the U.S.",
+   "title_ar": ""
   },
   "tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff": {
    "at": "2026-12-13T16:00:51.379540+00:00",
