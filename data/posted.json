@@ -485,28 +485,6 @@
    "summary": "iOS 27.3 is almost here, with a launch coming on iPhone in the next few days.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement": {
-   "at": "2026-12-11T19:15:41.894398+00:00",
-   "title": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-   "score": 0,
-   "sources": 1,
-   "summary": "OpenAI has officially detailed its new model, GPT-6.3 Astra.",
-   "title_ar": ""
-  },
-  "9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen": {
-   "at": "2026-12-11T19:15:41.894398+00:00",
-   "title": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple Home is great at automations, but I always love having physical control over various aspects of my smart home when possible.",
-   "title_ar": "أخبار HomeKit الأسبوعية: جهاز SwitchBot Hub 4 يمنح Apple Home قرص تحكم وأزراراً وشاشة"
-  },
   "9to5mac.com/2026/12/11/whatsapp-is-working-on-a-long-requested-media-sharing-feature": {
    "at": "2026-12-11T21:30:37.946122+00:00",
    "title": "WhatsApp is working on a long-requested media sharing feature",
@@ -1816,6 +1794,17 @@
    "summary": "RapidWeaver Elements 4 is out this week with a clever use for AI.",
    "title_ar": "تطبيق RapidWeaver لجهاز Mac يتيح لك إضافة ميزات إلى المكونات المدمجة دون كتابة أي كود"
   },
+  "9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex": {
+   "at": "2026-12-18T19:30:47.182245+00:00",
+   "title": "Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Raycast Agents is a new Mac app that lets you switch between Claude Code and Codex without starting a new conversation.",
+   "title_ar": ""
+  },
   "animecorner.me/bride-of-the-barrier-master-anime-unveils-key-visual-trailer-additional-cast-ending-theme-song": {
    "at": "2026-12-18T09:30:41.667399+00:00",
    "title": "Bride of the Barrier Master Anime Unveils Key Visual, Trailer, Additional Cast, Ending Theme Song",
@@ -2288,17 +2277,6 @@
    "sources": 1,
    "summary": "Visual, recap video unveiled",
    "title_ar": "الإعلان عن بدء عرض الموسم الثاني من أنمي The Unwanted Undead Adventurer في أبريل 2027"
-  },
-  "animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704": {
-   "at": "2026-12-11T19:30:39.710718+00:00",
-   "title": "Witch on the Holy Night Anime Film Reveals English Dub Trailer, Cast",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
-   "score": 0,
-   "sources": 1,
-   "summary": "Abby Trott, Emi Lo, Caleb Yen, more star in film opening in U.S., Canada on January 29",
-   "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717": {
    "at": "2026-12-12T11:15:32.511433+00:00",
@@ -3124,17 +3102,6 @@
    "sources": 1,
    "summary": "The game was just announced at the Game Awards",
    "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/11/spiritbox-crunchyroll-jujutsu-kaisen-merch-capsule": {
-   "at": "2026-12-11T19:30:39.710718+00:00",
-   "title": "Spiritbox and Crunchyroll Collab on JUJUTSU KAISEN Merch Capsule",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/latest/2026/12/11/spiritbox-crunchyroll-jujutsu-kaisen-merch-capsule",
-   "score": 1,
-   "sources": 1,
-   "summary": "Canadian metal band launches line of tees, long sleeves and hoodies",
-   "title_ar": "Spiritbox و Crunchyroll تتعاونان لإطلاق تشكيلة ملابس مستوحاة من JUJUTSU KAISEN"
   },
   "crunchyroll.com/news/latest/2026/12/12/crayon-shin-chan-34th-anime-film-announced-for-summer-2027": {
    "at": "2026-12-12T14:30:47.099446+00:00",
@@ -6502,17 +6469,6 @@
    "summary": "The OnePlus Nord 5 and Nord CE5 were slated to receive ColorOS 17's stable update on December 17, but OnePlus has released it early.",
    "title_ar": "هاتفا OnePlus Nord 5 و Nord CE5 يتلقيان تحديث ColorOS 17 المستقر قبل الموعد المحدد"
   },
-  "gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php": {
-   "at": "2026-12-11T19:30:39.710718+00:00",
-   "title": "OnePlus Turbo 7 design revealed, Turbo 7 Pro chipset confirmed",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "OnePlus is expected to unveil the Turbo 7 series in China later this month.",
-   "title_ar": ""
-  },
   "gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php": {
    "at": "2026-12-17T18:00:51.672676+00:00",
    "title": "OnePlus Turbo 7 is official with a 10,000mAh battery",
@@ -7712,6 +7668,17 @@
    "summary": "Until Dawn 2 has officially gone gold and is getting ready for the physical release as the January 28 release date gets closer.",
    "title_ar": ""
   },
+  "insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party": {
+   "at": "2026-12-18T19:30:47.182245+00:00",
+   "title": "Vampire Survivors developer Shadow Drops New Game, Vampire Party",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/vampire-survivors-developer-shadow-drops-new-game-vampire-party/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Vampire Survivors developer poncle has surprised its fans with the release of a brand-new party game, aptly named Vampire Party.",
+   "title_ar": ""
+  },
   "insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal": {
    "at": "2026-12-12T22:15:29.305973+00:00",
    "title": "Witcher 4 Passes 1 Million Wishlists After Lady Gaga Reveal",
@@ -8349,6 +8316,17 @@
    "sources": 1,
    "summary": "That dark vignette at the top of the screen in GTA 6 isn't there because Jason and Lucia need to sleep",
    "title_ar": ""
+  },
+  "kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833": {
+   "at": "2026-12-18T19:30:47.182245+00:00",
+   "title": "Valve Says Demo-Focused Steam Events Trying To Fill The Gap Left By The Next Fest Cancellation Won’t Be Approved",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833",
+   "score": 2,
+   "sources": 1,
+   "summary": "The company says that third party events 'broadly centered around demo' don't fit newly updated Steam requirements",
+   "title_ar": "Valve تقول إن فعاليات Steam المرتكزة على الديمو لملء الفراغ الناتج عن إلغاء Next Fest لن يتم الموافقة عليها"
   },
   "kotaku.com/xboxs-experimental-ai-division-unveils-its-first-big-project-oh-a-faster-xbox-pc-app-2001009299": {
    "at": "2026-12-15T12:30:41.279017+00:00",
@@ -12424,7 +12402,7 @@
  "topic_last_posted": {
   "AI": "2026-12-18T19:15:37.473906+00:00",
   "Anime": "2026-12-18T16:30:45.999228+00:00",
-  "Games": "2026-12-18T18:45:41.098975+00:00",
+  "Games": "2026-12-18T19:30:47.182245+00:00",
   "Tech": "2026-12-18T19:00:54.699021+00:00"
  },
  "digest_day": "2026-12-18",
