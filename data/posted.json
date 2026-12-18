@@ -452,6 +452,17 @@
    "summary": "Good morning.",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/18/gemini-helium": {
+   "at": "2026-12-18T16:15:38.029461+00:00",
+   "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+   "score": 2,
+   "sources": 1,
+   "summary": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement.",
+   "title_ar": "جوجل تعلّق عن Gemini Helium ليحل محل Hydrogen الذي أطلق قبل شهر"
+  },
   "9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing": {
    "at": "2026-12-18T15:01:12.782313+00:00",
    "title": "iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that’s hilariously amazing",
@@ -1772,6 +1783,17 @@
    "summary": "Apple Watch ( from $179, reg. $249 ) has picked up four new AI apps in less than six weeks.",
    "title_ar": "ساعة Apple Watch تستمر في التحسن مع هذه التطبيقات الأربعة الجديدة للذكاء الاصطناعي"
   },
+  "9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing": {
+   "at": "2026-12-18T16:15:38.029461+00:00",
+   "title": "ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",
+   "score": 0,
+   "sources": 1,
+   "summary": "OpenAI is bringing live video and screen sharing to GPT-Live on iPhone.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/18/cnn-the-vanishing-edge-apple-vision-pro": {
    "at": "2026-12-18T14:45:37.202265+00:00",
    "title": "Apple Vision Pro takes you to the Arctic in new immersive film",
@@ -2167,6 +2189,17 @@
    "sources": 1,
    "summary": "Toei Animation has released a mysterious teaser video for a new Digimon anime project set at a school, with more information coming on December 15.",
    "title_ar": "Toei Animation تشوق لمسلسل أنمي Digimon جديد تدور أحداثه في مدرسة، والكشف الكامل في 15 ديسمبر"
+  },
+  "animecorner.me/tougen-anki-nikko-kegon-falls-arc-reveals-climax-visual-cour-2-premieres-april-2027": {
+   "at": "2026-12-18T16:15:38.029461+00:00",
+   "title": "TOUGEN ANKI: Nikko Kegon Falls Arc Reveals Climax Visual, Cour 2 Premieres April 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/tougen-anki-nikko-kegon-falls-arc-reveals-climax-visual-cour-2-premieres-april-2027/",
+   "score": 0,
+   "sources": 1,
+   "summary": "TOUGEN ANKI: Nikko Kegon Falls Arc revealed a climax visual on Saturday.",
+   "title_ar": ""
   },
   "animecorner.me/ultimate-exorcist-kiyoshi-tv-anime-announced-trailer-scheduled-for-december-19": {
    "at": "2026-12-13T15:15:29.344188+00:00",
@@ -4663,6 +4696,17 @@
    "score": 0,
    "sources": 1,
    "summary": "007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios.",
+   "title_ar": ""
+  },
+  "eurogamer.net/ace-combat-8-demo-first-four-missions-free": {
+   "at": "2026-12-18T16:15:38.029461+00:00",
+   "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
+   "score": 0,
+   "sources": 1,
+   "summary": "If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be worth taking a look at.",
    "title_ar": ""
   },
   "eurogamer.net/after-the-runaway-success-of-baldurs-gate-3-were-finally-getting-our-first-look-at-larians-divinity-gameplay-in-april-2027": {
@@ -12469,7 +12513,7 @@
   "AI": "2026-12-18T16:01:13.793226+00:00",
   "Anime": "2026-12-18T14:00:50.526556+00:00",
   "Games": "2026-12-18T15:30:46.450776+00:00",
-  "Tech": "2026-12-18T15:45:33.247773+00:00"
+  "Tech": "2026-12-18T16:15:38.029461+00:00"
  },
  "digest_day": "2026-12-17",
  "weekly_day": "2026-12-11"
