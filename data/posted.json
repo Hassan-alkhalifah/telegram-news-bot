@@ -452,6 +452,17 @@
    "summary": "After launching Hydrogen a little over a month ago, Google today announced Gemini Helium as its faster and more efficient replacement.",
    "title_ar": "جوجل تعلّق عن Gemini Helium ليحل محل Hydrogen الذي أطلق قبل شهر"
   },
+  "9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak": {
+   "at": "2026-12-18T18:01:15.217593+00:00",
+   "title": "Google Pixel Tablet 2’s stylus and keyboard were clearly almost finished when they were killed [Gallery]",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google scrapped plans to release a Pixel Tablet 2, but it’s abundantly clear that at least its keyboard and stylus accessories were nearly ready for release based on new software elements obtained…",
+   "title_ar": "قلم وحلوة لوحة مفاتيح Google Pixel Tablet 2 كانا قريبين جداً من الاكتمال قبل إلغائهما [معرض صور]"
+  },
   "9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing": {
    "at": "2026-12-18T15:01:12.782313+00:00",
    "title": "iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that’s hilariously amazing",
@@ -4918,6 +4929,17 @@
    "summary": "Action-RPG heavyweight Path of Exile 2 has launched, in full 1.0 form, breaking its player records in doing so, reaching nearly 1 million people concurrently.",
    "title_ar": ""
   },
+  "eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong": {
+   "at": "2026-12-18T18:01:15.217593+00:00",
+   "title": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+   "score": 0,
+   "sources": 1,
+   "summary": "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles.",
+   "title_ar": ""
+  },
   "eurogamer.net/pragmata-capcom-negative-early-tester-feedback": {
    "at": "2026-12-14T12:00:47.662366+00:00",
    "title": "Capcom dev reveals early Pragmata player feedback was so brutal it probably caused all those delays, but the end result was clearly worth it",
@@ -7481,17 +7503,6 @@
    "summary": "NetherRealm Studios shared a Brother Eye teaser for Injustice 3, confirming the next transmission and game details arrive in January 2027.",
    "title_ar": ""
   },
-  "insider-gaming.com/knights-of-the-old-republic-not-getting-xbox-game-pass-day-one-yet": {
-   "at": "2026-12-11T18:00:46.264468+00:00",
-   "title": "Knights of the Old Republic Not Getting XBOX Game Pass Day One Yet",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/knights-of-the-old-republic-not-getting-xbox-game-pass-day-one-yet/",
-   "score": 0,
-   "sources": 1,
-   "summary": "An accidental asset stated that KOTOR would release on XBOX Game Pass day one, but a new announcement clears that up.",
-   "title_ar": ""
-  },
   "insider-gaming.com/metroid-ravenous-direct-coming-january-7": {
    "at": "2026-12-15T16:01:01.386246+00:00",
    "title": "Metroid Ravenous Direct Coming January 7",
@@ -8931,6 +8942,17 @@
    "score": 0,
    "sources": 1,
    "summary": "And we welcome it.",
+   "title_ar": ""
+  },
+  "nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes": {
+   "at": "2026-12-18T18:01:15.217593+00:00",
+   "title": "Peak Welcomes Smoother Switch 2 Gameplay In New Update, Here Are The Full Patch Notes",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes",
+   "score": 0,
+   "sources": 1,
+   "summary": "Steady climbing.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/pikmin-4-has-been-updated-to-version-2-0-1-here-are-the-full-patch-notes": {
@@ -10638,17 +10660,6 @@
    "summary": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture.",
    "title_ar": "الذكاء الاصطناعي لا يقضي على الوظائف الأمريكية بعد، وفقاً لشركة Anthropic"
   },
-  "the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code": {
-   "at": "2026-12-11T18:00:46.264468+00:00",
-   "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code.",
-   "title_ar": "فريق Qwen التابع لشركة Alibaba يكشف عن نموذج الذكاء الاصطناعي Qwen-SVG لتوليد الصور والرسوم المتحركة والنصوص والصوت كأكواد برمجية"
-  },
   "the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks": {
    "at": "2026-12-16T20:30:38.238039+00:00",
    "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
@@ -10879,6 +10890,17 @@
    "sources": 1,
    "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files.",
    "title_ar": "نموذج GPT-6.3 Astra يتعلّم تشغيل ماسح ميكروفيلم روبوتي خلال 20 دقيقة"
+  },
+  "the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time": {
+   "at": "2026-12-18T18:01:15.217593+00:00",
+   "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+   "score": 0,
+   "sources": 1,
+   "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video.",
+   "title_ar": ""
   },
   "the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory": {
    "at": "2026-12-14T14:30:43.865723+00:00",
@@ -11881,17 +11903,6 @@
    "summary": "Mistral 5 Flash and Nano, pretrained with Nvidia, score 40.4 and 35.6 on Artificial Analysis’ index, and Nano runs on one H100.",
    "title_ar": ""
   },
-  "tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin": {
-   "at": "2026-12-11T18:00:46.264468+00:00",
-   "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nvidia CEO Jensen Huang says it will \"retain ownership\" of AI systems to prevent reselling to China.",
-   "title_ar": ""
-  },
   "tomshardware.com/tech-industry/cryptocurrency/state-sponsored-north-korean-hackers-stole-83-of-all-crypto-taken-in-2026-a-single-heist-alone-accounts-for-usd6-36-billion": {
    "at": "2026-12-18T11:30:47.398943+00:00",
    "title": "State-sponsored North Korean hackers stole 83% of all crypto taken in 2026, or $7.4 billion",
@@ -12067,6 +12078,17 @@
    "sources": 1,
    "summary": "'It just becomes irresponsible for us not to do what we need to do to ensure that we can defend ourselves in that critical domain.'",
    "title_ar": "الولايات المتحدة تؤكد أنها تختبر أسلحة في المدار في تحول كبير في السياسة بعد أيام من تجربة اعتراض الصواريخ لشينغيانو-33 الصينية"
+  },
+  "tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit": {
+   "at": "2026-12-18T18:01:15.217593+00:00",
+   "title": "For the first time in 7 years, research teams unlock new superconductivity record",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit",
+   "score": 0,
+   "sources": 1,
+   "summary": "Three research groups from China and Germany achieved the onset of superconductivity at around 26.6 deg F, but required a pressure of 2 million ATM.",
+   "title_ar": ""
   },
   "tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time": {
    "at": "2026-12-17T17:30:38.962495+00:00",
@@ -12348,8 +12370,8 @@
   "AI": "2026-12-18T16:01:13.793226+00:00",
   "Anime": "2026-12-18T16:30:45.999228+00:00",
   "Games": "2026-12-18T15:30:46.450776+00:00",
-  "Tech": "2026-12-18T17:45:36.891576+00:00"
+  "Tech": "2026-12-18T18:01:15.217593+00:00"
  },
- "digest_day": "2026-12-17",
+ "digest_day": "2026-12-18",
  "weekly_day": "2026-12-18"
 }
