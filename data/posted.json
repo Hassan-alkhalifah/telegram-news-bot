@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets": {
-   "at": "2026-12-11T18:15:32.272341+00:00",
-   "title": "Google says you need these updates to use Android Auto redesign, no widgets yet",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/",
-   "score": 0,
-   "sources": 1,
-   "summary": "After users started seeing the update go live this morning, Google has confirmed the Android Auto redesign is rolling out in beta, as well as details around what updates you’ll need and what’s up…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas": {
    "at": "2026-12-11T20:30:40.262473+00:00",
    "title": "Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas",
@@ -22,17 +11,6 @@
    "sources": 1,
    "summary": "A pair of AI glasses with dual-color displays and a smart ring that enables gesture input.",
    "title_ar": "نظارات Rokid Color تدمج أفضل أفكار Meta Ray-Ban Display و Even Realities G2"
-  },
-  "9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note": {
-   "at": "2026-12-11T18:15:32.272341+00:00",
-   "title": "The iPhone Duo may have fixed foldable cases, and I hope Android phones take note",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A hidden setting on the iPhone Duo shifts the screen 1.4mm to the right, and that gives foldable cases the extra room they need to work right. more…",
-   "title_ar": "iPhone Duo قد يكون أصلح حافظات الهواتف القابلة للطي، وأتمنى أن تأخذ هواتف Android ملاحظة من ذلك"
   },
   "9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split": {
    "at": "2026-12-11T18:45:29.531101+00:00",
@@ -1727,6 +1705,17 @@
    "sources": 1,
    "summary": "As WhatsApp works to expand its chat customization options, the platform is also experimenting with themes developed in collaboration with third parties.",
    "title_ar": "WhatsApp تجلب سمات دردشة Harry Potter الرسمية إلى تطبيق iPhone"
+  },
+  "9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay": {
+   "at": "2026-12-18T18:15:57.212254+00:00",
+   "title": "CarPlay upgrades keep coming with these 10 AI chatbot apps",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple added support for voice-based conversational apps in CarPlay with iOS 26.4.",
+   "title_ar": ""
   },
   "9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales": {
    "at": "2026-12-18T17:45:36.891576+00:00",
@@ -4663,6 +4652,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Molecular biologists and Claude agents unearthed tens of thousands of possible discoveries from publicly available genomics data, Anthropic said.",
+   "title_ar": ""
+  },
+  "engadget.com/2350512/chatgpts-voice-mode-can-see-now-too": {
+   "at": "2026-12-18T18:15:57.212254+00:00",
+   "title": "ChatGPT's voice mode can see now too",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The feature won't automatically turn on your camera.",
    "title_ar": ""
   },
   "eurogamer.net/007-first-light-5-million-copies-sold": {
@@ -9659,6 +9659,17 @@
    "summary": "New autonomous Skydive feature can \"complete complex tasks in a fraction of the time it would take a human.\"",
    "title_ar": ""
   },
+  "pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover": {
+   "at": "2026-12-18T18:15:57.212254+00:00",
+   "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Epic hasn't said what kind of issue, whether technical or administrative, has created the problem.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/007-first-light-is-officially-a-huge-hit-doja-cat-stars-in-ps5-dlc-mission": {
    "at": "2026-12-13T14:15:29.836757+00:00",
    "title": "007 First Light Is Officially a Huge Hit, Doja Cat Stars in PS5 DLC Mission",
@@ -9932,17 +9943,6 @@
    "score": 0,
    "sources": 1,
    "summary": "A slice of Heaven.",
-   "title_ar": ""
-  },
-  "pushsquare.com/news/2026/12/the-fan-reaction-to-tales-of-the-abyss-reprise-has-been-absolutely-brutal": {
-   "at": "2026-12-11T18:15:32.272341+00:00",
-   "title": "The Fan Reaction to Tales of the Abyss Reprise Has Been Absolutely Brutal",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/the-fan-reaction-to-tales-of-the-abyss-reprise-has-been-absolutely-brutal",
-   "score": 0,
-   "sources": 1,
-   "summary": "Out of Luke.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series": {
@@ -11672,6 +11672,17 @@
    "summary": "TP-Link Systems gets a rebrand to Arqorem in the latest effort to appease US regulators",
    "title_ar": ""
   },
+  "tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result": {
+   "at": "2026-12-18T18:15:57.212254+00:00",
+   "title": "AMD’s 22-core ‘Medusa Point’ APU surfaces with Radeon 960M graphics",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/cpus/amds-22-core-medusa-point-apu-surfaces-with-radeon-960m-graphics-zen-6-engineering-sample-beats-last-gen-ryzen-ai-400-by-30-percent-in-published-multi-core-geekbench-result",
+   "score": 1,
+   "sources": 1,
+   "summary": "AMD's next-generation mobile processor could combine a 10-core Zen 6 APU with a 12-core chiplet, while retaining RDNA 3.5 integrated graphics.",
+   "title_ar": "تسريب معالج APU المرتقب من AMD باسم Medusa Point مع 22 نواة ورسومات Radeon 960M"
+  },
   "tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles": {
    "at": "2026-12-16T21:30:37.182061+00:00",
    "title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
@@ -12370,7 +12381,7 @@
   "AI": "2026-12-18T16:01:13.793226+00:00",
   "Anime": "2026-12-18T16:30:45.999228+00:00",
   "Games": "2026-12-18T15:30:46.450776+00:00",
-  "Tech": "2026-12-18T18:01:15.217593+00:00"
+  "Tech": "2026-12-18T18:15:57.212254+00:00"
  },
  "digest_day": "2026-12-18",
  "weekly_day": "2026-12-18"
