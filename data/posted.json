@@ -452,17 +452,6 @@
    "summary": "The phone looks visually similar to the Pixel 10a, but it features a processor upgrade and a surprising change to the camera ring. more…",
    "title_ar": "متجر إلكترونيات أسترالي قد يكون سرب هاتِف Pixel 11a للتو"
   },
-  "9to5mac.com/2026/12/11/apple-watch-air-huawei": {
-   "at": "2026-12-11T21:45:29.090622+00:00",
-   "title": "Huawei’s take on an Apple Watch Air looks great until you see the whole thing",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/11/apple-watch-air-huawei/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Impressive.",
-   "title_ar": "تصميم Huawei لساعة شبيهة بـ Apple Watch Air يبدو رائعاً حتى ترى الجهاز كاملاً"
-  },
   "9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps": {
    "at": "2026-12-12T21:00:44.449644+00:00",
    "title": "CarPlay now has two different Claude apps",
@@ -1815,6 +1804,17 @@
    "sources": 1,
    "summary": "Raycast Agents is a new Mac app that lets you switch between Claude Code and Codex without starting a new conversation.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios": {
+   "at": "2026-12-18T21:45:31.968443+00:00",
+   "title": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Following WhatsApp’s gradual adoption of Liquid Glass across several elements of its interface, the app is now working on a revamped message composer.",
+   "title_ar": "WhatsApp تختبر تصميماً جديداً ومرحباً به لشريط المحادثة على نظام iOS"
   },
   "animecorner.me/bride-of-the-barrier-master-anime-unveils-key-visual-trailer-additional-cast-ending-theme-song": {
    "at": "2026-12-18T09:30:41.667399+00:00",
@@ -7701,17 +7701,6 @@
    "summary": "Truly no limit to Marvel's depravity",
    "title_ar": ""
   },
-  "kotaku.com/clair-obscur-expedition-33-sequel-dlc-game-awards-concert-teaser-2001007939": {
-   "at": "2026-12-11T21:45:29.090622+00:00",
-   "title": "Clair Obscur: Expedition 33 Fan Just Discovered Something Wild Hidden In A New Teaser",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/clair-obscur-expedition-33-sequel-dlc-game-awards-concert-teaser-2001007939",
-   "score": 0,
-   "sources": 1,
-   "summary": "Is Sandfall Interactive hinting toward something new for the breakout RPG?",
-   "title_ar": ""
-  },
   "kotaku.com/classic-halo-lead-is-now-helping-build-activisions-new-halo-2001010042": {
    "at": "2026-12-16T23:15:31.885955+00:00",
    "title": "Classic Halo Lead Is Now Helping Build Activision’s New Halo",
@@ -12337,7 +12326,7 @@
   "AI": "2026-12-18T19:15:37.473906+00:00",
   "Anime": "2026-12-18T16:30:45.999228+00:00",
   "Games": "2026-12-18T19:30:47.182245+00:00",
-  "Tech": "2026-12-18T20:45:32.932968+00:00"
+  "Tech": "2026-12-18T21:45:31.968443+00:00"
  },
  "digest_day": "2026-12-18",
  "weekly_day": "2026-12-18"
