@@ -23,17 +23,6 @@
    "summary": "After users started seeing the update go live this morning, Google has confirmed the Android Auto redesign is rolling out in beta, as well as details around what updates you’ll need and what’s up…",
    "title_ar": ""
   },
-  "9to5google.com/2026/12/11/leaked-moto-buds-loop-have-a-camera": {
-   "at": "2026-12-11T17:00:43.918644+00:00",
-   "title": "Motorola’s next earbuds will have tiny cameras, leak says",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/11/leaked-moto-buds-loop-have-a-camera/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Another version of the Moto Buds Loop earbuds is coming next year from Motorola, equipped with a camera in each bud.",
-   "title_ar": "تسريبات تشير إلى أن سماعات موتورولا القادمة ستضم كاميرات صغيرة"
-  },
   "9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas": {
    "at": "2026-12-11T20:30:40.262473+00:00",
    "title": "Rokid Color glasses channel the best Meta Ray-Ban Display and Even Realities G2 ideas",
@@ -452,6 +441,17 @@
    "summary": "Good morning.",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video": {
+   "at": "2026-12-18T17:00:50.652599+00:00",
+   "title": "Galaxy S26 Ultra long-term look: The year Samsung settled [Video]",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The de facto flag bearer for Android is, and likely always will be, Samsung, but after almost a year, just how good has the Galaxy S26 Ultra really been? more…",
+   "title_ar": "نظرة طويلة الأمد على هاتف Galaxy S26 Ultra: العام الذي استقرت فيه Samsung [فيديو]"
+  },
   "9to5google.com/2026/12/18/gemini-helium": {
    "at": "2026-12-18T16:15:38.029461+00:00",
    "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
@@ -528,17 +528,6 @@
    "sources": 1,
    "summary": "Impressive.",
    "title_ar": "تصميم Huawei لساعة شبيهة بـ Apple Watch Air يبدو رائعاً حتى ترى الجهاز كاملاً"
-  },
-  "9to5mac.com/2026/12/11/apples-new-iphone-lineup-next-year-is-huge-heres-whats-coming": {
-   "at": "2026-12-11T17:00:43.918644+00:00",
-   "title": "Apple’s new iPhone lineup next year is huge, here’s what’s coming",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/11/apples-new-iphone-lineup-next-year-is-huge-heres-whats-coming/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple is reportedly planning its biggest iPhone lineup ever for next year, with as many as eight new models set to launch throughout 2027.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features": {
    "at": "2026-12-11T20:30:40.262473+00:00",
@@ -4918,6 +4907,17 @@
    "summary": "Nintendo is seemingly taking steps to block the low-effort, low-quality shovelware and copycat games that have plagued the Switch and Switch 2 eShop for years now.",
    "title_ar": "إرشادات نينتندو المحدثة تهدف على ما يبدو إلى معالجة الألعاب الرديئة ذات الجهد المنخفض والألعاب المقلدة على متجر eShop لجهازي Switch و Switch 2"
   },
+  "eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash": {
+   "at": "2026-12-18T17:00:50.652599+00:00",
+   "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
+   "score": 0,
+   "sources": 1,
+   "summary": "Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for future work.",
+   "title_ar": ""
+  },
   "eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam": {
    "at": "2026-12-14T10:15:31.935184+00:00",
    "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
@@ -5114,6 +5114,17 @@
    "score": 0,
    "sources": 1,
    "summary": "IO Interactive has officially announced that a sequel to 007 First Light is on the way.",
+   "title_ar": ""
+  },
+  "gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games": {
+   "at": "2026-12-18T17:00:50.652599+00:00",
+   "title": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
+   "score": 0,
+   "sources": 1,
+   "summary": "007 First Light used \"zero AI,\" but developer IO Interactive is interested in using the technology to improve workflows to make games more efficiently, according to IO CEO Hakan Abrak.",
    "title_ar": ""
   },
   "gamespot.com/articles/a-new-halo-movie-is-on-the-way-but-its-not-what-you-think": {
@@ -12458,8 +12469,8 @@
   "AI": "2026-12-18T16:01:13.793226+00:00",
   "Anime": "2026-12-18T16:30:45.999228+00:00",
   "Games": "2026-12-18T15:30:46.450776+00:00",
-  "Tech": "2026-12-18T16:45:39.806007+00:00"
+  "Tech": "2026-12-18T17:00:50.652599+00:00"
  },
  "digest_day": "2026-12-17",
- "weekly_day": "2026-12-11"
+ "weekly_day": "2026-12-18"
 }
