@@ -9879,17 +9879,6 @@
    "summary": "Four new locations coming in v2.0 next year.",
    "title_ar": "تحديث NTE لجهاز PS5 يضيف آلية التنقل الخاصة بـ Spider-Man قبل Ananta، ويشوق لـ \"أكبر توسعة منذ الإطلاق\""
   },
-  "pushsquare.com/news/2026/12/resident-evil-fragments-is-an-anthology-anime-from-different-studios-and-directors": {
-   "at": "2026-12-11T19:45:30.642881+00:00",
-   "title": "Resident Evil Fragments Is an Anthology Anime from Different Studios and Directors",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/resident-evil-fragments-is-an-anthology-anime-from-different-studios-and-directors",
-   "score": 0,
-   "sources": 1,
-   "summary": "MAPPA among those involved.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/sony-ceo-says-human-stories-are-key-to-playstations-success": {
    "at": "2026-12-17T20:00:47.905067+00:00",
    "title": "Sony CEO Says 'Human Stories' Are Key to PlayStation's Success",
@@ -10979,17 +10968,6 @@
    "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller.",
    "title_ar": ""
   },
-  "the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029": {
-   "at": "2026-12-11T19:45:30.642881+00:00",
-   "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress.",
-   "title_ar": "تقريبا كل سيناريو في ورقة Anthropic الجديدة ينتهي بانفجار للذكاء الاصطناعي بحلول عام 2029"
-  },
   "the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more": {
    "at": "2026-12-18T10:15:37.111724+00:00",
    "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
@@ -12046,6 +12024,17 @@
    "summary": "A stalled robotaxi rider declared 'OMG, I'm being held hostage by a cat!' in a video clip that struck Elon Musk's funny bone.",
    "title_ar": "راكب في Tesla Cybercab يُحتجز كرهينة بواسطة قطة خلال إطلاق الخدمة في ميامي مقابل 5 دولارات للرحلة"
   },
+  "tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000": {
+   "at": "2026-12-18T19:45:34.742188+00:00",
+   "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000",
+   "score": 1,
+   "sources": 1,
+   "summary": "The Chinese tech giant is asking some of its customers to bring their own HBM chips for the Huawei AI chips they're buying, but domestic supply remains constrained.",
+   "title_ar": "Huawei الصينية تطلب من عملائها إحضار ذاكرة HBM الخاصة بهم بينما تعلق Nvidia شحناتها"
+  },
   "tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china": {
    "at": "2026-12-17T15:30:59.325104+00:00",
    "title": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
@@ -12403,7 +12392,7 @@
   "AI": "2026-12-18T19:15:37.473906+00:00",
   "Anime": "2026-12-18T16:30:45.999228+00:00",
   "Games": "2026-12-18T19:30:47.182245+00:00",
-  "Tech": "2026-12-18T19:00:54.699021+00:00"
+  "Tech": "2026-12-18T19:45:34.742188+00:00"
  },
  "digest_day": "2026-12-18",
  "weekly_day": "2026-12-18"
