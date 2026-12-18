@@ -3059,6 +3059,17 @@
    "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
    "title_ar": "ChatGPT ساعد رجلاً في مقاضاة Airbnb، لكن استخدام الذكاء الاصطناعي قد يكلفه ثمنًا باهظًا."
   },
+  "arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away": {
+   "at": "2026-12-18T22:15:35.698942+00:00",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+   "title_ar": "أم تقاضي Google وتقول إن Gemini حث ابنتها المراهقة على الهرب"
+  },
   "crunchyroll.com/news/announcements/2026/12/14/jujutsu-kaisen-the-vermilion-mask-anime-music-videos": {
    "at": "2026-12-14T20:00:52.469566+00:00",
    "title": "JUJUTSU KAISEN, The Vermilion Mask and More Anime Music Videos Now Available on Crunchyroll",
@@ -4092,17 +4103,6 @@
    "sources": 1,
    "summary": "High RAM prices have caused a significant drop in PC shipments, but that's good news for companies like AMD, which stand to benefit significantly.",
    "title_ar": "الناس يشترون أجهزة حاسوب شخصية أقل، وAMD سعيدة بهذا حقاً"
-  },
-  "engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others": {
-   "at": "2026-12-11T22:15:31.361647+00:00",
-   "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The group will weigh in on a Facebook creator whose posts were seen more than a million times.",
-   "title_ar": "مجلس الرقابة التابع لشركة Meta يتدخل في جدل نظارات التجسس بعد قيام صانع محتوى بتصوير نفسه وهو يضايق الآخرين"
   },
   "engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do": {
    "at": "2026-12-14T19:45:33.029666+00:00",
@@ -6700,6 +6700,17 @@
    "summary": "Marvel has released a new Avengers: Doomsday teaser that features an incredible MF DOOM needle drop, and fans can't believe they actually did it.",
    "title_ar": ""
   },
+  "ign.com/articles/avengers-doomsday-post-credits-diy-theater-recreation": {
+   "at": "2026-12-18T22:15:35.698942+00:00",
+   "title": "Avengers: Doomsday Post-Credits Scene Hilariously Recreated by Theater Without Infinity Vision",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-diy-theater-recreation",
+   "score": 0,
+   "sources": 1,
+   "summary": "A local theater that wasn’t certified for Infinity Vision made its own DIY recreation of the Avengers: Doomsday post-credits scene so that their ticket buyers wouldn’t miss out.",
+   "title_ar": ""
+  },
   "ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only": {
    "at": "2026-12-16T01:30:38.737771+00:00",
    "title": "Avengers: Doomsday Post-Credits Scene Limited to Infinity Vision Screenings Only",
@@ -7281,6 +7292,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Until Dawn 2 is PS5 Pro Enhanced, but that doesn’t mean what you’d probably expect from a narrative-focused horror game.",
+   "title_ar": ""
+  },
+  "ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam": {
+   "at": "2026-12-18T22:15:35.698942+00:00",
+   "title": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party For Free on Steam",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
+   "score": 0,
+   "sources": 1,
+   "summary": "Right after Vampire Survivors developer Poncle just celebrated that game's 5-year anniversary, it has suddenly released Vampire Party on Steam, and it's free as long as you grab it before December 20.",
    "title_ar": ""
   },
   "ign.com/articles/vampire-survivors-final-update-is-upcoming-terraria-collaboration-expansion-pack-due-early-2027": {
@@ -8172,17 +8194,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Here are our recommendations to get you strategy-pilled",
-   "title_ar": ""
-  },
-  "kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921": {
-   "at": "2026-12-11T22:15:31.361647+00:00",
-   "title": "The Internet Reacts To The Game Awards 2026",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921",
-   "score": 0,
-   "sources": 1,
-   "summary": "It was a night full of ups and almost no downs",
    "title_ar": ""
   },
   "kotaku.com/the-legend-of-zelda-ocarina-of-time-remake-one-month-later-2001009432": {
@@ -12334,7 +12345,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-18T19:15:37.473906+00:00",
+  "AI": "2026-12-18T22:15:35.698942+00:00",
   "Anime": "2026-12-18T16:30:45.999228+00:00",
   "Games": "2026-12-18T19:30:47.182245+00:00",
   "Tech": "2026-12-18T22:00:53.674341+00:00"
