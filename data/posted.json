@@ -1761,6 +1761,17 @@
    "summary": "Meta announced today that developers can now use the same speech-to-speech model in their own apps. more…",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent": {
+   "at": "2026-12-18T04:30:43.051552+00:00",
+   "title": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Perplexity for Engineering is out today in the Perplexity Mac app and on the command line.",
+   "title_ar": "تطبيق Perplexity لنظام Mac يحصل على وكيل البرمجة بالذكاء الاصطناعي الذي يستخدمه مهندسوه أنفسهم"
+  },
   "9to5mac.com/2026/12/17/vision-pro-may-be-dead-but-i-believe-the-tech-still-has-a-future": {
    "at": "2026-12-17T15:15:30.582934+00:00",
    "title": "Vision Pro may be dead, but I believe the tech still has a future",
@@ -3235,17 +3246,6 @@
    "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
    "title_ar": "ChatGPT ساعد رجلاً في مقاضاة Airbnb، لكن استخدام الذكاء الاصطناعي قد يكلفه ثمنًا باهظًا."
   },
-  "crunchyroll.com/news/announcements/2026/12/11/crunchyroll-game-vault-epic-games-store-pc-denshattack-vivarium": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Crunchyroll Game Vault Expands to Epic Games Store in 2027",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/announcements/2026/12/11/crunchyroll-game-vault-epic-games-store-pc-denshattack-vivarium",
-   "score": 1,
-   "sources": 1,
-   "summary": "Mega and Ultimate Fan members will be able to connect accounts to access games!",
-   "title_ar": "خدمة Crunchyroll Game Vault تتوسع إلى متجر Epic Games في عام 2027"
-  },
   "crunchyroll.com/news/announcements/2026/12/14/jujutsu-kaisen-the-vermilion-mask-anime-music-videos": {
    "at": "2026-12-14T20:00:52.469566+00:00",
    "title": "JUJUTSU KAISEN, The Vermilion Mask and More Anime Music Videos Now Available on Crunchyroll",
@@ -3332,17 +3332,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Crunchyroll will stream the upcoming fantasy series",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/11/new-ace-attorney-game-officially-in-development": {
-   "at": "2026-12-11T04:30:39.753639+00:00",
-   "title": "Next Ace Attorney Game Officially in Development",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/11/new-ace-attorney-game-officially-in-development",
-   "score": 0,
-   "sources": 1,
-   "summary": "Teaser showcased during The Game Awards",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/11/spiritbox-crunchyroll-jujutsu-kaisen-merch-capsule": {
@@ -4918,17 +4907,6 @@
    "summary": "One of the biggest reveals during The Game Awards 2026 was, of course, Injustice 3 , with NetherRealm chief creative officer Ed Boon walking on stage and giving the world the first official look at…",
    "title_ar": "بعد الكشف عن Injustice 3، يستعيد لاعبو ألعاب القتال ذكريات أفضل لحظات السلسلة وأكثرها غرابة"
   },
-  "eurogamer.net/injustice-3-reveal-the-game-awards-2026": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Injustice 3 is real and it's coming April 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
-   "score": 0,
-   "sources": 1,
-   "summary": "NetherRealm has officially unveiled Injustice 3 to the world at The Game Awards 2026 showcase.",
-   "title_ar": ""
-  },
   "eurogamer.net/knights-of-the-old-republic-remake-game-pay-day-one-deal-not-signed-yet": {
    "at": "2026-12-14T16:45:31.076581+00:00",
    "title": "Star Wars Knights of the Old Republic Remake has no 'Day One' Game Pass deal signed yet, says Saber CCO, despite what that leaked trailer says",
@@ -4971,17 +4949,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Action-RPG heavyweight Path of Exile 2 has launched, in full 1.0 form, breaking its player records in doing so, reaching nearly 1 million people concurrently.",
-   "title_ar": ""
-  },
-  "eurogamer.net/persona-6-game-awards-2026": {
-   "at": "2026-12-11T04:30:39.753639+00:00",
-   "title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/persona-6-game-awards-2026",
-   "score": 0,
-   "sources": 1,
-   "summary": "Today, at The Game Awards 2026, Atlus revealed a tiny bit more information about Persona 6.",
    "title_ar": ""
   },
   "eurogamer.net/pragmata-capcom-negative-early-tester-feedback": {
@@ -5259,17 +5226,6 @@
    "summary": "After announcing last week during The Game Awards that Clair Obscur: Expedition 33 will be doing what no other video game soundtrack has done before, Sandfall Interactive has now doubled that…",
    "title_ar": ""
   },
-  "gamespot.com/articles/crossfire-is-more-than-just-a-military-shooter-turns-out": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Crossfire Is More Than Just A Military Shooter, Turns Out",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/crossfire-is-more-than-just-a-military-shooter-turns-out/",
-   "score": 0,
-   "sources": 1,
-   "summary": "When That's No Moon's upcoming shooter Crossfire was announced earlier this year, the announcement trailer showed what looked like a straightforward narrative military shooter.",
-   "title_ar": ""
-  },
   "gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment": {
    "at": "2026-12-16T13:45:30.275070+00:00",
    "title": "EA Changes Forever As It Combines With Saudi Arabia Even More To Become Savvy Entertainment",
@@ -5378,17 +5334,6 @@
    "score": 0,
    "sources": 1,
    "summary": "There's a wide array of approaches to video game remakes, so simply finding out a beloved classic is getting a remake isn't necessarily enough to pin down which approach it will be using.",
-   "title_ar": ""
-  },
-  "gamespot.com/articles/injustice-returns-with-a-threequel-in-april-2027": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Injustice Returns With A Threequel In April 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/injustice-returns-with-a-threequel-in-april-2027/",
-   "score": 0,
-   "sources": 1,
-   "summary": "While the surprise was spoiled earlier this week , the Injustice 3 reveal at The Game Awards didn't shy away from promising superpowered beatdowns.",
    "title_ar": ""
   },
   "gamespot.com/articles/kingdom-hearts-4-teased-final-fantasys-return-before-vincent-rose-from-the-dead": {
@@ -5501,17 +5446,6 @@
    "summary": "The PlayStation 5 is doing \"very well,\" according to Sony CEO Hiroko Totoki, and as such, the company is not \"aggressively\" pursuing a next-generation platform.",
    "title_ar": ""
   },
-  "gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Star Wars: Knights Of The Old Republic Remake Is Real, And Looks Fantastic",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic/",
-   "score": 0,
-   "sources": 1,
-   "summary": "After some premature leakage today, the long-in-development remake of Star Wars: Knights of the Old Republic was officially revealed.",
-   "title_ar": ""
-  },
   "gamespot.com/articles/star-wars-kotor-remake-trailer-almost-got-pulled-from-the-game-awards-report-says": {
    "at": "2026-12-16T16:30:44.025027+00:00",
    "title": "Star Wars: KOTOR Remake Trailer Almost Got Pulled From The Game Awards, Report Says",
@@ -5599,17 +5533,6 @@
    "sources": 3,
    "summary": "The Witcher 4 kicks off a new trilogy of The Witcher games that feature Ciri, not Geralt, as the main character.",
    "title_ar": "مطور لعبة The Witcher 4 يناقش الانتقال والابتعاد عن شخصية Geralt"
-  },
-  "gamespot.com/articles/vindictus-defying-fate-gets-first-gameplay-trailer-open-beta-coming-in-january": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Vindictus: Defying Fate Gets First Gameplay Trailer, Open Beta Coming In January",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/vindictus-defying-fate-gets-first-gameplay-trailer-open-beta-coming-in-january/",
-   "score": 0,
-   "sources": 1,
-   "summary": "At The Game Awards 2026, Nexon revealed its first gameplay trailer for Vindictus: Defying Fate , its upcoming dark fantasy action-RPG in development at Nexon CAG Studio.",
-   "title_ar": ""
   },
   "gamespot.com/articles/why-the-witcher-4-has-lady-gaga-in-a-major-role": {
    "at": "2026-12-11T15:30:40.074659+00:00",
@@ -5897,17 +5820,6 @@
    "summary": "miHoYo has announced a collaboration with Square Enix’s Final Fantasy VII Remake series for free-to-play …",
    "title_ar": ""
   },
-  "gematsu.com/2026/12/injustice-3-announced-for-ps5-xbox-series-switch-2-and-pc": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Injustice 3 announced for PS5, Xbox Series, Switch 2, and PC",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/injustice-3-announced-for-ps5-xbox-series-switch-2-and-pc",
-   "score": 0,
-   "sources": 1,
-   "summary": "Publisher Warner Bros.",
-   "title_ar": ""
-  },
   "gematsu.com/2026/12/into-the-dead-our-darkest-days-launches-march-10-2027": {
    "at": "2026-12-16T12:45:43.062233+00:00",
    "title": "Into the Dead: Our Darkest Days launches March 10, 2027",
@@ -6106,17 +6018,6 @@
    "summary": "Squadron 42, the cinematic single-player science-fiction adventure game set in the Star Citizen universe, will …",
    "title_ar": ""
   },
-  "gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-revealed-for-ps5-xbox-series-switch-2-and-pc": {
-   "at": "2026-12-11T04:30:39.753639+00:00",
-   "title": "Star Wars: Knights of the Old Republic Remake re-revealed for PS5, Xbox Series, Switch 2, and PC",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-re-revealed-for-ps5-xbox-series-switch-2-and-pc",
-   "score": 0,
-   "sources": 1,
-   "summary": "Saber Interactive has re-revealed Star Wars: Knights of the Old Republic Remake for PlayStation 5, …",
-   "title_ar": ""
-  },
   "gematsu.com/2026/12/storybook-series-the-liar-princess-the-cruel-king-announced-for-ps5-switch-2-and-switch": {
    "at": "2026-12-17T13:00:48.579535+00:00",
    "title": "Storybook Series: The Liar Princess / The Cruel King announced for PS5, Switch 2, and Switch",
@@ -6214,17 +6115,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Player-versus-player-versus-environment-based multiplayer action game The Duskbloods will launch for Switch 2 on March 18, 2027, …",
-   "title_ar": ""
-  },
-  "gematsu.com/2026/12/the-game-awards-2026-winners-announced": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "The Game Awards 2026 winners announced",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced",
-   "score": 0,
-   "sources": 1,
-   "summary": "The winners of the 2026 edition of The Game Awards have been announced.",
    "title_ar": ""
   },
   "gematsu.com/2026/12/the-invincible-now-available-for-switch": {
@@ -7085,17 +6975,6 @@
    "summary": "Disney has confirmed to IGN that Avengers: Doomsday’s post-credits scene is limited to Infinity Vision screenings of the film.",
    "title_ar": "مشهد ما بعد التتر في فيلم Avengers: Doomsday يقتصر على عروض Infinity Vision فقط"
   },
-  "ign.com/articles/back-4-blood-2-announced-game-awards": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Back 4 Blood 2 Officially Announced at The Game Awards 2026",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/back-4-blood-2-announced-game-awards",
-   "score": 0,
-   "sources": 1,
-   "summary": "Turtle Rock has announced Back 4 Blood 2 at The Game Awards 2026.",
-   "title_ar": ""
-  },
   "ign.com/articles/bioshock-remake-devs-consulted-with-original-creator-ken-levine": {
    "at": "2026-12-11T17:45:33.427509+00:00",
    "title": "BioShock Remake Devs Consulted With Original Creator Ken Levine",
@@ -7294,17 +7173,6 @@
    "summary": "Fortnite developer Epic Games has called an Ali-A video referencing a rumored Infinite Token \"misleading\" and confirmed it has been taken down following community outcry.",
    "title_ar": "مطور Fortnite يصف فيديو Ali-A حول Infinite Token بأنه \"مضلل\" ويؤكد إزالته"
   },
-  "ign.com/articles/fromsoftwares-armored-core-prisoners-vigil-gets-2027-release-window": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "FromSoftware's Armored Core Prisoner's Vigil Gets 2027 Release Window",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/fromsoftwares-armored-core-prisoners-vigil-gets-2027-release-window",
-   "score": 0,
-   "sources": 1,
-   "summary": "FromSoftware's next Armored Core game, titled Prisoner's Vigil, is set to release in 2027.",
-   "title_ar": ""
-  },
   "ign.com/articles/game-awards-half-life-3-no-show": {
    "at": "2026-12-11T17:45:33.427509+00:00",
    "title": "Another The Game Awards, Another Half-Life 3 No-Show — but the Most Determined Fans Refuse to Give Up Hope",
@@ -7382,28 +7250,6 @@
    "summary": "Injustice 3 was revealed at The Game Awards with a debut trailer, finally confirming one of the worst-kept secrets in all video games.",
    "title_ar": ""
   },
-  "ign.com/articles/it-takes-another-two-announced-by-hazelight-releasing-in-2028": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "It Takes Another Two Announced by Hazelight, Releasing in 2028",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/it-takes-another-two-announced-by-hazelight-releasing-in-2028",
-   "score": 0,
-   "sources": 1,
-   "summary": "A sequel to It Takes Two, titled It Takes Another Two, has been announced.",
-   "title_ar": ""
-  },
-  "ign.com/articles/keanu-reeves-reprises-role-as-johnny-silverhand-in-first-trailer-for-cyberpunk-night-city-stories": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Keanu Reeves Reprises Role as Johnny Silverhand in First Trailer for Cyberpunk: Night City Stories",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/keanu-reeves-reprises-role-as-johnny-silverhand-in-first-trailer-for-cyberpunk-night-city-stories",
-   "score": 0,
-   "sources": 1,
-   "summary": "Keanu Reeves took the stage at The Game Awards 2026 to confirm that he will reprise his role in the Cyberpunk 2077 anthology show, Night City Stories.",
-   "title_ar": ""
-  },
   "ign.com/articles/ken-levines-judas-gets-brand-new-gameplay-trailer-releasing-in-2027": {
    "at": "2026-12-11T06:00:43.944846+00:00",
    "title": "Ken Levine's Judas Gets Brand New Gameplay Trailer, Releasing in 2027",
@@ -7435,17 +7281,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Letitia Wright revealed that multiple action scenes were cut from Avengers: Doomsday as the film continues to come under fire from poor reviews and angry fans.",
-   "title_ar": ""
-  },
-  "ign.com/articles/lost-order-is-a-new-rpg-from-final-fantasy-tactics-director-heres-what-we-know-exclusive": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Lost Order Is a New RPG From Final Fantasy Tactics Director, Here's What We Know (EXCLUSIVE)",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/lost-order-is-a-new-rpg-from-final-fantasy-tactics-director-heres-what-we-know-exclusive",
-   "score": 0,
-   "sources": 1,
-   "summary": "Yasumi Matsuno and Akihiko Yoshida teamed up with Cygames for a turn-based RPG that harkens back to their work on Final Fantasy.",
    "title_ar": ""
   },
   "ign.com/articles/mark-meer-hasnt-finished-mass-effect-trilogy": {
@@ -7668,17 +7503,6 @@
    "summary": "South Park is ditching the \"South America\" title change and returning for a ten-episode Season 30 in 2027.",
    "title_ar": ""
   },
-  "ign.com/articles/spyro-a-realm-beyond-is-coming-april-2027-new-trailer-shows-off-the-open-world-adventure": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Spyro: A Realm Beyond Is Coming April 2027, New Trailer Shows Off the Open-World Adventure",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/spyro-a-realm-beyond-is-coming-april-2027-new-trailer-shows-off-the-open-world-adventure",
-   "score": 0,
-   "sources": 1,
-   "summary": "Developer Toys for Bob is coming out with Spyro's first original adventure in nearly 20 years, going open world with an emphasis on freeform exploration.",
-   "title_ar": ""
-  },
   "ign.com/articles/star-wars-knights-of-the-old-republic-remake-officially-revealed-with-new-trailer": {
    "at": "2026-12-11T06:00:43.944846+00:00",
    "title": "Star Wars: Knights of the Old Republic Remake Officially Revealed With New Trailer",
@@ -7899,17 +7723,6 @@
    "summary": "In the five years since Vampire Survivors came out, developer Poncle has released an almost constant flow of new content for it.",
    "title_ar": "التحديث الأخير للعبة Vampire Survivors هو توسعة تعاونية قادمة مع Terraria ومن المقرر إطلاقها في أوائل عام 2027"
   },
-  "ign.com/articles/warrants-a-ready-or-not-story-a-single-player-spinoff-of-ready-or-not-announced": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Warrants: A Ready or Not Story, a Single-Player Spinoff of Ready or Not, Announced",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/warrants-a-ready-or-not-story-a-single-player-spinoff-of-ready-or-not-announced",
-   "score": 0,
-   "sources": 1,
-   "summary": "Developer FreeRange Games and publisher VOID Interactive have announced Warrants: A Ready or Not Story, a tactical single-player first-person shooter/thriller spinoff of the popular tactical…",
-   "title_ar": ""
-  },
   "ign.com/articles/we-saw-all-the-rumours-bioshock-memento-moris-trailer-deliberately-wants-to-confuse-you": {
    "at": "2026-12-11T17:45:33.427509+00:00",
    "title": "‘We Saw All the Rumours’ – BioShock Memento Mori's Trailer Deliberately Wants to Confuse You",
@@ -7986,17 +7799,6 @@
    "sources": 2,
    "summary": "After the first date of tickets sold out in just two days, the Clair Obscur: Expedition 33 concert added a second for July 28, 2028.",
    "title_ar": "الإعلان عن موعد جديد لحفل Clair Obscur The Grand Finale"
-  },
-  "insider-gaming.com/dawnfire-action-adventure-rpg-reveal-game-awards": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Dawnfire, a New Action-Adventure RPG, Revealed During The Game Awards",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/dawnfire-action-adventure-rpg-reveal-game-awards/",
-   "score": 0,
-   "sources": 1,
-   "summary": "ProbablyMonsters and Games From Beyond have revealed Dawnfire, a new action-adventure RPG, during The Game Awards showcase.",
-   "title_ar": ""
   },
   "insider-gaming.com/details-the-lord-of-the-rings-legolas": {
    "at": "2026-12-11T15:45:28.279761+00:00",
@@ -8084,17 +7886,6 @@
    "score": 0,
    "sources": 1,
    "summary": "A date has been given for when fans can expect to see the first glimpse of Divinity gameplay, with over an hour planned for the reveal.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/game-of-the-year-game-awards-revealed": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Grand Theft Auto 6 Wins Game of the Year at The Game Awards",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/game-of-the-year-game-awards-revealed/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Game of the Year category at this year's iteration of The Game Awards was absolutely stacked, but there could only be one winner.",
    "title_ar": ""
   },
   "insider-gaming.com/halo-studios-and-methodical-games-make-major-leadership-changes": {
@@ -8383,17 +8174,6 @@
    "summary": "Truly no limit to Marvel's depravity",
    "title_ar": ""
   },
-  "kotaku.com/capcom-finally-stopped-holding-out-and-revealed-the-next-ace-attorney-game-2001007409": {
-   "at": "2026-12-11T04:30:39.753639+00:00",
-   "title": "Capcom Finally Stopped Holding Out And Revealed The Next Ace Attorney Game",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/capcom-finally-stopped-holding-out-and-revealed-the-next-ace-attorney-game-2001007409",
-   "score": 0,
-   "sources": 1,
-   "summary": "Take that",
-   "title_ar": ""
-  },
   "kotaku.com/clair-obscur-expedition-33-sequel-dlc-game-awards-concert-teaser-2001007939": {
    "at": "2026-12-11T21:45:29.090622+00:00",
    "title": "Clair Obscur: Expedition 33 Fan Just Discovered Something Wild Hidden In A New Teaser",
@@ -8612,17 +8392,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Slow down, scooter brother!!",
-   "title_ar": ""
-  },
-  "kotaku.com/here-are-all-of-the-2026-game-award-winners-and-losers-2001007151": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Here Are All Of The 2026 Game Award Winners (And Losers)",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/here-are-all-of-the-2026-game-award-winners-and-losers-2001007151",
-   "score": 0,
-   "sources": 1,
-   "summary": "Did GTA 6 sweep the show?",
    "title_ar": ""
   },
   "kotaku.com/heres-what-lady-gaga-looked-like-in-mocap-for-her-big-witcher-4-reveal-2001007953": {
@@ -9406,17 +9175,6 @@
    "summary": "Vroom!",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/12/capcom-announces-ace-attorney-next-chapter-for-switch-2": {
-   "at": "2026-12-11T04:30:39.753639+00:00",
-   "title": "Capcom Announces Ace Attorney: Next Chapter For Switch 2",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/capcom-announces-ace-attorney-next-chapter-for-switch-2",
-   "score": 0,
-   "sources": 1,
-   "summary": "\"A long awaited return\".",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice": {
    "at": "2026-12-18T02:12:28.493200+00:00",
    "title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice",
@@ -9536,17 +9294,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Fixes, fixes, and more fixes.",
-   "title_ar": ""
-  },
-  "nintendolife.com/news/2026/12/injustice-3-brings-dc-superhero-battles-to-switch-2-next-april": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Injustice 3 Brings DC Superhero Battles To Switch 2 Next April",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/injustice-3-brings-dc-superhero-battles-to-switch-2-next-april",
-   "score": 0,
-   "sources": 1,
-   "summary": "The leaks were real. : Mortal Kombat developer NetherRealm Studios announced last year it was shifting focus from MK1 to its \"next project\".",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/injustice-3-character-roster-revealed": {
@@ -9802,17 +9549,6 @@
    "summary": "But the approach is to make it a \"believable myth\" in canon.",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-revitalises-classic-rpg-for-switch-2": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Star Wars: Knights Of The Old Republic Remake Revitalises Classic RPG For Switch 2",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-revitalises-classic-rpg-for-switch-2",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Force is strong with this one.",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/temu-leon-resident-evil-fans-are-up-in-arms-over-requiems-new-protagonist": {
    "at": "2026-12-11T13:15:31.046732+00:00",
    "title": "\"Temu Leon\" - Resident Evil Fans Are Up In Arms Over Requiem's New Protagonist",
@@ -9833,17 +9569,6 @@
    "score": 0,
    "sources": 1,
    "summary": "An amiibo figure is also on the way.",
-   "title_ar": ""
-  },
-  "nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6": {
-   "at": "2026-12-11T04:30:39.753639+00:00",
-   "title": "The Game Awards GOTY For 2026 Is Grand Theft Auto 6",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nintendo also picked up multiple awards.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027": {
@@ -10130,17 +9855,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Good news evil residents, we're going back to Arklay Mansion.",
-   "title_ar": ""
-  },
-  "pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027": {
-   "at": "2026-12-11T04:30:39.753639+00:00",
-   "title": "Resident Evil: Veronica is coming fall 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
-   "score": 0,
-   "sources": 1,
-   "summary": "One of the weirder Resis is finally getting some love.",
    "title_ar": ""
   },
   "pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release": {
@@ -10517,17 +10231,6 @@
    "summary": "Divine blessing.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/batman-superman-go-to-war-one-more-time-in-injustice-3-on-ps5": {
-   "at": "2026-12-11T04:30:39.753639+00:00",
-   "title": "Batman, Superman Go to War One More Time in Injustice 3 on PS5",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/batman-superman-go-to-war-one-more-time-in-injustice-3-on-ps5",
-   "score": 0,
-   "sources": 1,
-   "summary": "DCKO.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/crossfire-looks-like-a-stupidly-good-single-player-shooter-coming-to-ps5-in-2027": {
    "at": "2026-12-11T17:45:33.427509+00:00",
    "title": "Crossfire Looks Like a Stupidly Good Single Player Shooter, Coming to PS5 in 2027",
@@ -10581,17 +10284,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Also coming to Fortnite.",
-   "title_ar": ""
-  },
-  "pushsquare.com/news/2026/12/final-fantasy-7s-tifa-waterkicks-street-fighter-6-on-26th-january": {
-   "at": "2026-12-11T04:30:39.753639+00:00",
-   "title": "Final Fantasy 7's Tifa Waterkicks Street Fighter 6 on 26th January",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/final-fantasy-7s-tifa-waterkicks-street-fighter-6-on-26th-january",
-   "score": 0,
-   "sources": 1,
-   "summary": "Breakin' the limit.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/first-hollow-knight-silksong-dlc-sea-of-sorrow-out-now-on-ps5": {
@@ -10825,17 +10517,6 @@
    "summary": "Don't Force it.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-returns-as-a-multiplatform-game-in-new-trailer": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Star Wars: Knights of the Old Republic Remake Returns as a Multiplatform Game in New Trailer",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-returns-as-a-multiplatform-game-in-new-trailer",
-   "score": 0,
-   "sources": 1,
-   "summary": "Now we have the official trailer.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/stranger-than-heaven-demo-punches-onto-ps5-progress-carries-to-next-months-full-release": {
    "at": "2026-12-17T14:40:34.638053+00:00",
    "title": "Stranger Than Heaven Demo Punches onto PS5, Progress Carries to Next Month's Full Release",
@@ -10846,17 +10527,6 @@
    "sources": 1,
    "summary": "A slice of Heaven.",
    "title_ar": ""
-  },
-  "pushsquare.com/news/2026/12/take-that-ace-attorney-is-getting-its-first-brand-new-game-in-a-decade": {
-   "at": "2026-12-11T04:30:39.753639+00:00",
-   "title": "Take That! Ace Attorney Is Getting Its First Brand New Game in a Decade",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.pushsquare.com/news/2026/12/take-that-ace-attorney-is-getting-its-first-brand-new-game-in-a-decade",
-   "score": 6,
-   "sources": 3,
-   "summary": "Ace Attorney: Next Chapter announced.",
-   "title_ar": "خذ هذا! سلسلة Ace Attorney تحصل على أول لعبة جديدة كلياً منذ عقد من الزمن"
   },
   "pushsquare.com/news/2026/12/the-fan-reaction-to-tales-of-the-abyss-reprise-has-been-absolutely-brutal": {
    "at": "2026-12-11T18:15:32.272341+00:00",
@@ -10878,17 +10548,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Learn more on World Simpsons Day.",
-   "title_ar": ""
-  },
-  "pushsquare.com/news/2026/12/the-witcher-4-welcomes-geralt-back-in-stunning-new-look-shocks-with-lady-gaga-reveal": {
-   "at": "2026-12-11T04:30:39.753639+00:00",
-   "title": "The Witcher 4 Welcomes Geralt Back in Stunning New Look, Shocks with Lady Gaga Reveal",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/the-witcher-4-welcomes-geralt-back-in-stunning-new-look-shocks-with-lady-gaga-reveal",
-   "score": 0,
-   "sources": 1,
-   "summary": "Iorveth, too.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series": {
@@ -13124,17 +12783,6 @@
    "summary": "Nearly 60 announcements were made during the show: here's all of them",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Judas, the next game from BioShock creator Ken Levine, has returned with a trailer",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The story-driven FPS is described by Levine as \"narrative Lego\" and is coming in 2027",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game": {
    "at": "2026-12-14T17:15:32.269312+00:00",
    "title": "Larian sets Divinity gameplay reveal, says it ‘makes Baldur’s Gate 3 look like a linear game’",
@@ -13201,17 +12849,6 @@
    "summary": "2026's Selected Titles included Out Run, Streets of Rage and Nights",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "Star Wars Knights of the Old Republic Remake trailer confirms 2027 release, Xbox Game Pass on day one",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Saber Interactive's remake stars Jennifer Hale, Alix Wilton Regan and Ben Starr",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo": {
    "at": "2026-12-11T12:00:44.317655+00:00",
    "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 console, Collector’s Edition and amiibo",
@@ -13221,17 +12858,6 @@
    "score": 0,
    "sources": 1,
    "summary": "FromSoftware's multiplayer game is released in March 2027",
-   "title_ar": ""
-  },
-  "videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards": {
-   "at": "2026-12-11T04:15:33.012257+00:00",
-   "title": "The Game Awards 2026: Complete list of winners as GTA 6 wins Game of the Year and 7 more awards",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Here's everyone who took home a prize at The Game Awards",
    "title_ar": ""
   },
   "videogameschronicle.com/news/three-more-snes-games-arrive-on-switch-online-including-one-japanese-game-getting-its-first-western-release": {
@@ -13338,7 +12964,7 @@
   "AI": "2026-12-18T02:12:28.493200+00:00",
   "Anime": "2026-12-18T00:45:35.058010+00:00",
   "Games": "2026-12-18T01:30:53.177356+00:00",
-  "Tech": "2026-12-18T04:15:31.223778+00:00"
+  "Tech": "2026-12-18T04:30:43.051552+00:00"
  },
  "digest_day": "2026-12-17",
  "weekly_day": "2026-12-11"
