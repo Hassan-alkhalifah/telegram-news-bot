@@ -1948,17 +1948,6 @@
    "summary": "Heavily Armed High School Girls anime revealed its main trailer, visual, six voice cast members, opening song and an April 2027 release date.",
    "title_ar": ""
   },
-  "animecorner.me/honkai-star-rail-version-4-8-traveler-from-the-film-reel-launches-on-december-23": {
-   "at": "2026-12-11T13:30:39.714388+00:00",
-   "title": "Honkai: Star Rail Version 4.8 \"Traveler from the Film Reel\" Launches on December 23",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/honkai-star-rail-version-4-8-traveler-from-the-film-reel-launches-on-december-23/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Honkai: Star Rail Version 4.8, \"Traveler from the Film Reel,\" will officially launch on…",
-   "title_ar": ""
-  },
   "animecorner.me/love-live-nijigasaki-high-school-idol-club-final-chapter-movie-reveals-main-trailer": {
    "at": "2026-12-15T13:45:31.532033+00:00",
    "title": "Love Live! Nijigasaki High School Idol Club Final Chapter Movie Reveals Main Trailer",
@@ -2034,17 +2023,6 @@
    "score": 0,
    "sources": 1,
    "summary": "ATLUS revealed a new teaser for Persona 6 during The Game Awards 2026, giving…",
-   "title_ar": ""
-  },
-  "animecorner.me/resident-evil-announces-animated-anthology-by-mappa-wit-studio-orange-and-six-other-studios-for-2027": {
-   "at": "2026-12-11T13:30:39.714388+00:00",
-   "title": "Resident Evil Announces Animated Anthology by MAPPA, WIT STUDIO, Orange and Six Other Studios for 2027",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/resident-evil-announces-animated-anthology-by-mappa-wit-studio-orange-and-six-other-studios-for-2027/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Resident Evil Fragments, a new nine-episode animated anthology, was announced by studios including MAPPA, WIT STUDIO, Orange, and six others.",
    "title_ar": ""
   },
   "animecorner.me/sakamoto-days-creator-draws-ichigo-deku-asta-and-yuji-for-new-shonen-jump-battle-manga-award": {
@@ -5710,6 +5688,17 @@
    "summary": "Milestone has announced Monster Jam Mania for PlayStation 5, Xbox Series, Switch 2, Switch, and …",
    "title_ar": ""
   },
+  "gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million": {
+   "at": "2026-12-18T13:30:43.338686+00:00",
+   "title": "Persona 3 Reload shipments and digital sales top four million",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million",
+   "score": 3,
+   "sources": 2,
+   "summary": "Total shipments and digital sales for Persona 3 Reload have surpassed four million units worldwide, …",
+   "title_ar": "شحنات ומبيعات Persona 3 Reload الرقمية تتجاوز 4 ملايين"
+  },
   "gematsu.com/2026/12/pragmata-sales-top-three-million": {
    "at": "2026-12-16T02:45:33.002028+00:00",
    "title": "PRAGMATA sales top three million",
@@ -8559,6 +8548,17 @@
    "summary": "Vroom!",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold": {
+   "at": "2026-12-18T13:30:43.338686+00:00",
+   "title": "Atlus Confirms Persona 3 Reload Has Now Surpassed 4 Million Units Sold",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold",
+   "score": 0,
+   "sources": 1,
+   "summary": "Another win for the series.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice": {
    "at": "2026-12-18T02:12:28.493200+00:00",
    "title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice",
@@ -9514,6 +9514,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Divine blessing.",
+   "title_ar": ""
+  },
+  "pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content": {
+   "at": "2026-12-18T13:30:43.338686+00:00",
+   "title": "CD Projekt Red Has an Entire Team Dedicated to Witcher 4 Side Content",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/cd-projekt-red-has-an-entire-team-dedicated-to-witcher-4-side-content",
+   "score": 0,
+   "sources": 1,
+   "summary": "As it focuses on more natural exploration.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/crossfire-looks-like-a-stupidly-good-single-player-shooter-coming-to-ps5-in-2027": {
@@ -12193,7 +12204,7 @@
  "topic_last_posted": {
   "AI": "2026-12-18T10:15:37.111724+00:00",
   "Anime": "2026-12-18T11:15:35.658985+00:00",
-  "Games": "2026-12-18T11:45:52.500187+00:00",
+  "Games": "2026-12-18T13:30:43.338686+00:00",
   "Tech": "2026-12-18T13:15:36.195506+00:00"
  },
  "digest_day": "2026-12-17",
