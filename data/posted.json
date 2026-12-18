@@ -6887,6 +6887,17 @@
    "summary": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
    "title_ar": ""
   },
+  "ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up": {
+   "at": "2026-12-18T19:15:37.473906+00:00",
+   "title": "Epic Games Pulls Palworld From Its Store and Cancels Fortnite Collab Because 'We Messed Something Up'",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/epic-games-pulls-palworld-from-its-store-and-cancels-fortnite-collab-because-we-messed-something-up",
+   "score": 0,
+   "sources": 1,
+   "summary": "Epic Games has pulled Palworld from its store and canceled a Fortnite collaboration after it \"messed something up.\"",
+   "title_ar": ""
+  },
   "ign.com/articles/ex-bungie-creative-lead-returns-to-halo-under-activisions-methodical-games": {
    "at": "2026-12-16T20:15:32.104174+00:00",
    "title": "Ex-Bungie Creative Lead Returns to Halo Under Activision's Methodical Games",
@@ -7062,6 +7073,17 @@
    "sources": 1,
    "summary": "Microsoft has admitted its AI moderation tools incorrectly banned Xbox users for unlocking a profanity-riddled GTA 6 achievement after trolls hunted public profiles to report.",
    "title_ar": "مايكروسوفت تصدر بياناً بعد حظر الذكاء الاصطناعي الخاطئ لمستخدمي Xbox بسبب إنجاز في لعبة GTA 6 يتضمن ألفاظاً نابية"
+  },
+  "ign.com/articles/new-sony-patent-suggests-ps6-may-go-even-harder-on-ray-tracing": {
+   "at": "2026-12-18T19:15:37.473906+00:00",
+   "title": "New Sony Patent Suggests PS6 May Go Even Harder on Ray Tracing",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/new-sony-patent-suggests-ps6-may-go-even-harder-on-ray-tracing",
+   "score": 0,
+   "sources": 1,
+   "summary": "Sony hasn't announced the PS6 yet, but it is in development, and a stream of new patents appear to suggest some of the features that could be coming to this next-gen system.",
+   "title_ar": ""
   },
   "ign.com/articles/new-york-game-awards-2027-nominees-revealed-alongside-three-new-categories": {
    "at": "2026-12-16T01:30:38.737771+00:00",
@@ -10957,6 +10979,17 @@
    "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse.",
    "title_ar": ""
   },
+  "the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks": {
+   "at": "2026-12-18T19:15:37.473906+00:00",
+   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack…",
+   "title_ar": "Microsoft تقدم موعد نهائي للتشفير الآمن ضد الكم إلى نهاية عام 2027 مشيرة إلى مخاطر الذكاء الاصطناعي"
+  },
   "the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china": {
    "at": "2026-12-18T12:00:51.458480+00:00",
    "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
@@ -12389,7 +12422,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-18T16:01:13.793226+00:00",
+  "AI": "2026-12-18T19:15:37.473906+00:00",
   "Anime": "2026-12-18T16:30:45.999228+00:00",
   "Games": "2026-12-18T18:45:41.098975+00:00",
   "Tech": "2026-12-18T19:00:54.699021+00:00"
