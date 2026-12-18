@@ -4907,6 +4907,28 @@
    "summary": "There's an induction cooktop that automatically detects boiling.",
    "title_ar": "سامسونج تكشف عن بعض الأجهزة المنزلية الذكية قبل معرض CES"
   },
+  "engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers": {
+   "at": "2026-12-18T00:30:38.049850+00:00",
+   "title": "NYC passes bill limiting Amazon's control over delivery drivers",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The company says the new law will raise prices and force it to serve customers from outside the city.",
+   "title_ar": ""
+  },
+  "engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says": {
+   "at": "2026-12-18T00:30:38.049850+00:00",
+   "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Parents told the company in 2023 they were worried about the effect AI could have on their kids.",
+   "title_ar": ""
+  },
   "eurogamer.net/007-first-light-5-million-copies-sold": {
    "at": "2026-12-12T11:15:32.511433+00:00",
    "title": "007 First Light tops 5 million sales",
@@ -14433,6 +14455,17 @@
    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
    "title_ar": "جوجل تتخلى عن خطة إجبار المدارس على السماح بملخصات الذكاء الاصطناعي في محرك البحث"
   },
+  "theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon": {
+   "at": "2026-12-18T00:30:38.049850+00:00",
+   "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+   "score": 3,
+   "sources": 2,
+   "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other…",
+   "title_ar": "مدينة نيويورك تمرر قانون حماية التوصيل الذي سيهدف للحد من توصيلات الأطراف الثالثة لشركة Amazon"
+  },
   "theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": {
    "at": "2026-12-12T17:30:44.293266+00:00",
    "title": "OpenAI’s new water and power numbers are missing the big picture",
@@ -15593,7 +15626,7 @@
   "AI": "2026-12-18T00:16:01.234487+00:00",
   "Anime": "2026-12-17T23:15:41.823875+00:00",
   "Games": "2026-12-18T00:00:51.342786+00:00",
-  "Tech": "2026-12-17T23:45:30.915752+00:00"
+  "Tech": "2026-12-18T00:30:38.049850+00:00"
  },
  "digest_day": "2026-12-17",
  "weekly_day": "2026-12-11"
