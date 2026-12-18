@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out": {
-   "at": "2026-12-11T00:01:03.476556+00:00",
-   "title": "YouTube rolls out new app icons on Android and iPhone, including classic favorites",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/",
-   "score": 1,
-   "sources": 1,
-   "summary": "YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up. more…",
-   "title_ar": "يوتيوب يطلق أيقونات تطبيق جديدة على أندرويد وآيفون، بما في ذلك التصاميم الكلاسيكية المفضلة"
-  },
   "9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel": {
    "at": "2026-12-11T17:45:33.427509+00:00",
    "title": "Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U]",
@@ -517,17 +506,6 @@
    "sources": 1,
    "summary": "Apple TV subscribers can now stream the first two episodes of “ TIMBERLAKE ,” a four-part documentary by Fisher Stevens ( Succession ) that explores Justin Timberlake’s rise to stardom and the…",
    "title_ar": "عرض المسلسل الوثائقي المكون من 4 أجزاء TIMBERLAKE لأول مرة على Apple TV"
-  },
-  "9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature": {
-   "at": "2026-12-11T00:01:03.476556+00:00",
-   "title": "HomeView 27.3 adds fresh evidence of a major security feature",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Prolific leaker pdfu notes that with HomeView Software 27.3, released earlier today, Apple has continued to lay the groundwork for the device to double as a HomeKit security camera.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/10/homeview-27-3-adds-support-for-new-languages-and-regional-variants": {
    "at": "2026-12-11T01:30:45.306381+00:00",
@@ -11089,17 +11067,6 @@
    "summary": "\"A long awaited return\".",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-announced-version-1-1-5": {
-   "at": "2026-12-11T00:01:03.476556+00:00",
-   "title": "Castlevania: Belmont's Curse Update Announced (Version 1.1.5)",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-announced-version-1-1-5",
-   "score": 0,
-   "sources": 1,
-   "summary": "Coming to Switch soon.",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/castlevania-belmonts-curse-update-version-1-1-5-out-now-for-switch": {
    "at": "2026-12-17T13:15:34.717575+00:00",
    "title": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch",
@@ -14169,6 +14136,17 @@
    "summary": "OpenAI warns in a policy paper that people could gradually lose the ability to think and act for themselves as they rely on AI.",
    "title_ar": ""
   },
+  "the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues": {
+   "at": "2026-12-18T00:16:01.234487+00:00",
+   "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information.",
+   "title_ar": "تقرير: تأجيل إطلاق مكبر الصوت الذكي بتصميم الكعكة من OpenAI إلى مارس أو أبريل وسط مشاكل في سلاسل الإمداد"
+  },
   "the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time": {
    "at": "2026-12-17T12:15:42.526342+00:00",
    "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
@@ -15599,17 +15577,6 @@
    "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
    "title_ar": ""
   },
-  "wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china": {
-   "at": "2026-12-11T00:15:31.182050+00:00",
-   "title": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Washington is outraged that advanced AI chips are being smuggled into China.",
-   "title_ar": "فضيحة Nvidia تعطل النقاش حول ضوابط الرقائق الأمريكية على الصين"
-  },
   "wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on": {
    "at": "2026-12-12T10:37:24.864853+00:00",
    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
@@ -15623,7 +15590,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-17T23:30:55.947260+00:00",
+  "AI": "2026-12-18T00:16:01.234487+00:00",
   "Anime": "2026-12-17T23:15:41.823875+00:00",
   "Games": "2026-12-18T00:00:51.342786+00:00",
   "Tech": "2026-12-17T23:45:30.915752+00:00"
