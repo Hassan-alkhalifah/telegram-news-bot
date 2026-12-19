@@ -11386,17 +11386,6 @@
    "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts.",
    "title_ar": ""
   },
-  "the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds": {
-   "at": "2026-12-12T12:30:37.033092+00:00",
-   "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
-   "score": 1,
-   "sources": 1,
-   "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv.",
-   "title_ar": "دراسة تكشف أن OpenAI وGoogle وAnthropic تعتمد على نفس المجموعة الصغيرة من موردي البيانات"
-  },
   "the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat": {
    "at": "2026-12-14T21:30:38.098101+00:00",
    "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
@@ -12310,6 +12299,17 @@
    "summary": "2026 was a record year for crypto hack losses, with a massive 210% increase from 2025.",
    "title_ar": "قراصنة كوريا الشمالية المدعومون من الدولة سرقوا 83% من إجمالي العملات المشفرة المسروقة في عام 2026، أي ما يعادل 7.4 مليار دولار"
   },
+  "tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community": {
+   "at": "2026-12-19T12:30:44.736969+00:00",
+   "title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community",
+   "score": 1,
+   "sources": 1,
+   "summary": "The largest self-storage operator in the U.S. partnered with Microsoft to convert 347 of its sites into tiny data centers.",
+   "title_ar": "شركة تخطط لتحويل 347 موقعاً للتخزين الذاتي إلى مراكز بيانات صغيرة للذكاء الاصطناعي بالشراكة مع Microsoft"
+  },
   "tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium": {
    "at": "2026-12-17T01:45:38.024107+00:00",
    "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others",
@@ -12755,7 +12755,7 @@
   "AI": "2026-12-19T12:15:36.131225+00:00",
   "Anime": "2026-12-19T08:15:33.630625+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
-  "Tech": "2026-12-19T12:00:48.191211+00:00"
+  "Tech": "2026-12-19T12:30:44.736969+00:00"
  },
  "digest_day": "2026-12-18",
  "weekly_day": "2026-12-18"
