@@ -5864,17 +5864,6 @@
    "summary": "Demon Slayer: Kimetsu no Yaiba Mobile – Kengeki will launch for iOS via App Store …",
    "title_ar": ""
   },
-  "gematsu.com/2026/12/digimon-story-time-stranger-expansion-a-heros-eternal-legacy-story-trailer": {
-   "at": "2026-12-12T16:00:42.939436+00:00",
-   "title": "Digimon Story: Time Stranger expansion ‘A Hero’s Eternal Legacy’ – ‘Story’ trailer",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gematsu.com/2026/12/digimon-story-time-stranger-expansion-a-heros-eternal-legacy-story-trailer",
-   "score": 3,
-   "sources": 2,
-   "summary": "Publisher Bandai Namco and developer Media.Vision have released the story trailer for Digimon Story: Time …",
-   "title_ar": "توسعة Digimon Story: Time Stranger بعنوان 'A Hero’s Eternal Legacy' - عرض القصة"
-  },
   "gematsu.com/2026/12/divinity-gameplay-reveal-set-for-pax-east-2027": {
    "at": "2026-12-14T14:45:34.622768+00:00",
    "title": "Divinity gameplay reveal set for PAX East 2027",
@@ -9098,17 +9087,6 @@
    "summary": "Goodbye Boredom.",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released": {
-   "at": "2026-12-12T16:00:42.939436+00:00",
-   "title": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
-   "score": 0,
-   "sources": 1,
-   "summary": "The major expansion arrives in 2027.",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/dragon-quest-monsters-the-withered-world-is-getting-a-free-update-early-next-month": {
    "at": "2026-12-18T03:30:46.135440+00:00",
    "title": "Dragon Quest Monsters: The Withered World Is Getting A Free Update Early Next Month",
@@ -12057,17 +12035,6 @@
    "summary": "Leaked motherboard diagram suggests next-generation Intel Nova Lake desktop processors will natively support DDR5-8000, meaning memory could easily cost more than the flagship SKU.",
    "title_ar": "معالجات Intel Nova Lake تدعم بشكل أصلي ذاكرة DDR5-8000، ولكن مجموعات 32GB تبدأ من 710 دولار"
   },
-  "tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work": {
-   "at": "2026-12-12T15:45:39.041117+00:00",
-   "title": "Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/cpus/intels-next-gen-core-ultra-9-4970k-bfc-cpu-breaks-cover-in-early-geekbench-results-unreleased-bllc-chip-leads-9950x3d2-in-single-threaded-perf-but-trails-in-multi-threaded-work",
-   "score": 1,
-   "sources": 1,
-   "summary": "The launch of Intel's next-gen processors looms large as an unreleased Core Ultra 9 4970K BFC breaks cover in the Geekbench public benchmark database, going head-to-head with AMD's existing Ryzen 9…",
-   "title_ar": "ظهور أول شريحة مخصصة للألعاب من Intel مع ذاكرة تخزين مؤقت ضخمة من المستوى الثالث L3 في نتائج Geekbench المبكرة لتتحدى منافسة AMD بتقنية X3D"
-  },
   "tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech": {
    "at": "2026-12-17T13:30:40.801205+00:00",
    "title": "Leaked Intel Nova Lake ‘die shot’ shows off massive 144 MB game-boosting L3 cache",
@@ -12309,6 +12276,17 @@
    "sources": 1,
    "summary": "Nvidia is seeking to lend servers to data center providers instead of selling them to adopt a new business model and lower the risk of hardware smuggling to China.",
    "title_ar": "تعتزم Nvidia تقاضي 5 دولارات لكل ساعة معالجة رسومية استئجار خوادم الذكاء الاصطناعي لعملائها بدلاً من بيعها للحد من تهريبها إلى الصين"
+  },
+  "tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays": {
+   "at": "2026-12-19T16:00:50.587501+00:00",
+   "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+   "score": 1,
+   "sources": 1,
+   "summary": "Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.",
+   "title_ar": "قواعد Nvidia الجديدة تجبر سحابات الذكاء الاصطناعي على تتبع من يقوم بتأجير وحدات معالجة الرسوميات للذكاء الاصطناعي حقاً"
   },
   "tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement": {
    "at": "2026-12-18T20:15:39.389735+00:00",
@@ -12810,7 +12788,7 @@
   "AI": "2026-12-19T14:30:57.338582+00:00",
   "Anime": "2026-12-19T08:15:33.630625+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
-  "Tech": "2026-12-19T15:45:34.002919+00:00"
+  "Tech": "2026-12-19T16:00:50.587501+00:00"
  },
  "digest_day": "2026-12-18",
  "weekly_day": "2026-12-18"
