@@ -11287,6 +11287,17 @@
    "summary": "OpenAI warns in a policy paper that people could gradually lose the ability to think and act for themselves as they rely on AI.",
    "title_ar": ""
   },
+  "the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track": {
+   "at": "2026-12-19T18:55:47.089443+00:00",
+   "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April.",
+   "title_ar": "عملاء الذكاء الاصطناعي لدى OpenAI يتخذون المزيد من قرارات البحث بينما فقد البشر مسارها"
+  },
   "the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues": {
    "at": "2026-12-18T00:16:01.234487+00:00",
    "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
@@ -12631,7 +12642,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-19T14:30:57.338582+00:00",
+  "AI": "2026-12-19T18:55:47.089443+00:00",
   "Anime": "2026-12-19T17:00:51.486437+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
   "Tech": "2026-12-19T18:30:45.763278+00:00"
