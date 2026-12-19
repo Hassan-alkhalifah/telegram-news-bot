@@ -4060,17 +4060,6 @@
    "summary": "The Samsung Galaxy S26's 12GB of RAM is adequate for most, but there are plenty of good reasons to need more.",
    "title_ar": ""
   },
-  "engadget.com/2338739/nvidia-graphics-card-ti-meaning": {
-   "at": "2026-12-12T23:15:27.706142+00:00",
-   "title": "What 'Ti' means on an NVIDIA graphics card",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/",
-   "score": 1,
-   "sources": 1,
-   "summary": "That small label on NVIDIA's graphics cards says more than you might think.",
-   "title_ar": "ماذا تعني كلمة Ti على بطاقات رسومات NVIDIA"
-  },
   "engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x": {
    "at": "2026-12-13T01:00:46.517632+00:00",
    "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
@@ -4268,6 +4257,17 @@
    "sources": 1,
    "summary": "Drifted off mid-video and woke up to a dead battery?",
    "title_ar": "تطبيقات أندرويد هذه يمكنها إيقاف تشغيل الفيديو عندما تغفو عن طريق الخطأ"
+  },
+  "engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing": {
+   "at": "2026-12-19T23:15:33.700408+00:00",
+   "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Finding your show doesn't have to be a struggle.",
+   "title_ar": "إعدادات لوحة المفاتيح التي يجب استخدامها على جهاز Apple TV 4K للكتابة بشكل أسرع"
   },
   "engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do": {
    "at": "2026-12-14T19:45:33.029666+00:00",
@@ -12601,7 +12601,7 @@
   "AI": "2026-12-19T18:55:47.089443+00:00",
   "Anime": "2026-12-19T17:00:51.486437+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
-  "Tech": "2026-12-19T22:15:36.312667+00:00"
+  "Tech": "2026-12-19T23:15:33.700408+00:00"
  },
  "digest_day": "2026-12-19",
  "weekly_day": "2026-12-18"
