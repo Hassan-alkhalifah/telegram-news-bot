@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon": {
-   "at": "2026-12-12T16:45:40.187084+00:00",
-   "title": "Samsung gears up to bring bigger batteries to Galaxy phones following silicon carbon upgrade",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Samsung sounds like it is preparing battery upgrades for future Galaxy smartphones according to new leaks. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/13/google-pixel-vacation-mode": {
    "at": "2026-12-13T14:00:46.041568+00:00",
    "title": "How I’m setting up my Google Pixel to unplug for a week",
@@ -473,17 +462,6 @@
    "sources": 1,
    "summary": "If you’re like me and bought an iPhone Duo, you’re likely a bit disappointed by the options on the market to prop it up on a table.",
    "title_ar": "إليك كيف أحل مشكلة حامل iPhone Duo دون أي زيادة في الحجم"
-  },
-  "9to5mac.com/2026/12/12/matic-home-robot-spring-2027": {
-   "at": "2026-12-12T16:45:40.187084+00:00",
-   "title": "Matic made the iPhone of robot vacuums, and now it’s giving us a look at what’s next",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Matic already made what I consider the iPhone of robot vacuum and mop combos .",
-   "title_ar": "Matic صنعت آيفون المكانس الروبوتية، وهي تمنحنا الآن لمحة عما سيأتي لاحقاً"
   },
   "9to5mac.com/2026/12/12/paypal-pay-later-apple-pay": {
    "at": "2026-12-12T17:15:30.505145+00:00",
@@ -1925,6 +1903,17 @@
    "sources": 1,
    "summary": "Aniplex officially revealed Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki, the anime franchise's first original smartphone game releasing in Spring 2027.",
    "title_ar": ""
+  },
+  "animecorner.me/demon-slayer-gets-new-galaxy-edition-trading-card-collection-featuring-holographic-and-one-of-a-kind-cards-by-epoch": {
+   "at": "2026-12-19T17:00:51.486437+00:00",
+   "title": "Demon Slayer Gets New Galaxy Edition Trading Card Collection Featuring Holographic and One-of-a-Kind Cards by EPOCH",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://animecorner.me/demon-slayer-gets-new-galaxy-edition-trading-card-collection-featuring-holographic-and-one-of-a-kind-cards-by-epoch/",
+   "score": 1,
+   "sources": 1,
+   "summary": "EPOCH is expanding its Demon Slayer: Kimetsu no Yaiba collectible trading card lineup with…",
+   "title_ar": "Demon Slayer تحصل على مجموعة بطاقات تداول جديدة بإصدار Galaxy تضم بطاقات هولوغرافية وفريدة من نوعها من شركة EPOCH"
   },
   "animecorner.me/girl-meets-rock-anime-reveals-teaser-trailer-main-cast": {
    "at": "2026-12-19T04:15:40.663971+00:00",
@@ -4114,17 +4103,6 @@
    "sources": 1,
    "summary": "The gyroscope lets your iPhone detect whether it's being held in portrait or landscape mode, but it does a lot more than just rotate YouTube videos.",
    "title_ar": "يحتوي هاتف iPhone الخاص بك على جيروسكوب مدمج - إليك الغرض منه"
-  },
-  "engadget.com/2337936/android-text-messages-check-marks-symbols-explained": {
-   "at": "2026-12-12T17:00:44.189912+00:00",
-   "title": "What the check marks and symbols next to your Android text message mean",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2337936/android-text-messages-check-marks-symbols-explained/",
-   "score": 1,
-   "sources": 1,
-   "summary": "If you've ever wondered why some Android text messages show check marks and others don't, here's what those symbols mean and what makes them appear.",
-   "title_ar": "ماذا تعني العلامات والرموز بجوار رسائل نصية Android الخاصة بك"
   },
   "engadget.com/2337968/apple-watch-readiness-feature-explained": {
    "at": "2026-12-12T19:30:40.900687+00:00",
@@ -12753,7 +12731,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-19T14:30:57.338582+00:00",
-  "Anime": "2026-12-19T08:15:33.630625+00:00",
+  "Anime": "2026-12-19T17:00:51.486437+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
   "Tech": "2026-12-19T16:45:35.676913+00:00"
  },
