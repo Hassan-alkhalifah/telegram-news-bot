@@ -12156,17 +12156,6 @@
    "summary": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
    "title_ar": "مطور شجاع يُصدر نسخة من Microsoft Word 1.0 تعمل بالكامل على مُظلِّل وحدة معالجة الرسوميات GPU"
   },
-  "tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled": {
-   "at": "2026-12-12T16:30:36.337490+00:00",
-   "title": "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled",
-   "score": 1,
-   "sources": 1,
-   "summary": "Microsoft has admitted that the Windows preview update KB5132057 has distorted Task Manager's CPU speed reporting.",
-   "title_ar": "مايكروسوفت تقر بأن مدير المهام (Task Manager) قد يعرض سرعات معالجة خاطئة بعد تحديث ويندوز لشهر نوفمبر"
-  },
   "tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor": {
    "at": "2026-12-15T11:30:37.018941+00:00",
    "title": "China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs",
