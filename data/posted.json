@@ -2476,17 +2476,6 @@
    "summary": "Miharu Hanai, Anji Iwata, Kujira, Rikako Aikawa, Ken Narita join cast",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706": {
-   "at": "2026-12-12T10:00:46.459970+00:00",
-   "title": "The Unwanted Undead Adventurer TV Anime's 2nd Season Debuts in April 2027",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
-   "score": 0,
-   "sources": 1,
-   "summary": "Visual, recap video unveiled",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730": {
    "at": "2026-12-13T07:15:28.778077+00:00",
    "title": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut",
@@ -11342,6 +11331,17 @@
    "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images.",
    "title_ar": ""
   },
+  "the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory": {
+   "at": "2026-12-19T10:00:47.104129+00:00",
+   "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card.",
+   "title_ar": "نموذج Muse Glimmer 1.5 من Meta يعمل محلياً على بطاقة رسومية واحدة بذاكرة 24 جيجابايت"
+  },
   "the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting": {
    "at": "2026-12-18T11:15:35.658985+00:00",
    "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
@@ -12807,7 +12807,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-19T09:00:48.568561+00:00",
+  "AI": "2026-12-19T10:00:47.104129+00:00",
   "Anime": "2026-12-19T08:15:33.630625+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
   "Tech": "2026-12-19T04:31:04.427416+00:00"
