@@ -9846,6 +9846,17 @@
    "summary": "\"It's literally the role written for him.\"",
    "title_ar": "مخرج لعبة The Witcher 4 شعر بالحزن لعدم ظهور Iorveth في The Witcher 3، وأعاده للجزء القادم لأنه \"يناسب اللحظة\""
   },
+  "pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday": {
+   "at": "2026-12-19T11:15:31.679772+00:00",
+   "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Toss your friends in Vampire Party.",
+   "title_ar": ""
+  },
   "pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment": {
    "at": "2026-12-16T15:45:38.894972+00:00",
    "title": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
@@ -12134,6 +12145,17 @@
    "summary": "Kamil Skowron’s open-source VRAMShare lets Nvidia and AMD Radeon GPUs in one Linux PC share VRAM directly, skipping system RAM.",
    "title_ar": "برنامج مفتوح المصدر من مطور يتيح لبطاقات Nvidia و AMD الرسومية مشاركة الذاكرة العشوائية للرسومات (VRAM) مباشرة في حاسوب واحد"
   },
+  "tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps": {
+   "at": "2026-12-19T11:15:31.679772+00:00",
+   "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
+   "score": 1,
+   "sources": 1,
+   "summary": "A free GitHub tool gets Nvidia GeForce laptop GPUs stuck at 210 MHz boosting again by working around false power readings.",
+   "title_ar": "أداة مجانية مفتوحة المصدر تعيد إحياء حواسيب Nvidia المخصصة للألعاب العالقة عند تردد 210 ميجاهرتز مع قراءات طاقة خيالية تبلغ 752 واط"
+  },
   "tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order": {
    "at": "2026-12-16T12:45:43.062233+00:00",
    "title": "Nvidia may not be restarting RTX 3070 Ti production after all",
@@ -12788,7 +12810,7 @@
   "AI": "2026-12-19T10:00:47.104129+00:00",
   "Anime": "2026-12-19T08:15:33.630625+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
-  "Tech": "2026-12-19T04:31:04.427416+00:00"
+  "Tech": "2026-12-19T11:15:31.679772+00:00"
  },
  "digest_day": "2026-12-18",
  "weekly_day": "2026-12-18"
