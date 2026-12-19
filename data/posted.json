@@ -4302,6 +4302,17 @@
    "summary": "An older speaker can still be useful, even if it isn't getting the latest feature updates.",
    "title_ar": "لا تتخلص من جهاز Amazon Echo القديم الخاص بك، وافعل هذا بدلاً من ذلك"
   },
+  "engadget.com/2345269/android-apps-stop-video-playback-sleep": {
+   "at": "2026-12-19T19:00:47.492061+00:00",
+   "title": "These Android apps can stop video playback when you accidentally fall asleep",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2345269/android-apps-stop-video-playback-sleep/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Drifted off mid-video and woke up to a dead battery?",
+   "title_ar": "تطبيقات أندرويد هذه يمكنها إيقاف تشغيل الفيديو عندما تغفو عن طريق الخطأ"
+  },
   "engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do": {
    "at": "2026-12-14T19:45:33.029666+00:00",
    "title": "ChatGPT can now use your computer while you tell it what to do",
@@ -4884,17 +4895,6 @@
    "sources": 1,
    "summary": "The reveal of Armored Core Prisoner's Vigil at The Game Awards 2026 last Friday was one of the show's biggest surprises.",
    "title_ar": "لعبة Armored Core 6 Fires of Rubicon تضاعف أعداد لاعبيها على Steam أربع مرات إثر الكشف عن Prisoner's Vigil"
-  },
-  "eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51": {
-   "at": "2026-12-12T19:00:44.528858+00:00",
-   "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
-   "score": 3,
-   "sources": 2,
-   "summary": "Eighteen members of the Cyberpunk 2077 modding community now have their names in the game's credits after CD Projekt Red recognised the people who built the tools and documentation that modders rely…",
-   "title_ar": "التحديث 2.51 لـ Cyberpunk 2077 يضيف أسماء 18 مطور تعديلات إلى طاقم العمل في اللعبة"
   },
   "eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai": {
    "at": "2026-12-15T11:30:37.018941+00:00",
@@ -9527,17 +9527,6 @@
    "summary": "Tainted Grail: A King Foretold comes out next year.",
    "title_ar": ""
   },
-  "pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game": {
-   "at": "2026-12-12T19:00:44.528858+00:00",
-   "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A classy gesture.",
-   "title_ar": ""
-  },
   "pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical": {
    "at": "2026-12-14T16:45:31.076581+00:00",
    "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
@@ -12645,7 +12634,7 @@
   "AI": "2026-12-19T18:55:47.089443+00:00",
   "Anime": "2026-12-19T17:00:51.486437+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
-  "Tech": "2026-12-19T18:30:45.763278+00:00"
+  "Tech": "2026-12-19T19:00:47.492061+00:00"
  },
  "digest_day": "2026-12-19",
  "weekly_day": "2026-12-18"
