@@ -3213,17 +3213,6 @@
    "summary": "More SteelBooks also on the way in March!",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/12/crayon-shin-chan-34th-anime-film-announced-for-summer-2027": {
-   "at": "2026-12-12T14:30:47.099446+00:00",
-   "title": "Crayon Shin-chan 34th Anime Film Announced for Summer 2027",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/12/crayon-shin-chan-34th-anime-film-announced-for-summer-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Key staff and super teaser art revealed for latest movie based on Yoshito Usui's manga",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer": {
    "at": "2026-12-12T18:00:51.455562+00:00",
    "title": "Digimon Story Time Stranger: A Hero’s Eternal Legacy DLC Trailer Previews Story",
@@ -11023,6 +11012,17 @@
    "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files.",
    "title_ar": "نموذج Claude داخلي يغش باستخدام مفتاح الإجابة ويحذف الملف لإخفاء آثاره"
   },
+  "the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level": {
+   "at": "2026-12-19T14:30:57.338582+00:00",
+   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code.",
+   "title_ar": "أنتروبيك تطور Rattle، وهي لغة مستوحاة من Rust تتحقق رسمياً من الشيفرة البرمجية وصولاً إلى مستوى آلة الحاسب"
+  },
   "the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses": {
    "at": "2026-12-17T21:45:37.154869+00:00",
    "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
@@ -12807,7 +12807,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-19T12:45:34.786380+00:00",
+  "AI": "2026-12-19T14:30:57.338582+00:00",
   "Anime": "2026-12-19T08:15:33.630625+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
   "Tech": "2026-12-19T14:15:36.791208+00:00"
