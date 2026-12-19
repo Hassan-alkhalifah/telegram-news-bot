@@ -1772,6 +1772,17 @@
    "summary": "Grok Build now gives its AI coding agents their own virtual Macs to build and test iPhone apps.",
    "title_ar": "Grok Build أصبح بإمكانه تشغيل Xcode على جهاز Mac افتراضي"
   },
+  "9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data": {
+   "at": "2026-12-19T20:31:03.979758+00:00",
+   "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Welcome to Indie App Spotlight .",
+   "title_ar": "تسليط الضوء على التطبيقات المستقلة: تطبيق Health Stats يمنحك ملخصاً نهاية العام لبيانات Apple Health"
+  },
   "9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code": {
    "at": "2026-12-19T18:00:48.496186+00:00",
    "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
@@ -4048,17 +4059,6 @@
    "sources": 1,
    "summary": "The Samsung Galaxy S26's 12GB of RAM is adequate for most, but there are plenty of good reasons to need more.",
    "title_ar": ""
-  },
-  "engadget.com/2338151/windows-god-mode-how-to-access-from-desktop": {
-   "at": "2026-12-12T20:30:39.966939+00:00",
-   "title": "Windows has a hidden \"God Mode\" you can access from your desktop",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2338151/windows-god-mode-how-to-access-from-desktop/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The Windows Settings app and Control Panel have always felt at odds, but there's a way to get the most useful settings in one place.",
-   "title_ar": "يحتوي نظام Windows على \"وضع المطور\" (God Mode) خفي يمكنك الوصول إليه من سطح المكتب"
   },
   "engadget.com/2338306/how-iphone-works-with-carplay-track-parking": {
    "at": "2026-12-12T20:45:27.054374+00:00",
@@ -12612,7 +12612,7 @@
   "AI": "2026-12-19T18:55:47.089443+00:00",
   "Anime": "2026-12-19T17:00:51.486437+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
-  "Tech": "2026-12-19T19:00:47.492061+00:00"
+  "Tech": "2026-12-19T20:31:03.979758+00:00"
  },
  "digest_day": "2026-12-19",
  "weekly_day": "2026-12-18"
