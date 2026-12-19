@@ -1750,6 +1750,17 @@
    "summary": "Following WhatsApp’s gradual adoption of Liquid Glass across several elements of its interface, the app is now working on a revamped message composer.",
    "title_ar": "WhatsApp تختبر تصميماً جديداً ومرحباً به لشريط المحادثة على نظام iOS"
   },
+  "9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device": {
+   "at": "2026-12-19T22:15:36.312667+00:00",
+   "title": "Apple says its Siri team is building the ‘next generation of agents’",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone.",
+   "title_ar": "Apple تقول إن فريق Siri الخاص بها يبني \"الجيل القادم من الوكلاء\""
+  },
   "9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps": {
    "at": "2026-12-19T17:15:32.251054+00:00",
    "title": "Grok Build can now run Xcode on a virtual Mac",
@@ -6216,17 +6227,6 @@
    "summary": "Xbox has expanded its partnership with Skydance to develop a Halo feature film and a …",
    "title_ar": ""
   },
-  "gsmarena.com/android_autos_new_redesign_is_available_in_a_limited_beta-news-75894.php": {
-   "at": "2026-12-12T22:15:29.305973+00:00",
-   "title": "Android Auto's new redesign is available in a limited beta",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/android_autos_new_redesign_is_available_in_a_limited_beta-news-75894.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Back in May this year, Google showed a teaser for a major UI overhaul of Android Auto, dubbed by some Cielo (although we can't say for sure that name will officially stick).",
-   "title_ar": ""
-  },
   "gsmarena.com/apple_delays_controversial_alwayson_ai_features_for_its_newest_watches-news-75910.php": {
    "at": "2026-12-15T07:45:45.047218+00:00",
    "title": "Apple delays controversial always-on AI features for its newest watches",
@@ -7864,17 +7864,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Vampire Survivors developer poncle has surprised its fans with the release of a brand-new party game, aptly named Vampire Party.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal": {
-   "at": "2026-12-12T22:15:29.305973+00:00",
-   "title": "Witcher 4 Passes 1 Million Wishlists After Lady Gaga Reveal",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Witcher 4 has more than one million wishlists, CD Projekt Red revealed.",
    "title_ar": ""
   },
   "insider-gaming.com/xbox-issues-statement-on-ai-mods-banning-accounts-over-gta-6-achievement": {
@@ -12590,7 +12579,7 @@
   "AI": "2026-12-19T18:55:47.089443+00:00",
   "Anime": "2026-12-19T17:00:51.486437+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
-  "Tech": "2026-12-19T21:30:51.805222+00:00"
+  "Tech": "2026-12-19T22:15:36.312667+00:00"
  },
  "digest_day": "2026-12-19",
  "weekly_day": "2026-12-18"
