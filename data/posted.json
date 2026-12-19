@@ -11111,6 +11111,17 @@
    "summary": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster.",
    "title_ar": "تحديث DeepSeek لنسخة V4.1-Flash-1214 يسرع الوكلاء باستدعاءات الأدوات المتوازية والتحكم الموسع بالحاسوب"
   },
+  "the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race": {
+   "at": "2026-12-19T12:45:34.786380+00:00",
+   "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure.",
+   "title_ar": "باحثون سابقون يتهمون OpenAI و Anthropic بثني معايير الأمان لمجاراة سباق الذكاء الاصطناعي"
+  },
   "the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden": {
    "at": "2026-12-16T19:15:37.265601+00:00",
    "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
@@ -12752,7 +12763,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-19T12:15:36.131225+00:00",
+  "AI": "2026-12-19T12:45:34.786380+00:00",
   "Anime": "2026-12-19T08:15:33.630625+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
   "Tech": "2026-12-19T12:30:44.736969+00:00"
