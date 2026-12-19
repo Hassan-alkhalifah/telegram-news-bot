@@ -1794,6 +1794,17 @@
    "summary": "Grok Build now gives its AI coding agents their own virtual Macs to build and test iPhone apps.",
    "title_ar": "Grok Build أصبح بإمكانه تشغيل Xcode على جهاز Mac افتراضي"
   },
+  "9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code": {
+   "at": "2026-12-19T18:00:48.496186+00:00",
+   "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Perplexity launched its own AI coding agent this week.",
+   "title_ar": ""
+  },
   "animecorner.me/%f0%9f%94%b4live-jump-festa-2027-all-announcements-and-highlights": {
    "at": "2026-12-19T02:45:38.135130+00:00",
    "title": "🔴LIVE Jump Festa 2027: All Announcements and Highlights",
@@ -12680,6 +12691,6 @@
   "Games": "2026-12-19T02:30:42.737225+00:00",
   "Tech": "2026-12-19T17:45:32.724588+00:00"
  },
- "digest_day": "2026-12-18",
+ "digest_day": "2026-12-19",
  "weekly_day": "2026-12-18"
 }
