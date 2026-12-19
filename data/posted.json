@@ -463,17 +463,6 @@
    "summary": "If you’re like me and bought an iPhone Duo, you’re likely a bit disappointed by the options on the market to prop it up on a table.",
    "title_ar": "إليك كيف أحل مشكلة حامل iPhone Duo دون أي زيادة في الحجم"
   },
-  "9to5mac.com/2026/12/12/paypal-pay-later-apple-pay": {
-   "at": "2026-12-12T17:15:30.505145+00:00",
-   "title": "Apple Pay gets another way to buy now and pay later",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple Pay is gaining another buy now, pay later option for iPhone and iPad users in the US. more…",
-   "title_ar": "Apple Pay يحصل على طريقة أخرى للشراء لاحقاً والدفع على دفعات"
-  },
   "9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year": {
    "at": "2026-12-13T16:30:36.560009+00:00",
    "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
@@ -1793,6 +1782,17 @@
    "sources": 1,
    "summary": "Following WhatsApp’s gradual adoption of Liquid Glass across several elements of its interface, the app is now working on a revamped message composer.",
    "title_ar": "WhatsApp تختبر تصميماً جديداً ومرحباً به لشريط المحادثة على نظام iOS"
+  },
+  "9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps": {
+   "at": "2026-12-19T17:15:32.251054+00:00",
+   "title": "Grok Build can now run Xcode on a virtual Mac",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Grok Build now gives its AI coding agents their own virtual Macs to build and test iPhone apps.",
+   "title_ar": "Grok Build أصبح بإمكانه تشغيل Xcode على جهاز Mac افتراضي"
   },
   "animecorner.me/%f0%9f%94%b4live-jump-festa-2027-all-announcements-and-highlights": {
    "at": "2026-12-19T02:45:38.135130+00:00",
@@ -6678,17 +6678,6 @@
    "summary": "Motorola recently confirmed that it will unveil a new wide foldable, expected to be called the Razr Flex 27, on January 6 during CES 2027.",
    "title_ar": ""
   },
-  "gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php": {
-   "at": "2026-12-12T17:15:30.505145+00:00",
-   "title": "Motorola's next earbuds have built-in cameras, here's what they look like",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/motorolas_next_earbuds_have_builtin_cameras_heres_what_they_look_like-news-75890.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Motorola introduced the Moto Buds Loop, its first open-ear earbuds, back in April 2025.",
-   "title_ar": ""
-  },
   "gsmarena.com/new_batch_of_motorola_razr_flex_27_renders_and_specs_leaves_few_question_marks-news-75936.php": {
    "at": "2026-12-16T19:30:41.306859+00:00",
    "title": "New batch of Motorola Razr Flex 27 renders and specs leaves few question marks",
@@ -10231,17 +10220,6 @@
    "summary": "No graphics options available.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/until-dawn-2-looks-like-an-absolutely-essential-ps5-exclusive-in-new-gameplay": {
-   "at": "2026-12-12T17:15:30.505145+00:00",
-   "title": "Until Dawn 2 Looks Like an Absolutely Essential PS5 Exclusive in New Gameplay",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-looks-like-an-absolutely-essential-ps5-exclusive-in-new-gameplay",
-   "score": 0,
-   "sources": 1,
-   "summary": "Teen slasher script seems spot on.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks": {
    "at": "2026-12-17T18:00:51.672676+00:00",
    "title": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
@@ -12733,7 +12711,7 @@
   "AI": "2026-12-19T14:30:57.338582+00:00",
   "Anime": "2026-12-19T17:00:51.486437+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
-  "Tech": "2026-12-19T16:45:35.676913+00:00"
+  "Tech": "2026-12-19T17:15:32.251054+00:00"
  },
  "digest_day": "2026-12-18",
  "weekly_day": "2026-12-18"
