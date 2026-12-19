@@ -4082,17 +4082,6 @@
    "summary": "The Samsung Galaxy S26's 12GB of RAM is adequate for most, but there are plenty of good reasons to need more.",
    "title_ar": ""
   },
-  "engadget.com/2337925/youtube-subscriptions-not-showing-up-in-feed-try-this": {
-   "at": "2026-12-12T18:30:38.049803+00:00",
-   "title": "Try this If your YouTube subscriptions aren't showing up In your feed",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2337925/youtube-subscriptions-not-showing-up-in-feed-try-this/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Missing uploads from channels you follow on YouTube?",
-   "title_ar": "جرب هذه الطريقة إذا كانت اشتراكات YouTube لا تظهر في خلاصتك"
-  },
   "engadget.com/2337968/apple-watch-readiness-feature-explained": {
    "at": "2026-12-12T19:30:40.900687+00:00",
    "title": "Don't misread your Apple Watch's readiness score. Here's what it means",
@@ -4257,6 +4246,17 @@
    "sources": 1,
    "summary": "Windows.old is likely the culprit.",
    "title_ar": "مجلد واحد متبقي قد يستهلك جيجابايتات بعد تحديث Windows 11"
+  },
+  "engadget.com/2339685/phone-photos-reveal-location-through-metadata": {
+   "at": "2026-12-19T18:30:45.763278+00:00",
+   "title": "How your phone's photos reveal your location through metadata",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Your coordinates are embedded into your photos, but you can wipe them clean.",
+   "title_ar": "كيف تكشف صور هاتفك عن موقعك من خلال البيانات الوصفية"
   },
   "engadget.com/2340121/starlink-internet-common-issues": {
    "at": "2026-12-15T01:00:47.927320+00:00",
@@ -12656,7 +12656,7 @@
   "AI": "2026-12-19T14:30:57.338582+00:00",
   "Anime": "2026-12-19T17:00:51.486437+00:00",
   "Games": "2026-12-19T02:30:42.737225+00:00",
-  "Tech": "2026-12-19T17:45:32.724588+00:00"
+  "Tech": "2026-12-19T18:30:45.763278+00:00"
  },
  "digest_day": "2026-12-19",
  "weekly_day": "2026-12-18"
