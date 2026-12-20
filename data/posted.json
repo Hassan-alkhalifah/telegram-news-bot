@@ -3290,17 +3290,6 @@
    "summary": "More SteelBooks also on the way in March!",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/13/ramen-akaneko-season-2-anime-adds-two-new-cast-members": {
-   "at": "2026-12-13T13:00:43.942731+00:00",
-   "title": "Ramen Akaneko Season 2 Anime Adds Two New Cast Members",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/13/ramen-akaneko-season-2-anime-adds-two-new-cast-members",
-   "score": 0,
-   "sources": 1,
-   "summary": "Adaptation based on manga by Angyaman broadcasts beginning on January 10",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/13/the-worlds-finest-assassin-gets-reincarnated-in-another-world-as-an-aristocrat-season-2-anime-tarte-battle-edition-trailer": {
    "at": "2026-12-13T13:15:27.642024+00:00",
    "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2 Anime Reveals Tarte Battle Edition Trailer",
@@ -4146,6 +4135,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Natsuki Hanae also joins the cast as Rokuro Kashiwaya",
+   "title_ar": ""
+  },
+  "crunchyroll.com/news/latest/2026/12/20/aoashi-season-2-part-2-anime-april-2027": {
+   "at": "2026-12-20T13:00:52.100796+00:00",
+   "title": "Aoashi Season 2 Part 2 Anime Broadcasts in April 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/20/aoashi-season-2-part-2-anime-april-2027",
+   "score": 0,
+   "sources": 1,
+   "summary": "Crunchyroll streams adaptation based on soccer sports manga",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/20/bleach-spin-off-dont-bleach-my-fist-manga-adaptation-spring-2027": {
@@ -12332,6 +12332,17 @@
    "summary": "Anna's Archive might have been mortally wounded by the latest in a string of legal actions against it.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter": {
+   "at": "2026-12-20T13:00:52.100796+00:00",
+   "title": "AMD runs DeepSeek’s 763-billion-parameter V4.1 Flash AI model on a single 192GB Ryzen chip",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+   "score": 2,
+   "sources": 1,
+   "summary": "AMD says a 192GB Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at up to 32 tokens per second with its lookup table on an SSD.",
+   "title_ar": "AMD تشغل نموذج الذكاء الاصطناعي DeepSeek V4.1 Flash ذي الـ 763 مليار معامل على شريحة Ryzen واحدة سعة 192 جيجابايت"
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor": {
    "at": "2026-12-15T11:30:37.018941+00:00",
    "title": "China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs",
@@ -12909,7 +12920,7 @@
   "AI": "2026-12-20T11:45:43.232885+00:00",
   "Anime": "2026-12-20T07:15:47.619228+00:00",
   "Games": "2026-12-20T01:00:46.992871+00:00",
-  "Tech": "2026-12-20T09:15:41.804501+00:00"
+  "Tech": "2026-12-20T13:00:52.100796+00:00"
  },
  "digest_day": "2026-12-19",
  "weekly_day": "2026-12-18"
