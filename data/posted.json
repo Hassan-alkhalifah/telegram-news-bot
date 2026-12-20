@@ -4060,17 +4060,6 @@
    "summary": "The Samsung Galaxy S26's 12GB of RAM is adequate for most, but there are plenty of good reasons to need more.",
    "title_ar": ""
   },
-  "engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x": {
-   "at": "2026-12-13T01:00:46.517632+00:00",
-   "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
-   "title_ar": "أي وحدة معالجة رسومية من NVIDIA هي الأقرب لـ Xbox Series X؟ الإجابة ليست بهذه البساطة"
-  },
   "engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update": {
    "at": "2026-12-13T14:30:38.077639+00:00",
    "title": "You can give your iPad an iPhone Duo-like experience with this update",
@@ -10088,6 +10077,17 @@
    "summary": "\"Think about why publishers keep bringing their major titles\".",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled": {
+   "at": "2026-12-20T01:00:46.992871+00:00",
+   "title": "Sony Preparing 'Enhanced Shopping Experience' in 2027 as Many Pre-Orders Get Cancelled",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.pushsquare.com/news/2026/12/sony-preparing-enhanced-shopping-experience-in-2027-as-many-pre-orders-get-cancelled",
+   "score": 2,
+   "sources": 1,
+   "summary": "Laufey's Collector's Box and FlexStrike among them.",
+   "title_ar": "سوني تحضر لـ \"تجربة تسوق محسنة\" في عام 2027 مع إلغاء العديد من الطلبات المسبقة"
+  },
   "pushsquare.com/news/2026/12/sonys-live-action-zelda-movie-to-get-first-trailer-before-xmas": {
    "at": "2026-12-18T15:01:12.782313+00:00",
    "title": "Sony's Live Action Zelda Movie to Get First Trailer Before Xmas",
@@ -12633,7 +12633,7 @@
  "topic_last_posted": {
   "AI": "2026-12-19T18:55:47.089443+00:00",
   "Anime": "2026-12-19T17:00:51.486437+00:00",
-  "Games": "2026-12-20T00:30:46.827175+00:00",
+  "Games": "2026-12-20T01:00:46.992871+00:00",
   "Tech": "2026-12-19T23:15:33.700408+00:00"
  },
  "digest_day": "2026-12-19",
