@@ -419,17 +419,6 @@
    "summary": "The phone looks visually similar to the Pixel 10a, but it features a processor upgrade and a surprising change to the camera ring. more…",
    "title_ar": "متجر إلكترونيات أسترالي قد يكون سرب هاتِف Pixel 11a للتو"
   },
-  "9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year": {
-   "at": "2026-12-13T16:30:36.560009+00:00",
-   "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple last redesigned the Apple Watch in 2024 with the Apple Watch Series 10, introducing the new thinner design language we have today.",
-   "title_ar": "تقرير: شركة Apple تخطط لعدة تصميمات جديدة لـ Apple Watch وإعادة تفكير شاملة في نظام watchOS بحلول عام 2027"
-  },
   "9to5mac.com/2026/12/14/apple-announces-new-fitness-program-for-glp-1-users-and-more": {
    "at": "2026-12-14T19:30:41.578820+00:00",
    "title": "Apple announces new Fitness+ program for GLP-1 users and more",
@@ -4389,6 +4378,17 @@
    "sources": 1,
    "summary": "AI seal locks personal AI data in a hardware vault.",
    "title_ar": "ميزة الخصوصية هذه في Android 17 تحمي نشاط الذكاء الاصطناعي الخاص بك، ولكن لمستخدمين محددين فقط"
+  },
+  "engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed": {
+   "at": "2026-12-20T16:30:43.190779+00:00",
+   "title": "A Samsung One UI 9 issue that broke Android Auto has been fixed",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Some Samsung Galaxy phone owners are having issues with Android Auto.",
+   "title_ar": "تم إصلاح مشكلة في واجهة Samsung One UI 9 كانت تؤدي إلى تعطل Android Auto"
   },
   "engadget.com/2345205/why-ios-27-take-up-so-much-storage-how-clear-space": {
    "at": "2026-12-19T14:45:11.966297+00:00",
@@ -12843,7 +12843,7 @@
   "AI": "2026-12-20T16:15:38.781296+00:00",
   "Anime": "2026-12-20T15:30:44.397741+00:00",
   "Games": "2026-12-20T13:45:38.320511+00:00",
-  "Tech": "2026-12-20T16:00:47.909821+00:00"
+  "Tech": "2026-12-20T16:30:43.190779+00:00"
  },
  "digest_day": "2026-12-19",
  "weekly_day": "2026-12-18"
