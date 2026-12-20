@@ -4258,28 +4258,6 @@
    "summary": "The Samsung Galaxy S26's 12GB of RAM is adequate for most, but there are plenty of good reasons to need more.",
    "title_ar": ""
   },
-  "engadget.com/2338784/samsung-galaxy-phone-water-drop-icon-meaning": {
-   "at": "2026-12-13T16:45:31.303875+00:00",
-   "title": "What the small water drop icon means on your Samsung Galaxy phone",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2338784/samsung-galaxy-phone-water-drop-icon-meaning/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Here's how to fix the problem.",
-   "title_ar": "ماذا تعني أيقونة قطرة الماء الصغيرة على هاتف Samsung Galaxy الخاص بك"
-  },
-  "engadget.com/2338787/common-mistake-filling-iphone-storage": {
-   "at": "2026-12-13T16:37:54.809236+00:00",
-   "title": "The common mistake that's filling your iPhone's storage (and how to fix it)",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2338787/common-mistake-filling-iphone-storage/",
-   "score": 1,
-   "sources": 1,
-   "summary": "There are some obvious storage hogs on any iPhone, like photos and apps, but you might be forgetting one major source of storage-related headaches.",
-   "title_ar": "الخطأ الشائع الذي يملأ مساحة تخزين هاتف iPhone الخاص بك (وكيفية إصلاحه)"
-  },
   "engadget.com/2338810/android-device-n-icon-meaning-explained": {
    "at": "2026-12-13T18:00:51.342694+00:00",
    "title": "What the little 'N' icon means on your Android device",
@@ -11364,6 +11342,17 @@
    "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse.",
    "title_ar": ""
   },
+  "the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense": {
+   "at": "2026-12-20T16:45:33.675351+00:00",
+   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists.",
+   "title_ar": "الرئيس التنفيذي لشركة Microsoft ساتيا ناديلا يحذر من أن الذكاء الاصطناعي يخدم مخترقي الأنظمة ويحث المختبرات على إعطاء الأولوية للدفاع"
+  },
   "the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks": {
    "at": "2026-12-18T19:15:37.473906+00:00",
    "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
@@ -12840,7 +12829,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-20T16:15:38.781296+00:00",
+  "AI": "2026-12-20T16:45:33.675351+00:00",
   "Anime": "2026-12-20T15:30:44.397741+00:00",
   "Games": "2026-12-20T13:45:38.320511+00:00",
   "Tech": "2026-12-20T16:30:43.190779+00:00"
