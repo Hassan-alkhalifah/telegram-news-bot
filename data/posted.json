@@ -8746,17 +8746,6 @@
    "summary": "Xbox Labs' debut venture isn't exactly exciting, but is almost definitely AI-assisted",
    "title_ar": "قسم الذكاء الاصطناعي التجريبي في Xbox يكشف عن مشروعه الكبير الأول... وهو ببساطة تطبيق Xbox PC أسرع"
   },
-  "myanimelist.net/news/75052059?_location=rss": {
-   "at": "2026-12-13T15:45:28.465052+00:00",
-   "title": "'Zeikin de Katta Hon' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75052059?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "Production company NBCUniversal Entertainment Japan opened an official website for the Zeikin de Katta Hon (Books Bought with Tax) television anime on Monday, revealing the main cast, staff, teaser…",
-   "title_ar": ""
-  },
   "myanimelist.net/news/75054200?_location=rss": {
    "at": "2026-12-14T03:45:36.938346+00:00",
    "title": "Funk-Rock Band BRADIO Announces Hiatus Following 2027 Activities",
@@ -11441,17 +11430,6 @@
    "summary": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules.",
    "title_ar": ""
   },
-  "the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch": {
-   "at": "2026-12-13T15:45:28.465052+00:00",
-   "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality.",
-   "title_ar": "نظام Nanolize من Nvidia يستخدم وكلاء الذكاء الاصطناعي لإعادة بناء الأكواد البرمجية الضخمة من الصفر"
-  },
   "the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics": {
    "at": "2026-12-20T11:45:43.232885+00:00",
    "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
@@ -12266,6 +12244,17 @@
    "summary": "Raspberry Pi says it will close its flagship store in Cambridge before the year is out.",
    "title_ar": "Raspberry Pi تؤكد أنها ستغلق متجرها الرئيسي في كامبريدج"
   },
+  "tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1": {
+   "at": "2026-12-20T15:45:44.633334+00:00",
+   "title": "Intel-backed open-source AV2 encoder is now available for testing",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
+   "score": 1,
+   "sources": 1,
+   "summary": "SVT-AV2 released, potential adopters can now evaluate AV2 encoder for viability.",
+   "title_ar": "مشفّر AV2 مفتوح المصدر المدعوم من Intel متاح الآن للاختبار"
+  },
   "tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation": {
    "at": "2026-12-17T15:00:46.474605+00:00",
    "title": "‘World’s largest open library’ goes offline unexpectedly, servers hit by mystery enforcement action",
@@ -12865,7 +12854,7 @@
   "AI": "2026-12-20T14:15:36.101949+00:00",
   "Anime": "2026-12-20T15:30:44.397741+00:00",
   "Games": "2026-12-20T13:45:38.320511+00:00",
-  "Tech": "2026-12-20T15:30:44.397741+00:00"
+  "Tech": "2026-12-20T15:45:44.633334+00:00"
  },
  "digest_day": "2026-12-19",
  "weekly_day": "2026-12-18"
