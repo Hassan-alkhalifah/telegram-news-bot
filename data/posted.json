@@ -4434,6 +4434,17 @@
    "summary": "Finding your show doesn't have to be a struggle.",
    "title_ar": "إعدادات لوحة المفاتيح التي يجب استخدامها على جهاز Apple TV 4K للكتابة بشكل أسرع"
   },
+  "engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list": {
+   "at": "2026-12-20T20:36:49.197856+00:00",
+   "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+   "score": 1,
+   "sources": 1,
+   "summary": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases.",
+   "title_ar": "نظام iOS من Apple لن يقوم بالتصحيح التلقائي لبعض الكلمات والعبارات نيابة عنك - إليك السبب"
+  },
   "engadget.com/2345390/set-up-automatic-apple-tv-software-updates": {
    "at": "2026-12-20T14:01:04.828658+00:00",
    "title": "You can easily set your Apple TV to automatically update",
@@ -12898,7 +12909,7 @@
   "AI": "2026-12-20T17:30:40.467145+00:00",
   "Anime": "2026-12-20T15:30:44.397741+00:00",
   "Games": "2026-12-20T20:15:39.145562+00:00",
-  "Tech": "2026-12-20T19:28:15.669376+00:00"
+  "Tech": "2026-12-20T20:36:49.197856+00:00"
  },
  "digest_day": "2026-12-20",
  "weekly_day": "2026-12-18"
