@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/13/google-pixel-vacation-mode": {
-   "at": "2026-12-13T14:00:46.041568+00:00",
-   "title": "How I’m setting up my Google Pixel to unplug for a week",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/13/google-pixel-vacation-mode/",
-   "score": 1,
-   "sources": 1,
-   "summary": "By the time you’re reading this, I’m off to disconnect from the web for a week.",
-   "title_ar": "كيف أُعد هاتف Google Pixel الخاص بي للانفصال عن العالم لمدة أسبوع"
-  },
   "9to5google.com/2026/12/14/a-renewed-512gb-galaxy-s26-ultra-is-a-steal-at-just-879": {
    "at": "2026-12-14T09:30:54.321598+00:00",
    "title": "A renewed 512GB Galaxy S26 Ultra is a steal at just $879",
@@ -4521,6 +4510,17 @@
    "sources": 1,
    "summary": "Finding your show doesn't have to be a struggle.",
    "title_ar": "إعدادات لوحة المفاتيح التي يجب استخدامها على جهاز Apple TV 4K للكتابة بشكل أسرع"
+  },
+  "engadget.com/2345390/set-up-automatic-apple-tv-software-updates": {
+   "at": "2026-12-20T14:01:04.828658+00:00",
+   "title": "You can easily set your Apple TV to automatically update",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2345390/set-up-automatic-apple-tv-software-updates/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple's streaming box gets a new version of tvOS every year with some smaller patches in between.",
+   "title_ar": "يمكنك بسهولة ضبط جهاز Apple TV الخاص بك ليتم تحديثه تلقائياً"
   },
   "engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do": {
    "at": "2026-12-14T19:45:33.029666+00:00",
@@ -12909,7 +12909,7 @@
   "AI": "2026-12-20T11:45:43.232885+00:00",
   "Anime": "2026-12-20T13:15:33.989275+00:00",
   "Games": "2026-12-20T13:45:38.320511+00:00",
-  "Tech": "2026-12-20T13:00:52.100796+00:00"
+  "Tech": "2026-12-20T14:01:04.828658+00:00"
  },
  "digest_day": "2026-12-19",
  "weekly_day": "2026-12-18"
