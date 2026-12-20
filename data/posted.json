@@ -7767,6 +7767,17 @@
    "summary": "Bungie revealed Marathon Free Starter Edition, arriving in March with the Evolved update to give players an accessible, free entry point.",
    "title_ar": ""
   },
+  "insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4": {
+   "at": "2026-12-20T22:01:03.519559+00:00",
+   "title": "Lady Gaga Won’t Sing in The Witcher 4, Director Confirms",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://insider-gaming.com/cd-projekt-red-lady-gaga-wont-sing-the-witcher-4/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Lady Gaga will not sing in The Witcher 4, director Sebastian Kalemba stated in a recent interview.",
+   "title_ar": "المخرج يؤكد أن Lady Gaga لن تغني في لعبة The Witcher 4"
+  },
   "insider-gaming.com/clair-obscur-the-grand-finale-concert-gets-another-date": {
    "at": "2026-12-17T18:45:29.194004+00:00",
    "title": "Clair Obscur The Grand Finale Concert Gets Another Date",
@@ -10418,17 +10429,6 @@
    "summary": "\"PS5 is doing very well\".",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones": {
-   "at": "2026-12-13T22:00:47.373484+00:00",
-   "title": "Next year, Apple could launch smart glasses and so many iPhones",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-   "title_ar": "في العام القادم، قد تطلق Apple نظارات ذكية والكثير من هواتف iPhone"
-  },
   "techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update": {
    "at": "2026-12-14T19:45:33.029666+00:00",
    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
@@ -11033,6 +11033,17 @@
    "sources": 1,
    "summary": "NYC passed a separate ban on December 12.",
    "title_ar": "حق حقبة Kathy Hochul يبدو خبراً جيداً لحظر تسعير المراقبة في NYC"
+  },
+  "techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film": {
+   "at": "2026-12-20T22:01:03.519559+00:00",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "score": 1,
+   "sources": 1,
+   "summary": "\"If it replaces human creativity, then there's a problem.\"",
+   "title_ar": "مخرج فيلم Dune يؤكد: لا يوجد ذكاء اصطناعي في الفيلم"
   },
   "techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails": {
    "at": "2026-12-20T17:30:40.467145+00:00",
@@ -12917,9 +12928,9 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-20T17:30:40.467145+00:00",
+  "AI": "2026-12-20T22:01:03.519559+00:00",
   "Anime": "2026-12-20T15:30:44.397741+00:00",
-  "Games": "2026-12-20T20:45:33.989223+00:00",
+  "Games": "2026-12-20T22:01:03.519559+00:00",
   "Tech": "2026-12-20T21:45:36.769827+00:00"
  },
  "digest_day": "2026-12-20",
