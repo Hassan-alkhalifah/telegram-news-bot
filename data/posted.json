@@ -4324,17 +4324,6 @@
    "summary": "A small change in iPadOS 27.2 brings iPhone Duo-style multitasking to your iPad.",
    "title_ar": "يمكنك منح جهاز iPad تجربة شبيهة بـ iPhone Duo مع هذا التحديث"
   },
-  "engadget.com/2338767/change-samsung-camera-settings-for-better-photos": {
-   "at": "2026-12-13T14:15:29.836757+00:00",
-   "title": "Change these 5 Samsung camera settings to get better quality photos",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2338767/change-samsung-camera-settings-for-better-photos/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Samsung smartphones take decent photos by default, but there are several settings you can tweak to get even more out of the camera hardware.",
-   "title_ar": "قم بتغيير إعدادات كاميرا سامسونج الـ 5 هذه للحصول على صور بجودة أفضل"
-  },
   "engadget.com/2338784/samsung-galaxy-phone-water-drop-icon-meaning": {
    "at": "2026-12-13T16:45:31.303875+00:00",
    "title": "What the small water drop icon means on your Samsung Galaxy phone",
@@ -10110,17 +10099,6 @@
    "summary": "Epic hasn't said what kind of issue, whether technical or administrative, has created the problem.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/007-first-light-is-officially-a-huge-hit-doja-cat-stars-in-ps5-dlc-mission": {
-   "at": "2026-12-13T14:15:29.836757+00:00",
-   "title": "007 First Light Is Officially a Huge Hit, Doja Cat Stars in PS5 DLC Mission",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/007-first-light-is-officially-a-huge-hit-doja-cat-stars-in-ps5-dlc-mission",
-   "score": 0,
-   "sources": 1,
-   "summary": "5 million copies sold.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/007-first-light-sequel-announced-in-development-now": {
    "at": "2026-12-18T14:30:46.998073+00:00",
    "title": "007 First Light Sequel Announced, in Development Now",
@@ -11540,6 +11518,17 @@
    "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS.",
    "title_ar": ""
   },
+  "the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about": {
+   "at": "2026-12-20T14:15:36.101949+00:00",
+   "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+   "score": 1,
+   "sources": 1,
+   "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data.",
+   "title_ar": "OpenAI توضح إمكانات التحسين الذاتي للذكاء الاصطناعي التي حذرت منها Anthropic"
+  },
   "the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding": {
    "at": "2026-12-16T16:30:44.025027+00:00",
    "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
@@ -12906,7 +12895,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-20T11:45:43.232885+00:00",
+  "AI": "2026-12-20T14:15:36.101949+00:00",
   "Anime": "2026-12-20T13:15:33.989275+00:00",
   "Games": "2026-12-20T13:45:38.320511+00:00",
   "Tech": "2026-12-20T14:01:04.828658+00:00"
