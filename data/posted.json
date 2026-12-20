@@ -11320,17 +11320,6 @@
    "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps.",
    "title_ar": ""
   },
-  "the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes": {
-   "at": "2026-12-13T14:45:30.011751+00:00",
-   "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
-   "score": 1,
-   "sources": 1,
-   "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files.",
-   "title_ar": "نموذج GPT-6.3 Astra يتعلّم تشغيل ماسح ميكروفيلم روبوتي خلال 20 دقيقة"
-  },
   "the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation": {
    "at": "2026-12-19T09:00:48.568561+00:00",
    "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
