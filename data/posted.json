@@ -12541,6 +12541,17 @@
    "summary": "Multiple members of the Nvidia board and its general counsel, Tim Teter, have been invited to the U.S.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling": {
+   "at": "2026-12-20T18:15:30.451204+00:00",
+   "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+   "score": 1,
+   "sources": 1,
+   "summary": "Tokyo-based firms Ubitus, Visual Technology, and NHP Solution were added to the export control list, making it difficult, if not impossible, for them to purchase the most powerful Nvidia chips.",
+   "title_ar": "الولايات المتحدة تدرج ثلاث شركات يابانية مدعومة من Nvidia في القائمة السوداء بتهمة تهريب الشرايح وتضيفها إلى قائمة الكيانات"
+  },
   "tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000": {
    "at": "2026-12-18T19:45:34.742188+00:00",
    "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
@@ -12920,7 +12931,7 @@
   "AI": "2026-12-20T17:30:40.467145+00:00",
   "Anime": "2026-12-20T15:30:44.397741+00:00",
   "Games": "2026-12-20T13:45:38.320511+00:00",
-  "Tech": "2026-12-20T18:01:06.649499+00:00"
+  "Tech": "2026-12-20T18:15:30.451204+00:00"
  },
  "digest_day": "2026-12-20",
  "weekly_day": "2026-12-18"
