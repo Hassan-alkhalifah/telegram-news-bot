@@ -3246,17 +3246,6 @@
    "summary": "The guests will discuss Witch on the Holy Night, Fate/strange Fake and more",
    "title_ar": "بث TYPE-MOON Project الخاص لليلة رأس السنة 2026 يعلن عن ضيوف بث 31 ديسمبر"
   },
-  "crunchyroll.com/news/latest/2026/12/13/ultimate-exorcist-kiyoshi-tv-anime-announced": {
-   "at": "2026-12-13T16:00:51.379540+00:00",
-   "title": "Ultimate Exorcist Kiyoshi TV Anime Announced",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/13/ultimate-exorcist-kiyoshi-tv-anime-announced",
-   "score": 0,
-   "sources": 1,
-   "summary": "Official teaser to follow on December 19",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/13/zeikin-de-katta-hon-anime-april-2027-premiere-teaser-trailer-visual": {
    "at": "2026-12-13T18:00:51.342694+00:00",
    "title": "Zeikin de Katta Hon Anime Reveals April 2027 Premiere in Teaser Trailer",
@@ -6941,17 +6930,6 @@
    "sources": 1,
    "summary": "Samsung launched the Galaxy XCover7 back in January 2024, and its successor is now going through certifications.",
    "title_ar": "حصول Samsung Galaxy XCover8 و Galaxy A18 5G على شهادة FCC"
-  },
-  "gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php": {
-   "at": "2026-12-13T16:15:28.524717+00:00",
-   "title": "Samsung is reportedly preparing sleep detection for the Galaxy Buds4 and Buds4 Pro",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Samsung's Galaxy Buds On, its first clip-on earbuds, came with a feature that automatically pauses media once you fall asleep.",
-   "title_ar": "تقارير تفيد بأن Samsung تستعد لإضافة ميزة اكتشاف النوم إلى سماعات Galaxy Buds4 و Buds4 Pro"
   },
   "gsmarena.com/samsung_may_be_putting_its_paid_galaxy_ai_premium_plan_on_hold-news-75920.php": {
    "at": "2026-12-16T01:45:31.477910+00:00",
@@ -11408,6 +11386,17 @@
    "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller.",
    "title_ar": ""
   },
+  "the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai": {
+   "at": "2026-12-20T16:15:38.781296+00:00",
+   "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire.",
+   "title_ar": "تقارير تفيد بأن المقرضين القلقين يغلقون الباب أمام القروض لمدة 5 سنوات لصالح OpenAI"
+  },
   "the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more": {
    "at": "2026-12-18T10:15:37.111724+00:00",
    "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
@@ -12475,17 +12464,6 @@
    "summary": "Multiple members of the Nvidia board and its general counsel, Tim Teter, have been invited to the U.S.",
    "title_ar": ""
   },
-  "tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff": {
-   "at": "2026-12-13T16:00:51.379540+00:00",
-   "title": "Tesla Cybercab rider ‘held hostage by a cat’ during $5-per-ride Miami launch",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/robotics/tesla-cybercab-rider-held-hostage-by-a-cat-during-usd5-per-ride-miami-launch-elon-musk-promises-improvements-are-coming-after-two-minute-standoff",
-   "score": 2,
-   "sources": 1,
-   "summary": "A stalled robotaxi rider declared 'OMG, I'm being held hostage by a cat!' in a video clip that struck Elon Musk's funny bone.",
-   "title_ar": "راكب في Tesla Cybercab يُحتجز كرهينة بواسطة قطة خلال إطلاق الخدمة في ميامي مقابل 5 دولارات للرحلة"
-  },
   "tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000": {
    "at": "2026-12-18T19:45:34.742188+00:00",
    "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
@@ -12862,7 +12840,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-20T14:15:36.101949+00:00",
+  "AI": "2026-12-20T16:15:38.781296+00:00",
   "Anime": "2026-12-20T15:30:44.397741+00:00",
   "Games": "2026-12-20T13:45:38.320511+00:00",
   "Tech": "2026-12-20T16:00:47.909821+00:00"
