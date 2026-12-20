@@ -4313,17 +4313,6 @@
    "summary": "The Guy She Was Interested In Wasn’t a Guy at All, Sekiro: No Defeat and more join Crunchyroll's new anime season",
    "title_ar": "الإعلان عن قائمة مسلسلات أنمي موسم شتاء 2027 على منصة Crunchyroll!"
   },
-  "engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26": {
-   "at": "2026-12-13T22:30:43.273816+00:00",
-   "title": "5 Android phones with more RAM than the Samsung Galaxy S26",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Samsung Galaxy S26's 12GB of RAM is adequate for most, but there are plenty of good reasons to need more.",
-   "title_ar": ""
-  },
   "engadget.com/2338829/useful-food-apps-never-knew-apple-carplay": {
    "at": "2026-12-13T23:15:29.766252+00:00",
    "title": "The useful food apps you probably never knew were available on Apple CarPlay",
@@ -4433,6 +4422,17 @@
    "sources": 1,
    "summary": "An older speaker can still be useful, even if it isn't getting the latest feature updates.",
    "title_ar": "لا تتخلص من جهاز Amazon Echo القديم الخاص بك، وافعل هذا بدلاً من ذلك"
+  },
+  "engadget.com/2345261/tesla-cybertruck-used-market-growth": {
+   "at": "2026-12-20T22:45:35.233556+00:00",
+   "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The controversial Tesla Cybertruck's days may be numbered, but used buyers are snapping them up quicker than any other pickup truck on the market.",
+   "title_ar": "شاحنة Tesla طراز Cybertruck تشهد تراجعاً في الإنتاج ولكنها تحظى بزخم في سوق المستعمل"
   },
   "engadget.com/2345269/android-apps-stop-video-playback-sleep": {
    "at": "2026-12-19T19:00:47.492061+00:00",
@@ -7535,17 +7535,6 @@
    "sources": 1,
    "summary": "When will PS6 come out?",
    "title_ar": ""
-  },
-  "ign.com/articles/robert-downey-jr-reveals-avengers-doomsday-teaser-featuring-extended-magneto-fight-dubs-doctor-doom-sorcerer-supreme": {
-   "at": "2026-12-13T22:45:28.671341+00:00",
-   "title": "Robert Downey Jr. Reveals Avengers: Doomsday Teaser Featuring Extended Magneto Fight, Dubs Doctor Doom 'Sorcerer Supreme'",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/robert-downey-jr-reveals-avengers-doomsday-teaser-featuring-extended-magneto-fight-dubs-doctor-doom-sorcerer-supreme",
-   "score": 2,
-   "sources": 1,
-   "summary": "Robert Downey Jr. has declared his Doctor Doom the new \"Sorcerer Supreme\" in a new Avengers: Doomsday teaser that highlights an extended look at Magneto's showdown with Victor von Doom.",
-   "title_ar": "روبرت داوني جونيور يكشف عن إعلان تشويقي لـ Avengers: Doomsday يتضمن مشهد قتال موسع لـ Magneto، ويصف Doctor Doom بأنه \"Sorcerer Supreme\""
   },
   "ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open": {
    "at": "2026-12-18T00:00:51.342786+00:00",
@@ -12964,7 +12953,7 @@
   "AI": "2026-12-20T22:01:03.519559+00:00",
   "Anime": "2026-12-20T15:30:44.397741+00:00",
   "Games": "2026-12-20T22:01:03.519559+00:00",
-  "Tech": "2026-12-20T22:15:36.424914+00:00"
+  "Tech": "2026-12-20T22:45:35.233556+00:00"
  },
  "digest_day": "2026-12-20",
  "weekly_day": "2026-12-18"
