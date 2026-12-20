@@ -12299,6 +12299,17 @@
    "summary": "Generated Computers’ open-source GCPU runs AI agents, their tools, and their files inside an Nvidia GPU instead of on the CPU.",
    "title_ar": "مطورون ينشؤون نظام تشغيل مفتوح المصدر يشغل وكلاء الذكاء الاصطناعي داخل وحدة معالجة رسومات Nvidia"
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results": {
+   "at": "2026-12-20T16:00:47.909821+00:00",
+   "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
+   "score": 1,
+   "sources": 1,
+   "summary": "Available today for all major browsers, Just the Links scrubs AI overviews from Google Search and Bing without breaking useful quality-of-life features or impacting the quality of search results.",
+   "title_ar": "منظمة EFF تحجب ملخصات Google Search الذكية باستخدام إضافة متصفح مفتوحة المصدر ومن صنع البشر"
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/epic-games-coo-blasted-after-claiming-ai-could-build-a-gta-vi-scale-game-in-a-few-months-says-he-plans-to-hone-the-fun-of-award-winning-game-using-ai-agents-and-hardware": {
    "at": "2026-12-15T14:00:49.186148+00:00",
    "title": "Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’",
@@ -12854,7 +12865,7 @@
   "AI": "2026-12-20T14:15:36.101949+00:00",
   "Anime": "2026-12-20T15:30:44.397741+00:00",
   "Games": "2026-12-20T13:45:38.320511+00:00",
-  "Tech": "2026-12-20T15:45:44.633334+00:00"
+  "Tech": "2026-12-20T16:00:47.909821+00:00"
  },
  "digest_day": "2026-12-19",
  "weekly_day": "2026-12-18"
