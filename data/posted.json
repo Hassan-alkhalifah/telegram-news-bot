@@ -430,17 +430,6 @@
    "summary": "Apple last redesigned the Apple Watch in 2024 with the Apple Watch Series 10, introducing the new thinner design language we have today.",
    "title_ar": "تقرير: شركة Apple تخطط لعدة تصميمات جديدة لـ Apple Watch وإعادة تفكير شاملة في نظام watchOS بحلول عام 2027"
   },
-  "9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report": {
-   "at": "2026-12-13T15:30:38.575669+00:00",
-   "title": "iOS 28 could revamp iPhone multitasking, per report",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
-   "score": 1,
-   "sources": 1,
-   "summary": "As Apple ramps up work on iOS 28 , the company is reportedly focusing on improving the multitasking experience for iPhone users.",
-   "title_ar": "تقرير: نظام iOS 28 قد يُجري تعديلات جذرية على ميزة تعدد المهام في iPhone"
-  },
   "9to5mac.com/2026/12/14/apple-announces-new-fitness-program-for-glp-1-users-and-more": {
    "at": "2026-12-14T19:30:41.578820+00:00",
    "title": "Apple announces new Fitness+ program for GLP-1 users and more",
@@ -2531,28 +2520,6 @@
    "summary": "Ono plays elite magic academy instructor Heart Rock in 3rd season",
    "title_ar": "الموسم الثالث من Mashle: Magic and Muscles يختار Daisuke Ono لأداء دور شخصية أصلية"
   },
-  "animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743": {
-   "at": "2026-12-13T15:30:38.575669+00:00",
-   "title": "Red Cat Ramen Anime Season 2 Casts Show Hayami, Shiori Izawa",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743",
-   "score": 0,
-   "sources": 1,
-   "summary": "Hayami voices Ushimitsumaru, Izawa voices Tetra in January 10 anime",
-   "title_ar": ""
-  },
-  "animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733": {
-   "at": "2026-12-13T15:30:38.575669+00:00",
-   "title": "Shoichi Usui's Ultimate Exorcist Kiyoshi Manga Gets TV Anime",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733",
-   "score": 0,
-   "sources": 1,
-   "summary": "Manga about strongest exorcist who is afraid of fighting demons launched in June 2024",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-12-13/zeikin-de-katta-hon-anime-teaser-unveils-cast-staff-april-debut/.244747": {
    "at": "2026-12-14T00:30:40.419998+00:00",
    "title": "Zeikin de Katta Hon Anime's Teaser Unveils Cast, Staff, April Debut",
@@ -4499,6 +4466,17 @@
    "sources": 1,
    "summary": "Apple's streaming box gets a new version of tvOS every year with some smaller patches in between.",
    "title_ar": "يمكنك بسهولة ضبط جهاز Apple TV الخاص بك ليتم تحديثه تلقائياً"
+  },
+  "engadget.com/2345412/what-little-satellite-icon-means-iphone": {
+   "at": "2026-12-20T15:30:44.397741+00:00",
+   "title": "What the little satellite icon means on your iPhone",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple's off-grid tech works best outdoors, yet comes with catches.",
+   "title_ar": "ما تعنيه أيقونة القمر الصناعي الصغيرة على هاتف iPhone الخاص بك"
   },
   "engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do": {
    "at": "2026-12-14T19:45:33.029666+00:00",
@@ -8768,17 +8746,6 @@
    "summary": "Xbox Labs' debut venture isn't exactly exciting, but is almost definitely AI-assisted",
    "title_ar": "قسم الذكاء الاصطناعي التجريبي في Xbox يكشف عن مشروعه الكبير الأول... وهو ببساطة تطبيق Xbox PC أسرع"
   },
-  "myanimelist.net/news/75052038?_location=rss": {
-   "at": "2026-12-13T15:30:38.575669+00:00",
-   "title": "Manga 'Exorcist no Kiyoshi-kun' Gets TV Anime",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75052038?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "Production company TOHO animation announced a television anime adaptation of Shouichi Usui's Exorcist no Kiyoshi-kun (Ultimate Exorcist Kiyoshi) manga on Monday, revealing an announcement visual…",
-   "title_ar": ""
-  },
   "myanimelist.net/news/75052059?_location=rss": {
    "at": "2026-12-13T15:45:28.465052+00:00",
    "title": "'Zeikin de Katta Hon' Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut",
@@ -9141,6 +9108,28 @@
    "sources": 1,
    "summary": "The Dark Gathering Jump Studio stage revealed additional cast, staff, and a teaser promo for the second season on Sunday.",
    "title_ar": ""
+  },
+  "myanimelist.net/news/75073450?_location=rss": {
+   "at": "2026-12-20T15:30:44.397741+00:00",
+   "title": "'Tank Chair' Gets Second Season in 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75073450?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "The 12th and final episode of Tank Chair ended with an announcement on Sunday that a second season is in production.",
+   "title_ar": ""
+  },
+  "myanimelist.net/news/75073547?_location=rss": {
+   "at": "2026-12-20T15:30:44.397741+00:00",
+   "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://myanimelist.net/news/75073547?_location=rss",
+   "score": 1,
+   "sources": 1,
+   "summary": "Tsuyoshi Takaki, the creator of Black Torch, began serializing a new manga, titled VATZ, on a new platform, 6B, on Monday.",
+   "title_ar": "مبتكر Black Torch يطلق مانغا جديدة بعنوان VATZ"
   },
   "nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive": {
    "at": "2026-12-18T15:01:12.782313+00:00",
@@ -12874,9 +12863,9 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-20T14:15:36.101949+00:00",
-  "Anime": "2026-12-20T13:15:33.989275+00:00",
+  "Anime": "2026-12-20T15:30:44.397741+00:00",
   "Games": "2026-12-20T13:45:38.320511+00:00",
-  "Tech": "2026-12-20T14:01:04.828658+00:00"
+  "Tech": "2026-12-20T15:30:44.397741+00:00"
  },
  "digest_day": "2026-12-19",
  "weekly_day": "2026-12-18"
