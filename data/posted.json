@@ -1783,6 +1783,17 @@
    "summary": "Perplexity launched its own AI coding agent this week.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad": {
+   "at": "2026-12-20T18:01:06.649499+00:00",
+   "title": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad/",
+   "score": 1,
+   "sources": 1,
+   "summary": "iPhone Duo has been a wonderful phone to use , but that doesn’t mean it’s perfect.",
+   "title_ar": "iPhone Duo: ثلاثة تحسينات مستوحاة من iPad أود رؤيتها في iOS 28"
+  },
   "9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan": {
    "at": "2026-12-20T17:45:33.563966+00:00",
    "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
@@ -3268,17 +3279,6 @@
    "summary": "The guests will discuss Witch on the Holy Night, Fate/strange Fake and more",
    "title_ar": "بث TYPE-MOON Project الخاص لليلة رأس السنة 2026 يعلن عن ضيوف بث 31 ديسمبر"
   },
-  "crunchyroll.com/news/latest/2026/12/13/zeikin-de-katta-hon-anime-april-2027-premiere-teaser-trailer-visual": {
-   "at": "2026-12-13T18:00:51.342694+00:00",
-   "title": "Zeikin de Katta Hon Anime Reveals April 2027 Premiere in Teaser Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/13/zeikin-de-katta-hon-anime-april-2027-premiere-teaser-trailer-visual",
-   "score": 0,
-   "sources": 1,
-   "summary": "Teaser art, cast and staff was also released",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/14/anjo-the-mischievous-gal-anime-adaptation-announced": {
    "at": "2026-12-14T07:30:44.376873+00:00",
    "title": "Anjo the Mischievous Gal Anime Adaptation Announced",
@@ -4301,17 +4301,6 @@
    "sources": 1,
    "summary": "The Samsung Galaxy S26's 12GB of RAM is adequate for most, but there are plenty of good reasons to need more.",
    "title_ar": ""
-  },
-  "engadget.com/2338810/android-device-n-icon-meaning-explained": {
-   "at": "2026-12-13T18:00:51.342694+00:00",
-   "title": "What the little 'N' icon means on your Android device",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2338810/android-device-n-icon-meaning-explained/",
-   "score": 1,
-   "sources": 1,
-   "summary": "If an N icon keeps showing up at the top of your Android phone, here's what it means, what it does for you and whether it's safe to switch it off.",
-   "title_ar": "ماذا تعني أيقونة N الصغيرة على جهاز أندرويد الخاص بك"
   },
   "engadget.com/2338817/android-auto-privileges-lost-older-phones": {
    "at": "2026-12-13T18:30:35.061172+00:00",
@@ -7722,6 +7711,17 @@
    "sources": 2,
    "summary": "In the five years since Vampire Survivors came out, developer Poncle has released an almost constant flow of new content for it.",
    "title_ar": "التحديث الأخير للعبة Vampire Survivors هو توسعة تعاونية قادمة مع Terraria ومن المقرر إطلاقها في أوائل عام 2027"
+  },
+  "ign.com/articles/we-dont-all-want-to-fking-die-timothee-chalamet-closes-snl-gig-calling-for-ai-guardrails": {
+   "at": "2026-12-20T18:01:06.649499+00:00",
+   "title": "'We Don't All Want to F**king Die' — Timothée Chalamet Closes SNL Gig by Calling for AI Guardrails",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/we-dont-all-want-to-fking-die-timothee-chalamet-closes-snl-gig-calling-for-ai-guardrails",
+   "score": 0,
+   "sources": 1,
+   "summary": "Dune: Part 3 star Timothée Chalamet closed his latest SNL host appearance by calling on people in power to put guardrails on AI \"because we don't all want to f**king die.\"",
+   "title_ar": ""
   },
   "ign.com/articles/world-first-path-of-exile-2-level-100-character-comes-after-92-hours-of-grinding-and-hundreds-of-exalted-orbs": {
    "at": "2026-12-17T17:45:30.784425+00:00",
@@ -12920,8 +12920,8 @@
   "AI": "2026-12-20T17:30:40.467145+00:00",
   "Anime": "2026-12-20T15:30:44.397741+00:00",
   "Games": "2026-12-20T13:45:38.320511+00:00",
-  "Tech": "2026-12-20T17:45:33.563966+00:00"
+  "Tech": "2026-12-20T18:01:06.649499+00:00"
  },
- "digest_day": "2026-12-19",
+ "digest_day": "2026-12-20",
  "weekly_day": "2026-12-18"
 }
