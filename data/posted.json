@@ -9076,6 +9076,17 @@
    "summary": "The official website for the television anime adaptation of Makoto Morishita's Sudachi no Maoujou (The Fledgling Demon Lord's Starter Shop) manga revealed additional cast members on Monday.",
    "title_ar": ""
   },
+  "myanimelist.net/news/75076797?_location=rss": {
+   "at": "2026-12-21T13:30:47.424336+00:00",
+   "title": "New 'Magic Knight Rayearth' TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://myanimelist.net/news/75076797?_location=rss",
+   "score": 1,
+   "sources": 1,
+   "summary": "The official website for the new Magic Knight Rayearth (Mahou Kishi Rayearth) television anime revealed the supporting cast, theme songs, a key visual (pictured right), and the main promotional…",
+   "title_ar": "الإعلان عن طاقم الممثلين المساعدين والعرض الترويجي الرئيسي وأغاني الشارة للنصف الثاني لأنمي التلفزيون الجديد Magic Knight Rayearth"
+  },
   "nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive": {
    "at": "2026-12-18T15:01:12.782313+00:00",
    "title": "007 First Light Sequel Is Now In Development At IO Interactive",
@@ -11474,6 +11485,17 @@
    "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data.",
    "title_ar": "OpenAI توضح إمكانات التحسين الذاتي للذكاء الاصطناعي التي حذرت منها Anthropic"
   },
+  "the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding": {
+   "at": "2026-12-21T13:30:47.424336+00:00",
+   "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\"…",
+   "title_ar": ""
+  },
   "the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding": {
    "at": "2026-12-16T16:30:44.025027+00:00",
    "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
@@ -12863,7 +12885,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-21T11:15:33.128755+00:00",
-  "Anime": "2026-12-21T13:00:55.254359+00:00",
+  "Anime": "2026-12-21T13:30:47.424336+00:00",
   "Games": "2026-12-21T12:30:44.593275+00:00",
   "Tech": "2026-12-21T13:15:37.874307+00:00"
  },
