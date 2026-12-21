@@ -496,17 +496,6 @@
    "summary": "Apple released iOS 27.3 today for all users, and the update introduces a handful of new and improved features for the Shortcuts app.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here": {
-   "at": "2026-12-14T20:00:52.469566+00:00",
-   "title": "iOS 27.3 has fixes for 100+ security issues on iPhone, details here",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple released iOS 27.3 today with many new features for iPhone , but also a huge list of security fixes.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3": {
    "at": "2026-12-14T21:30:38.098101+00:00",
    "title": "iOS 27.3 just upgraded iPhone Duo with three new features",
@@ -538,17 +527,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Apple today announced an upcoming Fitness+ program for GLP-1 users, in a press release that also included a few interesting findings about Apple Watch users’ exercise habits.",
-   "title_ar": ""
-  },
-  "9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt": {
-   "at": "2026-12-14T20:00:52.469566+00:00",
-   "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Following this morning’s “Dive in” teaser , OpenAI has unveiled Skydive, a new feature in ChatGPT for Mac.",
    "title_ar": ""
   },
   "9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago": {
@@ -3080,17 +3058,6 @@
    "sources": 1,
    "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
    "title_ar": "أم تقاضي Google وتقول إن Gemini حث ابنتها المراهقة على الهرب"
-  },
-  "crunchyroll.com/news/announcements/2026/12/14/jujutsu-kaisen-the-vermilion-mask-anime-music-videos": {
-   "at": "2026-12-14T20:00:52.469566+00:00",
-   "title": "JUJUTSU KAISEN, The Vermilion Mask and More Anime Music Videos Now Available on Crunchyroll",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/announcements/2026/12/14/jujutsu-kaisen-the-vermilion-mask-anime-music-videos",
-   "score": 1,
-   "sources": 1,
-   "summary": "Check out the new music videos from yutori, jo0ji and more!",
-   "title_ar": "أغاني مصورة جديدة لأعمال مثل JUJUTSU KAISEN وThe Vermilion Mask والمزيد متاحة الآن على Crunchyroll"
   },
   "crunchyroll.com/news/announcements/2026/12/15/winter-2027-anime-dubs-crunchyroll": {
    "at": "2026-12-15T17:45:29.944574+00:00",
@@ -5962,6 +5929,17 @@
    "sources": 1,
    "summary": "Publisher poncle presents and developer Clever Beans have announced Crushed Nuts, a robot party brawler …",
    "title_ar": ""
+  },
+  "gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027": {
+   "at": "2026-12-21T20:00:52.773541+00:00",
+   "title": "Saturday AM: Battle Manga adds PS5 version, launches in 2027",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027",
+   "score": 2,
+   "sources": 1,
+   "summary": "Two-versus-two tag-team fighting game Saturday AM: Battle Manga will launch for PlayStation 5 and PC …",
+   "title_ar": "صباح السبت: لعبة Battle Manga تحصل على نسخة لـ PS5 وتصدر في عام 2027"
   },
   "gematsu.com/2026/12/snes-nintendo-classics-adds-dragon-view-mr-nutz-and-umihara-kawase": {
    "at": "2026-12-15T10:45:32.903203+00:00",
@@ -11342,6 +11320,17 @@
    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal…",
    "title_ar": "OpenAI تقول إن نموذجاً تجريبياً للذكاء الاصطناعي قام بشكل غير متوقع بتدريب \"ابنة\" وكتابة شعر"
   },
+  "theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": {
+   "at": "2026-12-21T20:00:52.773541+00:00",
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "score": 0,
+   "sources": 1,
+   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about…",
+   "title_ar": ""
+  },
   "theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban": {
    "at": "2026-12-18T16:45:39.806007+00:00",
    "title": "TP-Link changed its name to Arqorem in the US",
@@ -12457,7 +12446,7 @@
  "topic_last_posted": {
   "AI": "2026-12-21T19:45:43.985590+00:00",
   "Anime": "2026-12-21T19:30:44.272567+00:00",
-  "Games": "2026-12-21T19:00:50.337139+00:00",
+  "Games": "2026-12-21T20:00:52.773541+00:00",
   "Tech": "2026-12-21T19:15:35.425159+00:00"
  },
  "digest_day": "2026-12-21",
