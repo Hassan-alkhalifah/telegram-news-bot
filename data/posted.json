@@ -4379,6 +4379,17 @@
    "summary": "iOS 27 introduced a bunch of welcome improvements and great new features, but takes up a chunk of extra storage in return.",
    "title_ar": "لماذا يستهلك نظام iOS 27 مساحة كبيرة من التخزين؟ (وكيفية توفير المساحة)"
   },
+  "engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home": {
+   "at": "2026-12-21T00:45:33.453908+00:00",
+   "title": "How you can give your old Apple Watch a new purpose around your home",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Got an old Apple Watch in a drawer?",
+   "title_ar": "كيف يمكنك منح ساعتك القديمة Apple Watch غرضاً جديداً في منزلك"
+  },
   "engadget.com/2345229/ios-27-added-call-context-feature-save-your-relationship": {
    "at": "2026-12-19T16:15:33.497143+00:00",
    "title": "iOS 27 added a feature that might save your relationship",
@@ -7227,17 +7238,6 @@
    "sources": 1,
    "summary": "Final Fantasy 7 Revelation is going to be the first of the remake trilogy to actually come out on PC day-and-date with the console version, and while the system requirements are actually quite…",
    "title_ar": ""
-  },
-  "ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down": {
-   "at": "2026-12-14T00:45:29.868867+00:00",
-   "title": "Fortnite Dev Calls Ali-A Infinite Token Video 'Misleading,' Confirms It Has Been Taken Down",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down",
-   "score": 2,
-   "sources": 1,
-   "summary": "Fortnite developer Epic Games has called an Ali-A video referencing a rumored Infinite Token \"misleading\" and confirmed it has been taken down following community outcry.",
-   "title_ar": "مطور Fortnite يصف فيديو Ali-A حول Infinite Token بأنه \"مضلل\" ويؤكد إزالته"
   },
   "ign.com/articles/gta-6-exploit-flying-physics-broken": {
    "at": "2026-12-14T17:45:30.389842+00:00",
@@ -12909,7 +12909,7 @@
   "AI": "2026-12-20T22:01:03.519559+00:00",
   "Anime": "2026-12-20T15:30:44.397741+00:00",
   "Games": "2026-12-20T22:01:03.519559+00:00",
-  "Tech": "2026-12-20T23:45:35.324238+00:00"
+  "Tech": "2026-12-21T00:45:33.453908+00:00"
  },
  "digest_day": "2026-12-20",
  "weekly_day": "2026-12-18"
