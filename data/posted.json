@@ -793,17 +793,6 @@
    "summary": "Apple has new updates for its popular MacBook Neo and MacBook Air set to launch early next year, here’s what’s coming. more…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/14/watch-the-iphone-duo-hit-a-million-folds-still-looking-feeling-like-new": {
-   "at": "2026-12-14T12:15:29.447490+00:00",
-   "title": "Watch the iPhone Duo hit a million folds, still looking & feeling like new",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/14/watch-the-iphone-duo-hit-a-million-folds-still-looking-feeling-like-new/",
-   "score": 0,
-   "sources": 1,
-   "summary": "One of the big questions people had about the iPhone Duo was the durability of the device given repeated folding and unfolding.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/14/watchos-27-3-available-now-for-apple-watch-heres-whats-new": {
    "at": "2026-12-14T18:30:44.448768+00:00",
    "title": "watchOS 27.3 available now for Apple Watch, here’s what’s new",
@@ -12112,6 +12101,17 @@
    "summary": "A free GitHub tool gets Nvidia GeForce laptop GPUs stuck at 210 MHz boosting again by working around false power readings.",
    "title_ar": "أداة مجانية مفتوحة المصدر تعيد إحياء حواسيب Nvidia المخصصة للألعاب العالقة عند تردد 210 ميجاهرتز مع قراءات طاقة خيالية تبلغ 752 واط"
   },
+  "tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc": {
+   "at": "2026-12-21T12:15:37.503965+00:00",
+   "title": "Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc",
+   "score": 1,
+   "sources": 1,
+   "summary": "Japanese retailer discounts select AMD Radeon RX 9000-series graphics cards amid rumors about AMD's planned hikes of GPU and memory pricing in 2027.",
+   "title_ar": "متجر تجزئة ياباني يخفض أسعار بطاقات AMD Radeon RX 9000 بنسبة تصل إلى 29% قبيل زيادات متوقعة في يناير"
+  },
   "tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order": {
    "at": "2026-12-16T12:45:43.062233+00:00",
    "title": "Nvidia may not be restarting RTX 3070 Ti production after all",
@@ -12843,7 +12843,7 @@
   "AI": "2026-12-21T11:15:33.128755+00:00",
   "Anime": "2026-12-21T10:45:36.100289+00:00",
   "Games": "2026-12-21T10:45:36.100289+00:00",
-  "Tech": "2026-12-21T12:00:54.471563+00:00"
+  "Tech": "2026-12-21T12:15:37.503965+00:00"
  },
  "digest_day": "2026-12-20",
  "weekly_day": "2026-12-18"
