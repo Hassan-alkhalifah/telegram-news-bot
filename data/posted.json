@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/14/a-renewed-512gb-galaxy-s26-ultra-is-a-steal-at-just-879": {
-   "at": "2026-12-14T09:30:54.321598+00:00",
-   "title": "A renewed 512GB Galaxy S26 Ultra is a steal at just $879",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/14/a-renewed-512gb-galaxy-s26-ultra-is-a-steal-at-just-879/",
-   "score": 0,
-   "sources": 1,
-   "summary": "As we coast towards 2027, one of the best devices of this year – the Galaxy S26 Ultra – is now down to a steal price of just $879 for a renewed model. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now": {
    "at": "2026-12-14T13:00:50.662150+00:00",
    "title": "Android Auto redesign will probably remove your weather card again, at least for now",
@@ -5347,6 +5336,17 @@
    "summary": "Saudi Arabia's sovereign wealth fund, Public Investment Fund (PIF), has announced its intention to merge Savvy Games Group with Battlefield, The Sims and Madden publisher EA.",
    "title_ar": ""
   },
+  "eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling": {
+   "at": "2026-12-21T09:31:05.924456+00:00",
+   "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+   "score": 2,
+   "sources": 1,
+   "summary": "Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government.",
+   "title_ar": "قاضٍ يقرر أن المستهلكين لا يستحقون استرداد الرسوم الجمركية الأمريكية، رافضاً دعوى قضائية وحاسماً الحكم لصالح Sony"
+  },
   "eurogamer.net/spyro-realm-beyond-ai-two-years": {
    "at": "2026-12-14T22:45:38.594965+00:00",
    "title": "Spyro: A Realm Beyond devs didn't use AI, but still got the game ready in two years because they've \"worked together for many, many years\"",
@@ -6842,17 +6842,6 @@
    "sources": 1,
    "summary": "OnePlus dabbled with built-in active cooling fans with the Ace 7 models, but the company has a different game plan for the OnePlus Turbo 7 Pro – moving the fan to the bundled case.",
    "title_ar": "الإعلان عن هاتف OnePlus Turbo 7 Pro مع معالج Snapdragon 8 Gen 5 وغطاء مرفق يحتوي على مروحة تبريد"
-  },
-  "gsmarena.com/oneplus_turbo_7_series_is_going_official_later_this_week-news-75897.php": {
-   "at": "2026-12-14T09:30:54.321598+00:00",
-   "title": "OnePlus Turbo 7 series is going official later this week",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_series_is_going_official_later_this_week-news-75897.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "After revealing the design and key features of the Turbo 7 and Turbo 7 Pro last week, OnePlus has now confirmed the launch date for the series in China.",
-   "title_ar": "سلسلة OnePlus Turbo 7 تُطرح رسمياً في وقتlater من هذا الأسبوع"
   },
   "gsmarena.com/realme_17_ultra_design_and_color_options_revealed-news-75899.php": {
    "at": "2026-12-14T11:45:38.142167+00:00",
@@ -8734,17 +8723,6 @@
    "sources": 1,
    "summary": "Xbox Labs' debut venture isn't exactly exciting, but is almost definitely AI-assisted",
    "title_ar": "قسم الذكاء الاصطناعي التجريبي في Xbox يكشف عن مشروعه الكبير الأول... وهو ببساطة تطبيق Xbox PC أسرع"
-  },
-  "myanimelist.net/news/75055087?_location=rss": {
-   "at": "2026-12-14T09:30:54.321598+00:00",
-   "title": "'Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made' Unveils Supporting Cast Pair",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://myanimelist.net/news/75055087?_location=rss",
-   "score": 1,
-   "sources": 1,
-   "summary": "The official website of the Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made (Magical Buffs: The Support Caster Is Stronger Than He Realized!) television anime unveiled supporting cast pair…",
-   "title_ar": "أنمي Zatsuyou Fuyo Jutsushi ga Jibun no Saikyou ni Kizuku made يكشف عن زوج من طاقم الممثلين الثانويين"
   },
   "myanimelist.net/news/75055299?_location=rss": {
    "at": "2026-12-14T11:45:38.142167+00:00",
@@ -12886,7 +12864,7 @@
  "topic_last_posted": {
   "AI": "2026-12-21T02:30:45.301533+00:00",
   "Anime": "2026-12-21T04:45:37.592852+00:00",
-  "Games": "2026-12-20T22:01:03.519559+00:00",
+  "Games": "2026-12-21T09:31:05.924456+00:00",
   "Tech": "2026-12-21T04:45:37.592852+00:00"
  },
  "digest_day": "2026-12-20",
