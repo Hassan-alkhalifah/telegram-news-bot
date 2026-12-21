@@ -551,17 +551,6 @@
    "summary": "Apple today revealed that the number of apps optimized for the iPhone Duo has surpassed the 500,000 mark.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/14/whatsapp-is-getting-a-useful-new-calendar-integration-on-ios": {
-   "at": "2026-12-14T20:15:32.885250+00:00",
-   "title": "WhatsApp is getting a useful new calendar integration on iOS",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/14/whatsapp-is-getting-a-useful-new-calendar-integration-on-ios/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Users who rely on WhatsApp for work-related calls will soon be able to schedule them directly from select calendar platforms.",
-   "title_ar": "تطبيق WhatsApp يحصل على تكامل جديد ومفيد مع التقويم على نظام iOS"
-  },
   "9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant": {
    "at": "2026-12-14T21:15:32.784977+00:00",
    "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
@@ -1584,6 +1573,17 @@
    "sources": 1,
    "summary": "Apple Photos last got a big redesign in iOS 18, and it proved controversial.",
    "title_ar": "تطبيق Apple Photos قد يحصل قريبًا على إعادة تصميم أخرى، وإليك شكلها"
+  },
+  "9to5mac.com/2026/12/21/apple-will-launch-22-new-products-next-year-heres-whats-coming": {
+   "at": "2026-12-21T20:15:39.108623+00:00",
+   "title": "Apple will launch 22+ new products next year, here’s what’s coming",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/21/apple-will-launch-22-new-products-next-year-heres-whats-coming/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Apple has a huge roadmap of new products rumored to launch in 2027.",
+   "title_ar": "أبل ستطلق أكثر من 22 منتجاً جديداً العام القادم، وإليك ما سيتم إصداره"
   },
   "9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6": {
    "at": "2026-12-21T19:45:43.985590+00:00",
@@ -4268,17 +4268,6 @@
    "sources": 1,
    "summary": "The Gmail app for Android can do several more helpful things thanks to recent updates.",
    "title_ar": "5 ميزات حديثة في Gmail يجب على كل مستخدم أندرويد معرفتها"
-  },
-  "engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features": {
-   "at": "2026-12-14T20:15:32.885250+00:00",
-   "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
-   "score": 0,
-   "sources": 1,
-   "summary": "If you opt in, these features will eventually turn the Series 12 and Ultra 4 into always-listening devices.",
-   "title_ar": ""
   },
   "engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training": {
    "at": "2026-12-14T21:15:32.784977+00:00",
@@ -10517,6 +10506,17 @@
    "summary": "Pricing will remain the same for both models.",
    "title_ar": "شركة Anthropic تطلق نموذجي Sonnet و Opus الجديدين بقدرات ثلاثية الأبعاد محسنة"
   },
+  "techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines": {
+   "at": "2026-12-21T20:15:39.108623+00:00",
+   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": {
    "at": "2026-12-21T14:45:35.731987+00:00",
    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
@@ -11022,17 +11022,6 @@
    "sources": 2,
    "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada.",
    "title_ar": "OpenAI تقيد نموذج أبحاث GPT-Ada الجديد الخاص بها ليقتصر على شركدات محددة ضمن برنامج Voyager"
-  },
-  "the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video": {
-   "at": "2026-12-14T20:15:32.885250+00:00",
-   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-   "score": 0,
-   "sources": 1,
-   "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS.",
-   "title_ar": ""
   },
   "the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about": {
    "at": "2026-12-20T14:15:36.101949+00:00",
@@ -11958,6 +11947,17 @@
    "summary": "OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model": {
+   "at": "2026-12-21T20:15:39.108623+00:00",
+   "title": "OpenAI Voyager debuts for AI-assisted chip design and the 'next generation of game development' — AMD and Epic Games among first customers using new GPT-Ada model",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model",
+   "score": 0,
+   "sources": 1,
+   "summary": "OpenAI's new Voyager program unlocks the GPT-Ada AI model for select partners, which has applications in chip design, game development, robotics, and more.",
+   "title_ar": ""
+  },
   "tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement": {
    "at": "2026-12-18T20:15:39.389735+00:00",
    "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
@@ -12447,7 +12447,7 @@
   "AI": "2026-12-21T19:45:43.985590+00:00",
   "Anime": "2026-12-21T19:30:44.272567+00:00",
   "Games": "2026-12-21T20:00:52.773541+00:00",
-  "Tech": "2026-12-21T19:15:35.425159+00:00"
+  "Tech": "2026-12-21T20:15:39.108623+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
