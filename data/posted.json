@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now": {
-   "at": "2026-12-14T13:00:50.662150+00:00",
-   "title": "Android Auto redesign will probably remove your weather card again, at least for now",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The Android Auto redesign is here in beta , but you might lose one thing in this first release, as the weather card has vanished. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/14/android-find-hub-wallet-statik-smartcard-incognito-tracker": {
    "at": "2026-12-15T02:15:31.312181+00:00",
    "title": "This Android Find Hub wallet tracker disguises itself as a normal credit card",
@@ -2453,6 +2442,17 @@
    "sources": 1,
    "summary": "The Apothecary Diaries: The Late Lady's Treasure anime movie revealed an anime music video for its theme song by Kenshi Yonezu.",
    "title_ar": ""
+  },
+  "animecorner.me/the-apothecary-diaries-movie-surpasses-2-14-billion-yen-in-10-days-reveals-guide-video-and-new-theater-bonuses": {
+   "at": "2026-12-21T13:00:55.254359+00:00",
+   "title": "The Apothecary Diaries Movie Surpasses 2.14 Billion Yen in 10 Days, Reveals Guide Video and New Theater Bonuses",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://animecorner.me/the-apothecary-diaries-movie-surpasses-2-14-billion-yen-in-10-days-reveals-guide-video-and-new-theater-bonuses/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The Apothecary Diaries: The Late Lady’s Treasure anime movie surpassed ¥2.14 billion yen at the Japanese box office in its first 10 days.",
+   "title_ar": "فيلم The Apothecary Diaries يتجاوز 2.14 مليار ين في 10 أيام ويكشف عن مقطع إرشادي ومكافآت جديدة في دور السينما"
   },
   "animecorner.me/the-apothecary-diaries-season-3-cour-2-reveals-teaser-trailer": {
    "at": "2026-12-18T15:15:35.062957+00:00",
@@ -6579,17 +6579,6 @@
    "summary": "Last month, Google said schools that wanted Google Search for students would have to accept its AI features too, because Search and AI were \"deeply integrated\".",
    "title_ar": ""
   },
-  "gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php": {
-   "at": "2026-12-14T12:45:38.841903+00:00",
-   "title": "Gurman: Apple is kicking off 2027 with new entry-level iPhones, base iPad and updated MacBook Air and Neo models",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/gurman_apple_is_kicking_off_2027_with_new_entrylevel_iphones_base_ipad_and_updated_macbook_air_and_n-news-75900.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "The latest PowerOn newsletter from Bloomberg’s Mark Gurman details what to expect from Apple in the first quarter of 2027.",
-   "title_ar": "Gurman: أبل تبدأ عام 2027 بهواتف iPhone جديدة للفئات الاقتصادية، وجهاز iPad أساسي، وتحديثات لطرازات MacBook Air و Neo"
-  },
   "gsmarena.com/hmd_solo_2_renders_reveal_eerie_design-news-75926.php": {
    "at": "2026-12-16T11:30:38.131018+00:00",
    "title": "HMD Solo 2 renders reveal eerie design",
@@ -8195,17 +8184,6 @@
    "sources": 1,
    "summary": "The partnership was announced just last week via a trailer at The Game Awards",
    "title_ar": "لعبة Fortnite تلغي فجأة تعاونها المخطط له مع Palworld: \"لقد أفسدنا شيئاً ما\""
-  },
-  "kotaku.com/escape-from-tarkov-offline-servers-down-indefinite-battlestate-extraction-shooter-2001008487": {
-   "at": "2026-12-14T12:45:38.841903+00:00",
-   "title": "Escape From Tarkov Has Been Offline For Almost A Day, With Downtime ‘Extended Indefinitely’",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/escape-from-tarkov-offline-servers-down-indefinite-battlestate-extraction-shooter-2001008487",
-   "score": 0,
-   "sources": 1,
-   "summary": "Battlestate has yet to give a reason for the ongoing server maintenance",
-   "title_ar": ""
   },
   "kotaku.com/falcom-rpg-trails-remakes-3rd-beyond-horizon-2001010357": {
    "at": "2026-12-17T18:15:30.303348+00:00",
@@ -9888,17 +9866,6 @@
    "score": 0,
    "sources": 1,
    "summary": "\"It takes the fun out of it when you have to justify your existence.\"",
-   "title_ar": ""
-  },
-  "pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike": {
-   "at": "2026-12-14T12:45:38.841903+00:00",
-   "title": "Sapphire seems to be warning PC gamers of another incoming AMD GPU price hike",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Japanese X account is either warning gamers it's going to get even tougher... or is just, y'know, marketing.",
    "title_ar": ""
   },
   "pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california": {
@@ -12874,7 +12841,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-21T11:15:33.128755+00:00",
-  "Anime": "2026-12-21T10:45:36.100289+00:00",
+  "Anime": "2026-12-21T13:00:55.254359+00:00",
   "Games": "2026-12-21T12:30:44.593275+00:00",
   "Tech": "2026-12-21T12:45:37.916981+00:00"
  },
