@@ -529,17 +529,6 @@
    "summary": "Apple today revealed that the number of apps optimized for the iPhone Duo has surpassed the 500,000 mark.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant": {
-   "at": "2026-12-14T21:15:32.784977+00:00",
-   "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple today released Xcode 27.3 with multiple new features, chief among them an expansion of its built-in coding assistant to support GitHub Copilot, alongside new capabilities for AI coding agents.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work": {
    "at": "2026-12-15T23:00:49.632404+00:00",
    "title": "Anthropic launches Explore for sharing Claude creations, claim your username [U]",
@@ -4280,17 +4269,6 @@
    "summary": "The Gmail app for Android can do several more helpful things thanks to recent updates.",
    "title_ar": "5 ميزات حديثة في Gmail يجب على كل مستخدم أندرويد معرفتها"
   },
-  "engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training": {
-   "at": "2026-12-14T21:15:32.784977+00:00",
-   "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Project Vellum shows Meta's wide-ranging efforts to buy and scan published works.",
-   "title_ar": "وثائق قضائية تفصل خطط Meta لشراء كتب بملايين الدولارات لتدريب الذكاء الاصطناعي"
-  },
   "engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices": {
    "at": "2026-12-14T22:00:52.002260+00:00",
    "title": "Claude can build widgets for iOS and Android devices",
@@ -5512,17 +5490,6 @@
    "summary": "Nintendo has one more Direct broadcast for 2026, and this time, the spotlight will be on its upcoming Legend of Zelda live-action movie.",
    "title_ar": ""
   },
-  "gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt": {
-   "at": "2026-12-14T21:15:32.784977+00:00",
-   "title": "The Witcher 4 Dev Discusses Moving On From Geralt",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/",
-   "score": 5,
-   "sources": 3,
-   "summary": "The Witcher 4 kicks off a new trilogy of The Witcher games that feature Ciri, not Geralt, as the main character.",
-   "title_ar": "مطور لعبة The Witcher 4 يناقش الانتقال والابتعاد عن شخصية Geralt"
-  },
   "gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time": {
    "at": "2026-12-18T18:45:41.098975+00:00",
    "title": "Vampire Survivor Dev’s New Party Game Is Free For A Limited Time",
@@ -6370,17 +6337,6 @@
    "summary": "Apple's Vision Pro eyewear was released about two years ago, and there's no refresh or upgrade on the horizon.",
    "title_ar": ""
   },
-  "gsmarena.com/ios_273_is_out_with_face_unlock_for_the_iphone_duo_and_a_new_health_app-news-75908.php": {
-   "at": "2026-12-14T21:15:32.784977+00:00",
-   "title": "iOS 27.3 is out with face unlock for the iPhone Duo and a new Health app",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/ios_273_is_out_with_face_unlock_for_the_iphone_duo_and_a_new_health_app-news-75908.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple released iOS 27.3, iPadOS 27.3, and macOS 27.3 today, along with watchOS 27.3, tvOS 27.3, visionOS 27.3, and updates for HomePod and Apple HomeView.",
-   "title_ar": ""
-  },
   "gsmarena.com/ipad_mini_2026_teardown_reveals_moderately_repairable_design_-news-75969.php": {
    "at": "2026-12-18T11:15:35.658985+00:00",
    "title": "iPad mini (2026) teardown reveals moderately repairable design",
@@ -6831,6 +6787,17 @@
    "sources": 1,
    "summary": "Doom developer and legendary first-person shooter studio id Software has now shipped three fan-loved and critically acclaimed Doom games over the past decade, from Doom in 2016 to Doom Eternal in…",
    "title_ar": ""
+  },
+  "ign.com/articles/dungeon-crawler-carl-is-getting-a-feature-film-directed-by-taika-waititi": {
+   "at": "2026-12-21T21:15:37.558811+00:00",
+   "title": "Dungeon Crawler Carl is Getting a Feature Film Directed by Taika Waititi",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/dungeon-crawler-carl-is-getting-a-feature-film-directed-by-taika-waititi",
+   "score": 3,
+   "sources": 2,
+   "summary": "Dungeon Crawler Carl is getting a feature film directed by Taiki Waititi in addition to its previously-confirmed TV show.",
+   "title_ar": "الحصول على فيلم سينمائي لـ Dungeon Crawler Carl من إخراج Taika Waititi"
   },
   "ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment": {
    "at": "2026-12-16T16:45:28.744486+00:00",
@@ -7624,17 +7591,6 @@
    "summary": "The stats for The Game Awards 2026 are in and it was the most watched in history.",
    "title_ar": ""
   },
-  "insider-gaming.com/the-witcher-4-welcomes-back-geralt-but-he-isnt-playable": {
-   "at": "2026-12-14T21:15:32.784977+00:00",
-   "title": "The Witcher 4 Welcomes Back Geralt, But He Isn’t Playable",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/the-witcher-4-welcomes-back-geralt-but-he-isnt-playable/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Geralt was shown during a The Witcher 4 trailer at The Game Awards 2026, prompting speculation he's playable—he's definitely not.",
-   "title_ar": ""
-  },
   "insider-gaming.com/toxic-crusaders-sets-april-2027-release-date-new-steam-demo-available-now": {
    "at": "2026-12-17T16:30:39.990911+00:00",
    "title": "Toxic Crusaders Sets April 2027 Release Date, New Steam Demo Available Now",
@@ -7921,17 +7877,6 @@
    "summary": "There was no AI used in the making of 007 First Light",
    "title_ar": ""
   },
-  "kotaku.com/kotor-remake-new-choices-romance-dark-side-2001008535": {
-   "at": "2026-12-14T21:15:32.784977+00:00",
-   "title": "KOTOR Remake Will Add New Choices, Expand Romance, And Flesh Out The Dark Side",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/kotor-remake-new-choices-romance-dark-side-2001008535",
-   "score": 0,
-   "sources": 1,
-   "summary": "'You're not just stealing kids' money or breakfast'",
-   "title_ar": ""
-  },
   "kotaku.com/lance-henriksen-aliens-bishop-has-died-aged-86-millennium-mass-effect-2001011627": {
    "at": "2026-12-21T10:45:36.100289+00:00",
    "title": "Lance Henriksen, Alien’s Bishop, Has Died Aged 86",
@@ -8018,6 +7963,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Sony’s 2026 brought one of PlayStation’s biggest controversies, and yet, the train won’t stop",
+   "title_ar": ""
+  },
+  "kotaku.com/prepare-to-learn-who-princess-donut-is-because-dungeon-crawler-carl-is-getting-a-movie-2001011761": {
+   "at": "2026-12-21T21:15:37.558811+00:00",
+   "title": "Prepare To Learn Who Princess Donut Is Because Dungeon Crawler Carl Is Getting A Movie",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/prepare-to-learn-who-princess-donut-is-because-dungeon-crawler-carl-is-getting-a-movie-2001011761",
+   "score": 0,
+   "sources": 1,
+   "summary": "Prepare for a lot of feet jokes, too",
    "title_ar": ""
   },
   "kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382": {
@@ -9362,17 +9318,6 @@
    "summary": "CD Projekt wants you to be fully immersed in \"being a professional monster hunter.\"",
    "title_ar": ""
   },
-  "pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base": {
-   "at": "2026-12-14T21:15:32.784977+00:00",
-   "title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Ciara Berkeley's been getting her mocap legs.",
-   "title_ar": ""
-  },
   "pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice": {
    "at": "2026-12-20T20:15:39.145562+00:00",
    "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
@@ -10615,6 +10560,17 @@
    "sources": 1,
    "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code.",
    "title_ar": "أنتروبيك تطور Rattle، وهي لغة مستوحاة من Rust تتحقق رسمياً من الشيفرة البرمجية وصولاً إلى مستوى آلة الحاسب"
+  },
+  "the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning": {
+   "at": "2026-12-21T21:15:37.558811+00:00",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users.",
+   "title_ar": ""
   },
   "the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses": {
    "at": "2026-12-17T21:45:37.154869+00:00",
@@ -12457,7 +12413,7 @@
  "topic_last_posted": {
   "AI": "2026-12-21T20:20:19.490644+00:00",
   "Anime": "2026-12-21T20:30:43.314992+00:00",
-  "Games": "2026-12-21T20:45:34.371867+00:00",
+  "Games": "2026-12-21T21:15:37.558811+00:00",
   "Tech": "2026-12-21T21:00:52.051264+00:00"
  },
  "digest_day": "2026-12-21",
