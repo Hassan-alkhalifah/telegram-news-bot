@@ -4269,6 +4269,17 @@
    "summary": "All of the main voice cast will return for the second season",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/21/magic-knight-rayearth-cour-2-anime-trailer-visual-cast-theme-songs": {
+   "at": "2026-12-21T14:45:35.731987+00:00",
+   "title": "Magic Knight Rayearth Cour 2 Anime Trailer, Visual, Cast Additions and Theme Songs Revealed",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/21/magic-knight-rayearth-cour-2-anime-trailer-visual-cast-theme-songs",
+   "score": 0,
+   "sources": 1,
+   "summary": "Latest adaptation continues on January 6",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/12/21/magical-buffs-anime-adds-cast-additions": {
    "at": "2026-12-21T14:30:48.746819+00:00",
    "title": "Magical Buffs: The Support Caster is Stronger Than He Realized! Anime Adds 3 More Cast Members",
@@ -6028,17 +6039,6 @@
    "sources": 1,
    "summary": "Demon Slayer: Kimetsu no Yaiba Mobile – Kengeki will launch for iOS via App Store …",
    "title_ar": ""
-  },
-  "gematsu.com/2026/12/divinity-gameplay-reveal-set-for-pax-east-2027": {
-   "at": "2026-12-14T14:45:34.622768+00:00",
-   "title": "Divinity gameplay reveal set for PAX East 2027",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gematsu.com/2026/12/divinity-gameplay-reveal-set-for-pax-east-2027",
-   "score": 3,
-   "sources": 2,
-   "summary": "Larian Studios will reveal over an hour of live Divinity gameplay at PAX East 2027 …",
-   "title_ar": "الكشف عن أسلوب لعب لعبة Divinity في معرض PAX East 2027"
   },
   "gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer": {
    "at": "2026-12-16T14:30:47.750947+00:00",
@@ -7811,17 +7811,6 @@
    "summary": "Ever After Again: A Stories Adventure launches January 28, 2027, on PC, PS5, and Xbox Series X|S.",
    "title_ar": ""
   },
-  "insider-gaming.com/first-divinity-gameplay-look-coming-april-2027": {
-   "at": "2026-12-14T14:45:34.622768+00:00",
-   "title": "First Divinity Gameplay Look Coming April 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/first-divinity-gameplay-look-coming-april-2027/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A date has been given for when fans can expect to see the first glimpse of Divinity gameplay, with over an hour planned for the reveal.",
-   "title_ar": ""
-  },
   "insider-gaming.com/gta-6-exploit-allows-players-to-register-a-tank": {
    "at": "2026-12-18T15:30:46.450776+00:00",
    "title": "GTA 6 Exploit Allows Players to Register a Tank",
@@ -8161,17 +8150,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The Baldur’s Gate 3 developer will show the game off at PAX East",
-   "title_ar": ""
-  },
-  "kotaku.com/driving-in-gta-6-2001008502": {
-   "at": "2026-12-14T14:45:34.622768+00:00",
-   "title": "Driving In GTA 6",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/driving-in-gta-6-2001008502",
-   "score": 0,
-   "sources": 1,
-   "summary": "Trails of vehicular destruction tell their own stories",
    "title_ar": ""
   },
   "kotaku.com/dune-star-timothee-chalamet-ends-snl-with-plea-to-regulate-ai-because-we-dont-all-want-to-fucking-die-2001011409": {
@@ -11023,6 +11001,17 @@
    "summary": "The House could take up the bill on Monday.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": {
+   "at": "2026-12-21T14:45:35.731987+00:00",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "title_ar": "OpenAI ترى أن \"Perplexity\" قد تساعد في وضع حد أقصى لسرعة الذكاء الاصطناعي، والباحثون يرون بعض الثغرات"
+  },
   "technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": {
    "at": "2026-12-16T14:45:29.708945+00:00",
    "title": "Bots have taken over the internet. The data confirms it",
@@ -12917,7 +12906,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-21T11:15:33.128755+00:00",
+  "AI": "2026-12-21T14:45:35.731987+00:00",
   "Anime": "2026-12-21T13:30:47.424336+00:00",
   "Games": "2026-12-21T14:15:36.527656+00:00",
   "Tech": "2026-12-21T14:30:48.746819+00:00"
