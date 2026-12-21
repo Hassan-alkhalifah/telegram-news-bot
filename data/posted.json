@@ -2443,17 +2443,6 @@
    "summary": "Though I Am an Inept Villainess Cour 2 revealed a pre-broadcast trailer that features…",
    "title_ar": ""
   },
-  "animecorner.me/toei-animation-teases-new-digimon-anime-set-at-a-school-full-reveal-on-december-15": {
-   "at": "2026-12-14T18:00:46.559142+00:00",
-   "title": "Toei Animation Teases New Digimon Anime Set at a School, Full Reveal on December 15",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://animecorner.me/toei-animation-teases-new-digimon-anime-set-at-a-school-full-reveal-on-december-15/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Toei Animation has released a mysterious teaser video for a new Digimon anime project set at a school, with more information coming on December 15.",
-   "title_ar": "Toei Animation تشوق لمسلسل أنمي Digimon جديد تدور أحداثه في مدرسة، والكشف الكامل في 15 ديسمبر"
-  },
   "animecorner.me/tougen-anki-nikko-kegon-falls-arc-reveals-climax-visual-cour-2-premieres-april-2027": {
    "at": "2026-12-18T16:15:38.029461+00:00",
    "title": "TOUGEN ANKI: Nikko Kegon Falls Arc Reveals Climax Visual, Cour 2 Premieres April 2027",
@@ -5511,17 +5500,6 @@
    "sources": 2,
    "summary": "The future of gaming giant Electronic Arts continues to come into focus following the company's acquisition led by Saudi Arabia's Public Investment Fund (PIF) for a record $55 billion .",
    "title_ar": "EA تتغير للأبد مع اندماجها أكثر مع المملكة العربية السعودية لتصبح Savvy Entertainment"
-  },
-  "gamespot.com/articles/good-news-final-fantasy-7-revelation-wont-be-a-200gb-download-bad-news-its-much-bigger": {
-   "at": "2026-12-14T18:00:46.559142+00:00",
-   "title": "Good News: Final Fantasy 7 Revelation Won’t Be A 200GB Download. Bad News: It’s Much Bigger",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/good-news-final-fantasy-7-revelation-wont-be-a-200gb-download-bad-news-its-much-bigger/",
-   "score": 0,
-   "sources": 1,
-   "summary": "With Final Fantasy 7 Revelation now mere months away, publisher Square Enix has revealed the official PC requirements for it.",
-   "title_ar": ""
   },
   "gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month": {
    "at": "2026-12-18T15:15:35.062957+00:00",
@@ -9692,6 +9670,17 @@
    "summary": "Toss your friends in Vampire Party.",
    "title_ar": ""
   },
+  "pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio": {
+   "at": "2026-12-21T18:00:54.060969+00:00",
+   "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Larkspur Interactive will announce its debut title next year.",
+   "title_ar": "بعد تسريحها من Xbox في عام 2024، مصممة لعبة Portal الشهيرة Kim Swift تؤسس استوديو جديداً"
+  },
   "pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment": {
    "at": "2026-12-16T15:45:38.894972+00:00",
    "title": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
@@ -9745,17 +9734,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Chip render 'die shot' shows a Nova Lake-S BFC chip with an absolutely monstrous amount of L3 cache in the compute tile.",
-   "title_ar": ""
-  },
-  "pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy": {
-   "at": "2026-12-14T18:00:46.559142+00:00",
-   "title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Think of my precious gigabytes.",
    "title_ar": ""
   },
   "pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything": {
@@ -11320,6 +11298,17 @@
    "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\"…",
    "title_ar": ""
   },
+  "the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development": {
+   "at": "2026-12-21T18:00:54.060969+00:00",
+   "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+   "score": 0,
+   "sources": 1,
+   "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds.",
+   "title_ar": ""
+  },
   "the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding": {
    "at": "2026-12-16T16:30:44.025027+00:00",
    "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
@@ -12721,9 +12710,9 @@
  "topic_last_posted": {
   "AI": "2026-12-21T17:45:36.303745+00:00",
   "Anime": "2026-12-21T17:30:50.550151+00:00",
-  "Games": "2026-12-21T17:00:51.698005+00:00",
+  "Games": "2026-12-21T18:00:54.060969+00:00",
   "Tech": "2026-12-21T17:15:38.119786+00:00"
  },
- "digest_day": "2026-12-20",
+ "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
 }
