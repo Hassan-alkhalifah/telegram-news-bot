@@ -617,17 +617,6 @@
    "summary": "iOS 27.3 just launched with several exciting changes for iPhone Duo, here’s what’s new for Apple’s foldable model. more…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for": {
-   "at": "2026-12-14T18:15:32.580282+00:00",
-   "title": "John Ternus highlights two things he uses Siri AI for",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/14/john-ternus-highlights-two-things-he-uses-siri-ai-for/",
-   "score": 0,
-   "sources": 1,
-   "summary": "John Ternus recently sat down for a wide-ranging interview with the German OMR Podcast , here’s what he said about Apple’s role in AI and his own personal Siri AI use. more…",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/14/magsafe-monday-casely-magwallet-and-matching-case-are-a-fun-stocking-stuffer-for-iphone-owners": {
    "at": "2026-12-15T03:45:39.781974+00:00",
    "title": "MagSafe Monday: Casely MagWallet and matching case are a fun stocking stuffer for iPhone owners",
@@ -2606,17 +2595,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Anime to be set in Japan during zombie pandemic, produced in Japan",
-   "title_ar": ""
-  },
-  "animenewsnetwork.com/news/2026-12-14/walking-home-with-you-anime-reveals-teaser-trailer-main-cast-staff/.244778": {
-   "at": "2026-12-14T18:15:32.580282+00:00",
-   "title": "Walking Home with You Anime Reveals Teaser Trailer, Main Cast, Staff",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-14/walking-home-with-you-anime-reveals-teaser-trailer-main-cast-staff/.244778",
-   "score": 0,
-   "sources": 1,
-   "summary": "Anime stars Konomi Kohara as Naoki, Junya Enoki as Shun",
    "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816": {
@@ -5214,6 +5192,17 @@
    "sources": 2,
    "summary": "Bungie has just announced Marathon's Free Starter Edition, which is an easy way for newcomers to dip their toes into the game.",
    "title_ar": "بونجي تكشف عن إطلاق نسخة البداية المجانية من Marathon العام القادم لتمنح اللاعبين نقطة دخول سهلة"
+  },
+  "eurogamer.net/mass-effect-universe-gameplay-leak": {
+   "at": "2026-12-21T18:15:38.459641+00:00",
+   "title": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+   "score": 0,
+   "sources": 1,
+   "summary": "Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we're still being treated to brief, unfinished looks at what could've been.",
+   "title_ar": ""
   },
   "eurogamer.net/nintendo-guidelines-switch-eshop-shovelware": {
    "at": "2026-12-14T18:45:33.071807+00:00",
@@ -7974,17 +7963,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Spike Chunsoft’s long-awaited return to the murder mystery series is floating around the internet",
-   "title_ar": ""
-  },
-  "kotaku.com/divinity-community-update-larian-studios-pax-east-baldurs-gate-3-2001008547": {
-   "at": "2026-12-14T18:15:32.580282+00:00",
-   "title": "Larian’s First Divinity Community Update Teases 2027 Plans, Features Lizard Cum",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/divinity-community-update-larian-studios-pax-east-baldurs-gate-3-2001008547",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Baldur’s Gate 3 developer will show the game off at PAX East",
    "title_ar": ""
   },
   "kotaku.com/dune-star-timothee-chalamet-ends-snl-with-plea-to-regulate-ai-because-we-dont-all-want-to-fucking-die-2001011409": {
@@ -10781,6 +10759,17 @@
    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
    "title_ar": "OpenAI ترى أن \"Perplexity\" قد تساعد في وضع حد أقصى لسرعة الذكاء الاصطناعي، والباحثون يرون بعض الثغرات"
   },
+  "techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model": {
+   "at": "2026-12-21T18:15:38.459641+00:00",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "score": 0,
+   "sources": 1,
+   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence": {
    "at": "2026-12-21T16:45:34.698500+00:00",
    "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
@@ -10791,6 +10780,17 @@
    "sources": 1,
    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems…",
    "title_ar": "طُلب من وكلاء الذكاء الاصطناعي التابعين لشركة OpenAI تحسين الرقائق، فحاولوا الحفاظ على وجودهم الخاص."
+  },
+  "techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data": {
+   "at": "2026-12-21T18:15:38.459641+00:00",
+   "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+   "title_ar": ""
   },
   "technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": {
    "at": "2026-12-16T14:45:29.708945+00:00",
@@ -11672,17 +11672,6 @@
    "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse.",
    "title_ar": "الذكاء الاصطناعي Gemini يحصل على تحديث وكيل مشابه لـ Muse"
   },
-  "theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview": {
-   "at": "2026-12-14T18:15:32.580282+00:00",
-   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-   "score": 2,
-   "sources": 2,
-   "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems…",
-   "title_ar": "رئيس شركة Apple التنفيذي جون تيرنوس يقول إنه يستخدم الذكاء الاصطناعي \"عدم مرات في اليوم\"، وليس سيري فقط"
-  },
   "theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening": {
    "at": "2026-12-15T19:00:50.703190+00:00",
    "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
@@ -11825,6 +11814,17 @@
    "sources": 2,
    "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations.",
    "title_ar": "Instinct هو أول وكيل ذكاء اصطناعي يمنح حق الوصول إلى قوائم منتجات Amazon"
+  },
+  "theverge.com/tech/1060239/coinbase-data-breach-au10tix": {
+   "at": "2026-12-21T18:15:38.459641+00:00",
+   "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+   "score": 3,
+   "sources": 2,
+   "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that…",
+   "title_ar": "تسريب بيانات التحقق من هوية عملاء Coinbase في خرق أمني"
   },
   "theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab": {
    "at": "2026-12-17T12:00:46.018399+00:00",
@@ -12711,7 +12711,7 @@
   "AI": "2026-12-21T17:45:36.303745+00:00",
   "Anime": "2026-12-21T17:30:50.550151+00:00",
   "Games": "2026-12-21T18:00:54.060969+00:00",
-  "Tech": "2026-12-21T17:15:38.119786+00:00"
+  "Tech": "2026-12-21T18:15:38.459641+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
