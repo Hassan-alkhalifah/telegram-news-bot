@@ -11188,6 +11188,17 @@
    "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure.",
    "title_ar": "باحثون سابقون يتهمون OpenAI و Anthropic بثني معايير الأمان لمجاراة سباق الذكاء الاصطناعي"
   },
+  "the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract": {
+   "at": "2026-12-21T11:15:33.128755+00:00",
+   "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+   "score": 1,
+   "sources": 1,
+   "summary": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer…",
+   "title_ar": "غوغل تعترف في منشور محذوف بأن إجابات الذكاء الاصطناعي تخرق عقد البحث للويب الممتد منذ 25 عاماً"
+  },
   "the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden": {
    "at": "2026-12-16T19:15:37.265601+00:00",
    "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
@@ -12167,17 +12178,6 @@
    "summary": "A Valve developer working on AMD drivers has released an update allowing old, low-VRAM GPUs to make better use of their limited resources.",
    "title_ar": "بطاقات رسوميات من AMD عمرها 15 عاماً تحظى بتحديث Vulkan بفضل مطور فردي في Valve"
   },
-  "tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare": {
-   "at": "2026-12-14T11:15:31.436512+00:00",
-   "title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare",
-   "score": 1,
-   "sources": 1,
-   "summary": "Kamil Skowron’s open-source VRAMShare lets Nvidia and AMD Radeon GPUs in one Linux PC share VRAM directly, skipping system RAM.",
-   "title_ar": "برنامج مفتوح المصدر من مطور يتيح لبطاقات Nvidia و AMD الرسومية مشاركة الذاكرة العشوائية للرسومات (VRAM) مباشرة في حاسوب واحد"
-  },
   "tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps": {
    "at": "2026-12-19T11:15:31.679772+00:00",
    "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
@@ -12386,6 +12386,17 @@
    "sources": 1,
    "summary": "Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.",
    "title_ar": "قواعد Nvidia الجديدة تجبر سحابات الذكاء الاصطناعي على تتبع من يقوم بتأجير وحدات معالجة الرسوميات للذكاء الاصطناعي حقاً"
+  },
+  "tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through": {
+   "at": "2026-12-21T11:15:33.128755+00:00",
+   "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through",
+   "score": 0,
+   "sources": 1,
+   "summary": "OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals.",
+   "title_ar": ""
   },
   "tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement": {
    "at": "2026-12-18T20:15:39.389735+00:00",
@@ -12884,7 +12895,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-21T02:30:45.301533+00:00",
+  "AI": "2026-12-21T11:15:33.128755+00:00",
   "Anime": "2026-12-21T10:45:36.100289+00:00",
   "Games": "2026-12-21T10:45:36.100289+00:00",
   "Tech": "2026-12-21T10:30:46.005066+00:00"
