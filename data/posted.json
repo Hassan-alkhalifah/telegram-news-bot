@@ -34,17 +34,6 @@
    "summary": "Following last week’s enterprise announcement , Google today introduced its agent for personal use.",
    "title_ar": ""
   },
-  "9to5google.com/2026/12/14/gemini-live-agentic-google-messages": {
-   "at": "2026-12-14T17:15:32.269312+00:00",
-   "title": "Gemini agent will soon get Google Messages access as Gemini Live goes agentic",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Besides the Gemini agent , Google is announcing agentic capabilities for Gemini Live on Android and iOS today. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/15/a-new-nvidia-shield-tv-could-be-coming-soon": {
    "at": "2026-12-16T02:30:36.793201+00:00",
    "title": "A new NVIDIA Shield TV could be coming soon",
@@ -3311,17 +3300,6 @@
    "sources": 1,
    "summary": "More SteelBooks also on the way in March!",
    "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/14/mobile-suit-gundam-seed-freedom-zero-anime-film-imax-visual": {
-   "at": "2026-12-14T17:00:59.800131+00:00",
-   "title": "Mobile Suit Gundam SEED FREEDOM ZERO Anime Film Confirms IMAX Release with New Visual",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/latest/2026/12/14/mobile-suit-gundam-seed-freedom-zero-anime-film-imax-visual",
-   "score": 2,
-   "sources": 1,
-   "summary": "The film premieres in Japan on January 15",
-   "title_ar": "الإعلان عن عرض فيلم الأنمي Mobile Suit Gundam SEED FREEDOM ZERO بتقنية IMAX مع ملصق مرئي جديد"
   },
   "crunchyroll.com/news/latest/2026/12/15/a-returners-magic-should-be-special-season-2-anime-japanese-magician-mr-maric": {
    "at": "2026-12-15T04:15:31.368901+00:00",
@@ -8438,17 +8416,6 @@
    "summary": "'We're hand-whittled'",
    "title_ar": ""
   },
-  "kotaku.com/star-wars-knights-of-the-old-republic-dev-on-genai-we-love-droids-but-we-dont-use-ai-2001008523": {
-   "at": "2026-12-14T17:15:32.269312+00:00",
-   "title": "Star Wars: Knights Of The Old Republic Dev On GenAI: ‘We Love Droids, But We Don’t Use AI’",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/star-wars-knights-of-the-old-republic-dev-on-genai-we-love-droids-but-we-dont-use-ai-2001008523",
-   "score": 0,
-   "sources": 1,
-   "summary": "Game director says that extends to coding as well",
-   "title_ar": ""
-  },
   "kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926": {
    "at": "2026-12-16T16:00:47.616973+00:00",
    "title": "Report: Geoff Keighley Asked Saber To Pay To Keep The KOTOR Remake In The Game Awards After Leak",
@@ -10296,17 +10263,6 @@
    "sources": 1,
    "summary": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
    "title_ar": "ستتضمن منصة Disney+ قريباً مقاطع فيديو TikTok من المعجبين وصناع المحتوى"
-  },
-  "techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct": {
-   "at": "2026-12-14T17:15:32.269312+00:00",
-   "title": "Google’s new Gemini agent takes on Muse and Instinct",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-   "title_ar": ""
   },
   "techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds": {
    "at": "2026-12-14T23:15:37.678074+00:00",
@@ -12354,6 +12310,17 @@
    "summary": "2026 was a record year for crypto hack losses, with a massive 210% increase from 2025.",
    "title_ar": "قراصنة كوريا الشمالية المدعومون من الدولة سرقوا 83% من إجمالي العملات المشفرة المسروقة في عام 2026، أي ما يعادل 7.4 مليار دولار"
   },
+  "tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further": {
+   "at": "2026-12-21T17:15:38.119786+00:00",
+   "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.",
+   "title_ar": "برمجة \"الآلة الغريبة الديناميكية\" من OpenAI توضح كيف يمكن لـ GPT-6 Cyber إعادة صياغة وتعديل شفرات استغلال تلف الذاكرة مباشرة، مما يقلص الوقت اللازم للوصول إلى تنفيذ عن بُعد (RCE) بشكل أكبر."
+  },
   "tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community": {
    "at": "2026-12-19T12:30:44.736969+00:00",
    "title": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership",
@@ -12684,17 +12651,6 @@
    "summary": "The free update adds nine Firefight modes, 10 arenas and other features like campaign scoring",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game": {
-   "at": "2026-12-14T17:15:32.269312+00:00",
-   "title": "Larian sets Divinity gameplay reveal, says it ‘makes Baldur’s Gate 3 look like a linear game’",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
-   "score": 0,
-   "sources": 1,
-   "summary": "90 minutes of Divinity gameplay will be shown at PAX East",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/mega-man-has-a-new-voice-actor-as-capcom-confirms-dual-override-cast": {
    "at": "2026-12-17T13:45:32.736299+00:00",
    "title": "Mega Man has a new voice actor as Capcom confirms Dual Override cast",
@@ -12794,17 +12750,6 @@
    "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
    "title_ar": "أحدث نموذج ذكاء اصطناعي من Google يتيح لي إزالة الملابس من صورتي الشخصية وإنزال الملابس الداخلية"
   },
-  "wired.com/story/google-takes-on-metas-muse-with-gemini-agent": {
-   "at": "2026-12-14T17:15:32.269312+00:00",
-   "title": "Google Takes on Meta’s Muse With Gemini Agent",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-   "score": 5,
-   "sources": 3,
-   "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-   "title_ar": "Google تنافس Muse من Meta بواسطة Gemini Agent"
-  },
   "wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets": {
    "at": "2026-12-16T12:00:49.232961+00:00",
    "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
@@ -12843,7 +12788,7 @@
   "AI": "2026-12-21T16:45:34.698500+00:00",
   "Anime": "2026-12-21T16:00:53.399933+00:00",
   "Games": "2026-12-21T17:00:51.698005+00:00",
-  "Tech": "2026-12-21T16:30:45.634979+00:00"
+  "Tech": "2026-12-21T17:15:38.119786+00:00"
  },
  "digest_day": "2026-12-20",
  "weekly_day": "2026-12-18"
