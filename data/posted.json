@@ -5237,6 +5237,17 @@
    "summary": "Saber Interactive CCO Tim Willits has confirmed the Knights of the Old Republic remake will not launch in 2027 and hasn't yet got a 'Day One' Game Pass deal, despite leaked trailers indicating as…",
    "title_ar": ""
   },
+  "eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien": {
+   "at": "2026-12-21T13:15:37.874307+00:00",
+   "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
+   "score": 0,
+   "sources": 1,
+   "summary": "Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died.",
+   "title_ar": ""
+  },
   "eurogamer.net/marathon-free-starter-edition-reveal": {
    "at": "2026-12-16T19:15:37.265601+00:00",
    "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
@@ -12288,6 +12299,17 @@
    "summary": "Hygon claims its latest DCU-4G AI accelerators achieve 60% - 70% of Nvidia GB300 performance, but at 3,000W.",
    "title_ar": "شركة Hygon تكشف عن مُسَرِّع ذكاء اصطناعي يضم 290 مليار ترانزستور وتدعي أنه يقدم حتى 70% من أداء GB300 على حساب كفاءة الطاقة"
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months": {
+   "at": "2026-12-21T13:15:37.874307+00:00",
+   "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation — lawsuit claims 2,000 AWS servers ran torrents for 21 months",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+   "score": 2,
+   "sources": 1,
+   "summary": "Meta, the company behind Facebook, is looking at more AI-induced headaches, as it is now being accused of \"seeding\" a piracy repository, Anna's Archive.",
+   "title_ar": "دعوى قضائية تزعم أن Meta نشرت 82 تيرابايت من الكتب القرصنة عبر Anna's Archive في أكبر عملية قرصنة معروفة — والدعوى تدعي أن 2000 خادم على AWS شغلت ملفات تورنت لمدة 21 شهراً"
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship": {
    "at": "2026-12-18T12:15:46.264723+00:00",
    "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
@@ -12843,7 +12865,7 @@
   "AI": "2026-12-21T11:15:33.128755+00:00",
   "Anime": "2026-12-21T13:00:55.254359+00:00",
   "Games": "2026-12-21T12:30:44.593275+00:00",
-  "Tech": "2026-12-21T12:45:37.916981+00:00"
+  "Tech": "2026-12-21T13:15:37.874307+00:00"
  },
  "digest_day": "2026-12-20",
  "weekly_day": "2026-12-18"
