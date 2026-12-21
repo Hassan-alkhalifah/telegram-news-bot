@@ -4808,6 +4808,17 @@
    "summary": "This is to settle allegations that the company failed to protect customer data.",
    "title_ar": ""
   },
+  "engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces": {
+   "at": "2026-12-21T23:15:35.802061+00:00",
+   "title": "Samsung unveils 2027 soundbar lineup ahead of CES",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Samsung's HW-Q1000J will adds \"ground-level effects\" like footsteps and impacts to the audio field.",
+   "title_ar": "Samsung تكشف عن تشكيلة مكبرات الصوت لعام 2027 قبيل معرض CES"
+  },
   "engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training": {
    "at": "2026-12-21T21:45:36.957896+00:00",
    "title": "Epic Games bans the use of its game code and content for AI training",
@@ -11342,6 +11353,17 @@
    "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other…",
    "title_ar": "مدينة نيويورك تمرر قانون حماية التوصيل الذي سيهدف للحد من توصيلات الأطراف الثالثة لشركة Amazon"
   },
+  "theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
+   "at": "2026-12-21T23:15:35.802061+00:00",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "score": 0,
+   "sources": 1,
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
+   "title_ar": ""
+  },
   "theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens": {
    "at": "2026-12-16T13:30:55.020964+00:00",
    "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
@@ -12447,7 +12469,7 @@
   "AI": "2026-12-21T22:15:42.487671+00:00",
   "Anime": "2026-12-21T20:30:43.314992+00:00",
   "Games": "2026-12-21T21:30:44.867310+00:00",
-  "Tech": "2026-12-21T23:00:57.468820+00:00"
+  "Tech": "2026-12-21T23:15:35.802061+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
