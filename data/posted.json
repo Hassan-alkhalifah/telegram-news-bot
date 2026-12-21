@@ -5325,6 +5325,17 @@
    "summary": "Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government.",
    "title_ar": "قاضٍ يقرر أن المستهلكين لا يستحقون استرداد الرسوم الجمركية الأمريكية، رافضاً دعوى قضائية وحاسماً الحكم لصالح Sony"
   },
+  "eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game": {
+   "at": "2026-12-21T10:30:46.005066+00:00",
+   "title": "\"The Legend Will Never Die\" - Soul Calibur 30th anniversary message sends fans in a spin as hopes erupt for a series revival",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.eurogamer.net/soul-calibur-30th-anniversary-fans-want-new-game",
+   "score": 3,
+   "sources": 2,
+   "summary": "A celebratory social media post from the official Soul Calibur has reignited the beloved fighting game series' fanbase, leading to renewed calls for a new entry in the series.",
+   "title_ar": "\"الأسطورة لن تموت أبداً\" - رسالة الذكرى السنوية الثلاثين للعبة Soul Calibur تثير حماس المعجبين وتنعش الآمال بعودة السلسلة"
+  },
   "eurogamer.net/spyro-realm-beyond-ai-two-years": {
    "at": "2026-12-14T22:45:38.594965+00:00",
    "title": "Spyro: A Realm Beyond devs didn't use AI, but still got the game ready in two years because they've \"worked together for many, many years\"",
@@ -9428,6 +9439,17 @@
    "summary": "Sinful bugs fixed.",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal": {
+   "at": "2026-12-21T10:30:46.005066+00:00",
+   "title": "SoulCalibur's 30th Anniversary Begins With Official Logo Reveal",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal",
+   "score": 0,
+   "sources": 1,
+   "summary": "\"The Legend Will Never Die\".",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/stage-tour-updated-on-all-platforms-except-nintendo-switch-2": {
    "at": "2026-12-15T10:00:45.180787+00:00",
    "title": "Stage Tour Updated On \"All Platforms Except Nintendo Switch 2\"",
@@ -12233,6 +12255,17 @@
    "summary": "Anna's Archive might have been mortally wounded by the latest in a string of legal actions against it.",
    "title_ar": ""
   },
+  "tomshardware.com/software/windows/modder-gets-windows-xp-and-longhorn-running-on-an-emulated-40-mhz-intel-386-install-took-12-hours-and-the-os-still-detects-the-1985-cpu": {
+   "at": "2026-12-21T10:30:46.005066+00:00",
+   "title": "Modder gets Windows XP and Longhorn running on an emulated 40 MHz Intel 386",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/software/windows/modder-gets-windows-xp-and-longhorn-running-on-an-emulated-40-mhz-intel-386-install-took-12-hours-and-the-os-still-detects-the-1985-cpu",
+   "score": 1,
+   "sources": 1,
+   "summary": "Bob Pony’s WINNT386 patches get Windows XP SP3 running on an emulated Intel 386, with setup taking 12 hours in 86Box.",
+   "title_ar": "مُعدِّل يتمكن من تشغيل نظامي Windows XP و Longhorn على معالج Intel 386 محاكى بتردد 40 ميجاهرتز"
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter": {
    "at": "2026-12-20T13:00:52.100796+00:00",
    "title": "AMD runs DeepSeek’s 763-billion-parameter V4.1 Flash AI model on a single 192GB Ryzen chip",
@@ -12820,8 +12853,8 @@
  "topic_last_posted": {
   "AI": "2026-12-21T02:30:45.301533+00:00",
   "Anime": "2026-12-21T04:45:37.592852+00:00",
-  "Games": "2026-12-21T09:31:05.924456+00:00",
-  "Tech": "2026-12-21T04:45:37.592852+00:00"
+  "Games": "2026-12-21T10:30:46.005066+00:00",
+  "Tech": "2026-12-21T10:30:46.005066+00:00"
  },
  "digest_day": "2026-12-20",
  "weekly_day": "2026-12-18"
