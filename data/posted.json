@@ -23,17 +23,6 @@
    "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
    "title_ar": "ما الجديد في تحديثات نظام Google لشهر ديسمبر 2026 لنظام Android [تحديث]"
   },
-  "9to5google.com/2026/12/14/gemini-app-agent": {
-   "at": "2026-12-14T17:30:40.923891+00:00",
-   "title": "‘Gemini agent’ in the Gemini app is a new continuous chat that proactively messages you",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/14/gemini-app-agent/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Following last week’s enterprise announcement , Google today introduced its agent for personal use.",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/15/a-new-nvidia-shield-tv-could-be-coming-soon": {
    "at": "2026-12-16T02:30:36.793201+00:00",
    "title": "A new NVIDIA Shield TV could be coming soon",
@@ -616,17 +605,6 @@
    "sources": 1,
    "summary": "Apple Music gets two upgrades in iOS 27.3, here’s what’s new and improved in the latest iPhone update. more…",
    "title_ar": ""
-  },
-  "9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak": {
-   "at": "2026-12-14T17:30:40.923891+00:00",
-   "title": "iOS 27.4 will expand this Siri AI feature to more users, per leak",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Apple is expected to launch the first iOS 27.4 beta this week, and per a new leak spotted by pdfu , it seems the update will bring Siri AI’s expressive voices feature to more users. more…",
-   "title_ar": "تسريبات تشير إلى أن نظام iOS 27.4 سيوسع نطاق ميزة الذكاء الاصطناعي في Siri لتصل إلى عدد أكبر من المستخدمين"
   },
   "9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3": {
    "at": "2026-12-14T21:30:38.098101+00:00",
@@ -3124,6 +3102,17 @@
    "sources": 1,
    "summary": "Taiten Kusunoki, Nobuyuki Hiyama, Mariya Ise, Minori Fujidera join anime's cast",
    "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-21/voice-actor-keiichi-noda-dies-at-83/.245086": {
+   "at": "2026-12-21T17:30:50.550151+00:00",
+   "title": "Voice Actor Keiichi Noda Dies at 83",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-21/voice-actor-keiichi-noda-dies-at-83/.245086",
+   "score": 1,
+   "sources": 1,
+   "summary": "Noda died on December 4 due to aortic dissection",
+   "title_ar": "وفاة مؤدي الأصوات Keiichi Noda عن عمر ناهز 83 عاماً"
   },
   "arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option": {
    "at": "2026-12-18T16:45:39.806007+00:00",
@@ -12786,7 +12775,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-21T16:45:34.698500+00:00",
-  "Anime": "2026-12-21T16:00:53.399933+00:00",
+  "Anime": "2026-12-21T17:30:50.550151+00:00",
   "Games": "2026-12-21T17:00:51.698005+00:00",
   "Tech": "2026-12-21T17:15:38.119786+00:00"
  },
