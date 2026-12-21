@@ -485,17 +485,6 @@
    "summary": "Apple today filed its reply brief with the Supreme Court as part of its attempt to overturn a civil contempt ruling in its fight against Epic Games.",
    "title_ar": "في ردها أمام المحكمة العليا، Apple تدعي أن أمر Epic القضائي لم يحظر قط عمولتها البالغة 27 بالمئة"
   },
-  "9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3": {
-   "at": "2026-12-14T21:30:38.098101+00:00",
-   "title": "iOS 27.3 just upgraded iPhone Duo with three new features",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3/",
-   "score": 0,
-   "sources": 1,
-   "summary": "iOS 27.3 just launched with several exciting changes for iPhone Duo, here’s what’s new for Apple’s foldable model. more…",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/14/magsafe-monday-casely-magwallet-and-matching-case-are-a-fun-stocking-stuffer-for-iphone-owners": {
    "at": "2026-12-15T03:45:39.781974+00:00",
    "title": "MagSafe Monday: Casely MagWallet and matching case are a fun stocking stuffer for iPhone owners",
@@ -1606,6 +1595,17 @@
    "sources": 1,
    "summary": "OpenAI’s Skydive appears to give an incredible new way to turn your Mac or iPhone into a remarkably intelligent agent.",
    "title_ar": "مشروع Skydive من OpenAI يقدم عروضاً رائعة على iPhone و Mac، على حد تعبير Steve ربما"
+  },
+  "9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy": {
+   "at": "2026-12-21T21:30:44.867310+00:00",
+   "title": "Proton built a translator around privacy, but Apple still has one big advantage",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Proton just launched Proton Translate, a free, privacy-focused alternative to Apple’s Translate app with support for 75 languages.",
+   "title_ar": ""
   },
   "animecorner.me/%f0%9f%94%b4live-jump-festa-2027-all-announcements-and-highlights": {
    "at": "2026-12-19T02:45:38.135130+00:00",
@@ -5424,6 +5424,17 @@
    "summary": "2026 was a fab year for action games, with Onimusha: Way of the Sword being a big highlight.",
    "title_ar": "مخرج لعبة Onimusha: Way Of The Sword يفكّر بالفعل في الخطوة القادمة"
   },
+  "gamespot.com/articles/playstation-deletes-tweet-about-physical-games-after-getting-mega-ratioed": {
+   "at": "2026-12-21T21:30:44.867310+00:00",
+   "title": "PlayStation Deletes Tweet About Physical Games After Getting Mega-Ratioed",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/playstation-deletes-tweet-about-physical-games-after-getting-mega-ratioed/",
+   "score": 0,
+   "sources": 1,
+   "summary": "One of PlayStation's social media channels deleted a post about physical games recently after getting heavily ratioed due to the very real reality that Sony is set to kill off physical games.",
+   "title_ar": ""
+  },
   "gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well": {
    "at": "2026-12-17T20:16:01.595079+00:00",
    "title": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
@@ -7084,6 +7095,17 @@
    "sources": 1,
    "summary": "After two years of early access, Path of Exile 2 is fully out, with a completed 6-act campaign.",
    "title_ar": ""
+  },
+  "ign.com/articles/playstation-deletes-nostalgic-christmas-tweet-after-backlash-over-physical-games": {
+   "at": "2026-12-21T21:30:44.867310+00:00",
+   "title": "Playstation Deletes Nostalgic Christmas Tweet After Backlash Over Physical Games",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/playstation-deletes-nostalgic-christmas-tweet-after-backlash-over-physical-games",
+   "score": 5,
+   "sources": 3,
+   "summary": "As the holiday season steams ahead, it's inevitable that brands are going to try and stoke nostalgia on social media posts.",
+   "title_ar": "بلايستيشن تحذف تغريدة عيد ميلاد حنينة بعد موجة غضب بسبب الألعاب الفيزيائية"
   },
   "ign.com/articles/ps6-not-planned-for-a-while": {
    "at": "2026-12-17T19:30:37.843866+00:00",
@@ -10968,17 +10990,6 @@
    "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years.",
    "title_ar": "OpenAI تدعي أن نموذج الذكاء الاصطناعي الداخلي الخاص بها قد حل مشكلة كبرى أخرى لم تُحل في الرياضيات"
   },
-  "the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat": {
-   "at": "2026-12-14T21:30:38.098101+00:00",
-   "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
-   "score": 1,
-   "sources": 1,
-   "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations.",
-   "title_ar": "OpenAI تدمج وضع الوكيل Work الخاص بـ ChatGPT في الدردشة العادية"
-  },
   "the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners": {
    "at": "2026-12-21T17:45:36.303745+00:00",
    "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
@@ -11341,17 +11352,6 @@
    "sources": 1,
    "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes…",
    "title_ar": "ميطا ستحدد قريباً وقت التصفح للمراهقين بساعتين في اليوم وتتقيد الاستخدام ليلاً وأثناء الدوام المدرسي"
-  },
-  "theverge.com/tech/1055677/meta-project-vellum-book-scanning": {
-   "at": "2026-12-14T21:30:38.098101+00:00",
-   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-   "score": 0,
-   "sources": 1,
-   "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the…",
-   "title_ar": ""
   },
   "theverge.com/tech/1055733/google-gemini-ai-agent": {
    "at": "2026-12-14T22:15:32.032677+00:00",
@@ -12167,6 +12167,17 @@
    "summary": "Three research groups from China and Germany achieved the onset of superconductivity at around 26.6 deg F, but required a pressure of 2 million ATM.",
    "title_ar": ""
   },
+  "tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively": {
+   "at": "2026-12-21T21:30:44.867310+00:00",
+   "title": "PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively",
+   "score": 0,
+   "sources": 1,
+   "summary": "PlayStation Germany shared a nostalgia-inducing post about getting games for Christmas, and the backlash was intense.",
+   "title_ar": ""
+  },
   "tomshardware.com/video-games/grand-theft-auto-and-ocarina-of-time-broke-video-game-records-in-november-spending-hits-usd7-13-billion-gta-vi-dethrones-avengers-endgame-as-highest-grossing-entertainment-launch-of-all-time": {
    "at": "2026-12-17T17:30:38.962495+00:00",
    "title": "Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion",
@@ -12413,7 +12424,7 @@
  "topic_last_posted": {
   "AI": "2026-12-21T20:20:19.490644+00:00",
   "Anime": "2026-12-21T20:30:43.314992+00:00",
-  "Games": "2026-12-21T21:15:37.558811+00:00",
+  "Games": "2026-12-21T21:30:44.867310+00:00",
   "Tech": "2026-12-21T21:00:52.051264+00:00"
  },
  "digest_day": "2026-12-21",
