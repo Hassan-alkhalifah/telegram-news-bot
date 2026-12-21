@@ -551,17 +551,6 @@
    "summary": "Anthropic has a new way to customize your iPhone and iPad Home Screen.",
    "title_ar": "Claude تمتلك حيلة جديدة وذكية لشاشة رئيسية في آيفون"
   },
-  "9to5mac.com/2026/12/14/clunky-apple-watch-blood-oxygen-workaround-will-remain-after-supreme-court-decision": {
-   "at": "2026-12-14T15:30:46.058851+00:00",
-   "title": "Clunky Apple Watch blood oxygen workaround will remain after Supreme Court decision",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/14/clunky-apple-watch-blood-oxygen-workaround-will-remain-after-supreme-court-decision/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The US Supreme Court has today declined to hear Apple’s challenge against a ruling by the International Trade Commission (ITC) that led to a dramatic turn of events for the Apple Watch .",
-   "title_ar": "الحل المؤقت والمعقد لقياس نسبة الأكسجين في Apple Watch سيستمر بعد قرار المحكمة العليا"
-  },
   "9to5mac.com/2026/12/14/homepod-27-3-and-visionos-27-3-now-available-heres-whats-new": {
    "at": "2026-12-14T18:45:33.071807+00:00",
    "title": "HomePod 27.3 and visionOS 27.3 now available, here’s what’s new",
@@ -5512,17 +5501,6 @@
    "summary": "A new Halo movie has been announced, but it's not the kind of movie that Peter Jackson tried to make decades ago .",
    "title_ar": ""
   },
-  "gamespot.com/articles/after-ai-controversy-divinity-dev-promises-a-big-gameplay-reveal-and-so-many-new-ideas": {
-   "at": "2026-12-14T15:30:46.058851+00:00",
-   "title": "After AI Controversy, Divinity Dev Promises A Big Gameplay Reveal And “So Many New Ideas”",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/after-ai-controversy-divinity-dev-promises-a-big-gameplay-reveal-and-so-many-new-ideas/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Developer Larian Studios has provided an update on the studio's next game, Divinity , saying the first gameplay footage will be released at PAX East 2027.",
-   "title_ar": ""
-  },
   "gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life": {
    "at": "2026-12-17T22:00:57.863935+00:00",
    "title": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
@@ -5796,6 +5774,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The PlayStation 5 is doing \"very well,\" according to Sony CEO Hiroko Totoki, and as such, the company is not \"aggressively\" pursuing a next-generation platform.",
+   "title_ar": ""
+  },
+  "gamespot.com/articles/soulcalibur-turns-30-and-all-fans-got-was-a-reminder-that-the-legend-will-never-die": {
+   "at": "2026-12-21T15:30:54.093689+00:00",
+   "title": "SoulCalibur Turns 30, And All Fans Got Was A Reminder That “The Legend Will Never Die”",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.gamespot.com/articles/soulcalibur-turns-30-and-all-fans-got-was-a-reminder-that-the-legend-will-never-die/",
+   "score": 0,
+   "sources": 1,
+   "summary": "December 21 marks the 30th anniversary of SoulCalibur--first released in Japan as Soul Edge--Bandai Namco's beloved fighting game franchise, which has been missing in action for almost a decade.",
    "title_ar": ""
   },
   "gamespot.com/articles/star-wars-kotor-remake-trailer-almost-got-pulled-from-the-game-awards-report-says": {
@@ -11584,17 +11573,6 @@
    "summary": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a…",
    "title_ar": "تقارير تفصل خط إمداد في تايوان بقيمة 1.2 مليار دولار يمرر شرائح Nvidia Blackwell Ultra المحظورة إلى الصين"
   },
-  "the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt": {
-   "at": "2026-12-14T15:15:47.107367+00:00",
-   "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
-   "score": 2,
-   "sources": 1,
-   "summary": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT.",
-   "title_ar": "كوريا الجنوبية تطلق خدمة ذكاء اصطناعي مجانية مدعومة من الحكومة لمنافسة ChatGPT"
-  },
   "the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report": {
    "at": "2026-12-18T15:15:35.062957+00:00",
    "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
@@ -12144,6 +12122,17 @@
    "sources": 1,
    "summary": "A Valve developer working on AMD drivers has released an update allowing old, low-VRAM GPUs to make better use of their limited resources.",
    "title_ar": "بطاقات رسوميات من AMD عمرها 15 عاماً تحظى بتحديث Vulkan بفضل مطور فردي في Valve"
+  },
+  "tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch": {
+   "at": "2026-12-21T15:30:54.093689+00:00",
+   "title": "AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs — a forum user found the looping bug in a test build days before launch",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch",
+   "score": 2,
+   "sources": 1,
+   "summary": "AMD’s Adrenalin 26.12.1 driver reportedly makes hardware-accelerated video stutter and loop on Radeon RX 7000 and some RX 6000 cards.",
+   "title_ar": ""
   },
   "tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps": {
    "at": "2026-12-19T11:15:31.679772+00:00",
@@ -12898,7 +12887,7 @@
   "AI": "2026-12-21T14:45:35.731987+00:00",
   "Anime": "2026-12-21T15:00:49.974312+00:00",
   "Games": "2026-12-21T15:15:33.303359+00:00",
-  "Tech": "2026-12-21T14:30:48.746819+00:00"
+  "Tech": "2026-12-21T15:30:54.093689+00:00"
  },
  "digest_day": "2026-12-20",
  "weekly_day": "2026-12-18"
