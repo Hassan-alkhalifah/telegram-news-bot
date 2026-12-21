@@ -430,6 +430,17 @@
    "summary": "According to a new report, Samsung is aiming for an October 2027 release date for its first pair of Android XR glasses with a display. more…",
    "title_ar": "تقارير تفيد بأن سامسونج تهدف لإطلاق نظارات Android XR المزودة بشاشة في أكتوبر 2027"
   },
+  "9to5google.com/2026/12/21/december-2026-google-system-updates": {
+   "at": "2026-12-21T23:45:36.320914+00:00",
+   "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
+   "title_ar": ""
+  },
   "9to5google.com/2026/12/21/google-confirms-what-vehicles-support-android-auto-video-apps-and-how-to-check": {
    "at": "2026-12-21T19:15:35.425159+00:00",
    "title": "Google confirms cars that support Android Auto video apps and how to check",
@@ -4841,6 +4852,17 @@
    "summary": "But the company's still using AI to make its own stuff.",
    "title_ar": ""
   },
+  "engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited": {
+   "at": "2026-12-21T23:45:36.320914+00:00",
+   "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\"",
+   "title_ar": "تحديثات نظام التشغيل الأخيرة من Apple تصلح ثغرة أمنية \"قد يكون تم استغلالها\""
+  },
   "eurogamer.net/007-first-light-sequel-confirmed-ioi-developer": {
    "at": "2026-12-18T15:15:35.062957+00:00",
    "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
@@ -6754,17 +6776,6 @@
    "sources": 2,
    "summary": "BioShock creator Ken Levine has been working on his next project, the \"narrative Lego\" first-person shooter and BioShock spiritual successor Judas, for a while now.",
    "title_ar": "مبتكر BioShock المخرج Ken Levine غير مشارك في النسخة الجديدة: \"لا يمكنك حقاً المشاركة بمستوى نصف ساعة\""
-  },
-  "ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future": {
-   "at": "2026-12-14T23:30:46.574706+00:00",
-   "title": "Blizzard Delays WoW Midnight Season 3, Promises Slower Updates in the Future",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future",
-   "score": 2,
-   "sources": 1,
-   "summary": "While World of Warcraft Forever is still riding high after a record-breaking launch, the modern version of WoW has been struggling due to buggy and repetitive content.",
-   "title_ar": "Blizzard تؤجل الموسم 3 من WoW Midnight وتعد بتحديثات أبطأ في المستقبل"
   },
   "ign.com/articles/china-bans-gta-6-livestreaming": {
    "at": "2026-12-17T15:15:30.582934+00:00",
@@ -12469,7 +12480,7 @@
   "AI": "2026-12-21T22:15:42.487671+00:00",
   "Anime": "2026-12-21T20:30:43.314992+00:00",
   "Games": "2026-12-21T21:30:44.867310+00:00",
-  "Tech": "2026-12-21T23:30:42.530328+00:00"
+  "Tech": "2026-12-21T23:45:36.320914+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
