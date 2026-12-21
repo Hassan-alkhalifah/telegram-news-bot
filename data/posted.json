@@ -5028,6 +5028,28 @@
    "summary": "The new decision model is both faster and more accurate than Gemini Decision 1.",
    "title_ar": "Google تُصدر نموذج Gemini Decision 2 - إليك أبرز المزايا الجديدة وما يُعد أفضل من ذي قبل"
   },
+  "engadget.com/2352039/xbox-and-skydance-team-up-to-make-a-halo-movie-and-warcraft-tv-series": {
+   "at": "2026-12-21T12:45:37.916981+00:00",
+   "title": "Xbox and Skydance team up to make a Halo movie and Warcraft TV series",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2352039/xbox-and-skydance-team-up-to-make-a-halo-movie-and-warcraft-tv-series/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Xbox is making a Halo movie and Warcraft TV show with the help of Skydance, which is behind the Minecraft and Call of Duty films.",
+   "title_ar": "تعاون بين Xbox وSkydance لإنتاج فيلم Halo ومسلسل تلفزيوني لـ Warcraft"
+  },
+  "engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns": {
+   "at": "2026-12-21T12:45:37.916981+00:00",
+   "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Lawmakers are fast-tracking legislation that would put tighter restrictions on exports of chips made by the likes of NVIDIA.",
+   "title_ar": ""
+  },
   "eurogamer.net/007-first-light-sequel-confirmed-ioi-developer": {
    "at": "2026-12-18T15:15:35.062957+00:00",
    "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
@@ -12854,7 +12876,7 @@
   "AI": "2026-12-21T11:15:33.128755+00:00",
   "Anime": "2026-12-21T10:45:36.100289+00:00",
   "Games": "2026-12-21T12:30:44.593275+00:00",
-  "Tech": "2026-12-21T12:15:37.503965+00:00"
+  "Tech": "2026-12-21T12:45:37.916981+00:00"
  },
  "digest_day": "2026-12-20",
  "weekly_day": "2026-12-18"
