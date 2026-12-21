@@ -540,17 +540,6 @@
    "summary": "Apple Original Films today announced “Bola,” a new psychological thriller that will be hitting theaters ahead of its global streaming debut in February.",
    "title_ar": "Apple TV تعلن عن فيلم إثارة نفسية جديد من بطولة وإخراج Idris Elba"
   },
-  "9to5mac.com/2026/12/14/apples-uk-campus-lit-up-with-customer-baubles-still-time-to-submit-yours": {
-   "at": "2026-12-14T13:30:53.695615+00:00",
-   "title": "Apple’s UK campus lit up with customer baubles – still time to submit yours",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/14/apples-uk-campus-lit-up-with-customer-baubles-still-time-to-submit-yours/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple’s UK campus at Battersea Power Station is now being lit up with baubles drawn on iPads by some of the company’s customers, and if you’re in the UK there’s still time to submit your own.",
-   "title_ar": "حرم شركة Apple في المملكة المتحدة يُضاء بكرات الزينة الخاصة بالعملاء - لا يزال هناك وقت لتقديم مشاركتكم"
-  },
   "9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets": {
    "at": "2026-12-15T04:30:38.906221+00:00",
    "title": "Claude has a clever new trick for your iPhone Home Screen",
@@ -1902,6 +1891,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Chainsaw Man: Assassins Arc anime revealed a trailer, along with confirming its format to…",
+   "title_ar": ""
+  },
+  "animecorner.me/chainsaw-man-dandadan-and-spy-x-family-editor-shihei-lin-launches-new-manga-platform-6b-with-11-original-titles": {
+   "at": "2026-12-21T13:45:54.437507+00:00",
+   "title": "Chainsaw Man, Dandadan and Spy x Family Editor Shihei Lin Launches New Manga Platform 6B With 11 Original Titles",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/chainsaw-man-dandadan-and-spy-x-family-editor-shihei-lin-launches-new-manga-platform-6b-with-11-original-titles/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Manga editor Shihei Lin, known for his work on Chainsaw Man, DAN DA DAN and SPY x FAMILY, has officially launched his new manga platform, 6B.",
    "title_ar": ""
   },
   "animecorner.me/chainsaw-man-devil-crush-mobile-game-reveals-key-visual": {
@@ -8713,6 +8713,17 @@
    "summary": "Xbox Labs' debut venture isn't exactly exciting, but is almost definitely AI-assisted",
    "title_ar": "قسم الذكاء الاصطناعي التجريبي في Xbox يكشف عن مشروعه الكبير الأول... وهو ببساطة تطبيق Xbox PC أسرع"
   },
+  "kotaku.com/yakuza-boss-regrets-how-recent-comments-about-female-players-were-interpreted-says-studio-will-continue-making-games-we-hope-will-resonate-with-adult-men-2001011432": {
+   "at": "2026-12-21T13:45:54.437507+00:00",
+   "title": "Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://kotaku.com/yakuza-boss-regrets-how-recent-comments-about-female-players-were-interpreted-says-studio-will-continue-making-games-we-hope-will-resonate-with-adult-men-2001011432",
+   "score": 3,
+   "sources": 2,
+   "summary": "Ryu Ga Gotoku studio head Masayoshi Yokoyama says his dismissal of female fans was 'unintentional'",
+   "title_ar": "رئيس سلسلة Yakuza يأسف لكيفية تفسير تعليقاته الأخيرة حول اللاعبات، ويقول إن الاستوديو سيستمر في صنع ألعاب \"نأمل أن تلقى صدى لدى الرجال البالغين\""
+  },
   "myanimelist.net/news/75055758?_location=rss": {
    "at": "2026-12-14T15:45:32.699904+00:00",
    "title": "Manga 'Haru no Arashi to Monster' Gets TV Anime in 2027",
@@ -10339,6 +10350,17 @@
    "score": 0,
    "sources": 1,
    "summary": "\"PS5 is doing very well\".",
+   "title_ar": ""
+  },
+  "pushsquare.com/news/2026/12/well-continue-to-make-games-that-resonate-with-grown-men-yakuza-boss-apologises-for-controversial-comments": {
+   "at": "2026-12-21T13:45:54.437507+00:00",
+   "title": "'We'll Continue to Make Games That Resonate with Grown Men': Yakuza Boss Apologises for Controversial Comments",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2026/12/well-continue-to-make-games-that-resonate-with-grown-men-yakuza-boss-apologises-for-controversial-comments",
+   "score": 0,
+   "sources": 1,
+   "summary": "\"I consider all of you fans\".",
    "title_ar": ""
   },
   "techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update": {
@@ -12886,7 +12908,7 @@
  "topic_last_posted": {
   "AI": "2026-12-21T11:15:33.128755+00:00",
   "Anime": "2026-12-21T13:30:47.424336+00:00",
-  "Games": "2026-12-21T12:30:44.593275+00:00",
+  "Games": "2026-12-21T13:45:54.437507+00:00",
   "Tech": "2026-12-21T13:15:37.874307+00:00"
  },
  "digest_day": "2026-12-20",
