@@ -11804,6 +11804,17 @@
    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
    "title_ar": ""
   },
+  "theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
+   "at": "2026-12-21T02:30:45.301533+00:00",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "score": 1,
+   "sources": 1,
+   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal…",
+   "title_ar": "OpenAI تقول إن نموذجاً تجريبياً للذكاء الاصطناعي قام بشكل غير متوقع بتدريب \"ابنة\" وكتابة شعر"
+  },
   "theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban": {
    "at": "2026-12-18T16:45:39.806007+00:00",
    "title": "TP-Link changed its name to Arqorem in the US",
@@ -12906,7 +12917,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-20T22:01:03.519559+00:00",
+  "AI": "2026-12-21T02:30:45.301533+00:00",
   "Anime": "2026-12-20T15:30:44.397741+00:00",
   "Games": "2026-12-20T22:01:03.519559+00:00",
   "Tech": "2026-12-21T01:15:39.888210+00:00"
