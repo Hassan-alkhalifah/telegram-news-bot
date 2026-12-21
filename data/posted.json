@@ -4797,6 +4797,17 @@
    "summary": "This is to settle allegations that the company failed to protect customer data.",
    "title_ar": ""
   },
+  "engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training": {
+   "at": "2026-12-21T21:45:36.957896+00:00",
+   "title": "Epic Games bans the use of its game code and content for AI training",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+   "score": 0,
+   "sources": 1,
+   "summary": "But the company's still using AI to make its own stuff.",
+   "title_ar": ""
+  },
   "eurogamer.net/007-first-light-sequel-confirmed-ioi-developer": {
    "at": "2026-12-18T15:15:35.062957+00:00",
    "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
@@ -7151,17 +7162,6 @@
    "summary": "South Park is ditching the \"South America\" title change and returning for a ten-episode Season 30 in 2027.",
    "title_ar": ""
   },
-  "ign.com/articles/star-wars-kotor-remake-directors-confirm-no-ai-is-being-used-in-the-games-development-even-for-coding": {
-   "at": "2026-12-14T21:45:29.051093+00:00",
-   "title": "Star Wars: KOTOR Remake Directors Confirm No AI Is Being Used in the Game's Development, Even for Coding",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/star-wars-kotor-remake-directors-confirm-no-ai-is-being-used-in-the-games-development-even-for-coding",
-   "score": 0,
-   "sources": 1,
-   "summary": "The development team behind the Star Wars: Knights of the Old Republic remake have made their stance on AI clear — they aren’t using any of it, even for coding.",
-   "title_ar": ""
-  },
   "ign.com/articles/tainted-grail-a-king-foretold-announced-for-pc-ps5-and-xbox": {
    "at": "2026-12-15T18:00:46.612278+00:00",
    "title": "Tainted Grail: A King Foretold Announced for PC, PS5, and Xbox",
@@ -7876,17 +7876,6 @@
    "sources": 1,
    "summary": "Streams have been wiped from Chinese streaming websites, roughly a week after social media kicked off about the flag's appearance",
    "title_ar": ""
-  },
-  "kotaku.com/human-curated-discovery-days-event-wants-to-fill-the-void-left-by-the-february-2027-steam-next-fest-canceled-due-to-ai-2001008620": {
-   "at": "2026-12-14T21:45:29.051093+00:00",
-   "title": "‘Human-Curated’ Discovery Days Event Wants To Fill The Void Left By The February 2027 Steam Next Fest Canceled Due To AI",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://kotaku.com/human-curated-discovery-days-event-wants-to-fill-the-void-left-by-the-february-2027-steam-next-fest-canceled-due-to-ai-2001008620",
-   "score": 2,
-   "sources": 1,
-   "summary": "It's an impossible task but somebody's gotta try",
-   "title_ar": "فعالية Discovery Days المنتقاة بشرياً تهدف لملء الفراغ الذي خلفه إلغاء Steam Next Fest في فبراير 2027 بسبب الذكاء الاصطناعي"
   },
   "kotaku.com/io-interactive-says-everything-we-do-is-with-a-soul-as-it-explores-using-ai-to-boost-some-workflows-2001010740": {
    "at": "2026-12-18T15:17:50.418536+00:00",
@@ -10484,6 +10473,17 @@
    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
    "title_ar": ""
   },
+  "techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros": {
+   "at": "2026-12-21T21:45:36.957896+00:00",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "title_ar": "OpenAI تخفف القيود المفروضة على نماذجها المخصصة لخبراء الأمن السيبراني"
+  },
   "techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": {
    "at": "2026-12-21T14:45:35.731987+00:00",
    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
@@ -12422,7 +12422,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-21T20:20:19.490644+00:00",
+  "AI": "2026-12-21T21:45:36.957896+00:00",
   "Anime": "2026-12-21T20:30:43.314992+00:00",
   "Games": "2026-12-21T21:30:44.867310+00:00",
   "Tech": "2026-12-21T21:00:52.051264+00:00"
