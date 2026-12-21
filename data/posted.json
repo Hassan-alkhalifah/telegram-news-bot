@@ -1585,6 +1585,17 @@
    "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6 today with a focus on coding and design.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/21/meta-muse-network-dinner-plans": {
+   "at": "2026-12-21T22:30:41.435224+00:00",
+   "title": "Meta launches AI agent collaboration with Muse Network, WhatsApp support coming",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Meta introduced Muse Network today, letting your personal AI agent talk to a friend’s Muse to find a night you’re both free for dinner. more…",
+   "title_ar": "ميتا تطلق تعاون وكلاء الذكاء الاصطناعي مع Muse Network، ودعم WhatsApp قادم"
+  },
   "9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said": {
    "at": "2026-12-21T14:00:52.779197+00:00",
    "title": "OpenAI’s Skydive ‘gives great demo’ on iPhone and Mac, as Steve might have said",
@@ -2387,17 +2398,6 @@
    "sources": 1,
    "summary": "16 manga volumes including One Piece, The Guy She Was Interested In Wasn't a Guy at All, Witch Hat Atelier, Kagurabach make list",
    "title_ar": "Jujutsu Kaisen يحتل المرتبة الثالثة في قائمة Bookscan للروايات المصورة للبالغين لشهر نوفمبر في الولايات المتحدة"
-  },
-  "animenewsnetwork.com/news/2026-12-14/live-action-my-noisy-roommate-series-teaser-reveals-theme-song/.244758": {
-   "at": "2026-12-14T22:30:41.125475+00:00",
-   "title": "Live-Action My Noisy Roommate Series' Teaser Reveals Theme Song",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-14/live-action-my-noisy-roommate-series-teaser-reveals-theme-song/.244758",
-   "score": 1,
-   "sources": 1,
-   "summary": "ICEx perform theme song \"Night Hero\"",
-   "title_ar": "العرض التشويقي لمسلسل الواقع الحي My Noisy Roommate يكشف عن الأغنية الرئيسية"
   },
   "animenewsnetwork.com/news/2026-12-14/mari-okazaki-suppli-manga-gets-crossover-sequel-1-shot-with-uber-eats/.244785": {
    "at": "2026-12-17T00:00:58.820248+00:00",
@@ -12458,7 +12458,7 @@
   "AI": "2026-12-21T22:15:42.487671+00:00",
   "Anime": "2026-12-21T20:30:43.314992+00:00",
   "Games": "2026-12-21T21:30:44.867310+00:00",
-  "Tech": "2026-12-21T22:00:53.169074+00:00"
+  "Tech": "2026-12-21T22:30:41.435224+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
