@@ -1519,6 +1519,17 @@
    "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform.",
    "title_ar": "بودكاست Apple @ Work: ما تعلّمه لك 23 عاماً من استشارات Mac حول الموردين، وإدارة الأجهزة، ودعم الذكاء الاصطناعي"
   },
+  "9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history": {
+   "at": "2026-12-22T20:45:35.474241+00:00",
+   "title": "OpenAI brings shared ChatGPT history to Microsoft Office",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI is updating ChatGPT for Microsoft Office so you can start a conversation on your iPhone and pick up where you left off in Word, Excel, or PowerPoint on your Mac.",
+   "title_ar": "OpenAI تضيف ميزة سجل محادثات ChatGPT المشترك إلى Microsoft Office"
+  },
   "9to5mac.com/2026/12/22/happy-hour-622": {
    "at": "2026-12-22T16:16:07.057719+00:00",
    "title": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac",
@@ -6425,17 +6436,6 @@
    "summary": "Lance Henriksen, star of a number of huge sci-fi franchises such as Alien and Terminator, has died aged 86.",
    "title_ar": ""
   },
-  "ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station": {
-   "at": "2026-12-15T20:45:30.245895+00:00",
-   "title": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station",
-   "score": 0,
-   "sources": 1,
-   "summary": "Slayer’s Kerry King revealed that he vetoed several bands and songs from the radio station he co-hosts in GTA 6 — and a recent post from Avenged Sevenfold’s M.",
-   "title_ar": ""
-  },
   "ign.com/articles/avengers-doomsday-marketing-confirms-spoilery-fates-of-various-marvel-heroes-and-gives-hope-for-the-return-of-a-dead-character": {
    "at": "2026-12-22T00:30:40.211339+00:00",
    "title": "Avengers: Doomsday Marketing Confirms Spoilery Fates of Various Marvel Heroes and Gives Hope for the Return of a Dead Character",
@@ -6808,17 +6808,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Path of Exile 2 finally had its full launch on December 11, and it was massive, hitting a peak of 682,000 players on Steam alone.",
-   "title_ar": ""
-  },
-  "ign.com/articles/path-of-exile-2-players-are-realizing-theyll-have-to-play-a-long-campaign-over-and-over": {
-   "at": "2026-12-15T20:45:30.245895+00:00",
-   "title": "Path of Exile 2 Players Are Realizing They'll Have to Play a Long Campaign Over and Over",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/path-of-exile-2-players-are-realizing-theyll-have-to-play-a-long-campaign-over-and-over",
-   "score": 0,
-   "sources": 1,
-   "summary": "After two years of early access, Path of Exile 2 is fully out, with a completed 6-act campaign.",
    "title_ar": ""
   },
   "ign.com/articles/peggy-carter-character-debate-avengers-doomsday": {
@@ -10198,17 +10187,6 @@
    "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app.",
    "title_ar": ""
   },
-  "the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says": {
-   "at": "2026-12-15T20:45:30.245895+00:00",
-   "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI.",
-   "title_ar": "OpenAI تقول إن الشركات تستخدم الذكاء الاصطناعي بشكل أكبر، لكن الشركات الرائدة تبتعد في الصدارة بفارق أكبر"
-  },
   "the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race": {
    "at": "2026-12-19T12:45:34.786380+00:00",
    "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
@@ -11952,7 +11930,7 @@
   "AI": "2026-12-22T20:15:36.868597+00:00",
   "Anime": "2026-12-22T20:30:47.439411+00:00",
   "Games": "2026-12-22T19:45:39.360342+00:00",
-  "Tech": "2026-12-22T20:00:55.424521+00:00"
+  "Tech": "2026-12-22T20:45:35.474241+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
