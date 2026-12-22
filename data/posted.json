@@ -4258,17 +4258,6 @@
    "summary": "The Gmail app for Android can do several more helpful things thanks to recent updates.",
    "title_ar": "5 ميزات حديثة في Gmail يجب على كل مستخدم أندرويد معرفتها"
   },
-  "engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents": {
-   "at": "2026-12-15T02:59:02.353959+00:00",
-   "title": "UK orders Meta to open WhatsApp to third-party AI agents",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
-   "title_ar": "المملكة المتحدة تأمر شركة Meta بفتح تطبيق WhatsApp أمام وكلاء الذكاء الاصطناعي من الأطراف الثالثة"
-  },
   "engadget.com/2346197/apple-siri-ai-homepod-mini-2": {
    "at": "2026-12-15T04:15:31.368901+00:00",
    "title": "Apple's Siri AI is now on HomePod mini 2",
@@ -9736,17 +9725,6 @@
    "summary": "\"I consider all of you fans\".",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs": {
-   "at": "2026-12-15T03:00:49.141944+00:00",
-   "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-   "score": 1,
-   "sources": 1,
-   "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-   "title_ar": "شركة ClickHouse ت جمع 500 مليون دولار بقيمة سوقية تبلغ 25 مليار دولار بدعم من Goldman Sachs"
-  },
   "techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators": {
    "at": "2026-12-15T04:00:57.721825+00:00",
    "title": "Disney+ will soon include TikTok videos from fans and creators",
@@ -11386,6 +11364,17 @@
    "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations.",
    "title_ar": "Instinct هو أول وكيل ذكاء اصطناعي يمنح حق الوصول إلى قوائم منتجات Amazon"
   },
+  "theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate": {
+   "at": "2026-12-22T03:00:53.675346+00:00",
+   "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+   "score": 1,
+   "sources": 1,
+   "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad.",
+   "title_ar": "المزيد من تسريبات وحدة التحكم Xbox Elite 3 تكشف عن واجهات قابلة للتخصيص"
+  },
   "theverge.com/tech/1060239/coinbase-data-breach-au10tix": {
    "at": "2026-12-21T18:15:38.459641+00:00",
    "title": "Coinbase customers’ identity verification data was exposed in a data breach",
@@ -12337,7 +12326,7 @@
   "AI": "2026-12-21T22:15:42.487671+00:00",
   "Anime": "2026-12-21T20:30:43.314992+00:00",
   "Games": "2026-12-22T02:01:12.500270+00:00",
-  "Tech": "2026-12-22T02:45:41.667274+00:00"
+  "Tech": "2026-12-22T03:00:53.675346+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
