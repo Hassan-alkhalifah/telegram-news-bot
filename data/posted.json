@@ -2421,17 +2421,6 @@
    "summary": "The first volume of Gege Akutami's Jujutsu Kaisen manga ranked at #7 on The New York Times' monthly Graphic Books and Manga bestseller list released in...",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-ranks-no.3-on-bookscan-november-adult-graphic-novel-list-in-u.s/.244775": {
-   "at": "2026-12-15T00:15:30.968569+00:00",
-   "title": "Jujutsu Kaisen Ranks #3 on Bookscan's November Adult Graphic Novel List in U.S.",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-ranks-no.3-on-bookscan-november-adult-graphic-novel-list-in-u.s/.244775",
-   "score": 1,
-   "sources": 1,
-   "summary": "16 manga volumes including One Piece, The Guy She Was Interested In Wasn't a Guy at All, Witch Hat Atelier, Kagurabach make list",
-   "title_ar": "Jujutsu Kaisen يحتل المرتبة الثالثة في قائمة Bookscan للروايات المصورة للبالغين لشهر نوفمبر في الولايات المتحدة"
-  },
   "animenewsnetwork.com/news/2026-12-14/mari-okazaki-suppli-manga-gets-crossover-sequel-1-shot-with-uber-eats/.244785": {
    "at": "2026-12-17T00:00:58.820248+00:00",
    "title": "Mari Okazaki's Suppli Manga Gets Crossover Sequel 1-Shot with Uber Eats",
@@ -6656,6 +6645,17 @@
    "summary": "Samsung announced the Galaxy XCover7 Pro in April 2025, and its rugged lineup is now getting ready for a new generation.",
    "title_ar": "هاتف Samsung القادم Galaxy XCover8 Pro Scan يمتلك ميزة فريدة"
   },
+  "gsmarena.com/the_next_galaxy_watch_could_ditch_oled_for_something_brighter-news-76010.php": {
+   "at": "2026-12-22T00:15:37.583420+00:00",
+   "title": "The next Galaxy Watch could ditch OLED for something brighter",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/the_next_galaxy_watch_could_ditch_oled_for_something_brighter-news-76010.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung has been eyeing microLED for its smartwatches for a while, and now it looks like things are moving forward.",
+   "title_ar": "ساعة Galaxy Watch القادمة قد تستبدل شاشات OLED بشاشة أكثر سطوعاً"
+  },
   "gsmarena.com/vivo_v80_india_price_sale_date-news-75946.php": {
    "at": "2026-12-17T12:45:37.266581+00:00",
    "title": "vivo V80 FE launched in India",
@@ -8810,17 +8810,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Encore!",
-   "title_ar": ""
-  },
-  "nintendolife.com/news/2026/12/hollow-knight-silksong-update-announced-here-are-the-patch-notes": {
-   "at": "2026-12-15T00:15:30.968569+00:00",
-   "title": "Hollow Knight: Silksong Update Announced, Here Are The Patch Notes",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksong-update-announced-here-are-the-patch-notes",
-   "score": 0,
-   "sources": 1,
-   "summary": "Fixes, fixes, and more fixes.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027": {
@@ -12491,7 +12480,7 @@
   "AI": "2026-12-21T22:15:42.487671+00:00",
   "Anime": "2026-12-21T20:30:43.314992+00:00",
   "Games": "2026-12-21T21:30:44.867310+00:00",
-  "Tech": "2026-12-22T00:00:52.952090+00:00"
+  "Tech": "2026-12-22T00:15:37.583420+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
