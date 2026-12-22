@@ -452,6 +452,17 @@
    "summary": "Just a few days after its last update, Google Home is rolling out another update with a big upgrade for Automations, Nest fixes, and more. more…",
    "title_ar": "تحديث Google Home يجلب ترقية كبيرة للأتمتة وتحسينات على فيديو Nest Cam"
   },
+  "9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter": {
+   "at": "2026-12-22T01:30:46.925336+00:00",
+   "title": "Samsung’s new mobile chief wants to focus on existing Galaxy owners first",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung has a new man in charge of its mobile division and, in a new letter, Won-Joon Choi outlines a vision for the future that primarily focuses on existing Galaxy owners. more…",
+   "title_ar": "رئيس قطاع الهواتف المحمولة الجديد في Samsung يريد التركيز على مالكي أجهزة Galaxy الحاليين أولاً"
+  },
   "9to5mac.com/2026/12/14/apple-intelligence-to-get-more-powerful-servers-in-2027-per-report": {
    "at": "2026-12-15T02:15:31.312181+00:00",
    "title": "Apple Intelligence to get more powerful servers in 2027, per report",
@@ -9813,17 +9824,6 @@
    "summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
    "title_ar": "تتحرى Microsoft عن عطل جديد يؤثر على خدمات Microsoft 365، بما في ذلك Teams"
   },
-  "techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus": {
-   "at": "2026-12-15T01:30:40.692880+00:00",
-   "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud.",
-   "title_ar": "أوراكل تقول إنها باعت وحدات معالجة الرسوميات التي تخلت عنها Microsoft فوراً"
-  },
   "techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions": {
    "at": "2026-12-15T16:15:39.563387+00:00",
    "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
@@ -12392,7 +12392,7 @@
   "AI": "2026-12-21T22:15:42.487671+00:00",
   "Anime": "2026-12-21T20:30:43.314992+00:00",
   "Games": "2026-12-22T00:30:40.211339+00:00",
-  "Tech": "2026-12-22T01:15:38.736018+00:00"
+  "Tech": "2026-12-22T01:30:46.925336+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
