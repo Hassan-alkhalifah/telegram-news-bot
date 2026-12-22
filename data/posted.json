@@ -540,17 +540,6 @@
    "summary": "While ChatGPT’s new agentic computer operator only works on the Mac, there is a workaround that allows it to control your iPhone as well.",
    "title_ar": "هذه الطريقة الذكية تتيح لميزة Skydive من ChatGPT التفاعل مع هاتفك iPhone"
   },
-  "9to5mac.com/2026/12/15/you-can-now-doodle-your-way-through-apples-sf-symbols-library": {
-   "at": "2026-12-15T22:30:36.810159+00:00",
-   "title": "You can now doodle your way through Apple’s SF Symbols library",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/15/you-can-now-doodle-your-way-through-apples-sf-symbols-library/",
-   "score": 1,
-   "sources": 1,
-   "summary": "While SF Symbols is a great resource for developers, finding the right icon among its nearly 7,500 options can get a bit tricky.",
-   "title_ar": "يمكنك الآن رسم طريقك للبحث داخل مكتبة SF Symbols من Apple"
-  },
   "9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements": {
    "at": "2026-12-16T13:00:48.550392+00:00",
    "title": "AI model used MacBook webcam to work out iPhone passcodes from thumb movements",
@@ -1705,6 +1694,17 @@
    "sources": 1,
    "summary": "Things 3.26 is out today with a public beta that lets you connect ChatGPT and Claude to the task manager.",
    "title_ar": "تحديث Things 3.26 يتيح لكل من ChatGPT و Claude إدارة مهامكم على Mac"
+  },
+  "9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage": {
+   "at": "2026-12-22T22:30:51.151349+00:00",
+   "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
+   "score": 1,
+   "sources": 1,
+   "summary": "If you’re getting together with friends and family over the holidays, Apple recently introduced a handy new Photos feature that lets everyone share their favorite shots without taking up any of your…",
+   "title_ar": "ميزة مخفية في تطبيق Apple Photos تتيح لك مشاركة صور العطلات دون استخدام مساحة تخزين iCloud"
   },
   "9to5mac.com/2026/12/22/watch-the-apple-music-teaser-video-for-jay-zs-super-bowl-halftime-show": {
    "at": "2026-12-22T14:30:43.788731+00:00",
@@ -11963,7 +11963,7 @@
   "AI": "2026-12-22T21:00:56.625724+00:00",
   "Anime": "2026-12-22T21:53:41.879917+00:00",
   "Games": "2026-12-22T21:15:48.308427+00:00",
-  "Tech": "2026-12-22T22:15:36.731283+00:00"
+  "Tech": "2026-12-22T22:30:51.151349+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
