@@ -419,6 +419,17 @@
    "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/21/google-antigravity-android-iphone": {
+   "at": "2026-12-22T02:30:51.003732+00:00",
+   "title": "Google releases Antigravity app on Android and iPhone",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS. more…",
+   "title_ar": "غوغل تطلق تطبيق Antigravity على أندرويد وآيفون"
+  },
   "9to5google.com/2026/12/21/google-confirms-what-vehicles-support-android-auto-video-apps-and-how-to-check": {
    "at": "2026-12-21T19:15:35.425159+00:00",
    "title": "Google confirms cars that support Android Auto video apps and how to check",
@@ -484,17 +495,6 @@
    "sources": 1,
    "summary": "Ars Technica reports that several developers who left Russia years ago have had their Apple Developer accounts suspended as part of the company’s efforts to comply with new European Union sanctions.",
    "title_ar": "تقرير: تطبيق Apple للعقوبات الأوروبية يضر بمطورين غادروا روسيا قبل سنوات"
-  },
-  "9to5mac.com/2026/12/14/there-are-now-more-than-half-a-million-iphone-duo-ready-apps": {
-   "at": "2026-12-15T02:30:45.080879+00:00",
-   "title": "There are now more than half a million iPhone Duo-ready apps",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/14/there-are-now-more-than-half-a-million-iphone-duo-ready-apps/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple today revealed that the number of apps optimized for the iPhone Duo has surpassed the 500,000 mark.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work": {
    "at": "2026-12-15T23:00:49.632404+00:00",
@@ -11496,17 +11496,6 @@
    "summary": "Leaked multi-core benchmarks show Intel’s Core Ultra 7 4850K beating the Core Ultra 7 270K Plus by 10%, while an early Core Ultra 5 4650KF sample lags behind.",
    "title_ar": "معالجة Intel القادمة Nova Lake Core Ultra 7 4850K تتفوق على الطراز الرائد للجيل السابق 270K Plus بنسبة 10% في اختبار متعدد النوى مسرب"
   },
-  "tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu": {
-   "at": "2026-12-15T02:30:45.080879+00:00",
-   "title": "Intel Nova Lake CPUs unlock native DDR5-8000, but 32GB kits start at $710",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu",
-   "score": 1,
-   "sources": 1,
-   "summary": "Leaked motherboard diagram suggests next-generation Intel Nova Lake desktop processors will natively support DDR5-8000, meaning memory could easily cost more than the flagship SKU.",
-   "title_ar": "معالجات Intel Nova Lake تدعم بشكل أصلي ذاكرة DDR5-8000، ولكن مجموعات 32GB تبدأ من 710 دولار"
-  },
   "tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech": {
    "at": "2026-12-17T13:30:40.801205+00:00",
    "title": "Leaked Intel Nova Lake ‘die shot’ shows off massive 144 MB game-boosting L3 cache",
@@ -12348,7 +12337,7 @@
   "AI": "2026-12-21T22:15:42.487671+00:00",
   "Anime": "2026-12-21T20:30:43.314992+00:00",
   "Games": "2026-12-22T02:01:12.500270+00:00",
-  "Tech": "2026-12-22T02:15:56.463520+00:00"
+  "Tech": "2026-12-22T02:30:51.003732+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
