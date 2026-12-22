@@ -10451,6 +10451,17 @@
    "summary": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases.",
    "title_ar": "ChatGPT و Claude يستمران غالباً في استخدام التفاصيل الشخصية بعد الموافقة على نسيانها"
   },
+  "the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived": {
+   "at": "2026-12-22T09:45:37.652352+00:00",
+   "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+   "score": 1,
+   "sources": 1,
+   "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps.",
+   "title_ar": "Boris Cherny، مبتكر Claude Code، يقول إن \"تفرد البرمجيات\" قد وصل"
+  },
   "the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus": {
    "at": "2026-12-15T13:30:46.672559+00:00",
    "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
@@ -12279,7 +12290,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-21T22:15:42.487671+00:00",
+  "AI": "2026-12-22T09:45:37.652352+00:00",
   "Anime": "2026-12-22T09:14:11.253151+00:00",
   "Games": "2026-12-22T04:01:00.211705+00:00",
   "Tech": "2026-12-22T08:15:34.475282+00:00"
