@@ -441,6 +441,17 @@
    "summary": "Samsung has a new man in charge of its mobile division and, in a new letter, Won-Joon Choi outlines a vision for the future that primarily focuses on existing Galaxy owners. more…",
    "title_ar": "رئيس قطاع الهواتف المحمولة الجديد في Samsung يريد التركيز على مالكي أجهزة Galaxy الحاليين أولاً"
   },
+  "9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud": {
+   "at": "2026-12-22T19:00:51.850515+00:00",
+   "title": "Google finally says the quiet part out loud",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Good morning.",
+   "title_ar": "Google تقر أخيرًا بالسر البالغ"
+  },
   "9to5google.com/2026/12/22/googles-pixel-11-series-is-getting-a-price-hike-in-2027-but-not-for-everyone": {
    "at": "2026-12-22T15:45:33.379197+00:00",
    "title": "Google’s Pixel 11 series is getting a price hike in 2027, but not for everyone",
@@ -561,17 +572,6 @@
    "sources": 1,
    "summary": "Just in time for holiday travel, The Weather Channel has released a new flight tracking app for iPhone and iPad.",
    "title_ar": "تطبيق The Weather Channel الجديد لنظام iPhone يمكنه إخبارك بسبب احتمال تأخر رحلتك الجوية"
-  },
-  "9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari": {
-   "at": "2026-12-15T19:00:50.703190+00:00",
-   "title": "iOS 27.4 adds new Image Search feature to Safari",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple today rolled out the first beta of iOS 27.4 for developers.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users": {
    "at": "2026-12-15T19:15:32.615313+00:00",
@@ -1539,6 +1539,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Apple has just released a revision to iOS 27.4 beta 1 and a variety of related updates.",
+   "title_ar": ""
+  },
+  "9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions": {
+   "at": "2026-12-22T19:00:51.850515+00:00",
+   "title": "Apple rolls out updated macOS 27.4 beta 1, plus new betas for older macOS versions",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions/",
+   "score": 0,
+   "sources": 1,
+   "summary": "In a somewhat rare move, Apple is rolling out updated builds of macOS 27.4 beta 1 and its counterparts to developers and public beta testers, rather than releasing a second beta.",
    "title_ar": ""
   },
   "9to5mac.com/2026/12/22/apple-work-podcast-what-23-years-of-mac-consulting-teaches-you-about-vendors-device-management-and-ai-support": {
@@ -3003,17 +3014,6 @@
    "sources": 1,
    "summary": "OpenAI canceled plans to unveil the gadget this year.",
    "title_ar": "OpenAI تؤجل مكبر الصوت الذكي حسب التقارير بينما تدرس استخداماته التجارية المحتملة"
-  },
-  "arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices": {
-   "at": "2026-12-15T19:00:50.703190+00:00",
-   "title": "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-   "title_ar": ""
   },
   "arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help": {
    "at": "2026-12-18T17:15:33.668838+00:00",
@@ -9560,17 +9560,6 @@
    "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
    "title_ar": "Nvidia تتحدى Jev بأحدث نموذج اتخاذ قرار مفتوح الأوزان"
   },
-  "techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog": {
-   "at": "2026-12-15T19:00:50.703190+00:00",
-   "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders": {
    "at": "2026-12-16T00:45:30.884773+00:00",
    "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
@@ -10264,17 +10253,6 @@
    "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI.",
    "title_ar": "OpenAI تقول إن الشركات تستخدم الذكاء الاصطناعي بشكل أكبر، لكن الشركات الرائدة تبتعد في الصدارة بفارق أكبر"
   },
-  "the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price": {
-   "at": "2026-12-15T19:00:50.703190+00:00",
-   "title": "Deepseek's newest model beat rivals on hacking performance and price",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard.",
-   "title_ar": ""
-  },
   "the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race": {
    "at": "2026-12-19T12:45:34.786380+00:00",
    "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
@@ -10858,17 +10836,6 @@
    "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers.",
    "title_ar": "TP-Link تغير اسمها إلى Arqorem في الولايات المتحدة"
   },
-  "theverge.com/games/1056824/meta-muse-windows-app": {
-   "at": "2026-12-15T19:00:50.703190+00:00",
-   "title": "Muse AI now has a Windows app",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-   "score": 0,
-   "sources": 1,
-   "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store.",
-   "title_ar": ""
-  },
   "theverge.com/policy/1057620/google-search-ai-schools-ftc": {
    "at": "2026-12-16T19:30:41.306859+00:00",
    "title": "Google scraps plan to force schools to allow AI summaries to use search",
@@ -10912,17 +10879,6 @@
    "sources": 1,
    "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes…",
    "title_ar": "ميطا ستحدد قريباً وقت التصفح للمراهقين بساعتين في اليوم وتتقيد الاستخدام ليلاً وأثناء الدوام المدرسي"
-  },
-  "theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening": {
-   "at": "2026-12-15T19:00:50.703190+00:00",
-   "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
-   "score": 3,
-   "sources": 2,
-   "summary": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on…",
-   "title_ar": "Spotify تعلن عن خطة Audiobooks Plus الجديدة مع 30 ساعة إضافية للاستماع"
   },
   "theverge.com/tech/1056900/bluesky-post-edit-button": {
    "at": "2026-12-15T22:00:45.563742+00:00",
@@ -12040,7 +11996,7 @@
   "AI": "2026-12-22T18:15:35.253918+00:00",
   "Anime": "2026-12-22T16:30:51.801809+00:00",
   "Games": "2026-12-22T18:45:34.834200+00:00",
-  "Tech": "2026-12-22T18:30:46.649129+00:00"
+  "Tech": "2026-12-22T19:00:51.850515+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
