@@ -4918,17 +4918,6 @@
    "summary": "Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios .",
    "title_ar": "رئيس استوديو Doom يستبعد فكرة صنع لعبة Fallout بنظام منظور الشخص الأول، لكنه يؤكد أن id Software عبثت مسبقاً بأفكار للعبة Perfect Dark جديدة."
   },
-  "eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai": {
-   "at": "2026-12-15T11:30:37.018941+00:00",
-   "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
-   "score": 0,
-   "sources": 1,
-   "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling…",
-   "title_ar": ""
-  },
   "eurogamer.net/epic-games-update-terms-of-service-no-ai-training": {
    "at": "2026-12-22T11:15:36.797546+00:00",
    "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
@@ -5125,17 +5114,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Squadron 42 finally has a release date.",
-   "title_ar": ""
-  },
-  "eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai": {
-   "at": "2026-12-15T11:30:37.018941+00:00",
-   "title": "Star Wars: Knights of The Old Republic Remake does not use AI, \"only humans,\" says developer",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
-   "score": 0,
-   "sources": 1,
-   "summary": "Developers of the upcoming Star Wars: Knights of The Old Republic Remake have said they're not using generative-AI in making the game, which includes art and asset-creation, and even extends to code.",
    "title_ar": ""
   },
   "eurogamer.net/the-witcher-4-grand-theft-auto-6-impact": {
@@ -6468,6 +6446,17 @@
    "sources": 1,
    "summary": "The Oppo Find N7 has been tipped to arrive in Q1 2027, much like the Find N6, which was announced in March this year.",
    "title_ar": "خطط إطلاق Oppo الجديدة لهاتف Find N7 وكاميرا Pocket وتسريبات الهاتف بشكله التقليدي الواسع"
+  },
+  "gsmarena.com/redmi_note_17_aura_edition_launch_confirmed_design_revealed-news-76018.php": {
+   "at": "2026-12-22T11:30:51.699118+00:00",
+   "title": "Redmi Note 17 Aura Edition launch confirmed, design revealed",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/redmi_note_17_aura_edition_launch_confirmed_design_revealed-news-76018.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Earlier this month, a leak suggested that Xiaomi was planning to introduce a new model in its Redmi Note 17 lineup in India, dubbed the Note 17 Aura.",
+   "title_ar": "تأكيد إطلاق هاتف Redmi Note 17 Aura Edition والكشف عن تصميمه"
   },
   "gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php": {
    "at": "2026-12-19T04:31:04.427416+00:00",
@@ -8195,17 +8184,6 @@
    "sources": 2,
    "summary": "Ryu Ga Gotoku studio head Masayoshi Yokoyama says his dismissal of female fans was 'unintentional'",
    "title_ar": "رئيس سلسلة Yakuza يأسف لكيفية تفسير تعليقاته الأخيرة حول اللاعبات، ويقول إن الاستوديو سيستمر في صنع ألعاب \"نأمل أن تلقى صدى لدى الرجال البالغين\""
-  },
-  "myanimelist.net/news/75058237?_location=rss": {
-   "at": "2026-12-15T11:30:37.018941+00:00",
-   "title": "'Juuheisou-gata Joshikousei' Reveals Main Cast, Staff, Opening Theme, Promo, Spring 2027 Debut",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75058237?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "The official website for the television anime adaptation of illustrator neco's Juuheisou-gata Joshikousei (Heavily Armed High School Girls) multimedia franchise revealed main cast, additional staff…",
-   "title_ar": ""
   },
   "myanimelist.net/news/75058888?_location=rss": {
    "at": "2026-12-15T16:45:33.585771+00:00",
@@ -11650,16 +11628,16 @@
    "summary": "AMD says a 192GB Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at up to 32 tokens per second with its lookup table on an SSD.",
    "title_ar": "AMD تشغل نموذج الذكاء الاصطناعي DeepSeek V4.1 Flash ذي الـ 763 مليار معامل على شريحة Ryzen واحدة سعة 192 جيجابايت"
   },
-  "tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor": {
-   "at": "2026-12-15T11:30:37.018941+00:00",
-   "title": "China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs",
+  "tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power": {
+   "at": "2026-12-22T11:30:51.699118+00:00",
+   "title": "Congress unanimously passes three-bill China AI chip crackdown — package targets ASML chipmaking tools, adds smuggling safeguards, and curbs Trump's license power",
    "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
-   "score": 1,
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
+   "score": 0,
    "sources": 1,
-   "summary": "DeepSeek says V4.1-Flash-1214 was jointly trained on Nvidia and Huawei Ascend 950DT GPUs and adds computer use at the same price.",
-   "title_ar": "شركة DeepSeek الصينية تدرب ذكاءها الاصطناعي الأحدث على شرائح Ascend 950DT من Huawei إلى جانب وحدات معالجة الرسومات من Nvidia"
+   "summary": "Congress unanimously approves tighter semiconductor export controls, puts President Trump in a difficult position amid trade negotiations with China.",
+   "title_ar": ""
   },
   "tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league": {
    "at": "2026-12-21T22:00:53.169074+00:00",
@@ -12271,7 +12249,7 @@
   "AI": "2026-12-22T09:45:37.652352+00:00",
   "Anime": "2026-12-22T10:45:54.867691+00:00",
   "Games": "2026-12-22T04:01:00.211705+00:00",
-  "Tech": "2026-12-22T11:00:51.261121+00:00"
+  "Tech": "2026-12-22T11:30:51.699118+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
