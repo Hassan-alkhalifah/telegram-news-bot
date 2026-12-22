@@ -2894,6 +2894,17 @@
    "summary": "Simon Helberg as Beedle, Sam Neill as Beedle, Uli Latukefu as Ganondorf, Dichen Lachman as Impa",
    "title_ar": ""
   },
+  "animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137": {
+   "at": "2026-12-22T21:30:45.660671+00:00",
+   "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
+   "score": 1,
+   "sources": 1,
+   "summary": "Kowloon Jyōsai: Tatsuki Dai Ittō debuts on December 23",
+   "title_ar": "Mari Okazaki تطلق مانغا فرعية جديدة مستوحاة من Kowloon Walled City"
+  },
   "animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125": {
    "at": "2026-12-22T10:15:37.939433+00:00",
    "title": "Not Your Typical Reincarnation Story Webcomic Gets TV Anime",
@@ -4191,17 +4202,6 @@
    "sources": 1,
    "summary": "The Gmail app for Android can do several more helpful things thanks to recent updates.",
    "title_ar": "5 ميزات حديثة في Gmail يجب على كل مستخدم أندرويد معرفتها"
-  },
-  "engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google": {
-   "at": "2026-12-15T21:30:43.587997+00:00",
-   "title": "New York Times enters AI content partnership with Google",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The multiyear agreement lets the search giant display real-time summaries and short excerpts from the newspaper.",
-   "title_ar": ""
   },
   "engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs": {
    "at": "2026-12-22T17:15:36.423322+00:00",
@@ -7150,6 +7150,17 @@
    "sources": 1,
    "summary": "Saber CEO Matt Karch confirms Star Wars: KOTOR Remake won't launch on Xbox Game Pass despite the leaked trailer mentioning the service.",
    "title_ar": "لعبة Star Wars: KOTOR Remake لن تتوفر على خدمة Xbox Game Pass في يوم الإصدار"
+  },
+  "insider-gaming.com/kotor-remake-why-development-changed-developers": {
+   "at": "2026-12-22T21:30:45.660671+00:00",
+   "title": "Saber CEO Explains Why Star Wars: KOTOR Remake Changed Developers",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://insider-gaming.com/kotor-remake-why-development-changed-developers/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Saber Interactive CEO Matt Karch has explained why Star Wars: KOTOR Remake was pulled from Aspyr and handed to Mad Head Studios.",
+   "title_ar": ""
   },
   "insider-gaming.com/lady-gaga-discusses-the-witcher-4-role": {
    "at": "2026-12-20T22:15:36.424914+00:00",
@@ -10803,17 +10814,6 @@
    "summary": "Bluesky is now testing a way to edit posts.",
    "title_ar": "تطبيق Bluesky يحصل على زر تعديل"
   },
-  "theverge.com/tech/1056950/nyt-google-ai-licensing-deal": {
-   "at": "2026-12-15T21:30:43.587997+00:00",
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "score": 3,
-   "sources": 2,
-   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday.",
-   "title_ar": "صحيفة The New York Times توتوصل إلى اتفاق ترخيص ذكاء اصطناعي مع Google"
-  },
   "theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak": {
    "at": "2026-12-16T14:30:47.750947+00:00",
    "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
@@ -11917,7 +11917,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-22T21:00:56.625724+00:00",
-  "Anime": "2026-12-22T20:30:47.439411+00:00",
+  "Anime": "2026-12-22T21:30:45.660671+00:00",
   "Games": "2026-12-22T21:15:48.308427+00:00",
   "Tech": "2026-12-22T20:45:35.474241+00:00"
  },
