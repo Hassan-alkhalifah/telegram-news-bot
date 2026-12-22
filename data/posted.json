@@ -1464,6 +1464,17 @@
    "summary": "With macOS 27.3 released last week, Apple News+ subscribers in select regions can finally enjoy a feature that has been available on the iPhone for years.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea": {
+   "at": "2026-12-22T22:15:36.731283+00:00",
+   "title": "Apple ordered to publicly acknowledge App Store violations in South Korea",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Following a recent ruling by South Korea’s telecommunications regulator that resulted in a $15.5 million fine, Apple has published a mandatory disclosure of its App Store violations on its website.",
+   "title_ar": "إصدار أمر لأبل بالاعتراف علناً بانتهاكات App Store في كوريا الجنوبية"
+  },
   "9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more": {
    "at": "2026-12-22T18:45:34.834200+00:00",
    "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
@@ -2508,17 +2519,6 @@
    "sources": 2,
    "summary": "14th volume to ship on December 25",
    "title_ar": "روايات I Shall Survive Using Potions! للمؤلف FUNA تنتهي في المجلد 14"
-  },
-  "animenewsnetwork.com/news/2026-12-15/jump-super-battle-manga-award-launches-with-sakamoto-days-bleach-my-hero-academia-black-clover-/.244825": {
-   "at": "2026-12-15T22:15:29.096221+00:00",
-   "title": "Jump Super Battle Manga Award Launches with Sakamoto Days, Bleach, My Hero Academia, Black Clover, Jujutsu Kaisen Creators",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-15/jump-super-battle-manga-award-launches-with-sakamoto-days-bleach-my-hero-academia-black-clover-/.244825",
-   "score": 0,
-   "sources": 1,
-   "summary": "Yūto Suzuki, Tite Kubo, Kohei Horikoshi, Yūki Tabata, Gege Akutami judge contest with publication/money as prizes",
-   "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-12-15/not-a-serious-relationship-live-action-series-reveals-main-visual-additional-cast/.244804": {
    "at": "2026-12-16T02:15:30.850825+00:00",
@@ -5908,6 +5908,17 @@
    "summary": "Apple and Micron have announced a set of strategic agreements that expand their long-standing partnership, centered on American-made memory for the in-house 5G cellular modems in future Apple…",
    "title_ar": ""
   },
+  "gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php": {
+   "at": "2026-12-22T22:15:36.731283+00:00",
+   "title": "China's AI giants are reportedly lining up for Intel chips instead of Nvidia's",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Intel unveiled Crescent Island in October 2025, and customer sampling is underway for the data center AI chip, which it now markets as the GPU D-Series.",
+   "title_ar": ""
+  },
   "gsmarena.com/elon_musks_x_money_is_now_available_to_everyone_in_the_us_with_apple_pay_support-news-75944.php": {
    "at": "2026-12-17T05:15:30.717028+00:00",
    "title": "Elon Musk’s X Money is now available to everyone in the US with Apple Pay support",
@@ -5995,17 +6006,6 @@
    "sources": 1,
    "summary": "It seems HMD is working on new Solo-series phone as Evan Blass shared renders for the upcoming Solo 2 on X.",
    "title_ar": "صور تصميم هاتف HMD Solo 2 تكشف عن تصميم غريب"
-  },
-  "gsmarena.com/homepod_mini_2_finally_gets_new_siri_ai-news-75923.php": {
-   "at": "2026-12-15T22:15:29.096221+00:00",
-   "title": "HomePod mini 2 finally gets new Siri AI",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/homepod_mini_2_finally_gets_new_siri_ai-news-75923.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple's latest software update brings Siri AI to the HomePod mini 2, adding the conversational features announced alongside the speaker's launch in October.",
-   "title_ar": ""
   },
   "gsmarena.com/honor_confirms_and_teases_the_power3-news-75941.php": {
    "at": "2026-12-17T07:15:33.844272+00:00",
@@ -9516,17 +9516,6 @@
    "summary": "Muse app will be available only on iOS in India at launch",
    "title_ar": "ميتا تطلق تطبيق Muse في الهند بعد إيقاف تطبيق Instinct على واتساب"
   },
-  "techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model": {
-   "at": "2026-12-15T22:15:29.096221+00:00",
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "score": 1,
-   "sources": 1,
-   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-   "title_ar": "Nvidia تتحدى Jev بأحدث نموذج اتخاذ قرار مفتوح الأوزان"
-  },
   "techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders": {
    "at": "2026-12-16T00:45:30.884773+00:00",
    "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
@@ -11974,7 +11963,7 @@
   "AI": "2026-12-22T21:00:56.625724+00:00",
   "Anime": "2026-12-22T21:53:41.879917+00:00",
   "Games": "2026-12-22T21:15:48.308427+00:00",
-  "Tech": "2026-12-22T22:00:55.490675+00:00"
+  "Tech": "2026-12-22T22:15:36.731283+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
