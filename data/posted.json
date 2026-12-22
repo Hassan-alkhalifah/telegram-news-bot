@@ -2322,17 +2322,6 @@
    "summary": "The Apothecary Diaries Season 3 has revealed a teaser trailer for Cour 2, slated…",
    "title_ar": ""
   },
-  "animecorner.me/the-walking-dead-gets-anime-series-set-in-tokyo-two-seasons-ordered-by-amc": {
-   "at": "2026-12-15T01:45:29.477331+00:00",
-   "title": "The Walking Dead Gets Anime Series Set in Tokyo, Two Seasons Ordered by AMC",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://animecorner.me/the-walking-dead-gets-anime-series-set-in-tokyo-two-seasons-ordered-by-amc/",
-   "score": 1,
-   "sources": 1,
-   "summary": "AMC has ordered two seasons of an anime series based on The Walking Dead franchise, with production already underway in Japan.",
-   "title_ar": "مسلسل The Walking Dead يحصل على سلسلة أنمي تدور أحداثها في طوكيو وAMC تطلب موسمين"
-  },
   "animecorner.me/the-wrong-way-to-use-healing-magic-season-2": {
    "at": "2026-12-17T12:30:44.072052+00:00",
    "title": "The Wrong Way to Use Healing Magic Season 2 Reveals Teaser Visual, Trailer, July 2027 Premiere Date",
@@ -11485,6 +11474,17 @@
    "summary": "A report from Fox News has put a spotlight on the use of Bambu Lab 3D printers inside “important research institutions” as the deadline looms for a Pentagon ban on Chinese-made tech.",
    "title_ar": "مختبر أسلحة نووية أمريكي يستخدم طابعات Bambu Lab ثلاثية الأبعاد صينية الصنع قبيل حظر البنتاغون"
   },
+  "tomshardware.com/desktops/mini-pcs/acemagics-new-retro-5-mini-pc-is-already-usd200-off-at-amazon-solid-performance-in-a-nostalgic-shell": {
+   "at": "2026-12-22T01:45:32.194714+00:00",
+   "title": "Acemagic’s new Retro 5 mini PC is already $200 off at Amazon",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/desktops/mini-pcs/acemagics-new-retro-5-mini-pc-is-already-usd200-off-at-amazon-solid-performance-in-a-nostalgic-shell",
+   "score": 1,
+   "sources": 1,
+   "summary": "Acemagic's Retro X5 mini PC is a nostalgic nod to the NES, but with some very capable hardware inside.",
+   "title_ar": "جهاز Acemagic الجديد للكمبيوتر المصغر Retro 5 متوفر بخصم 200 دولار على Amazon"
+  },
   "tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start": {
    "at": "2026-12-18T15:45:33.247773+00:00",
    "title": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap",
@@ -12392,7 +12392,7 @@
   "AI": "2026-12-21T22:15:42.487671+00:00",
   "Anime": "2026-12-21T20:30:43.314992+00:00",
   "Games": "2026-12-22T00:30:40.211339+00:00",
-  "Tech": "2026-12-22T01:30:46.925336+00:00"
+  "Tech": "2026-12-22T01:45:32.194714+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
