@@ -419,6 +419,17 @@
    "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted": {
+   "at": "2026-12-22T08:15:34.475282+00:00",
+   "title": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/",
+   "score": 0,
+   "sources": 1,
+   "summary": "In a now-deleted blog post, Google admits that “the contract is breaking” for websites as Google Search focuses on AI. more…",
+   "title_ar": ""
+  },
   "9to5google.com/2026/12/21/google-antigravity-android-iphone": {
    "at": "2026-12-22T02:30:51.003732+00:00",
    "title": "Google releases Antigravity app on Android and iPhone",
@@ -6535,6 +6546,17 @@
    "summary": "Samsung is preparing to launch the Galaxy Studio and Galaxy Buds Active.",
    "title_ar": "Samsung Galaxy Studio و Galaxy Buds Active تقتربان خطوة أخرى من الإطلاق بعد حصولهما على شهادة البلوتوث"
   },
+  "gsmarena.com/samsung_galaxy_watch6_watch7_watch_ultra_one_ui_9_watch_stable_update-news-76017.php": {
+   "at": "2026-12-22T08:15:34.475282+00:00",
+   "title": "Samsung Galaxy Watch6, Watch7, and Watch Ultra are receiving stable One UI 9 Watch update",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/samsung_galaxy_watch6_watch7_watch_ultra_one_ui_9_watch_stable_update-news-76017.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung has released the Wear OS 7-based One UI 9 Watch stable update for the Galaxy Watch6, Galaxy Watch7, and Galaxy Watch Ultra.",
+   "title_ar": "ساعات Samsung Galaxy Watch6 و Watch7 و Watch Ultra تتلقى تحديث One UI 9 Watch المستقرار"
+  },
   "gsmarena.com/samsung_may_be_putting_its_paid_galaxy_ai_premium_plan_on_hold-news-75920.php": {
    "at": "2026-12-16T01:45:31.477910+00:00",
    "title": "Samsung may be putting its paid Galaxy AI Premium plan on hold",
@@ -12282,7 +12304,7 @@
   "AI": "2026-12-21T22:15:42.487671+00:00",
   "Anime": "2026-12-22T05:45:36.189887+00:00",
   "Games": "2026-12-22T04:01:00.211705+00:00",
-  "Tech": "2026-12-22T07:15:35.892255+00:00"
+  "Tech": "2026-12-22T08:15:34.475282+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
