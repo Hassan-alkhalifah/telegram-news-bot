@@ -1618,6 +1618,17 @@
    "summary": "Proton just launched Proton Translate, a free, privacy-focused alternative to Apple’s Translate app with support for 75 languages.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/21/shrinking-season-4-is-coming-heres-everything-we-know-so-far": {
+   "at": "2026-12-22T02:45:41.667274+00:00",
+   "title": "Shrinking season 4 is coming: Here’s everything we know so far",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/21/shrinking-season-4-is-coming-heres-everything-we-know-so-far/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple TV’s hit comedy Shrinking is coming back soon for season 4.",
+   "title_ar": "الموسم الرابع من Shrinking قادم: إليكم كل ما نعرفه حتى الآن"
+  },
   "9to5mac.com/2026/12/21/this-interactive-3d-recreation-lets-you-walk-through-apples-first-two-offices": {
    "at": "2026-12-22T00:00:52.952090+00:00",
    "title": "This interactive 3D recreation lets you walk through Apple’s first two offices",
@@ -2970,17 +2981,6 @@
    "sources": 1,
    "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
    "title_ar": "LG تعلن عن برمجية \"AI sidekick\" لشاشاتها لعام 2027"
-  },
-  "arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage": {
-   "at": "2026-12-15T02:45:30.655915+00:00",
-   "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Tooling and permissions issues led to a delay in automated recovery.",
-   "title_ar": "بعد شهر من إعلان \"حالة الطوارئ القصوى\"، تعرضت Microsoft لعطل جديد"
   },
   "arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use": {
    "at": "2026-12-17T22:30:40.608316+00:00",
@@ -12337,7 +12337,7 @@
   "AI": "2026-12-21T22:15:42.487671+00:00",
   "Anime": "2026-12-21T20:30:43.314992+00:00",
   "Games": "2026-12-22T02:01:12.500270+00:00",
-  "Tech": "2026-12-22T02:30:51.003732+00:00"
+  "Tech": "2026-12-22T02:45:41.667274+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
