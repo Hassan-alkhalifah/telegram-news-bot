@@ -485,17 +485,6 @@
    "summary": "Most MagSafe wallets come in black, brown, or whatever color matches Apple’s latest release.",
    "title_ar": "مագSafe Monday: محفظة Casely MagWallet والغطاء المطابق لها هما هدية رائعة وممتعة لمسكي iPhone"
   },
-  "9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago": {
-   "at": "2026-12-15T03:15:41.105799+00:00",
-   "title": "Report: Apple’s enforcement of EU sanctions hits developers who left Russia years ago",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Ars Technica reports that several developers who left Russia years ago have had their Apple Developer accounts suspended as part of the company’s efforts to comply with new European Union sanctions.",
-   "title_ar": "تقرير: تطبيق Apple للعقوبات الأوروبية يضر بمطورين غادروا روسيا قبل سنوات"
-  },
   "9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work": {
    "at": "2026-12-15T23:00:49.632404+00:00",
    "title": "Anthropic launches Explore for sharing Claude creations, claim your username [U]",
@@ -6491,6 +6480,17 @@
    "summary": "OnePlus dabbled with built-in active cooling fans with the Ace 7 models, but the company has a different game plan for the OnePlus Turbo 7 Pro – moving the fan to the bundled case.",
    "title_ar": "الإعلان عن هاتف OnePlus Turbo 7 Pro مع معالج Snapdragon 8 Gen 5 وغطاء مرفق يحتوي على مروحة تبريد"
   },
+  "gsmarena.com/oppos_new_launch_plans_for_the_find_n7_the_pocket_camera_and_the_wide_candybar_leak-news-76012.php": {
+   "at": "2026-12-22T03:15:55.625779+00:00",
+   "title": "Oppo's new launch plans for the Find N7, the Pocket camera, and the wide candybar leak",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/oppos_new_launch_plans_for_the_find_n7_the_pocket_camera_and_the_wide_candybar_leak-news-76012.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "The Oppo Find N7 has been tipped to arrive in Q1 2027, much like the Find N6, which was announced in March this year.",
+   "title_ar": "خطط إطلاق Oppo الجديدة لهاتف Find N7 وكاميرا Pocket وتسريبات الهاتف بشكله التقليدي الواسع"
+  },
   "gsmarena.com/redmi_note_18_pro_max_has_its_battery_capacity_officially_confirmed-news-75987.php": {
    "at": "2026-12-19T04:31:04.427416+00:00",
    "title": "Redmi Note 18 Pro Max has its battery capacity officially confirmed",
@@ -12326,7 +12326,7 @@
   "AI": "2026-12-21T22:15:42.487671+00:00",
   "Anime": "2026-12-21T20:30:43.314992+00:00",
   "Games": "2026-12-22T02:01:12.500270+00:00",
-  "Tech": "2026-12-22T03:00:53.675346+00:00"
+  "Tech": "2026-12-22T03:15:55.625779+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
