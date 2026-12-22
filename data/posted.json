@@ -2003,17 +2003,6 @@
    "summary": "Love Live!",
    "title_ar": ""
   },
-  "animecorner.me/love-live-nijigasaki-high-school-idol-club-final-chapter-movie-reveals-main-trailer": {
-   "at": "2026-12-15T13:45:31.532033+00:00",
-   "title": "Love Live! Nijigasaki High School Idol Club Final Chapter Movie Reveals Main Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/love-live-nijigasaki-high-school-idol-club-final-chapter-movie-reveals-main-trailer/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The upcoming Love Live!",
-   "title_ar": ""
-  },
   "animecorner.me/magic-knight-rayearth-2026-cour-2-unveils-new-visual-trailer-additional-cast": {
    "at": "2026-12-21T14:00:52.779197+00:00",
    "title": "Magic Knight Rayearth 2026 Cour 2 Unveils New Visual, Trailer, Additional Cast",
@@ -6424,6 +6413,17 @@
    "sources": 1,
    "summary": "HDR10+ Gaming has so far been limited to PC setups, but Samsung and Nvidia are now working together to bring it, along with HDR10+ Adaptive, to GeForce Now.",
    "title_ar": "Samsung و Nvidia تتتعاونان لجلب تقنية HDR10+ Gaming إلى السحابة"
+  },
+  "gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php": {
+   "at": "2026-12-22T13:45:36.260059+00:00",
+   "title": "Samsung Exynos 2700 announced with up to 19% higher CPU performance and 33% better GPU performance",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php",
+   "score": 2,
+   "sources": 1,
+   "summary": "Samsung has announced the Exynos 2700 SoC, which comes with performance and efficiency improvements across the CPU, NPU, and GPU.",
+   "title_ar": "الإعلان عن معالج Samsung Exynos 2700 بزيادة في أداء وحدة المعالجة المركزية تصل إلى 19% وتحسين في أداء معالج الرسوميات بنسبة 33%."
   },
   "gsmarena.com/samsung_galaxy_s27_fe_development-news-75995.php": {
    "at": "2026-12-21T04:45:37.592852+00:00",
@@ -11859,17 +11859,6 @@
    "summary": "This site is located less than 50 miles from the $100 billion 'megafab' Micron is building in Clay, New York.",
    "title_ar": "Micron تعلن عن منشأة لتغليف ذاكرة HBM بقيمة 25 مليار دولار في ولاية نيويورك"
   },
-  "tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins": {
-   "at": "2026-12-15T13:45:31.532033+00:00",
-   "title": "Rapidus bets on Nvidia-powered digital twins to accelerate production amid 2nm production delays — virtual fab simulations compress development cycles before volume production begins",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-bets-on-nvidia-powered-digital-twins-to-accelerate-production-amid-2nm-production-delays-virtual-fab-simulations-compress-development-cycles-before-volume-production-begins",
-   "score": 2,
-   "sources": 1,
-   "summary": "Rapidus enlists Nvidia's Omniverse to accelerate chip production as its 2nm challenges reportedly call it to delay mass production of sophisticated processors.",
-   "title_ar": "شركة Rapidus تراهن على التوائم الرقمية المدعومة من Nvidia لتسريع الإنتاج وسط تأخيرات في إنتاج تقنية 2 نانومتر - محاكاة المصانع الافتراضية تضغط دورات التطوير قبل بدء الإنتاج التجاري"
-  },
   "tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support": {
    "at": "2026-12-17T13:45:32.736299+00:00",
    "title": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan",
@@ -12172,7 +12161,7 @@
   "AI": "2026-12-22T09:45:37.652352+00:00",
   "Anime": "2026-12-22T13:30:47.352140+00:00",
   "Games": "2026-12-22T13:16:00.550445+00:00",
-  "Tech": "2026-12-22T13:00:57.511625+00:00"
+  "Tech": "2026-12-22T13:45:36.260059+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
