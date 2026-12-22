@@ -529,17 +529,6 @@
    "summary": "In addition to releasing the first developer betas of iOS 27.4 and its counterparts, Apple also rolled out firmware updates to several Mac accessories.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans": {
-   "at": "2026-12-15T22:00:45.563742+00:00",
-   "title": "Spotify expands Audiobooks+ with unlimited listening catalog, new plans",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans/",
-   "score": 0,
-   "sources": 1,
-   "summary": "After expanding access to audiobooks to 180 markets a few weeks ago, Spotify today announced a series of updates to its Audiobooks+ add-on, including new subscription options and a catalog of 10,000…",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone": {
    "at": "2026-12-16T00:00:49.422735+00:00",
    "title": "This clever workaround lets ChatGPT’s Skydive interact with your iPhone",
@@ -1563,6 +1552,17 @@
    "summary": "Apple says an iPhone backup flaw may have been used in an “extremely sophisticated attack” against specific individuals.",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada": {
+   "at": "2026-12-22T22:00:55.490675+00:00",
+   "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple has expanded Enhanced Safety Alerts to iPhone users in Canada with iOS 27.3 .",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new": {
    "at": "2026-12-22T19:15:35.815943+00:00",
    "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
@@ -1584,6 +1584,17 @@
    "sources": 1,
    "summary": "iOS 27.3 brings the redesigned StandBy experience from iPhone Duo to other iPhones.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number": {
+   "at": "2026-12-22T22:00:55.490675+00:00",
+   "title": "iOS 27 lets you use two iPhones with the same phone number",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/",
+   "score": 1,
+   "sources": 1,
+   "summary": "9to5Mac is brought to you by Tello Mobile.",
+   "title_ar": "تحديث iOS 27 يتيح لك استخدام هاتفي iPhone بنفس رقم الهاتف"
   },
   "9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator": {
    "at": "2026-12-22T18:30:46.649129+00:00",
@@ -4279,17 +4290,6 @@
    "sources": 1,
    "summary": "Subscriptions are easy to forget, especially when you have a bunch, but the good news is that your iPhone has an easy way to manage them all.",
    "title_ar": "كيف يمكن لجهاز iPhone الخاص بك مساعدتك في توفير المال على اشتراكات التطبيقات"
-  },
-  "engadget.com/2347301/you-can-now-edit-your-bluesky-posts": {
-   "at": "2026-12-15T22:00:45.563742+00:00",
-   "title": "You can now edit your Bluesky posts",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Images and videos can't be added to or removed from posts, but alt text can be edited.",
-   "title_ar": ""
   },
   "engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things": {
    "at": "2026-12-22T00:45:37.378733+00:00",
@@ -10671,17 +10671,6 @@
    "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips.",
    "title_ar": ""
   },
-  "theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": {
-   "at": "2026-12-15T22:00:45.563742+00:00",
-   "title": "Gemini’s computer use is now free on Mac",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
-   "title_ar": ""
-  },
   "theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": {
    "at": "2026-12-16T19:58:09.289233+00:00",
    "title": "OpenAI thinks AI agents need to get simpler",
@@ -10868,17 +10857,6 @@
    "sources": 1,
    "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes…",
    "title_ar": "ميطا ستحدد قريباً وقت التصفح للمراهقين بساعتين في اليوم وتتقيد الاستخدام ليلاً وأثناء الدوام المدرسي"
-  },
-  "theverge.com/tech/1056900/bluesky-post-edit-button": {
-   "at": "2026-12-15T22:00:45.563742+00:00",
-   "title": "Bluesky gets an edit button",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
-   "score": 2,
-   "sources": 2,
-   "summary": "Bluesky is now testing a way to edit posts.",
-   "title_ar": "تطبيق Bluesky يحصل على زر تعديل"
   },
   "theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak": {
    "at": "2026-12-16T14:30:47.750947+00:00",
@@ -11996,7 +11974,7 @@
   "AI": "2026-12-22T21:00:56.625724+00:00",
   "Anime": "2026-12-22T21:53:41.879917+00:00",
   "Games": "2026-12-22T21:15:48.308427+00:00",
-  "Tech": "2026-12-22T21:45:42.624161+00:00"
+  "Tech": "2026-12-22T22:00:55.490675+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
