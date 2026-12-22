@@ -518,17 +518,6 @@
    "summary": "Just in time for holiday travel, The Weather Channel has released a new flight tracking app for iPhone and iPad.",
    "title_ar": "تطبيق The Weather Channel الجديد لنظام iPhone يمكنه إخبارك بسبب احتمال تأخر رحلتك الجوية"
   },
-  "9to5mac.com/2026/12/15/magic-keyboard-mouse-and-trackpad-get-new-firmware-updates": {
-   "at": "2026-12-15T22:45:30.207895+00:00",
-   "title": "Magic Keyboard, Mouse, and Trackpad get new firmware updates",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/15/magic-keyboard-mouse-and-trackpad-get-new-firmware-updates/",
-   "score": 0,
-   "sources": 1,
-   "summary": "In addition to releasing the first developer betas of iOS 27.4 and its counterparts, Apple also rolled out firmware updates to several Mac accessories.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone": {
    "at": "2026-12-16T00:00:49.422735+00:00",
    "title": "This clever workaround lets ChatGPT’s Skydive interact with your iPhone",
@@ -1507,6 +1496,17 @@
    "sources": 1,
    "summary": "OpenAI is updating ChatGPT for Microsoft Office so you can start a conversation on your iPhone and pick up where you left off in Word, Excel, or PowerPoint on your Mac.",
    "title_ar": "OpenAI تضيف ميزة سجل محادثات ChatGPT المشترك إلى Microsoft Office"
+  },
+  "9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac": {
+   "at": "2026-12-22T22:45:35.005838+00:00",
+   "title": "Claude can now sign in to websites for you on iPhone and Mac",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Anthropic is rolling out saved logins for Claude and Claude Duet on iPhone and Mac.",
+   "title_ar": "تطبيق Claude أصبح بإمكانه تسجيل الدخول إلى المواقع نيابة عنك على iPhone وMac"
   },
   "9to5mac.com/2026/12/22/happy-hour-622": {
    "at": "2026-12-22T16:16:07.057719+00:00",
@@ -10374,17 +10374,6 @@
    "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video.",
    "title_ar": ""
   },
-  "the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass": {
-   "at": "2026-12-15T22:45:30.207895+00:00",
-   "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Kling AI has released Kling 4.5 Preview.",
-   "title_ar": "Kling AI تطلق نسخة Kling 4.5 Preview لتوليد مقاطع فيديو بالذكاء الاصطناعي لمدة 45 ثانية دفعة واحدة"
-  },
   "the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models": {
    "at": "2026-12-17T09:45:31.071669+00:00",
    "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
@@ -11963,7 +11952,7 @@
   "AI": "2026-12-22T21:00:56.625724+00:00",
   "Anime": "2026-12-22T21:53:41.879917+00:00",
   "Games": "2026-12-22T21:15:48.308427+00:00",
-  "Tech": "2026-12-22T22:30:51.151349+00:00"
+  "Tech": "2026-12-22T22:45:35.005838+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
