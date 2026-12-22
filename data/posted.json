@@ -3136,17 +3136,6 @@
    "summary": "The first trailer and visual were unveiled, along with main cast and staff",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/15/haikyu-vs-the-little-giant-anime-film-teaser-visual": {
-   "at": "2026-12-15T12:30:41.279017+00:00",
-   "title": "HAIKYU!!: VS The Little Giant Anime Film Goes Sky High in New Visual",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/15/haikyu-vs-the-little-giant-anime-film-teaser-visual",
-   "score": 0,
-   "sources": 1,
-   "summary": "The court is set for a 2027 premiere",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/15/heavily-armed-high-school-girls-anime-april-2027-release-main-trailer-cast-visual": {
    "at": "2026-12-15T13:30:46.672559+00:00",
    "title": "Heavily Armed High School Girls Anime Reveals Main Cast, April Release in New Trailer",
@@ -8141,17 +8130,6 @@
    "summary": "If at first you don't succeed...",
    "title_ar": ""
   },
-  "kotaku.com/xboxs-experimental-ai-division-unveils-its-first-big-project-oh-a-faster-xbox-pc-app-2001009299": {
-   "at": "2026-12-15T12:30:41.279017+00:00",
-   "title": "Xbox’s Experimental AI Division Unveils Its First Big Project…Oh, A Faster Xbox PC App",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://kotaku.com/xboxs-experimental-ai-division-unveils-its-first-big-project-oh-a-faster-xbox-pc-app-2001009299",
-   "score": 2,
-   "sources": 1,
-   "summary": "Xbox Labs' debut venture isn't exactly exciting, but is almost definitely AI-assisted",
-   "title_ar": "قسم الذكاء الاصطناعي التجريبي في Xbox يكشف عن مشروعه الكبير الأول... وهو ببساطة تطبيق Xbox PC أسرع"
-  },
   "kotaku.com/yakuza-boss-regrets-how-recent-comments-about-female-players-were-interpreted-says-studio-will-continue-making-games-we-hope-will-resonate-with-adult-men-2001011432": {
    "at": "2026-12-21T13:45:54.437507+00:00",
    "title": "Yakuza Boss Regrets How Recent Comments About Female Players Were Interpreted, Says Studio Will Continue Making Games ‘We Hope Will Resonate With Adult Men’",
@@ -9681,17 +9659,6 @@
    "summary": "The fund will value Stripe at $159 billion.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android": {
-   "at": "2026-12-15T12:30:41.279017+00:00",
-   "title": "Claude now lets you create widgets on iOS and Android",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools": {
    "at": "2026-12-15T14:45:33.225523+00:00",
    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
@@ -10449,17 +10416,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app.",
-   "title_ar": ""
-  },
-  "the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os": {
-   "at": "2026-12-15T12:30:41.279017+00:00",
-   "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android.",
    "title_ar": ""
   },
   "the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says": {
@@ -11771,6 +11727,17 @@
    "summary": "2026 was a record year for crypto hack losses, with a massive 210% increase from 2025.",
    "title_ar": "قراصنة كوريا الشمالية المدعومون من الدولة سرقوا 83% من إجمالي العملات المشفرة المسروقة في عام 2026، أي ما يعادل 7.4 مليار دولار"
   },
+  "tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack": {
+   "at": "2026-12-22T12:30:57.793816+00:00",
+   "title": "Chinese-linked hackers reportedly hijacked The Intercept’s Signal tip line to harvest U.S. intelligence",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack",
+   "score": 1,
+   "sources": 1,
+   "summary": "Chinese intelligence operatives allegedly hijacked The Intercept’s confidential Signal tip line for months via a username vulnerability to steal U.S. intelligence secrets, according to a five-month…",
+   "title_ar": "تقرير: قراصنة مرتبطون بالصين اخترقوا خط نصائح Signal التابع لـ The Intercept لجمع معلومات استخباراتية أمريكية"
+  },
   "tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further": {
    "at": "2026-12-21T17:15:38.119786+00:00",
    "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further",
@@ -12227,7 +12194,7 @@
   "AI": "2026-12-22T09:45:37.652352+00:00",
   "Anime": "2026-12-22T10:45:54.867691+00:00",
   "Games": "2026-12-22T04:01:00.211705+00:00",
-  "Tech": "2026-12-22T12:15:38.737858+00:00"
+  "Tech": "2026-12-22T12:30:57.793816+00:00"
  },
  "digest_day": "2026-12-21",
  "weekly_day": "2026-12-18"
