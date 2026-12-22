@@ -6117,17 +6117,6 @@
    "summary": "Late last month, a tipster claimed that the iPhone 18 and iPhone 18e would share similar manufacturing processes and finishes, along with a 6.3-inch display.",
    "title_ar": "تسريب يشير إلى أن iPhone 18 سيتخلى عن تصميم الزجاج الخلفي المنحوت"
   },
-  "gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php": {
-   "at": "2026-12-15T19:45:32.507440+00:00",
-   "title": "Ming-Chi Kuo: OpenAI's first hardware device delayed to Q2",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/mingchi_kuo_openais_first_hardware_device_delayed_to_q2-news-75919.php",
-   "score": 2,
-   "sources": 1,
-   "summary": "Back in February, we got our first set of details on OpenAI’s camera-equipped smart speaker.",
-   "title_ar": "Ming-Chi Kuo: تأجيل أول جهاز عتادي لشركة OpenAI إلى الربع الثاني"
-  },
   "gsmarena.com/moto_g_power_2027_leaks_with_a_fabric_back_and_a_new_camera_island-news-75963.php": {
    "at": "2026-12-18T04:15:31.223778+00:00",
    "title": "Moto G Power (2027) leaks with a fabric back and a new camera island",
@@ -7514,17 +7503,6 @@
    "summary": "Meanwhile what remains of Halo Studios now has two new leaders as boss Pierre Hintze exits",
    "title_ar": ""
   },
-  "kotaku.com/danganronpa-2x2-spoilers-leak-survivors-killers-murders-chapters-2001009418": {
-   "at": "2026-12-15T19:45:32.507440+00:00",
-   "title": "Danganronpa 2×2 Is Leaking A Month Ahead Of Launch",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/danganronpa-2x2-spoilers-leak-survivors-killers-murders-chapters-2001009418",
-   "score": 0,
-   "sources": 1,
-   "summary": "Spike Chunsoft’s long-awaited return to the murder mystery series is floating around the internet",
-   "title_ar": ""
-  },
   "kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804": {
    "at": "2026-12-22T00:00:52.952090+00:00",
    "title": "Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot",
@@ -7689,6 +7667,17 @@
    "sources": 1,
    "summary": "There was no AI used in the making of 007 First Light",
    "title_ar": ""
+  },
+  "kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830": {
+   "at": "2026-12-22T19:45:39.360342+00:00",
+   "title": "Japanese Industry Figures Choose Ocarina Of Time Over GTA 6 As Game Of The Year",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830",
+   "score": 3,
+   "sources": 2,
+   "summary": "Famitsu' s yearly ballot of the Japanese games industry puts Rockstar's epic in second place",
+   "title_ar": "شخصيات صناعة الألعاب اليابانية تختار Ocarina Of Time على حساب GTA 6 كعبة العام"
   },
   "kotaku.com/judge-lets-sony-off-the-hook-in-ps5-tariff-refund-lawsuit-2001012253": {
    "at": "2026-12-22T17:15:36.423322+00:00",
@@ -8601,6 +8590,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The resistance needs you!",
+   "title_ar": ""
+  },
+  "nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year": {
+   "at": "2026-12-22T19:45:39.360342+00:00",
+   "title": "Japan's Top Industry Figures Vote Zelda: Ocarina Of Time As Their Favourite Game Of The Year",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year",
+   "score": 0,
+   "sources": 1,
+   "summary": "About time this little game got some recognition.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/mega-man-dual-override-english-voice-actors-officially-revealed": {
@@ -11995,7 +11995,7 @@
  "topic_last_posted": {
   "AI": "2026-12-22T19:15:35.815943+00:00",
   "Anime": "2026-12-22T19:30:48.733080+00:00",
-  "Games": "2026-12-22T18:45:34.834200+00:00",
+  "Games": "2026-12-22T19:45:39.360342+00:00",
   "Tech": "2026-12-22T19:00:51.850515+00:00"
  },
  "digest_day": "2026-12-22",
