@@ -23,17 +23,6 @@
    "summary": "With the Android 18 Beta , Google is leveraging feature flags to roll out new features, including app shortcuts on your lockscreen and notification number badges. more…",
    "title_ar": ""
   },
-  "9to5google.com/2026/12/15/android-canary-2612": {
-   "at": "2026-12-15T22:55:40.468078+00:00",
-   "title": "Android Canary 2612 rolling out with new Color filter",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/15/android-canary-2612/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google is following this month’s Android 18 Beta launch with Android Canary 2612 for Pixel devices. more…",
-   "title_ar": "إطلاق تحديث Android Canary 2612 مع مرشح ألوان جديد"
-  },
   "9to5google.com/2026/12/15/google-fi-networking-switching-pixel": {
    "at": "2026-12-16T01:00:55.672886+00:00",
    "title": "Google Fi network switching rolls out on Pixel 9 or newer",
@@ -473,17 +462,6 @@
    "sources": 1,
    "summary": "After Samsung’s new mobile division head set out the firm’s plans for mobile in the coming year, Samsung Electronics CEO TM Roh followed up with a published note outlining plans for Agentic AI and…",
    "title_ar": "الرئيس التنفيذي لشركة Samsung، TM Roh، يلمح إلى الذكاء الاصطناعي الوكيلي (Agentic AI) للشاشات والأجهزة المنزلية دون تسمية منتجات بعينها"
-  },
-  "9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work": {
-   "at": "2026-12-15T23:00:49.632404+00:00",
-   "title": "Anthropic launches Explore for sharing Claude creations, claim your username [U]",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Updated with expanded username eligibility details below on December 15.",
-   "title_ar": "شركة Anthropic تطلق ميزة Explore لمشاركة إبداعات Claude، احجز اسم المستخدم الخاص بك"
   },
   "9to5mac.com/2026/12/15/apple-tv-lands-two-spots-on-the-2027-oscars-shortlists": {
    "at": "2026-12-15T23:30:39.211753+00:00",
@@ -4302,17 +4280,6 @@
    "summary": "Apple TV works well out of the box, but its menus hide plenty of tricks.",
    "title_ar": "حسّن تجربة استخدام Apple TV 4K من خلال القيام بهذه الأمور البسيطة"
   },
-  "engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027": {
-   "at": "2026-12-15T22:55:40.468078+00:00",
-   "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
-   "score": 0,
-   "sources": 1,
-   "summary": "It's clearly aiming to rival the iPhone Duo and Galaxy Fold 8.",
-   "title_ar": ""
-  },
   "engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement": {
    "at": "2026-12-16T14:00:50.732435+00:00",
    "title": "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
@@ -6369,6 +6336,17 @@
    "sources": 1,
    "summary": "Samsung has long hinted that some Galaxy AI features would eventually cost money, and back in November a detailed leak laid out its plans for a paid Galaxy AI Premium tier.",
    "title_ar": "قد تقوم Samsung بتأجيل خططها لإطلاق اشتراك Galaxy AI Premium المدفوع"
+  },
+  "gsmarena.com/samsungs_newest_flagship_chip_is_missing_one_key_upgrade_for_the_galaxy_s27_line-news-76026.php": {
+   "at": "2026-12-22T23:00:54.476488+00:00",
+   "title": "Samsung's newest flagship chip is missing one key upgrade for the Galaxy S27 line",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/samsungs_newest_flagship_chip_is_missing_one_key_upgrade_for_the_galaxy_s27_line-news-76026.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Rumors had already suggested the Galaxy S27 series might skip the latest memory and storage standards, and Samsung's official Exynos 2700 specifications now settle at least half of that question.",
+   "title_ar": "أحدث شرائح سامسونج الرائدة تفتقد ترقية رئيسية واحدة لسلسلة Galaxy S27"
   },
   "gsmarena.com/samsungs_upcoming_galaxy_xcover8_pro_scan_has_a_unique_feature-news-75964.php": {
    "at": "2026-12-18T06:15:54.582336+00:00",
@@ -11952,7 +11930,7 @@
   "AI": "2026-12-22T21:00:56.625724+00:00",
   "Anime": "2026-12-22T21:53:41.879917+00:00",
   "Games": "2026-12-22T21:15:48.308427+00:00",
-  "Tech": "2026-12-22T22:45:35.005838+00:00"
+  "Tech": "2026-12-22T23:00:54.476488+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
