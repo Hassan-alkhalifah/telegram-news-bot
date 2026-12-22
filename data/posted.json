@@ -474,17 +474,6 @@
    "summary": "The Academy of Motion Picture Arts and Sciences today unveiled its shortlists across 12 award categories, and two Apple Originals are in the running for 2027 Oscar nominations.",
    "title_ar": "Apple TV يحصد مركزين في القوائم القصيرة لجوائز الأوسكار لعام 2027"
   },
-  "9to5mac.com/2026/12/15/apple-watch-new-year-challenge-2027": {
-   "at": "2026-12-15T23:15:30.631772+00:00",
-   "title": "Apple Watch’s ‘Ring in the New Year’ challenge turns 10 in 2027",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/15/apple-watch-new-year-challenge-2027/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple Watch users will once again have a little extra motivation to close their Activity rings in January.",
-   "title_ar": "تحدي Ring in the New Year الخاص بساعة Apple Watch يكمل عامه العاشر في 2027"
-  },
   "9to5mac.com/2026/12/15/flights-by-the-weather-channel-iphone-ipad": {
    "at": "2026-12-16T03:00:47.971674+00:00",
    "title": "The Weather Channel’s new iPhone app can tell you why your flight might be delayed",
@@ -2959,6 +2948,17 @@
    "sources": 1,
    "summary": "Kowloon Jyōsai: Tatsuki Dai Ittō debuts on December 23",
    "title_ar": "Mari Okazaki تطلق مانغا فرعية جديدة مستوحاة من Kowloon Walled City"
+  },
+  "animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138": {
+   "at": "2026-12-22T23:15:37.093077+00:00",
+   "title": "Misuho Kobota Launches New Isekai FIRE Fantasy Manga",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138",
+   "score": 1,
+   "sources": 1,
+   "summary": "Isekai Fire Heimin Shōjo wa Konse koso Nonbiri Inkyo ga Shitai! launched on November 19",
+   "title_ar": "ميسوهو كوبوتا تطلق مانغا خيال إيسيكاي جديدة بعنوان Isekai FIRE"
   },
   "animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125": {
    "at": "2026-12-22T10:15:37.939433+00:00",
@@ -6864,6 +6864,17 @@
    "sources": 1,
    "summary": "When will PS6 come out?",
    "title_ar": ""
+  },
+  "ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working": {
+   "at": "2026-12-22T23:15:37.093077+00:00",
+   "title": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working",
+   "score": 2,
+   "sources": 1,
+   "summary": "Rockstar Games attempted to have GTA 6's endgame take place after the events of the main story, but felt it wasn't working.",
+   "title_ar": "Rockstar تكشف عن محاولتها جعل مرحلة النهاية في لعبة GTA 6 تمتد إلى ما بعد المهمة الأخيرة، لكنها لم تكن تعمل بشكل مناسب"
   },
   "ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open": {
    "at": "2026-12-18T00:00:51.342786+00:00",
@@ -11928,8 +11939,8 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-22T21:00:56.625724+00:00",
-  "Anime": "2026-12-22T21:53:41.879917+00:00",
-  "Games": "2026-12-22T21:15:48.308427+00:00",
+  "Anime": "2026-12-22T23:15:37.093077+00:00",
+  "Games": "2026-12-22T23:15:37.093077+00:00",
   "Tech": "2026-12-22T23:00:54.476488+00:00"
  },
  "digest_day": "2026-12-22",
