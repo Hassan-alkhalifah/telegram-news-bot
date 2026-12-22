@@ -628,17 +628,6 @@
    "summary": "Just in time for holiday travel, The Weather Channel has released a new flight tracking app for iPhone and iPad.",
    "title_ar": "تطبيق The Weather Channel الجديد لنظام iPhone يمكنه إخبارك بسبب احتمال تأخر رحلتك الجوية"
   },
-  "9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3": {
-   "at": "2026-12-15T13:30:46.672559+00:00",
-   "title": "Here’s what it looks like to take the ‘brutally honest’ health age test in iOS 27.3",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The redesigned Health app is one of the most significant changes in iOS 27.3 , and it includes a longevity feature which aims to compare your effective age in terms of health and fitness with your…",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/15/ios-27-3-adds-all-new-apple-health-app-details-here": {
    "at": "2026-12-15T16:01:01.386246+00:00",
    "title": "iOS 27.3 adds all-new Apple Health app, details here",
@@ -2124,6 +2113,17 @@
    "summary": "The new NARUTO manga titled NARUTO: SHADOW RISING manga will begin its serialization in…",
    "title_ar": ""
   },
+  "animecorner.me/nia-liston-the-merciless-maiden-cour-2-reveals-key-visual-january-5-premiere": {
+   "at": "2026-12-22T13:30:47.352140+00:00",
+   "title": "Nia Liston: The Merciless Maiden Cour 2 Reveals Key Visual, January 5 Premiere",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://animecorner.me/nia-liston-the-merciless-maiden-cour-2-reveals-key-visual-january-5-premiere/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Nia Liston: The Merciless Maiden Cour 2 revealed a new key visual and a…",
+   "title_ar": "الجزء الثاني من Nia Liston: The Merciless Maiden يكشف عن ملصق رئيسي وموعد العرض في 5 يناير"
+  },
   "animecorner.me/not-your-typical-reincarnation-story-webtoon-gets-tv-anime-reveals-first-visual-and-staff": {
    "at": "2026-12-22T09:14:11.253151+00:00",
    "title": "Not Your Typical Reincarnation Story Webtoon Gets TV Anime, Reveals First Visual and Staff",
@@ -3101,17 +3101,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Aniplex and GungHo Online Entertainment’s release heads to iOS, Android",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/15/heavily-armed-high-school-girls-anime-april-2027-release-main-trailer-cast-visual": {
-   "at": "2026-12-15T13:30:46.672559+00:00",
-   "title": "Heavily Armed High School Girls Anime Reveals Main Cast, April Release in New Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/15/heavily-armed-high-school-girls-anime-april-2027-release-main-trailer-cast-visual",
-   "score": 0,
-   "sources": 1,
-   "summary": "The series also inspired a popular line of figurines",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/15/kia-asamiya-40th-anniversary-art-exhibition": {
@@ -10374,17 +10363,6 @@
    "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps.",
    "title_ar": "Boris Cherny، مبتكر Claude Code، يقول إن \"تفرد البرمجيات\" قد وصل"
   },
-  "the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus": {
-   "at": "2026-12-15T13:30:46.672559+00:00",
-   "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat.",
-   "title_ar": "خدمة Claude Enterprise تحصل على موجه نماذج تلقائي يختار بين Haiku و Sonnet و Opus"
-  },
   "the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app": {
    "at": "2026-12-17T20:16:01.595079+00:00",
    "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
@@ -11263,6 +11241,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals.",
+   "title_ar": ""
+  },
+  "theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
+   "at": "2026-12-22T13:30:47.352140+00:00",
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.",
    "title_ar": ""
   },
   "theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab": {
@@ -12181,7 +12170,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-22T09:45:37.652352+00:00",
-  "Anime": "2026-12-22T12:45:38.593765+00:00",
+  "Anime": "2026-12-22T13:30:47.352140+00:00",
   "Games": "2026-12-22T13:16:00.550445+00:00",
   "Tech": "2026-12-22T13:00:57.511625+00:00"
  },
