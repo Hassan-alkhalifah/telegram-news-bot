@@ -573,17 +573,6 @@
    "summary": "Just in time for holiday travel, The Weather Channel has released a new flight tracking app for iPhone and iPad.",
    "title_ar": "تطبيق The Weather Channel الجديد لنظام iPhone يمكنه إخبارك بسبب احتمال تأخر رحلتك الجوية"
   },
-  "9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users": {
-   "at": "2026-12-15T19:15:32.615313+00:00",
-   "title": "iOS 27.4 expands Siri AI voice customization to more users",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/15/ios-27-4-expands-siri-ai-voice-customization-to-more-users/",
-   "score": 0,
-   "sources": 1,
-   "summary": "iOS 27.4 beta 1 has arrived , and it includes an expansion of Siri AI’s voice customization features to more users.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/15/magic-keyboard-mouse-and-trackpad-get-new-firmware-updates": {
    "at": "2026-12-15T22:45:30.207895+00:00",
    "title": "Magic Keyboard, Mouse, and Trackpad get new firmware updates",
@@ -1595,6 +1584,17 @@
    "sources": 1,
    "summary": "This was the year when the RAMpocalypse was truly felt by the Apple customer base, with multiple price rises across iPhone, Mac, iPad and even the Apple TV and HomePod lineup saw major price hikes.",
    "title_ar": "في عام شهد زيادات في أسعار منتجات Apple، فاجأت AirPods 5 الجميع بتقديم المزيد بسعر أقل"
+  },
+  "9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new": {
+   "at": "2026-12-22T19:15:35.815943+00:00",
+   "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple’s Photos app recently started using SynthID watermarks for AI-edited content, but now with iOS 27.3 there’s another key change for greater AI transparency. more…",
+   "title_ar": ""
   },
   "9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces": {
    "at": "2026-12-22T15:00:53.725441+00:00",
@@ -10671,6 +10671,17 @@
    "summary": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report.",
    "title_ar": "البرلمان البريطاني لا يترك Anthropic تفلت من المساءلة بشأن تقرير METR المحذوف"
   },
+  "the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help": {
+   "at": "2026-12-22T19:15:35.815943+00:00",
+   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code.",
+   "title_ar": "تقنية الـ Vibe hacking تسمح لنموذج GPT-6.2 Cyber باختراق البرمجيات الثابتة لجهاز توجيه (راوتر) بدون مساعدة بشرية تقريبا"
+  },
   "the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans": {
    "at": "2026-12-22T08:30:46.341517+00:00",
    "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
@@ -10681,17 +10692,6 @@
    "sources": 1,
    "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips.",
    "title_ar": ""
-  },
-  "theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music": {
-   "at": "2026-12-15T19:15:32.615313+00:00",
-   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-   "score": 1,
-   "sources": 1,
-   "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro…",
-   "title_ar": "Lyria 4 من Google يُحدد بنية الأغنية قبل توليدها"
   },
   "theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": {
    "at": "2026-12-15T22:00:45.563742+00:00",
@@ -11993,7 +11993,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-22T18:15:35.253918+00:00",
+  "AI": "2026-12-22T19:15:35.815943+00:00",
   "Anime": "2026-12-22T16:30:51.801809+00:00",
   "Games": "2026-12-22T18:45:34.834200+00:00",
   "Tech": "2026-12-22T19:00:51.850515+00:00"
