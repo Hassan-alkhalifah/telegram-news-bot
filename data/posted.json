@@ -6337,6 +6337,17 @@
    "summary": "Samsung has long hinted that some Galaxy AI features would eventually cost money, and back in November a detailed leak laid out its plans for a paid Galaxy AI Premium tier.",
    "title_ar": "قد تقوم Samsung بتأجيل خططها لإطلاق اشتراك Galaxy AI Premium المدفوع"
   },
+  "gsmarena.com/samsungs_exynos_modem_2700_is_bringing_ai_to_galaxy_s27_connectivity-news-76027.php": {
+   "at": "2026-12-23T00:30:45.905342+00:00",
+   "title": "Samsung's Exynos Modem 2700 is bringing AI to Galaxy S27 connectivity",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/samsungs_exynos_modem_2700_is_bringing_ai_to_galaxy_s27_connectivity-news-76027.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Alongside the Exynos 2700 chipset it announced earlier today, Samsung has unveiled the Exynos Modem 2700, its newest and most advanced 5G modem for smartphones.",
+   "title_ar": "مودم Exynos Modem 2700 من سامسونج يجلب الذكاء الاصطناعي إلى اتصال هاتف Galaxy S27"
+  },
   "gsmarena.com/samsungs_newest_flagship_chip_is_missing_one_key_upgrade_for_the_galaxy_s27_line-news-76026.php": {
    "at": "2026-12-22T23:00:54.476488+00:00",
    "title": "Samsung's newest flagship chip is missing one key upgrade for the Galaxy S27 line",
@@ -6402,17 +6413,6 @@
    "sources": 1,
    "summary": "Xiaomi took the 18 Pro series global last month, and now the 18 Pro and 18 Pro Max are available in the UK.",
    "title_ar": ""
-  },
-  "gsmarena.com/xiaomi_18t_is_headed_to_india_certification_reveals-news-75924.php": {
-   "at": "2026-12-16T00:30:39.730351+00:00",
-   "title": "Xiaomi 18T is headed to India, certification reveals",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/xiaomi_18t_is_headed_to_india_certification_reveals-news-75924.php",
-   "score": 2,
-   "sources": 1,
-   "summary": "The Xiaomi 17T has been around since May, and its successor is now one step closer to launching in India.",
-   "title_ar": "شهادة اعتماد تكشف عن توجه هاتف Xiaomi 18T إلى الهند"
   },
   "gsmarena.com/xiaomi_redmi_note_18_series_leaks_in_full-news-75992.php": {
    "at": "2026-12-20T05:45:30.573851+00:00",
@@ -11919,7 +11919,7 @@
   "AI": "2026-12-22T21:00:56.625724+00:00",
   "Anime": "2026-12-23T00:15:40.245668+00:00",
   "Games": "2026-12-22T23:15:37.093077+00:00",
-  "Tech": "2026-12-23T00:00:54.752628+00:00"
+  "Tech": "2026-12-23T00:30:45.905342+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
