@@ -7602,17 +7602,6 @@
    "summary": "While Frank Herbert's novels proposed more radical action, Chalamet deployed radical language in a message to lawmakers watching late night TV",
    "title_ar": ""
   },
-  "kotaku.com/ea-will-merge-with-saudi-arabias-pif-backed-savvy-games-group-to-form-savvy-entertainment-2001009907": {
-   "at": "2026-12-16T14:45:29.708945+00:00",
-   "title": "EA Will Merge With Saudi Arabia’s PIF-Backed Savvy Games Group To Form Savvy Entertainment",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/ea-will-merge-with-saudi-arabias-pif-backed-savvy-games-group-to-form-savvy-entertainment-2001009907",
-   "score": 0,
-   "sources": 1,
-   "summary": "EA's Andrew Wilson to stay on as CEO",
-   "title_ar": ""
-  },
   "kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459": {
    "at": "2026-12-18T11:45:52.500187+00:00",
    "title": "Fortnite Abruptly Cancels Planned Palworld Collaboration: ‘We Messed Something Up’",
@@ -8557,17 +8546,6 @@
    "score": 0,
    "sources": 1,
    "summary": "New Battle Arena features, The Wrangler's Cauldron & more.",
-   "title_ar": ""
-  },
-  "nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group": {
-   "at": "2026-12-16T14:45:29.708945+00:00",
-   "title": "EA Is Set To Merge With Saudi Arabia's Savvy Games Group",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/ea-is-set-to-merge-with-saudi-arabias-savvy-games-group",
-   "score": 0,
-   "sources": 1,
-   "summary": "Proposal is subject to regulatory approval.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced": {
@@ -10110,17 +10088,6 @@
    "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
    "title_ar": ""
   },
-  "technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it": {
-   "at": "2026-12-16T14:45:29.708945+00:00",
-   "title": "Bots have taken over the internet. The data confirms it",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there.",
-   "title_ar": "الروبوتات سيطرت على الإنترنت والبيانات تؤكد ذلك"
-  },
   "the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says": {
    "at": "2026-12-16T17:30:41.725903+00:00",
    "title": "AI isn't killing US jobs yet, Anthropic says",
@@ -11122,6 +11089,17 @@
    "summary": "AMD’s Adrenalin 26.12.1 driver reportedly makes hardware-accelerated video stutter and loop on Radeon RX 7000 and some RX 6000 cards.",
    "title_ar": ""
   },
+  "tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too": {
+   "at": "2026-12-23T14:45:41.001735+00:00",
+   "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs — works on RX 9000 cards too",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
+   "score": 1,
+   "sources": 1,
+   "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
+   "title_ar": "تعديل NoExcuse المصنوع بواسطة المجتمع يجلب تقنية توليد الإطارات المتعددة بالتعلم الآلي بمعدل 6 أ مضاعفات وترقية الدقة RX 9000 إلى بطاقات AMD RX 6000 و 7000 - ويعمل على بطاقات RX 9000 أيضاً"
+  },
   "tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps": {
    "at": "2026-12-19T11:15:31.679772+00:00",
    "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
@@ -11941,7 +11919,7 @@
   "AI": "2026-12-23T13:00:54.010061+00:00",
   "Anime": "2026-12-23T10:00:51.527534+00:00",
   "Games": "2026-12-23T13:30:50.774946+00:00",
-  "Tech": "2026-12-23T14:15:34.926245+00:00"
+  "Tech": "2026-12-23T14:45:41.001735+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
