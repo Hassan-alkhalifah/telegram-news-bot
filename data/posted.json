@@ -474,17 +474,6 @@
    "summary": "Just in time for holiday travel, The Weather Channel has released a new flight tracking app for iPhone and iPad.",
    "title_ar": "تطبيق The Weather Channel الجديد لنظام iPhone يمكنه إخبارك بسبب احتمال تأخر رحلتك الجوية"
   },
-  "9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone": {
-   "at": "2026-12-16T00:00:49.422735+00:00",
-   "title": "This clever workaround lets ChatGPT’s Skydive interact with your iPhone",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/",
-   "score": 1,
-   "sources": 1,
-   "summary": "While ChatGPT’s new agentic computer operator only works on the Mac, there is a workaround that allows it to control your iPhone as well.",
-   "title_ar": "هذه الطريقة الذكية تتيح لميزة Skydive من ChatGPT التفاعل مع هاتفك iPhone"
-  },
   "9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements": {
    "at": "2026-12-16T13:00:48.550392+00:00",
    "title": "AI model used MacBook webcam to work out iPhone passcodes from thumb movements",
@@ -4785,6 +4774,17 @@
    "sources": 1,
    "summary": "The company said this in a blog post that it quickly deleted.",
    "title_ar": ""
+  },
+  "engadget.com/2354889/google-home-christmas-update-what-is-different": {
+   "at": "2026-12-23T00:00:54.752628+00:00",
+   "title": "Google Home received an update in time for Christmas: Here's what's different",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google has pushed a lot of updates to its Home ecosystem in recent weeks.",
+   "title_ar": "تلقى Google Home تحديثاً في الوقت المناسب لعيد الميلاد: إليك ما الجديد"
   },
   "eurogamer.net/007-first-light-sequel-confirmed-ioi-developer": {
    "at": "2026-12-18T15:15:35.062957+00:00",
@@ -11919,7 +11919,7 @@
   "AI": "2026-12-22T21:00:56.625724+00:00",
   "Anime": "2026-12-22T23:15:37.093077+00:00",
   "Games": "2026-12-22T23:15:37.093077+00:00",
-  "Tech": "2026-12-22T23:00:54.476488+00:00"
+  "Tech": "2026-12-23T00:00:54.752628+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
