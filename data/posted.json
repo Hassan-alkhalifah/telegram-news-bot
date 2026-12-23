@@ -56,28 +56,6 @@
    "summary": "After announcing Gemini 4 Live on December 2, Google is replacing it with a new audio model called Gemini Live 1.",
    "title_ar": "Google تطلق نموذج Gemini Live 1 المحدّث بعد 14 يوماً فقط من إطلاق نموذجها الصوتي السابق"
   },
-  "9to5google.com/2026/12/16/moto-watch-ultra-wear-os-hands-on": {
-   "at": "2026-12-16T20:00:44.369298+00:00",
-   "title": "The Moto Watch Ultra fills a OnePlus-sized gap in Wear OS smartwatches, sort of",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/16/moto-watch-ultra-wear-os-hands-on/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The “wild west” days of Wear OS are over, but that’s also led to fewer options on the market.",
-   "title_ar": "ساعة Moto Watch Ultra تسد الفجوة التي بحجم علامة OnePlus في ساعات Wear OS الذكية، إلى حد ما"
-  },
-  "9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade": {
-   "at": "2026-12-16T19:58:09.289233+00:00",
-   "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Muse has been a big hit for Meta, and the fuzzy little companion is now available on lots of different Ray-Ban and Oakley Meta glasses. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/16/youtube-music-finally-makes-it-possible-to-identify-ai-generated-music-but-we-really-just-want-to-remove-it-entirely": {
    "at": "2026-12-16T23:45:29.151021+00:00",
    "title": "YouTube Music finally makes it possible to identify AI-generated music, but we really just want to remove it entirely",
@@ -3235,17 +3213,6 @@
    "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
    "title_ar": ""
   },
-  "arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools": {
-   "at": "2026-12-16T19:58:09.289233+00:00",
-   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-   "score": 0,
-   "sources": 1,
-   "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-   "title_ar": ""
-  },
   "arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away": {
    "at": "2026-12-18T22:15:35.698942+00:00",
    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -4488,28 +4455,6 @@
    "sources": 1,
    "summary": "iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness.",
    "title_ar": "مقارنة أداء نظام iOS 27 مع نظام iOS 26"
-  },
-  "engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy": {
-   "at": "2026-12-16T19:45:57.817318+00:00",
-   "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
-   "score": 2,
-   "sources": 1,
-   "summary": "It will also let parents and schools use its search engine without Gemini and overviews.",
-   "title_ar": "غوغل توافق على دفع مليار دولار لتسوية قضية تتعلق بالذكاء الاصطناعي خصوصية الأطفال مع لجنة التجارة الفدرالية"
-  },
-  "engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on": {
-   "at": "2026-12-16T19:45:57.817318+00:00",
-   "title": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
-   "score": 0,
-   "sources": 1,
-   "summary": "That's 30 hours of listening for subscribers, in addition to access to the platform's Unlimited Listening Catalog.",
-   "title_ar": ""
   },
   "engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses": {
    "at": "2026-12-16T21:00:48.980247+00:00",
@@ -6215,6 +6160,17 @@
    "sources": 1,
    "summary": "Motorola announced the Moto G Power (2026) on December 16, 2025, and it went on sale on January 8 this year.",
    "title_ar": "تسريبات هاتف Moto G Power (2027) تكشف عن ظهر قماشي وجزيرة كاميرات جديدة"
+  },
+  "gsmarena.com/new_moto_g_leaks_in_officiallooking_image-news-76039.php": {
+   "at": "2026-12-23T20:00:51.445734+00:00",
+   "title": "New Moto G leaks in official-looking image",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/new_moto_g_leaks_in_officiallooking_image-news-76039.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "A couple of days ago, we spotted a new, yet-to-be-announced Moto G smartphone in the Geekbench online database, powered by the Snapdragon 6 Gen 5 SoC.",
+   "title_ar": "تسريبات لهاتف Moto G الجديد في صورة تبدو رسمية"
   },
   "gsmarena.com/nothing_teases_upcoming_launches_including_a_laptop_and_foldable-news-76033.php": {
    "at": "2026-12-23T11:30:49.095649+00:00",
@@ -9219,17 +9175,6 @@
    "summary": "I hope The Groom makes an appearance.",
    "title_ar": ""
   },
-  "pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine": {
-   "at": "2026-12-16T19:58:09.289233+00:00",
-   "title": "Google reverses decision to disable search in schools that reject its AI tools after FTC hits it with a $1 billion fine",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/software/ai/google-reverses-decision-to-disable-search-in-schools-that-reject-its-ai-tools-after-ftc-hits-it-with-a-usd1-billion-fine/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google reverses decision to disable search for schools that reject its AI tools after FTC hits it with a $1 billion fine.",
-   "title_ar": ""
-  },
   "pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover": {
    "at": "2026-12-18T18:15:57.212254+00:00",
    "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
@@ -9525,17 +9470,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-   "title_ar": ""
-  },
-  "techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement": {
-   "at": "2026-12-16T19:45:57.817318+00:00",
-   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
    "title_ar": ""
   },
   "techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop": {
@@ -10571,17 +10505,6 @@
    "sources": 1,
    "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips.",
    "title_ar": ""
-  },
-  "theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": {
-   "at": "2026-12-16T19:58:09.289233+00:00",
-   "title": "OpenAI thinks AI agents need to get simpler",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "score": 1,
-   "sources": 1,
-   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of…",
-   "title_ar": "OpenAI ترى أن وكلاء الذكاء الاصطناعي بحاجة إلى أن يصبحوا أبسط"
   },
   "theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": {
    "at": "2026-12-17T20:16:01.595079+00:00",
@@ -11809,7 +11732,7 @@
   "AI": "2026-12-23T18:00:50.745610+00:00",
   "Anime": "2026-12-23T19:15:40.085428+00:00",
   "Games": "2026-12-23T16:00:54.506112+00:00",
-  "Tech": "2026-12-23T19:45:38.031181+00:00"
+  "Tech": "2026-12-23T20:00:51.445734+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
