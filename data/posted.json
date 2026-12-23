@@ -10792,6 +10792,17 @@
    "summary": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
    "title_ar": "تعديل NoExcuse المصنوع بواسطة المجتمع يجلب تقنية توليد الإطارات المتعددة بالتعلم الآلي بمعدل 6 أ مضاعفات وترقية الدقة RX 9000 إلى بطاقات AMD RX 6000 و 7000 - ويعمل على بطاقات RX 9000 أيضاً"
   },
+  "tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks": {
+   "at": "2026-12-23T21:31:58.499498+00:00",
+   "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+   "score": 1,
+   "sources": 1,
+   "summary": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
+   "title_ar": "تقارير تفيد بأن تطبيق Nvidia App يعيد كتابة ملف واحد بحجم 5.3 ميجابايت حوالي 30 ألف مرة بعد التقاط لقطة شاشة واحدة - ويندوز سجل ما يقرب من 7 تيرابايت من عمليات كتابة الطبقة التداخلية في سبعة أسابيع."
+  },
   "tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps": {
    "at": "2026-12-19T11:15:31.679772+00:00",
    "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
@@ -11589,7 +11600,7 @@
   "AI": "2026-12-23T18:00:50.745610+00:00",
   "Anime": "2026-12-23T20:45:38.396264+00:00",
   "Games": "2026-12-23T16:00:54.506112+00:00",
-  "Tech": "2026-12-23T21:30:48.592982+00:00"
+  "Tech": "2026-12-23T21:31:58.499498+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
