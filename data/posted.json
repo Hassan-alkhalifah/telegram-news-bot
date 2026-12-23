@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel": {
-   "at": "2026-12-16T21:15:30.493399+00:00",
-   "title": "Android 17 QPR3 Beta 6 rolling out for Pixel",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Following last week’s patch , Google is rolling out Android 17 QPR3 Beta 6 to Pixel devices today. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance": {
    "at": "2026-12-16T23:00:51.751830+00:00",
    "title": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
@@ -451,17 +440,6 @@
    "sources": 1,
    "summary": "Apple TV is currently airing new seasons of two hit comedies— Bad Monkey and Stick —that have garnered 100% Rotten Tomatoes scores in their returns. more…",
    "title_ar": "Apple TV يعرض الآن كوميديتين ناجحتين بحصولهما على تقييمات كاملة في موقع Rotten Tomatoes"
-  },
-  "9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents": {
-   "at": "2026-12-16T21:15:30.493399+00:00",
-   "title": "Epic says court-ordered sampling revealed Apple withheld key financial documents",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Following a court order that required Apple to turn over a sample of documents it had deemed irrelevant to the case, Epic Games says its review uncovered hundreds of records that Apple had…",
-   "title_ar": "إبيك تقول إن عينة أمر بها المحكمة كشفت عن حجب آبل لوثائق مالية رئيسية"
   },
   "9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app": {
    "at": "2026-12-16T23:00:51.751830+00:00",
@@ -1529,6 +1507,17 @@
    "sources": 1,
    "summary": "Apple Music has posted a teaser video for Jay-Z’s Super Bowl Halftime Show taking place on February 14.",
    "title_ar": "شاهد فيديو التشويق من Apple Music لعرض Jay-Z في فترة ما بين الشوطين في Super Bowl"
+  },
+  "9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused": {
+   "at": "2026-12-23T21:15:37.021152+00:00",
+   "title": "Apple details age assurance requirements for California, Alabama rollout paused",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple has shared an update on compliance with new age assurance laws taking effect in 2027.",
+   "title_ar": "أبل توضح متطلبات التحقق من العمر وتوقف إطلاقها في كاليفورنیا وألاباما"
   },
   "9to5mac.com/2026/12/23/apple-home-has-two-new-products-launching-next-year-heres-whats-coming": {
    "at": "2026-12-23T18:15:35.428796+00:00",
@@ -7646,17 +7635,6 @@
    "summary": "The prolific star also appeared in Mass Effect and Close Encounters of the Third Kind",
    "title_ar": ""
   },
-  "kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008": {
-   "at": "2026-12-16T21:15:30.493399+00:00",
-   "title": "Marathon Is Getting A Free Starter Edition For Its One-Year Anniversary",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/marathon-is-getting-a-free-starter-edition-for-its-one-year-anniversary-2001010008",
-   "score": 0,
-   "sources": 1,
-   "summary": "Bungie's extraction shooter will be free to try again soon",
-   "title_ar": ""
-  },
   "kotaku.com/mass-effect-5-universe-animations-bioware-leak-developer-post-video-2001011654": {
    "at": "2026-12-21T17:00:51.698005+00:00",
    "title": "Early Mass Effect: Universe Gameplay Animations Show The Next Evolution Of Biotic Abilities",
@@ -8855,17 +8833,6 @@
    "sources": 2,
    "summary": "The MMO first debuted in the States way back in 2009.",
    "title_ar": "لعبة MMORPG الشهيرة Aion ستغلق أبوابها في أمريكا الشمالية العام القادم"
-  },
-  "pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release": {
-   "at": "2026-12-16T21:15:30.493399+00:00",
-   "title": "After 92 hours of grinding, Path of Exile 2 player sacrifices level 100 character to become the first martyr of its 1.0 release",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Everyone can now grab their free skill point, courtesy of ResurrectEndlessFlame.",
-   "title_ar": ""
   },
   "pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies": {
    "at": "2026-12-19T02:15:35.032703+00:00",
@@ -11611,7 +11578,7 @@
   "AI": "2026-12-23T18:00:50.745610+00:00",
   "Anime": "2026-12-23T20:45:38.396264+00:00",
   "Games": "2026-12-23T16:00:54.506112+00:00",
-  "Tech": "2026-12-23T21:00:53.801435+00:00"
+  "Tech": "2026-12-23T21:15:37.021152+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
