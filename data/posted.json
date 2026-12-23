@@ -1541,6 +1541,17 @@
    "summary": "The Federal Trade Commission (FTC) is suing both Roblox and its CEO, alleging failure to implement child protection promises, with children as young as five placed at significant risk from predators.",
    "title_ar": "لجنة التجارة الفيدرالية الأمريكية تقاضي Roblox بسبب \"العواقب المدمرة\" لفشلها في حماية الأطفال"
   },
+  "9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026": {
+   "at": "2026-12-23T21:30:48.592982+00:00",
+   "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple TV had a stellar 2026, with its series and movies winning nearly 300 awards.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features": {
    "at": "2026-12-23T19:45:38.031181+00:00",
    "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
@@ -4543,6 +4554,17 @@
    "sources": 1,
    "summary": "These things are showing up just about everywhere.",
    "title_ar": ""
+  },
+  "engadget.com/2349483/google-search-tricks-to-improve-results": {
+   "at": "2026-12-23T21:30:48.592982+00:00",
+   "title": "Ways you can improve your Google search results",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Finding what you're looking for on Google doesn't have to be a pain.",
+   "title_ar": "طرق يمكنك من خلالها تحسين نتائج بحث Google"
   },
   "engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces": {
    "at": "2026-12-17T19:00:53.157762+00:00",
@@ -10726,17 +10748,6 @@
    "summary": "AMD's next-generation mobile processor could combine a 10-core Zen 6 APU with a 12-core chiplet, while retaining RDNA 3.5 integrated graphics.",
    "title_ar": "تسريب معالج APU المرتقب من AMD باسم Medusa Point مع 22 نواة ورسومات Radeon 960M"
   },
-  "tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles": {
-   "at": "2026-12-16T21:30:37.182061+00:00",
-   "title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
-   "score": 2,
-   "sources": 1,
-   "summary": "Leaked multi-core benchmarks show Intel’s Core Ultra 7 4850K beating the Core Ultra 7 270K Plus by 10%, while an early Core Ultra 5 4650KF sample lags behind.",
-   "title_ar": "معالجة Intel القادمة Nova Lake Core Ultra 7 4850K تتفوق على الطراز الرائد للجيل السابق 270K Plus بنسبة 10% في اختبار متعدد النوى مسرب"
-  },
   "tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech": {
    "at": "2026-12-17T13:30:40.801205+00:00",
    "title": "Leaked Intel Nova Lake ‘die shot’ shows off massive 144 MB game-boosting L3 cache",
@@ -11578,7 +11589,7 @@
   "AI": "2026-12-23T18:00:50.745610+00:00",
   "Anime": "2026-12-23T20:45:38.396264+00:00",
   "Games": "2026-12-23T16:00:54.506112+00:00",
-  "Tech": "2026-12-23T21:15:37.021152+00:00"
+  "Tech": "2026-12-23T21:30:48.592982+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
