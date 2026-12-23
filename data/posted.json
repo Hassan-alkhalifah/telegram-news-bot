@@ -2905,6 +2905,17 @@
    "summary": "Both manga write new manga for Kodansha, PARCO's new joint magazine On the Corner",
    "title_ar": "إنيو أسانونو ويوشيكازو ياسوهيكو يطلقان مانغا جديدة في 23 مارس"
   },
+  "animenewsnetwork.com/news/2026-12-22/live-action-midnight-diner-series-gets-7th-season-in-2027/.245144": {
+   "at": "2026-12-23T02:00:52.801801+00:00",
+   "title": "Live-Action Midnight Diner Series Gets 7th Season in 2027",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-midnight-diner-series-gets-7th-season-in-2027/.245144",
+   "score": 1,
+   "sources": 1,
+   "summary": "Kaoru Kobayashi returns as Master after season 6 ended on Tuesday",
+   "title_ar": "مسلسل الواقع الحي Midnight Diner يحصل على موسم سابع في عام 2027"
+  },
   "animenewsnetwork.com/news/2026-12-22/live-action-my-noisy-roommate-series-reveals-2-more-cast-members/.245108": {
    "at": "2026-12-22T21:45:42.624161+00:00",
    "title": "Live-Action My Noisy Roommate Series Reveals 2 More Cast Members",
@@ -4082,17 +4093,6 @@
    "summary": "Your coordinates are embedded into your photos, but you can wipe them clean.",
    "title_ar": "كيف تكشف صور هاتفك عن موقعك من خلال البيانات الوصفية"
   },
-  "engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal": {
-   "at": "2026-12-16T02:00:52.067477+00:00",
-   "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
-   "score": 1,
-   "sources": 1,
-   "summary": "AI seal locks personal AI data in a hardware vault.",
-   "title_ar": "ميزة الخصوصية هذه في Android 17 تحمي نشاط الذكاء الاصطناعي الخاص بك، ولكن لمستخدمين محددين فقط"
-  },
   "engadget.com/2342217/one-component-follow-you-from-one-pc-to-next": {
    "at": "2026-12-23T01:30:49.185937+00:00",
    "title": "This is one component that can follow you from one PC build to the next",
@@ -4829,6 +4829,17 @@
    "sources": 1,
    "summary": "Google has pushed a lot of updates to its Home ecosystem in recent weeks.",
    "title_ar": "تلقى Google Home تحديثاً في الوقت المناسب لعيد الميلاد: إليك ما الجديد"
+  },
+  "engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time": {
+   "at": "2026-12-23T02:00:52.801801+00:00",
+   "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+   "score": 0,
+   "sources": 1,
+   "summary": "SpaceX says it's the first time an entire orbital launch system was recovered.",
+   "title_ar": ""
   },
   "eurogamer.net/007-first-light-sequel-confirmed-ioi-developer": {
    "at": "2026-12-18T15:15:35.062957+00:00",
@@ -9318,17 +9329,6 @@
    "summary": "That's mega, man.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/monster-jam-mania-looks-like-goofy-ps5-fun": {
-   "at": "2026-12-16T02:00:52.067477+00:00",
-   "title": "Monster Jam Mania Looks Like Goofy PS5 Fun",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/monster-jam-mania-looks-like-goofy-ps5-fun",
-   "score": 0,
-   "sources": 1,
-   "summary": "Keep on truckin'.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/pragmatas-diana-becomes-a-cup-noodle-in-ps5s-best-free-dlc-of-2026": {
    "at": "2026-12-22T12:45:38.593765+00:00",
    "title": "Pragmata's Diana Becomes a Cup Noodle in PS5's Best Free DLC of 2026",
@@ -11917,7 +11917,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-22T21:00:56.625724+00:00",
-  "Anime": "2026-12-23T01:16:03.383460+00:00",
+  "Anime": "2026-12-23T02:00:52.801801+00:00",
   "Games": "2026-12-23T01:30:49.185937+00:00",
   "Tech": "2026-12-23T01:45:33.006149+00:00"
  },
