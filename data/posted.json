@@ -6755,6 +6755,17 @@
    "summary": "Masashi Kishimoto has revealed first story details about the new Naruto manga while promising a 2027 launch plan.",
    "title_ar": ""
   },
+  "ign.com/articles/new-mass-effect-game-saber-interactive": {
+   "at": "2026-12-23T17:30:45.600938+00:00",
+   "title": "Star Wars: Knights of the Old Republic Remake Dev Would 'Love To' Make Its Own Mass Effect Game",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/new-mass-effect-game-saber-interactive",
+   "score": 0,
+   "sources": 1,
+   "summary": "Saber CEO Matt Karch says the company has already discussed making a Mass Effect game, as long as it respects BioWare.",
+   "title_ar": ""
+  },
   "ign.com/articles/new-sony-patent-suggests-ps6-may-go-even-harder-on-ray-tracing": {
    "at": "2026-12-18T19:15:37.473906+00:00",
    "title": "New Sony Patent Suggests PS6 May Go Even Harder on Ray Tracing",
@@ -6929,17 +6940,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Anime movie Sekiro: No Defeat hit theaters in Japan back in September.",
-   "title_ar": ""
-  },
-  "ign.com/articles/south-park-spoofs-skydance-merger-and-confirms-season-30-for-2027-release": {
-   "at": "2026-12-16T17:30:41.725903+00:00",
-   "title": "South Park Spoofs Skydance Merger and Confirms Season 30 for 2027 Release",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/south-park-spoofs-skydance-merger-and-confirms-season-30-for-2027-release",
-   "score": 0,
-   "sources": 1,
-   "summary": "South Park is ditching the \"South America\" title change and returning for a ten-episode Season 30 in 2027.",
    "title_ar": ""
   },
   "ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo": {
@@ -8812,6 +8812,17 @@
    "summary": "\"It was very important for us that we could put some part of ourselves into it.\"",
    "title_ar": ""
   },
+  "pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good": {
+   "at": "2026-12-23T17:30:45.600938+00:00",
+   "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The first update since Project GG was announced nearly seven years ago may also be its last.",
+   "title_ar": ""
+  },
   "pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window": {
    "at": "2026-12-20T20:45:33.989223+00:00",
    "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
@@ -9923,16 +9934,16 @@
    "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
    "title_ar": ""
   },
-  "the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says": {
-   "at": "2026-12-16T17:30:41.725903+00:00",
-   "title": "AI isn't killing US jobs yet, Anthropic says",
+  "technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out": {
+   "at": "2026-12-23T17:30:45.600938+00:00",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
    "topic": "AI",
    "status": "posted",
-   "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
    "score": 1,
    "sources": 1,
-   "summary": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture.",
-   "title_ar": "الذكاء الاصطناعي لا يقضي على الوظائف الأمريكية بعد، وفقاً لشركة Anthropic"
+   "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office.",
+   "title_ar": "قد تكشف كاميرات المراقبة الفيدرالية الحقيقة حول حالات الوفاة على الحدود، لكن المحققين المحليين لا يروها."
   },
   "the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct": {
    "at": "2026-12-22T14:30:43.788731+00:00",
@@ -11718,7 +11729,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-23T17:00:53.040851+00:00",
+  "AI": "2026-12-23T17:30:45.600938+00:00",
   "Anime": "2026-12-23T16:45:33.368711+00:00",
   "Games": "2026-12-23T16:00:54.506112+00:00",
   "Tech": "2026-12-23T17:15:46.718401+00:00"
