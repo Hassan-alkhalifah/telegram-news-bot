@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance": {
-   "at": "2026-12-16T23:00:51.751830+00:00",
-   "title": "Android 17 QPR3 Beta adds Proactive Assistance privacy toggle",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/16/android-17-qpr3-proactive-assistance/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google rolled out Android 17 QPR3 Beta 6 today with a handful of fixes, while introducing a new Proactive Assistance privacy toggle. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real": {
    "at": "2026-12-17T02:30:40.463899+00:00",
    "title": "Gemini fatigue is real; a year later, chatting with Google Home devices has become a whole chore",
@@ -440,17 +429,6 @@
    "sources": 1,
    "summary": "Apple TV is currently airing new seasons of two hit comedies— Bad Monkey and Stick —that have garnered 100% Rotten Tomatoes scores in their returns. more…",
    "title_ar": "Apple TV يعرض الآن كوميديتين ناجحتين بحصولهما على تقييمات كاملة في موقع Rotten Tomatoes"
-  },
-  "9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app": {
-   "at": "2026-12-16T23:00:51.751830+00:00",
-   "title": "iPadOS 27.3 gives you a new reason to open the Camera app",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app/",
-   "score": 0,
-   "sources": 1,
-   "summary": "On Monday, Apple released iPadOS 27.3 with multiple new features across Safari, Apple TV, Health, and more.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video": {
    "at": "2026-12-17T02:15:34.016961+00:00",
@@ -1574,6 +1552,17 @@
    "summary": "As the year comes to a close, more details about next year’s flagship iPhones are starting to emerge.",
    "title_ar": "تسريبات تكشف عن تغييرات جديدة في iPhone Duo 2 و iPhone 20 Pro"
   },
+  "9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month": {
+   "at": "2026-12-23T23:00:56.481506+00:00",
+   "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month.",
+   "title_ar": "OpenAI تتخلى عن دعم حواسيب Mac المعتمدة على معالجات Intel لتطبيقي ChatGPT وCodex الشهر القادم"
+  },
   "9to5mac.com/2026/12/23/pluribus-season-2-gets-new-update-as-higher-episode-count-revealed": {
    "at": "2026-12-23T21:45:37.202003+00:00",
    "title": "Pluribus season 2 gets new update as higher episode count revealed",
@@ -1880,6 +1869,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Ikki Tousen: Archetype Advent has been announced as a new TV anime set to premiere in 2027.",
+   "title_ar": ""
+  },
+  "animecorner.me/isshiki-san-wants-to-know-about-love-anime-releases-new-trailer-featuring-ending-theme-song": {
+   "at": "2026-12-23T23:00:56.481506+00:00",
+   "title": "Isshiki-san Wants to Know About Love Anime Releases New Trailer Featuring Ending Theme Song",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/isshiki-san-wants-to-know-about-love-anime-releases-new-trailer-featuring-ending-theme-song/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Isshiki-san Wants to Know About Love anime released a new trailer that features the…",
    "title_ar": ""
   },
   "animecorner.me/jujutsu-kaisen-season-4-trailer-october-2027-premiere-revealed": {
@@ -9329,17 +9329,6 @@
    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age": {
-   "at": "2026-12-16T23:00:51.751830+00:00",
-   "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
-   "title_ar": "أستاذ في جامعة UC Berkeley يطلق منصة لمساعدة الأكاديميين على حماية ونشر أعمالهم في عصر الذكاء الاصطناعي"
-  },
   "techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice": {
    "at": "2026-12-17T23:00:50.911277+00:00",
    "title": "Claude will now let you trigger tasks and write emails by voice",
@@ -11578,7 +11567,7 @@
   "AI": "2026-12-23T22:30:49.037114+00:00",
   "Anime": "2026-12-23T22:30:49.037114+00:00",
   "Games": "2026-12-23T22:45:38.918343+00:00",
-  "Tech": "2026-12-23T22:15:38.924097+00:00"
+  "Tech": "2026-12-23T23:00:56.481506+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
