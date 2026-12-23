@@ -1629,6 +1629,17 @@
    "summary": "Apple Music has posted a teaser video for Jay-Z’s Super Bowl Halftime Show taking place on February 14.",
    "title_ar": "شاهد فيديو التشويق من Apple Music لعرض Jay-Z في فترة ما بين الشوطين في Super Bowl"
   },
+  "9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children": {
+   "at": "2026-12-23T12:30:47.051184+00:00",
+   "title": "FTC sues Roblox for ‘devastating consequences’ of failing to protect children",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The Federal Trade Commission (FTC) is suing both Roblox and its CEO, alleging failure to implement child protection promises, with children as young as five placed at significant risk from predators.",
+   "title_ar": "لجنة التجارة الفيدرالية الأمريكية تقاضي Roblox بسبب \"العواقب المدمرة\" لفشلها في حماية الأطفال"
+  },
   "animecorner.me/%f0%9f%94%b4live-jump-festa-2027-all-announcements-and-highlights": {
    "at": "2026-12-19T02:45:38.135130+00:00",
    "title": "🔴LIVE Jump Festa 2027: All Announcements and Highlights",
@@ -3168,17 +3179,6 @@
    "sources": 1,
    "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
    "title_ar": ""
-  },
-  "arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence": {
-   "at": "2026-12-16T12:30:39.093168+00:00",
-   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-   "title_ar": "ChatGPT ساعد رجلاً في مقاضاة Airbnb، لكن استخدام الذكاء الاصطناعي قد يكلفه ثمنًا باهظًا."
   },
   "arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away": {
    "at": "2026-12-18T22:15:35.698942+00:00",
@@ -7789,6 +7789,17 @@
    "summary": "The unlikely subject for Halo'd is based on Bungie alum Steve Haske's Vice retrospective",
    "title_ar": "القصة الأصلية لسلسلة Halo تتحول إلى فيلم كوميدي ساخر"
   },
+  "kotaku.com/hollow-night-silksong-steelslayer-dlc-free-team-cherry-teaser-trailer-2001012911": {
+   "at": "2026-12-23T12:30:47.051184+00:00",
+   "title": "Steel Yourself: Hollow Knight: Silksong’s Next Free DLC Announced For 2027",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/hollow-night-silksong-steelslayer-dlc-free-team-cherry-teaser-trailer-2001012911",
+   "score": 0,
+   "sources": 1,
+   "summary": "Steelslayer features the long-awaited Steel Assassin, teased since 2017",
+   "title_ar": ""
+  },
   "kotaku.com/io-interactive-says-everything-we-do-is-with-a-soul-as-it-explores-using-ai-to-boost-some-workflows-2001010740": {
    "at": "2026-12-18T15:17:50.418536+00:00",
    "title": "IO Interactive Says ‘Everything We Do Is With A Soul’ As It Explores Using AI To ‘Boost Some Workflows’",
@@ -11996,7 +12007,7 @@
   "AI": "2026-12-23T12:15:36.272632+00:00",
   "Anime": "2026-12-23T10:00:51.527534+00:00",
   "Games": "2026-12-23T10:15:56.254294+00:00",
-  "Tech": "2026-12-23T11:45:40.364882+00:00"
+  "Tech": "2026-12-23T12:30:47.051184+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
