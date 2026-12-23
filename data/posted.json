@@ -408,6 +408,17 @@
    "summary": "After Samsung’s new mobile division head set out the firm’s plans for mobile in the coming year, Samsung Electronics CEO TM Roh followed up with a published note outlining plans for Agentic AI and…",
    "title_ar": "الرئيس التنفيذي لشركة Samsung، TM Roh، يلمح إلى الذكاء الاصطناعي الوكيلي (Agentic AI) للشاشات والأجهزة المنزلية دون تسمية منتجات بعينها"
   },
+  "9to5google.com/2026/12/23/lawnchair-16-launcher-update": {
+   "at": "2026-12-23T19:30:57.294576+00:00",
+   "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Google’s Pixel Launcher is a clean experience, but whether you just want more from it or want to use it on another device, Lawnchair has been the go-to option in the Android community and, today…",
+   "title_ar": "تطبيق Lawnchair، وهو Pixel Launcher للجميع، يحصل على تحديث رئيسي مع ميزة M3E، ودعم الأجهزة اللوحية والهواتف القابلة للطي، والمزيد"
+  },
   "9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak": {
    "at": "2026-12-23T15:30:51.417339+00:00",
    "title": "Nothing Phone (4c) ditches transparent design and sounds cheap in first leak",
@@ -6194,17 +6205,6 @@
    "summary": "Motorola announced the Moto G Power (2026) on December 16, 2025, and it went on sale on January 8 this year.",
    "title_ar": "تسريبات هاتف Moto G Power (2027) تكشف عن ظهر قماشي وجزيرة كاميرات جديدة"
   },
-  "gsmarena.com/new_batch_of_motorola_razr_flex_27_renders_and_specs_leaves_few_question_marks-news-75936.php": {
-   "at": "2026-12-16T19:30:41.306859+00:00",
-   "title": "New batch of Motorola Razr Flex 27 renders and specs leaves few question marks",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/new_batch_of_motorola_razr_flex_27_renders_and_specs_leaves_few_question_marks-news-75936.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "Motorola already confirmed its plans to launch the wide foldable Razr Flex 27 on January 6 and despite the abundant collection of leaks and renders we have a new batch of detailed images and specs.",
-   "title_ar": ""
-  },
   "gsmarena.com/nothing_teases_upcoming_launches_including_a_laptop_and_foldable-news-76033.php": {
    "at": "2026-12-23T11:30:49.095649+00:00",
    "title": "Nothing teases upcoming launches, including a laptop and foldable",
@@ -10704,17 +10704,6 @@
    "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software.",
    "title_ar": "هذا الهاتف الذي يبلغ سعره 99 دولاراً يمتلك نظام تشغيل قابلاً للبرمجة بالمشاعر"
   },
-  "theverge.com/policy/1057620/google-search-ai-schools-ftc": {
-   "at": "2026-12-16T19:30:41.306859+00:00",
-   "title": "Google scraps plan to force schools to allow AI summaries to use search",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
-   "title_ar": "جوجل تتخلى عن خطة إجبار المدارس على السماح بملخصات الذكاء الاصطناعي في محرك البحث"
-  },
   "theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon": {
    "at": "2026-12-18T00:30:38.049850+00:00",
    "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
@@ -11798,7 +11787,7 @@
   "AI": "2026-12-23T18:00:50.745610+00:00",
   "Anime": "2026-12-23T19:15:40.085428+00:00",
   "Games": "2026-12-23T16:00:54.506112+00:00",
-  "Tech": "2026-12-23T19:01:16.366175+00:00"
+  "Tech": "2026-12-23T19:30:57.294576+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
