@@ -5215,17 +5215,6 @@
    "summary": "Prior to its official reveal at The Game Awards 2026 , the Star Wars: Knights of the Old Republic Remake suffered a pretty major leak .",
    "title_ar": ""
   },
-  "eurogamer.net/the-witcher-4-grand-theft-auto-6-impact": {
-   "at": "2026-12-16T11:45:30.757059+00:00",
-   "title": "Between the recording-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Game Awards 2026 showed that there's still a big appetite for single-player games.",
-   "title_ar": ""
-  },
   "eurogamer.net/vampire-survivors-final-update-expansion-details": {
    "at": "2026-12-17T10:00:56.981331+00:00",
    "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
@@ -5257,17 +5246,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Nintendo has announced a Legend of Zelda Direct - which will show us our first proper looking at the upcoming 2027 film - which will debut on Tuesday, 22nd December 22 at 5pm GMT, 6am PT, and 9am ET.",
-   "title_ar": ""
-  },
-  "eurogamer.net/witcher-4-zayin-celebrity-characters": {
-   "at": "2026-12-16T11:45:30.757059+00:00",
-   "title": "Witcher 4 devs don't just cast celebrities for the sake of it: CDPR starts with the writing then attaches talent to \"elevate it even more\"",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/witcher-4-zayin-celebrity-characters",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Game Awards ended up being a big night for the developers at CD Projekt Red, who showed off a new cinematic trailer ahead of The Witcher 4's tentative 2028 release .",
    "title_ar": ""
   },
   "gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie": {
@@ -10286,6 +10264,17 @@
    "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models.",
    "title_ar": "Anthropic تمنع مستخدمي Claude من أبحاث التدريب المسبق للذكاء الاصطناعي مع استثناء مختبراتها الخاصة"
   },
+  "the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not": {
+   "at": "2026-12-23T11:45:40.364882+00:00",
+   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs.",
+   "title_ar": ""
+  },
   "the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry": {
    "at": "2026-12-17T23:30:55.947260+00:00",
    "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
@@ -10296,17 +10285,6 @@
    "sources": 1,
    "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation.",
    "title_ar": "Arm و Anthropic تريدان معياراً موحداً لوكلاء الذكاء الاصطناعي في الروبوتات والصناعة"
-  },
-  "the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them": {
-   "at": "2026-12-16T11:45:30.757059+00:00",
-   "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases.",
-   "title_ar": "ChatGPT و Claude يستمران غالباً في استخدام التفاصيل الشخصية بعد الموافقة على نسيانها"
   },
   "the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived": {
    "at": "2026-12-22T09:45:37.652352+00:00",
@@ -11826,6 +11804,17 @@
    "summary": "A developer has ported Doom to a 2014 Android-powered touchscreen light switch, sharing the process on Reddit.",
    "title_ar": "مطور يتمكن من تشغيل لعبة Doom على مفتاح إضاءة بشاشة لمس يعمل بنظام Android من عام 2014"
   },
+  "tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic": {
+   "at": "2026-12-23T11:45:40.364882+00:00",
+   "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' — dubious dev omits AI disclosure, ships 32 of 40 advertised levels, and bans critic",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic",
+   "score": 1,
+   "sources": 1,
+   "summary": "There’s a new scam trending in the world of Steam games where a dodgy dev will publish a remaster or reboot of a classic video game with no right to do so.",
+   "title_ar": "مطور مارق يبيع نسخة مجهزة بالذكاء الاصطناعي وغير مرخصة للعبة كلاسيكية على PS1 مليئة بالأخطاء البرمجية - المطور المشبوه يتخلى عن الإفصاح عن استخدام الذكاء الاصطناعي، ويطرح 32 مستوى من أصل 40 معلنة، ويحظري أحد النقاد"
+  },
   "videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel": {
    "at": "2026-12-18T14:30:46.998073+00:00",
    "title": "007 First Light is officially getting a sequel",
@@ -12007,7 +11996,7 @@
   "AI": "2026-12-22T21:00:56.625724+00:00",
   "Anime": "2026-12-23T10:00:51.527534+00:00",
   "Games": "2026-12-23T10:15:56.254294+00:00",
-  "Tech": "2026-12-23T11:30:49.095649+00:00"
+  "Tech": "2026-12-23T11:45:40.364882+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
