@@ -1607,6 +1607,17 @@
    "summary": "Jump Festa 2027, the annual event organized by Shueisha, is taking place on December…",
    "title_ar": "🔴مباشر فعاليات Jump Festa 2027: كافة الإعلانات وأبرز اللقطات"
   },
+  "animecorner.me/a-returners-magic-should-be-special-season-3-announced-with-trailer": {
+   "at": "2026-12-23T18:00:50.745610+00:00",
+   "title": "A Returner’s Magic Should Be Special Season 3 Announced With Trailer",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/a-returners-magic-should-be-special-season-3-announced-with-trailer/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A Returner’s Magic Should Be Special has officially announced Season 3 of the anime…",
+   "title_ar": ""
+  },
   "animecorner.me/akane-banashi-season-2-reveals-main-trailer-featuring-theme-songs": {
    "at": "2026-12-20T09:45:34.832716+00:00",
    "title": "Akane-banashi Season 2 Reveals Main Trailer Featuring Theme Songs",
@@ -2959,6 +2970,17 @@
    "sources": 1,
    "summary": "Hulu to also release English dub on February 27",
    "title_ar": "عرض الموسم الثاني من أنمي Yaiba: Samurai Legend على منصة Hulu في 9 يناير، وعلى Netflix في 15 مايو"
+  },
+  "animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174": {
+   "at": "2026-12-23T18:00:50.745610+00:00",
+   "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
+   "score": 0,
+   "sources": 1,
+   "summary": "Announcement trailer streamed",
+   "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162": {
    "at": "2026-12-23T10:00:51.527534+00:00",
@@ -9406,17 +9428,6 @@
    "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
    "title_ar": "نظارات Vision Pro من Apple تبدو وكأنها \"منتج ميت\" لموظفي متاجرها"
   },
-  "techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months": {
-   "at": "2026-12-16T18:00:49.113033+00:00",
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-   "title_ar": "شركة Cognition تستحوذ على Zellic، وهي صفقة الأمن السيبراني الثانية لها في غضون شهرين"
-  },
   "techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b": {
    "at": "2026-12-16T19:15:37.265601+00:00",
    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
@@ -10098,6 +10109,17 @@
    "sources": 1,
    "summary": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer…",
    "title_ar": "غوغل تعترف في منشور محذوف بأن إجابات الذكاء الاصطناعي تخرق عقد البحث للويب الممتد منذ 25 عاماً"
+  },
+  "the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio": {
+   "at": "2026-12-23T18:00:50.745610+00:00",
+   "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control.",
+   "title_ar": "Google Creative Lab يتيح مصدر ثماني مهارات تعلّم وكلاء الذكاء الاصطناعي نظريات الموسيقى والصوت في المتصفح"
   },
   "the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden": {
    "at": "2026-12-16T19:15:37.265601+00:00",
@@ -11729,11 +11751,11 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-23T17:30:45.600938+00:00",
+  "AI": "2026-12-23T18:00:50.745610+00:00",
   "Anime": "2026-12-23T16:45:33.368711+00:00",
   "Games": "2026-12-23T16:00:54.506112+00:00",
   "Tech": "2026-12-23T17:45:36.593737+00:00"
  },
- "digest_day": "2026-12-22",
+ "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
 }
