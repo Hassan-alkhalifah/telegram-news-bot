@@ -2498,17 +2498,6 @@
    "summary": "Manga is serialization of earlier 1-shot published in 2016",
    "title_ar": "كي تومي مؤلفة Sing \"Yesterday\" for Me تطلق مانغا Aranagi-sama الجديدة"
   },
-  "animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872": {
-   "at": "2026-12-16T23:15:31.885955+00:00",
-   "title": "Taiyo Matsumoto Launches New Mukashi no Hanashi Manga",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872",
-   "score": 1,
-   "sources": 1,
-   "summary": "Mukashi no Hanashi Series: Ai no Eigatachi launched on December 11",
-   "title_ar": "Taiyo Matsumoto يطلق مانغا Mukashi no Hanashi جديدة"
-  },
   "animenewsnetwork.com/news/2026-12-16/would-you-like-to-be-a-tanuki-tv-anime-unveils-main-cast-members-july-2027-debut/.244855": {
    "at": "2026-12-17T03:15:33.475481+00:00",
    "title": "'Would you like to be a tanuki?' TV Anime Unveils Main Cast Members, July 2027 Debut",
@@ -6337,6 +6326,17 @@
    "summary": "Samsung has released the Wear OS 7-based One UI 9 Watch stable update for the Galaxy Watch6, Galaxy Watch7, and Galaxy Watch Ultra.",
    "title_ar": "ساعات Samsung Galaxy Watch6 و Watch7 و Watch Ultra تتلقى تحديث One UI 9 Watch المستقرار"
   },
+  "gsmarena.com/samsung_is_reportedly_pulling_back_from_chinese_oled_panels-news-76035.php": {
+   "at": "2026-12-23T23:15:37.436670+00:00",
+   "title": "Samsung is reportedly pulling back from Chinese OLED panels",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/samsung_is_reportedly_pulling_back_from_chinese_oled_panels-news-76035.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung's experiment with cheaper Chinese OLED panels is reportedly being scaled back in a big way.",
+   "title_ar": "تقرير: سامسونج تتراجع عن استخدام لوحات OLED الصينية"
+  },
   "gsmarena.com/samsungs_exynos_modem_2700_is_bringing_ai_to_galaxy_s27_connectivity-news-76027.php": {
    "at": "2026-12-23T00:30:45.905342+00:00",
    "title": "Samsung's Exynos Modem 2700 is bringing AI to Galaxy S27 connectivity",
@@ -7424,17 +7424,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Fine, I'll do it myself",
-   "title_ar": ""
-  },
-  "kotaku.com/classic-halo-lead-is-now-helping-build-activisions-new-halo-2001010042": {
-   "at": "2026-12-16T23:15:31.885955+00:00",
-   "title": "Classic Halo Lead Is Now Helping Build Activision’s New Halo",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/classic-halo-lead-is-now-helping-build-activisions-new-halo-2001010042",
-   "score": 0,
-   "sources": 1,
-   "summary": "Meanwhile what remains of Halo Studios now has two new leaders as boss Pierre Hintze exits",
    "title_ar": ""
   },
   "kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804": {
@@ -9129,17 +9118,6 @@
    "score": 0,
    "sources": 1,
    "summary": "And that's the end of that.",
-   "title_ar": ""
-  },
-  "pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set": {
-   "at": "2026-12-16T23:15:31.885955+00:00",
-   "title": "Mega Man: Dual Override's PS5, PS4 Release Date Has Been Set",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/mega-man-dual-overrides-ps5-ps4-release-date-has-been-set",
-   "score": 0,
-   "sources": 1,
-   "summary": "That's mega, man.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/pragmatas-diana-becomes-a-cup-noodle-in-ps5s-best-free-dlc-of-2026": {
@@ -11567,7 +11545,7 @@
   "AI": "2026-12-23T22:30:49.037114+00:00",
   "Anime": "2026-12-23T22:30:49.037114+00:00",
   "Games": "2026-12-23T22:45:38.918343+00:00",
-  "Tech": "2026-12-23T23:00:56.481506+00:00"
+  "Tech": "2026-12-23T23:15:37.436670+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
