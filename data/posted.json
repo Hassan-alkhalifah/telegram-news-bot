@@ -430,6 +430,17 @@
    "summary": "After Samsung’s new mobile division head set out the firm’s plans for mobile in the coming year, Samsung Electronics CEO TM Roh followed up with a published note outlining plans for Agentic AI and…",
    "title_ar": "الرئيس التنفيذي لشركة Samsung، TM Roh، يلمح إلى الذكاء الاصطناعي الوكيلي (Agentic AI) للشاشات والأجهزة المنزلية دون تسمية منتجات بعينها"
   },
+  "9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak": {
+   "at": "2026-12-23T15:30:51.417339+00:00",
+   "title": "Nothing Phone (4c) ditches transparent design and sounds cheap in first leak",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Nothing is preparing more new smartphones going into 2027, with the Nothing Phone (4c) now leaking with a unique design that ditches the transparent look iconic to the company’s products. more…",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac": {
    "at": "2026-12-17T00:15:34.288182+00:00",
    "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
@@ -539,28 +550,6 @@
    "sources": 1,
    "summary": "Though I’m not even close to ready to switch from Overcast to the Apple Podcasts app, I’ve been finding myself increasingly relying on one of its most underrated new features. more…",
    "title_ar": "هذه الميزة في Apple Podcasts مفيدة حتى لو كنت تستخدم تطبيق بودكاست آخر"
-  },
-  "9to5mac.com/2026/12/16/this-clever-rotating-power-brick-is-a-great-travel-option-for-apple-devices": {
-   "at": "2026-12-16T15:30:42.422723+00:00",
-   "title": "This clever rotating power brick is a great travel option for Apple devices",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/16/this-clever-rotating-power-brick-is-a-great-travel-option-for-apple-devices/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Power bricks may not be the most exciting tech in the world, but the emergence of affordable gallium nitride (GaN) chargers has been one of the best developments in recent years when it comes to…",
-   "title_ar": "هذا المهايئ الكهربائي الدوار الذكي يُعد خياراً رائعاً للسفر لأجهزة Apple"
-  },
-  "9to5mac.com/2026/12/16/tvos-27-4-reveals-that-beta-for-apple-homeview-is-coming-soon": {
-   "at": "2026-12-16T15:30:42.422723+00:00",
-   "title": "tvOS 27.4 reveals that beta for Apple HomeView is coming soon",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/16/tvos-27-4-reveals-that-beta-for-apple-homeview-is-coming-soon/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The HomeView is currently Apple’s only major product that doesn’t offer a beta software program.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores": {
    "at": "2026-12-17T01:00:45.832248+00:00",
@@ -1595,6 +1584,17 @@
    "sources": 1,
    "summary": "The Federal Trade Commission (FTC) is suing both Roblox and its CEO, alleging failure to implement child protection promises, with children as young as five placed at significant risk from predators.",
    "title_ar": "لجنة التجارة الفيدرالية الأمريكية تقاضي Roblox بسبب \"العواقب المدمرة\" لفشلها في حماية الأطفال"
+  },
+  "9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2": {
+   "at": "2026-12-23T15:30:51.417339+00:00",
+   "title": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2/",
+   "score": 0,
+   "sources": 1,
+   "summary": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform .",
+   "title_ar": ""
   },
   "animecorner.me/%f0%9f%94%b4live-jump-festa-2027-all-announcements-and-highlights": {
    "at": "2026-12-19T02:45:38.135130+00:00",
@@ -10715,6 +10715,17 @@
    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.",
    "title_ar": "علماء رياضيات يتحدى OpenAI لتقديم أدلة أعمالها"
   },
+  "theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": {
+   "at": "2026-12-23T15:30:51.417339+00:00",
+   "title": "Claude is refusing to do a ton of math now",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "score": 1,
+   "sources": 1,
+   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
+   "title_ar": "Claude يرفض إجراء الكثير من العمليات الحسابية الآن"
+  },
   "theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban": {
    "at": "2026-12-18T16:45:39.806007+00:00",
    "title": "TP-Link changed its name to Arqorem in the US",
@@ -11861,7 +11872,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-23T13:00:54.010061+00:00",
+  "AI": "2026-12-23T15:30:51.417339+00:00",
   "Anime": "2026-12-23T10:00:51.527534+00:00",
   "Games": "2026-12-23T13:30:50.774946+00:00",
   "Tech": "2026-12-23T15:00:59.070410+00:00"
