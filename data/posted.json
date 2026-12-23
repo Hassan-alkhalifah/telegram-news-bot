@@ -5897,17 +5897,6 @@
    "summary": "According to a new report, the Galaxy S27 series could gain underwater video recording support through an updated Expert RAW app.",
    "title_ar": "سلسلة Galaxy S27 قد تدعم تسجيل الفيديو بوضع Ocean Mode في تطبيق Expert RAW"
   },
-  "gsmarena.com/galaxy_s27_ultras_camera_bump_now_has_its_exact_measurements_outed-news-75935.php": {
-   "at": "2026-12-16T22:45:27.373596+00:00",
-   "title": "Galaxy S27 Ultra's camera bump now has its exact measurements outed",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/galaxy_s27_ultras_camera_bump_now_has_its_exact_measurements_outed-news-75935.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Yesterday, we covered the camera bump thickness of the Galaxy S27 Pro, based on a CAD render shared by Ice Universe.",
-   "title_ar": "تسريب القياسات الدقيقة لبروز الكاميرا في هاتف Galaxy S27 Ultra"
-  },
   "gsmarena.com/google_introduces_gemini_helium_a_faster_and_cheaper_model_for_heavy_workloads-news-75990.php": {
    "at": "2026-12-19T10:15:33.994993+00:00",
    "title": "Google introduces Gemini Helium, a faster and cheaper model for heavy workloads",
@@ -7481,6 +7470,17 @@
    "summary": "The partnership was announced just last week via a trailer at The Game Awards",
    "title_ar": "لعبة Fortnite تلغي فجأة تعاونها المخطط له مع Palworld: \"لقد أفسدنا شيئاً ما\""
   },
+  "kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050": {
+   "at": "2026-12-23T22:45:38.918343+00:00",
+   "title": "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
+   "score": 2,
+   "sources": 1,
+   "summary": "A new OpenAI tool is testing the limits of what AI game companies will tolerate",
+   "title_ar": "إبيك تستخدم الذكاء الاصطناعي لصناعة الألعاب لكنها ستمنع اللاعبين الذين يستخدمون الذكاء الاصطناعي للعب Fortnite"
+  },
   "kotaku.com/everyones-favorite-part-of-the-zelda-movie-trailer-is-howard-from-the-big-bang-theory-2001012182": {
    "at": "2026-12-22T18:15:35.253918+00:00",
    "title": "Everyone’s Favorite Part Of The Zelda Movie Trailer Is Howard From The Big Bang Theory",
@@ -8513,17 +8513,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Here's the full cast.",
-   "title_ar": ""
-  },
-  "nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer": {
-   "at": "2026-12-16T22:45:27.373596+00:00",
-   "title": "Mega Man: Dual Override Gets A Final Release Date In New Trailer",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer",
-   "score": 0,
-   "sources": 1,
-   "summary": "Set your calendar!",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/mega-man-dual-override-sees-the-return-of-eight-robot-masters": {
@@ -11588,7 +11577,7 @@
  "topic_last_posted": {
   "AI": "2026-12-23T22:30:49.037114+00:00",
   "Anime": "2026-12-23T22:30:49.037114+00:00",
-  "Games": "2026-12-23T22:00:48.733652+00:00",
+  "Games": "2026-12-23T22:45:38.918343+00:00",
   "Tech": "2026-12-23T22:15:38.924097+00:00"
  },
  "digest_day": "2026-12-23",
