@@ -4302,6 +4302,17 @@
    "summary": "NASA's Interstellar Mapping and Acceleration Probe (IMAP) has already made new discoveries about the heliosphere, six months after starting its mission.",
    "title_ar": "مسبار تابع لوكالة NASA يكشف عن هيكل للغلاف الشمسي لم نره من قبل"
   },
+  "engadget.com/2347928/ios-27-vs-ios-26-performance-comparison": {
+   "at": "2026-12-23T00:45:45.001612+00:00",
+   "title": "How iOS 27's performance compares to iOS 26",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
+   "score": 1,
+   "sources": 1,
+   "summary": "iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness.",
+   "title_ar": "مقارنة أداء نظام iOS 27 مع نظام iOS 26"
+  },
   "engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch": {
    "at": "2026-12-16T17:15:37.524021+00:00",
    "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
@@ -9483,17 +9494,6 @@
    "summary": "Muse app will be available only on iOS in India at launch",
    "title_ar": "ميتا تطلق تطبيق Muse في الهند بعد إيقاف تطبيق Instinct على واتساب"
   },
-  "techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders": {
-   "at": "2026-12-16T00:45:30.884773+00:00",
-   "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-   "title_ar": "ثلاثة مستثمرين سابقين في شركة Sequoia يجمعون 335 مليون دولار للاستثمار في 20 مؤسساً هندياً"
-  },
   "techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai": {
    "at": "2026-12-16T15:45:38.894972+00:00",
    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
@@ -11919,7 +11919,7 @@
   "AI": "2026-12-22T21:00:56.625724+00:00",
   "Anime": "2026-12-23T00:15:40.245668+00:00",
   "Games": "2026-12-22T23:15:37.093077+00:00",
-  "Tech": "2026-12-23T00:30:45.905342+00:00"
+  "Tech": "2026-12-23T00:45:45.001612+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
