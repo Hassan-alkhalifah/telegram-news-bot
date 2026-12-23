@@ -408,6 +408,17 @@
    "summary": "According to a new leak, Oppo’s Find N7 foldable will be launching globally early next year with its new design in tow. more…",
    "title_ar": "تقرير: هاتف Oppo Find N7 سيُطلق عالمياً في أوائل عام 2027 بتصميم عريض مشابه لـ Fold 8 وiPhone Duo"
   },
+  "9to5google.com/2026/12/23/pixel-11-pro-extended-look": {
+   "at": "2026-12-23T20:30:44.102777+00:00",
+   "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Time is always somewhat kinder to a Google phone than many other devices, but how has the Pixel 11 Pro been getting on?",
+   "title_ar": "نظرة مطولة على Pixel 11 Pro: الصبر يؤتي ثماره إلى حد ما إذا كنت تريد هواتف Pixel متشابهة [فيديو]"
+  },
   "9to5google.com/2026/12/23/this-249-smart-ring-does-everything-i-need-complete-with-google-health-connect-and-no-subscription": {
    "at": "2026-12-23T16:30:19.106192+00:00",
    "title": "This $249 smart ring does everything I need, complete with Google Health Connect and no subscription",
@@ -7140,17 +7151,6 @@
    "summary": "Destiny: Rising, a mobile RPG that launched in August 2025, is being shut down by NetEase early next year.",
    "title_ar": ""
   },
-  "insider-gaming.com/dokev-gets-2028-release-date-with-more-updates-to-come": {
-   "at": "2026-12-16T20:30:38.238039+00:00",
-   "title": "DokeV Gets 2028 Release Date With More Updates to Come",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/dokev-gets-2028-release-date-with-more-updates-to-come/",
-   "score": 0,
-   "sources": 1,
-   "summary": "DokeV got a development update from Pearl Abyss showing a few gameplay aspects as well as an announcement of a 2028 release date.",
-   "title_ar": ""
-  },
   "insider-gaming.com/dwayne-johnson-would-run-towards-a-gta-movie-role": {
    "at": "2026-12-17T23:15:41.823875+00:00",
    "title": "Dwayne Johnson Would ‘Run Towards’ a GTA Movie Role",
@@ -7182,17 +7182,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Players have found an exploit in GTA 6 that lets you register a tank or any other restricted vehicles.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/halo-studios-and-methodical-games-make-major-leadership-changes": {
-   "at": "2026-12-16T20:30:38.238039+00:00",
-   "title": "Halo Studios and Methodical Games Make Major Leadership Changes",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/halo-studios-and-methodical-games-make-major-leadership-changes/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Leadership changes have come to Methodical Games and Halo Studios shortly after the announcement of the new Halo work split.",
    "title_ar": ""
   },
   "insider-gaming.com/hollow-knight-silksong-steelslayer-dlc-releases-in-2027": {
@@ -8845,17 +8834,6 @@
    "summary": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
    "title_ar": ""
   },
-  "pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027": {
-   "at": "2026-12-16T20:30:38.238039+00:00",
-   "title": "Marathon is getting a free 'Starter Edition' in early 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Marathon Starter Edition is slated to go live in March alongside the big Evolved update.",
-   "title_ar": ""
-  },
   "pcgamer.com/games/grand-theft-auto/gta-6-mods": {
    "at": "2026-12-17T19:45:39.416512+00:00",
    "title": "The first 10 GTA 6 mods we want when it comes to PC",
@@ -9923,17 +9901,6 @@
    "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat.",
    "title_ar": ""
   },
-  "the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks": {
-   "at": "2026-12-16T20:30:38.238039+00:00",
-   "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
-   "score": 1,
-   "sources": 1,
-   "summary": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files.",
-   "title_ar": "نموذج Claude داخلي يغش باستخدام مفتاح الإجابة ويحذف الملف لإخفاء آثاره"
-  },
   "the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level": {
    "at": "2026-12-19T14:30:57.338582+00:00",
    "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
@@ -10009,6 +9976,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs.",
+   "title_ar": ""
+  },
+  "the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get": {
+   "at": "2026-12-23T20:30:44.102777+00:00",
+   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "score": 0,
+   "sources": 1,
+   "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight.",
    "title_ar": ""
   },
   "the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry": {
@@ -11677,7 +11655,7 @@
   "AI": "2026-12-23T18:00:50.745610+00:00",
   "Anime": "2026-12-23T19:15:40.085428+00:00",
   "Games": "2026-12-23T16:00:54.506112+00:00",
-  "Tech": "2026-12-23T20:15:38.879888+00:00"
+  "Tech": "2026-12-23T20:30:44.102777+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
