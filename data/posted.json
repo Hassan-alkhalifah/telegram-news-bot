@@ -430,6 +430,17 @@
    "summary": "Add a wearable AI device to Motorola’s growing list of launches at the start of the new year, according to a new leak for the Moto AI Pin. more…",
    "title_ar": "جهاز Motorola Moto AI Pin المسرب يستخدم غطاءً ماديًا لحجب الكاميرا"
   },
+  "9to5google.com/2026/12/22/pixel-now-playing-explore": {
+   "at": "2026-12-23T01:45:33.006149+00:00",
+   "title": "Pixel Now Playing app rolling out ‘Tap to explore this song’",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/22/pixel-now-playing-explore/",
+   "score": 1,
+   "sources": 1,
+   "summary": "After a major redesign in March , Google is giving Pixel Now Playing one last big update with “explore this song.” more…",
+   "title_ar": "تطبيق Pixel Now Playing يحصل على ميزة النقر لاستكشاف الأغنية"
+  },
   "9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products": {
    "at": "2026-12-22T15:31:15.102815+00:00",
    "title": "Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products",
@@ -3136,17 +3147,6 @@
    "summary": "The franchise's latest series debuts next year",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/16/expelled-from-paradise-resonance-of-the-heart-anime-film-theme-song-music-video": {
-   "at": "2026-12-16T01:45:31.477910+00:00",
-   "title": "Expelled from Paradise: Resonance of the Heart Anime Film Streams Theme Song Music Video",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/16/expelled-from-paradise-resonance-of-the-heart-anime-film-theme-song-music-video",
-   "score": 0,
-   "sources": 1,
-   "summary": "The video features many never-before-seen scenes",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/16/gundam-manga-artist-kazuhisa-kondo-passes-away": {
    "at": "2026-12-16T03:30:36.523218+00:00",
    "title": "Gundam Manga Artist Kazuhisa Kondo Passes Away at 67",
@@ -4047,6 +4047,17 @@
    "score": 0,
    "sources": 1,
    "summary": "The film is set to be released worldwide on April 30, 2027",
+   "title_ar": ""
+  },
+  "crunchyroll.com/news/latest/2026/12/23/aoharu-once-more-light-anime-teaser-trailer-2-ending-song": {
+   "at": "2026-12-23T01:45:33.006149+00:00",
+   "title": "Aoharu Once More Light Anime Releases New Trailer Featuring Ending Song",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/23/aoharu-once-more-light-anime-teaser-trailer-2-ending-song",
+   "score": 0,
+   "sources": 1,
+   "summary": "The boys' love series will premiere on January 7, 2027",
    "title_ar": ""
   },
   "crunchyroll.com/news/quizzes/2026/12/21/anime-crosswords-puzzles-vol-86": {
@@ -6347,17 +6358,6 @@
    "sources": 1,
    "summary": "Samsung has released the Wear OS 7-based One UI 9 Watch stable update for the Galaxy Watch6, Galaxy Watch7, and Galaxy Watch Ultra.",
    "title_ar": "ساعات Samsung Galaxy Watch6 و Watch7 و Watch Ultra تتلقى تحديث One UI 9 Watch المستقرار"
-  },
-  "gsmarena.com/samsung_may_be_putting_its_paid_galaxy_ai_premium_plan_on_hold-news-75920.php": {
-   "at": "2026-12-16T01:45:31.477910+00:00",
-   "title": "Samsung may be putting its paid Galaxy AI Premium plan on hold",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/samsung_may_be_putting_its_paid_galaxy_ai_premium_plan_on_hold-news-75920.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Samsung has long hinted that some Galaxy AI features would eventually cost money, and back in November a detailed leak laid out its plans for a paid Galaxy AI Premium tier.",
-   "title_ar": "قد تقوم Samsung بتأجيل خططها لإطلاق اشتراك Galaxy AI Premium المدفوع"
   },
   "gsmarena.com/samsungs_exynos_modem_2700_is_bringing_ai_to_galaxy_s27_connectivity-news-76027.php": {
    "at": "2026-12-23T00:30:45.905342+00:00",
@@ -11919,7 +11919,7 @@
   "AI": "2026-12-22T21:00:56.625724+00:00",
   "Anime": "2026-12-23T01:16:03.383460+00:00",
   "Games": "2026-12-23T01:30:49.185937+00:00",
-  "Tech": "2026-12-23T00:45:45.001612+00:00"
+  "Tech": "2026-12-23T01:45:33.006149+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
