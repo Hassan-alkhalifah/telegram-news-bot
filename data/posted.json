@@ -4082,6 +4082,17 @@
    "summary": "AI seal locks personal AI data in a hardware vault.",
    "title_ar": "ميزة الخصوصية هذه في Android 17 تحمي نشاط الذكاء الاصطناعي الخاص بك، ولكن لمستخدمين محددين فقط"
   },
+  "engadget.com/2342217/one-component-follow-you-from-one-pc-to-next": {
+   "at": "2026-12-23T01:30:49.185937+00:00",
+   "title": "This is one component that can follow you from one PC build to the next",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2342217/one-component-follow-you-from-one-pc-to-next/",
+   "score": 0,
+   "sources": 1,
+   "summary": "While many computer parts aren't backward compatible, there's one that will probably work with your next build, saving you money in the long run.",
+   "title_ar": ""
+  },
   "engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed": {
    "at": "2026-12-20T16:30:43.190779+00:00",
    "title": "A Samsung One UI 9 issue that broke Android Auto has been fixed",
@@ -6491,17 +6502,6 @@
    "summary": "A local theater that wasn’t certified for Infinity Vision made its own DIY recreation of the Avengers: Doomsday post-credits scene so that their ticket buyers wouldn’t miss out.",
    "title_ar": ""
   },
-  "ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only": {
-   "at": "2026-12-16T01:30:38.737771+00:00",
-   "title": "Avengers: Doomsday Post-Credits Scene Limited to Infinity Vision Screenings Only",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only",
-   "score": 2,
-   "sources": 2,
-   "summary": "Disney has confirmed to IGN that Avengers: Doomsday’s post-credits scene is limited to Infinity Vision screenings of the film.",
-   "title_ar": "مشهد ما بعد التتر في فيلم Avengers: Doomsday يقتصر على عروض Infinity Vision فقط"
-  },
   "ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level": {
    "at": "2026-12-20T00:30:46.827175+00:00",
    "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
@@ -6742,17 +6742,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Sony hasn't announced the PS6 yet, but it is in development, and a stream of new patents appear to suggest some of the features that could be coming to this next-gen system.",
-   "title_ar": ""
-  },
-  "ign.com/articles/new-york-game-awards-2027-nominees-revealed-alongside-three-new-categories": {
-   "at": "2026-12-16T01:30:38.737771+00:00",
-   "title": "New York Game Awards 2027 Nominees Revealed Alongside Three New Categories",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/new-york-game-awards-2027-nominees-revealed-alongside-three-new-categories",
-   "score": 0,
-   "sources": 1,
-   "summary": "The New York Game Awards Critics Circle has officially revealed the nominees for the 16th annual New York Game Awards.",
    "title_ar": ""
   },
   "ign.com/articles/nexus-mods-encourages-gta-6-pc-patience": {
@@ -7479,17 +7468,6 @@
    "score": 0,
    "sources": 1,
    "summary": "We’ll break down the ‘exclusive’ one for those who couldn’t see it",
-   "title_ar": ""
-  },
-  "kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive-2001009515": {
-   "at": "2026-12-16T01:30:38.737771+00:00",
-   "title": "Avengers: Doomsday Post-Credits Scene Is Exclusive To Certain Theaters",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive-2001009515",
-   "score": 0,
-   "sources": 1,
-   "summary": "Truly no limit to Marvel's depravity",
    "title_ar": ""
   },
   "kotaku.com/cinema-protests-avengers-doomsdays-infinity-vision-dlc-post-credits-scene-mcu-disney-2001011097": {
@@ -8537,17 +8515,6 @@
    "summary": "Celebrating 40 years of adventure.",
    "title_ar": "الإعلان رسمياً عن تشكيلة ملابس Uniqlo بمناسبة الذكرى الـ 40 لسلسلة Final Fantasy"
   },
-  "nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-version-1-2-0-now-live-here-are-the-full-patch-notes": {
-   "at": "2026-12-16T01:30:38.737771+00:00",
-   "title": "Fire Emblem: Fortune's Weave (Version 1.2.0) Now Live, Here Are The Full Patch Notes",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-version-1-2-0-now-live-here-are-the-full-patch-notes",
-   "score": 0,
-   "sources": 1,
-   "summary": "Wave 2 and free content added.",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/gta-6-delivers-biggest-video-game-launch-in-us-history-zelda-debuts-in-second-and-dk-bananza-returns": {
    "at": "2026-12-22T05:15:40.174721+00:00",
    "title": "GTA 6 Delivers \"Biggest Video Game Launch In US History\", Zelda Debuts In Second And DK Bananza Returns",
@@ -9141,6 +9108,17 @@
    "sources": 1,
    "summary": "\"You're all completely out of touch.\"",
    "title_ar": ""
+  },
+  "pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too": {
+   "at": "2026-12-23T01:30:49.185937+00:00",
+   "title": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
+   "score": 3,
+   "sources": 2,
+   "summary": "Just $5 to steal one of the Steam Machine's sweetest features.",
+   "title_ar": "مستخدم على Reddit يصنع لوحة إلكترونية بتكلفة 5 دولارات توقظ حاسوبه الشخصي والتلفاز باستخدام وحدة التحكم Steam Controller فقط، ويمكنك صنعها أنت أيضاً"
   },
   "pcgamer.com/hardware/over-usd200-million-worth-of-stolen-nvidia-chips-recovered-from-the-back-of-two-trucks-in-california": {
    "at": "2026-12-17T16:15:33.454002+00:00",
@@ -11940,7 +11918,7 @@
  "topic_last_posted": {
   "AI": "2026-12-22T21:00:56.625724+00:00",
   "Anime": "2026-12-23T01:16:03.383460+00:00",
-  "Games": "2026-12-22T23:15:37.093077+00:00",
+  "Games": "2026-12-23T01:30:49.185937+00:00",
   "Tech": "2026-12-23T00:45:45.001612+00:00"
  },
  "digest_day": "2026-12-22",
