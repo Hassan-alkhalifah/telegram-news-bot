@@ -3147,17 +3147,6 @@
    "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
    "title_ar": "أم تقاضي Google وتقول إن Gemini حث ابنتها المراهقة على الهرب"
   },
-  "crunchyroll.com/news/announcements/2026/12/16/march-2027-home-video-crunchyroll-kaiju-no-8-my-dress-up-darling": {
-   "at": "2026-12-16T15:00:49.406148+00:00",
-   "title": "TO BE HERO X, My Dress-Up Darling and Kaiju No. 8 Limited Editions Lead Crunchyroll March 2027 Home Video Lineup",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/announcements/2026/12/16/march-2027-home-video-crunchyroll-kaiju-no-8-my-dress-up-darling",
-   "score": 0,
-   "sources": 1,
-   "summary": "More SteelBooks also on the way in March!",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/16/nhk-symphony-orchestra-mobile-suit-gundam-zeta-gundam-concert-june-2027": {
    "at": "2026-12-16T16:45:28.744486+00:00",
    "title": "NHK Symphony Orchestra to Perform Mobile Suit Gundam and Zeta Gundam Concert in June 2027",
@@ -4895,6 +4884,17 @@
    "sources": 1,
    "summary": "Google promised to bring widgets to Android Auto earlier this year, and it looks like the feature is coming sooner rather than later.",
    "title_ar": ""
+  },
+  "engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027": {
+   "at": "2026-12-23T15:00:59.070410+00:00",
+   "title": "Samsung Display teases bigger and brighter QD-OLED TVs for CES 2027",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung Display's latest QD-OLED panel can reach a peak brightness of 5,200 nits and will eventually arrive in four sizes, including 83 inches.",
+   "title_ar": "Samsung Display تشوق لشاشات QD-OLED أكبر وأكثر سطوعاً بمعرض CES 2027"
   },
   "eurogamer.net/007-first-light-sequel-confirmed-ioi-developer": {
    "at": "2026-12-18T15:15:35.062957+00:00",
@@ -7391,17 +7391,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Star Citizen’s cinematic campaign, Squadron 42, launches on June 30, 2027, for PC via Steam and RSI, featuring an A-list cast and full VR support.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/star-wars-knights-of-the-old-republic-almost-pulled-the-game-awards": {
-   "at": "2026-12-16T15:00:49.406148+00:00",
-   "title": "Star Wars: Knights of the Old Republic Was Almost Pulled From The Game Awards Unless They Paid",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/star-wars-knights-of-the-old-republic-almost-pulled-the-game-awards/",
-   "score": 0,
-   "sources": 1,
-   "summary": "After its trailer was leaked by Xbox, Star Wars: Knights of the Old Republic was nearly pulled from The Game Awards.",
    "title_ar": ""
   },
   "insider-gaming.com/steam-down-globally-winter-sale-starts": {
@@ -10803,17 +10792,6 @@
    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
    "title_ar": ""
   },
-  "theverge.com/tech/1057430/nvidia-chip-theft-california": {
-   "at": "2026-12-16T15:00:49.406148+00:00",
-   "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-   "score": 1,
-   "sources": 1,
-   "summary": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen…",
-   "title_ar": ""
-  },
   "theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai": {
    "at": "2026-12-16T15:45:38.894972+00:00",
    "title": "Photoshop and Lightroom will let you disable generative AI",
@@ -11919,7 +11897,7 @@
   "AI": "2026-12-23T13:00:54.010061+00:00",
   "Anime": "2026-12-23T10:00:51.527534+00:00",
   "Games": "2026-12-23T13:30:50.774946+00:00",
-  "Tech": "2026-12-23T14:45:41.001735+00:00"
+  "Tech": "2026-12-23T15:00:59.070410+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
