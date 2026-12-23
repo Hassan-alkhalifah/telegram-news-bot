@@ -2498,17 +2498,6 @@
    "summary": "New project commemorates anime's 30th anniversary",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-12-16/new-code-geass-star-chaser-aspal-anime-reveals-teaser-trailer-more-cast-premiere-dates/.244824": {
-   "at": "2026-12-16T09:15:28.716359+00:00",
-   "title": "New Code Geass Star Chaser Aspal Anime Reveals Teaser Trailer, More Cast, Premiere Dates",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-16/new-code-geass-star-chaser-aspal-anime-reveals-teaser-trailer-more-cast-premiere-dates/.244824",
-   "score": 0,
-   "sources": 1,
-   "summary": "Anime to screen in 4 parts in Japan on March 5, April 2, April 30, May 28",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-12-16/ochikobore-eishi-minarai-no-shonen-saikyo-saiaku-no-ansatsusha-light-novel-has-anime-in-the-works/.244860": {
    "at": "2026-12-16T16:30:44.025027+00:00",
    "title": "Ochikobore Eishi Minarai no Shōnen. (Jitsu wa) Saikyō Saiaku no Ansatsusha. Light Novel Has Anime in the Works",
@@ -4071,6 +4060,17 @@
    "summary": "The boys' love series will premiere on January 7, 2027",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/23/how-not-to-summon-a-demon-lord-season-3-anime-2027-premiere": {
+   "at": "2026-12-23T09:15:34.295514+00:00",
+   "title": "How Not to Summon a Demon Lord ULT Anime Premieres in 2027",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://crunchyroll.com/news/latest/2026/12/23/how-not-to-summon-a-demon-lord-season-3-anime-2027-premiere",
+   "score": 1,
+   "sources": 1,
+   "summary": "Crunchyroll currently streams the first two How Not to Summon a Demon Lord seasons",
+   "title_ar": "عرض أنمي How Not to Summon a Demon Lord ULT لأول مرة في عام 2027"
+  },
   "crunchyroll.com/news/latest/2026/12/23/ikki-tousen-archetype-advent-anime-2027-premiere-teaser-trailer-visual": {
    "at": "2026-12-23T07:00:52.981395+00:00",
    "title": "Ikki Tousen Archetype Advent Anime Announces 2027 Premiere in Teaser Trailer, Visual",
@@ -4895,17 +4895,6 @@
    "sources": 1,
    "summary": "If you're looking for something new to try out this holiday season, something that perhaps could lift you out of an end-of-year stupor, then Ace Combat 8's new demo may be worth taking a look at.",
    "title_ar": ""
-  },
-  "eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal": {
-   "at": "2026-12-16T09:15:28.716359+00:00",
-   "title": "Armored Core 6 Fires of Rubicon quadruples its player numbers on Steam following the reveal of Prisoner's Vigil",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.eurogamer.net/armored-core-6-steam-player-numbers-boost-prisoners-vigil-reveal",
-   "score": 2,
-   "sources": 1,
-   "summary": "The reveal of Armored Core Prisoner's Vigil at The Game Awards 2026 last Friday was one of the show's biggest surprises.",
-   "title_ar": "لعبة Armored Core 6 Fires of Rubicon تضاعف أعداد لاعبيها على Steam أربع مرات إثر الكشف عن Prisoner's Vigil"
   },
   "eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk": {
    "at": "2026-12-21T14:15:36.527656+00:00",
@@ -10352,17 +10341,6 @@
    "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission.",
    "title_ar": "جوجل ستمنع وكلاء الذكاء الاصطناعي من الوصول إلى منصات الإعلانات الخاصة بها بدءاً من يناير 2027"
   },
-  "the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs": {
-   "at": "2026-12-16T09:15:28.716359+00:00",
-   "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track.",
-   "title_ar": ""
-  },
   "the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption": {
    "at": "2026-12-17T13:00:48.579535+00:00",
    "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
@@ -11961,7 +11939,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-22T21:00:56.625724+00:00",
-  "Anime": "2026-12-23T02:00:52.801801+00:00",
+  "Anime": "2026-12-23T09:15:34.295514+00:00",
   "Games": "2026-12-23T08:30:49.108171+00:00",
   "Tech": "2026-12-23T03:45:39.630061+00:00"
  },
