@@ -12,28 +12,6 @@
    "summary": "After seven long years, we could finally get a follow-up to the NVIDIA Shield TV ready to take on the living room once again. more…",
    "title_ar": "جهاز NVIDIA Shield TV جديد قد يصدر قريباً"
   },
-  "9to5google.com/2026/12/15/android-18-beta-features-rollout": {
-   "at": "2026-12-16T01:00:55.672886+00:00",
-   "title": "Android 18 Beta features get server-side rollouts: Lockscreen app shortcuts, notification badges",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/15/android-18-beta-features-rollout/",
-   "score": 0,
-   "sources": 1,
-   "summary": "With the Android 18 Beta , Google is leveraging feature flags to roll out new features, including app shortcuts on your lockscreen and notification number badges. more…",
-   "title_ar": ""
-  },
-  "9to5google.com/2026/12/15/google-fi-networking-switching-pixel": {
-   "at": "2026-12-16T01:00:55.672886+00:00",
-   "title": "Google Fi network switching rolls out on Pixel 9 or newer",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/15/google-fi-networking-switching-pixel/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Following last month’s announcement , Google Fi confirmed today that “super network automatic switching is now live” for the Pixel 9, 10, and 11. more…",
-   "title_ar": "بدء طرح ميزة تبديل شبكات Google Fi على هواتف Pixel 9 والإصدارات الأحدث"
-  },
   "9to5google.com/2026/12/15/nest-wifi-pro-firmware-update-dec-26": {
    "at": "2026-12-16T02:45:33.002028+00:00",
    "title": "New Nest Wifi Pro and Google Home Speaker updates roll out [U: Firmware versions]",
@@ -2872,6 +2850,17 @@
    "summary": "Nagase voices new character Spica",
    "title_ar": "طاقم فيلم الذكرى السنوية العاشرة لـ Aikatsu Stars يضم Anna Nagase"
   },
+  "animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107": {
+   "at": "2026-12-23T01:16:03.383460+00:00",
+   "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
+   "score": 1,
+   "sources": 1,
+   "summary": "School rom-com manga debuts on December 29",
+   "title_ar": ""
+  },
   "animenewsnetwork.com/news/2026-12-22/aoharu-once-more-light-anime-2nd-teaser-promo-video-reveals-ending-theme-song/.245132": {
    "at": "2026-12-22T18:15:35.253918+00:00",
    "title": "Aoharu Once More Light Anime's 2nd Teaser Promo Video Reveals Ending Theme Song",
@@ -2948,6 +2937,17 @@
    "sources": 1,
    "summary": "Isekai Fire Heimin Shōjo wa Konse koso Nonbiri Inkyo ga Shitai! launched on November 19",
    "title_ar": "ميسوهو كوبوتا تطلق مانغا خيال إيسيكاي جديدة بعنوان Isekai FIRE"
+  },
+  "animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143": {
+   "at": "2026-12-23T01:16:03.383460+00:00",
+   "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
+   "score": 0,
+   "sources": 1,
+   "summary": "Imagica Infos/Imageworks Studio animate story of fan who enters dating sim's world, tries to change favorite character's fate",
+   "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125": {
    "at": "2026-12-22T10:15:37.939433+00:00",
@@ -8768,6 +8768,17 @@
    "summary": "Hey, watch!",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally": {
+   "at": "2026-12-23T01:16:03.383460+00:00",
+   "title": "The Legend Of Zelda Series Has Now Sold Over 163 Million Copies Globally",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-series-has-now-sold-over-163-million-copies-globally",
+   "score": 0,
+   "sources": 1,
+   "summary": "That's a lot of rupees.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027": {
    "at": "2026-12-17T12:15:42.526342+00:00",
    "title": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027",
@@ -9492,17 +9503,6 @@
    "score": 0,
    "sources": 1,
    "summary": "\"I consider all of you fans\".",
-   "title_ar": ""
-  },
-  "techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund": {
-   "at": "2026-12-16T01:15:30.849524+00:00",
-   "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The fund will value Stripe at $159 billion.",
    "title_ar": ""
   },
   "techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp": {
@@ -11939,7 +11939,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-22T21:00:56.625724+00:00",
-  "Anime": "2026-12-23T00:15:40.245668+00:00",
+  "Anime": "2026-12-23T01:16:03.383460+00:00",
   "Games": "2026-12-22T23:15:37.093077+00:00",
   "Tech": "2026-12-23T00:45:45.001612+00:00"
  },
