@@ -5226,17 +5226,6 @@
    "summary": "The Game Awards 2026 showed that there's still a big appetite for single-player games.",
    "title_ar": ""
   },
-  "eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro": {
-   "at": "2026-12-16T11:30:38.131018+00:00",
-   "title": "Until Dawn 2 isn't going to run at 60fps even on PS5 Pro, though it should at least look better",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/until-dawn-2-frame-rate-graphics-modes-ps5-pro",
-   "score": 0,
-   "sources": 1,
-   "summary": "Until Dawn 2, the sequel to 2015's Until Dawn, is only going to run at 30fps, it seems - on both PlayStation 5 and PS5 Pro .",
-   "title_ar": ""
-  },
   "eurogamer.net/vampire-survivors-final-update-expansion-details": {
    "at": "2026-12-17T10:00:56.981331+00:00",
    "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027",
@@ -6128,17 +6117,6 @@
    "summary": "The Redmi Note 18, Redmi Note 18 Pro, and Redmi Note 18 Pro Max debuted in China.",
    "title_ar": ""
   },
-  "gsmarena.com/hmd_solo_2_renders_reveal_eerie_design-news-75926.php": {
-   "at": "2026-12-16T11:30:38.131018+00:00",
-   "title": "HMD Solo 2 renders reveal eerie design",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/hmd_solo_2_renders_reveal_eerie_design-news-75926.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "It seems HMD is working on new Solo-series phone as Evan Blass shared renders for the upcoming Solo 2 on X.",
-   "title_ar": "صور تصميم هاتف HMD Solo 2 تكشف عن تصميم غريب"
-  },
   "gsmarena.com/honor_confirms_and_teases_the_power3-news-75941.php": {
    "at": "2026-12-17T07:15:33.844272+00:00",
    "title": "Honor confirms and teases the Power3",
@@ -6292,6 +6270,17 @@
    "sources": 1,
    "summary": "Motorola already confirmed its plans to launch the wide foldable Razr Flex 27 on January 6 and despite the abundant collection of leaks and renders we have a new batch of detailed images and specs.",
    "title_ar": ""
+  },
+  "gsmarena.com/nothing_teases_upcoming_launches_including_a_laptop_and_foldable-news-76033.php": {
+   "at": "2026-12-23T11:30:49.095649+00:00",
+   "title": "Nothing teases upcoming launches, including a laptop and foldable",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/nothing_teases_upcoming_launches_including_a_laptop_and_foldable-news-76033.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Nothing recently unveiled its Ear (note) earbuds and is tipped to launch a new smartphone before the end of the year.",
+   "title_ar": "Nothing تشوق لإطلاق منتجات قادمة تشمل حاسوباً محمولاً وهاتفاً قابلاً للطي"
   },
   "gsmarena.com/nubia_z90_leak_reveals_colors_and_specs_global_launch_date_tipped-news-75957.php": {
    "at": "2026-12-18T02:45:40.665031+00:00",
@@ -12018,7 +12007,7 @@
   "AI": "2026-12-22T21:00:56.625724+00:00",
   "Anime": "2026-12-23T10:00:51.527534+00:00",
   "Games": "2026-12-23T10:15:56.254294+00:00",
-  "Tech": "2026-12-23T10:30:49.729461+00:00"
+  "Tech": "2026-12-23T11:30:49.095649+00:00"
  },
  "digest_day": "2026-12-22",
  "weekly_day": "2026-12-18"
