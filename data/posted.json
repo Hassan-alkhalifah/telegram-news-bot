@@ -5105,17 +5105,6 @@
    "summary": "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles.",
    "title_ar": ""
   },
-  "eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger": {
-   "at": "2026-12-16T15:15:31.300209+00:00",
-   "title": "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger",
-   "score": 0,
-   "sources": 1,
-   "summary": "Saudi Arabia's sovereign wealth fund, Public Investment Fund (PIF), has announced its intention to merge Savvy Games Group with Battlefield, The Sims and Madden publisher EA.",
-   "title_ar": ""
-  },
   "eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling": {
    "at": "2026-12-21T09:31:05.924456+00:00",
    "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
@@ -7965,17 +7954,6 @@
    "summary": "A famine year before the feast coming in 2027",
    "title_ar": ""
   },
-  "kotaku.com/the-best-shooters-of-2026-2001009447": {
-   "at": "2026-12-16T15:15:31.300209+00:00",
-   "title": "The Best Shooters Of 2026",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/the-best-shooters-of-2026-2001009447",
-   "score": 0,
-   "sources": 1,
-   "summary": "Games like Marathon , Mouse: P.I. for Hire , and Boltgun 2 made this one of the strongest years for shooters in some time",
-   "title_ar": ""
-  },
   "kotaku.com/the-best-video-game-characters-of-2026-2001011732": {
    "at": "2026-12-22T19:30:48.733080+00:00",
    "title": "The Best Video Game Characters Of 2026",
@@ -9448,17 +9426,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Oh, Goron then.",
-   "title_ar": ""
-  },
-  "pushsquare.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-expands-story-romance-and-doesnt-cut-content": {
-   "at": "2026-12-16T15:15:31.300209+00:00",
-   "title": "Star Wars: Knights of the Old Republic Remake Expands Story, Romance, and Doesn't Cut Content",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-expands-story-romance-and-doesnt-cut-content",
-   "score": 0,
-   "sources": 1,
-   "summary": "Don't Force it.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/stranger-than-heaven-demo-punches-onto-ps5-progress-carries-to-next-months-full-release": {
@@ -11243,6 +11210,17 @@
    "summary": "Congress unanimously approves tighter semiconductor export controls, puts President Trump in a difficult position amid trade negotiations with China.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom": {
+   "at": "2026-12-23T15:15:35.873809+00:00",
+   "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
+   "score": 0,
+   "sources": 1,
+   "summary": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward?",
+   "title_ar": ""
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league": {
    "at": "2026-12-21T22:00:53.169074+00:00",
    "title": "Despite going 'all in' on AI and testing a vibe-coded launcher, Epic Games bans AI models from training on its games",
@@ -11253,17 +11231,6 @@
    "sources": 1,
    "summary": "An update to Epic Games' terms of service bans users from using its code or content as training data or prompt inputs for generative AI, despite its otherwise pro-AI stance.",
    "title_ar": ""
-  },
-  "tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu": {
-   "at": "2026-12-16T15:15:31.300209+00:00",
-   "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu",
-   "score": 1,
-   "sources": 1,
-   "summary": "Generated Computers’ open-source GCPU runs AI agents, their tools, and their files inside an Nvidia GPU instead of on the CPU.",
-   "title_ar": "مطورون ينشؤون نظام تشغيل مفتوح المصدر يشغل وكلاء الذكاء الاصطناعي داخل وحدة معالجة رسومات Nvidia"
   },
   "tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results": {
    "at": "2026-12-20T16:00:47.909821+00:00",
