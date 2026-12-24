@@ -1398,6 +1398,17 @@
    "summary": "One of my favorite things about the Apple TV 4K around Christmas is turning the biggest screen in the house into a fireplace.",
    "title_ar": "تطبيقا مدفأة لـ Apple TV لجعل منزلك يبدو أكثر احتفالية"
   },
+  "9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately": {
+   "at": "2026-12-24T21:15:41.894504+00:00",
+   "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Ever take a photo on your iPhone and reach for your iPad or Mac to edit it, only to discover that it hasn’t synced to iCloud yet? iOS 27 introduces a solution that’s especially useful around the…",
+   "title_ar": "تحديث iOS 27 يضيف ميزة مفيدة في iCloud Photos وهي مثالية لفترة العطلات"
+  },
   "9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs": {
    "at": "2026-12-24T13:00:54.421633+00:00",
    "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
@@ -6447,17 +6458,6 @@
    "summary": "Onimusha: Way of the Sword director Satoru Nihei and producer Akihito Kadowaki revealed they hope the next game won’t take 20 years.",
    "title_ar": ""
   },
-  "insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures": {
-   "at": "2026-12-17T21:15:37.796162+00:00",
-   "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Sideshow Collectibles revealed a new partnership with Rockstar Games to create official sixth-scale GTA 6 figures.",
-   "title_ar": "Sideshow و Rockstar تعلنان عن مجسمات رسمية لـ GTA 6"
-  },
   "insider-gaming.com/steam-down-globally-winter-sale-starts": {
    "at": "2026-12-18T23:00:57.980741+00:00",
    "title": "Steam Goes Down Globally as Winter Sale Kicks Off",
@@ -10214,7 +10214,7 @@
   "AI": "2026-12-24T15:45:56.633873+00:00",
   "Anime": "2026-12-24T17:00:51.084764+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-24T20:54:34.193600+00:00"
+  "Tech": "2026-12-24T21:15:41.894504+00:00"
  },
  "digest_day": "2026-12-24",
  "weekly_day": "2026-12-18"
