@@ -67,17 +67,6 @@
    "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
    "title_ar": "تحديثات Googlebook المسمى 'Better Together' تحسن مزامنة الإشعارات في Android وميزة Cast My Apps"
   },
-  "9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers": {
-   "at": "2026-12-17T12:00:46.018399+00:00",
-   "title": "NVIDIA’s rumored Shield TV 2 is a rare product for people, not data centers",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/17/nvidias-rumored-shield-tv-2-is-a-rare-product-for-people-not-data-centers/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Good morning.",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video": {
    "at": "2026-12-18T17:00:50.652599+00:00",
    "title": "Galaxy S26 Ultra long-term look: The year Samsung settled [Video]",
@@ -7745,17 +7734,6 @@
    "summary": "Ryu Ga Gotoku studio head Masayoshi Yokoyama says his dismissal of female fans was 'unintentional'",
    "title_ar": "رئيس سلسلة Yakuza يأسف لكيفية تفسير تعليقاته الأخيرة حول اللاعبات، ويقول إن الاستوديو سيستمر في صنع ألعاب \"نأمل أن تلقى صدى لدى الرجال البالغين\""
   },
-  "myanimelist.net/news/75063997?_location=rss": {
-   "at": "2026-12-17T12:00:46.018399+00:00",
-   "title": "'Chiyu Mahou no Machigatta Tsukaikata 2nd Season' Reveals New Cast, Staff, Teaser Promo, Summer 2027",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75063997?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "The official website of the Chiyu Mahou no Machigatta Tsukaikata 2nd Season (The Wrong Way to Use Healing Magic Season 2) television anime revealed new cast, staff, a teaser visual (pictured) and a…",
-   "title_ar": ""
-  },
   "myanimelist.net/news/75064057?_location=rss": {
    "at": "2026-12-17T12:30:44.072052+00:00",
    "title": "'Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre' Reveals Production Staff, Opening Theme, Second Promo",
@@ -8988,17 +8966,6 @@
    "summary": "A tough 24 hours.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series": {
-   "at": "2026-12-17T12:00:46.018399+00:00",
-   "title": "Trails beyond the Horizon 2 Plus Sky 3rd, Zero, and Azure Remakes Announced in Massive Moment for JRPG Series",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/trails-beyond-the-horizon-2-plus-sky-3rd-zero-and-azure-remakes-announced-in-massive-moment-for-jrpg-series",
-   "score": 0,
-   "sources": 1,
-   "summary": "Falcom's on fire.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month": {
    "at": "2026-12-17T19:00:53.157762+00:00",
    "title": "Until Dawn 2 Has Gone Gold, Meaning It's Ready for Prime Time on PS5 Next Month",
@@ -9659,6 +9626,17 @@
    "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure.",
    "title_ar": "باحثون سابقون يتهمون OpenAI و Anthropic بثني معايير الأمان لمجاراة سباق الذكاء الاصطناعي"
   },
+  "the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense": {
+   "at": "2026-12-24T12:00:55.227427+00:00",
+   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel.",
+   "title_ar": "Gemini Helium for cyber هو أحدث نموذج ذكاء اصطناعي من جوجل للدفاع السيبراني"
+  },
   "the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract": {
    "at": "2026-12-21T11:15:33.128755+00:00",
    "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
@@ -9712,17 +9690,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel.",
-   "title_ar": ""
-  },
-  "the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations": {
-   "at": "2026-12-17T12:00:46.018399+00:00",
-   "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live.",
    "title_ar": ""
   },
   "the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027": {
@@ -10318,17 +10285,6 @@
    "sources": 1,
    "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show.",
    "title_ar": "موقد سامسونج الجديد يراقب قدرك لكي لا يفور"
-  },
-  "theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab": {
-   "at": "2026-12-17T12:00:46.018399+00:00",
-   "title": "Tesla spent 2026 quietly quitting the car business",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-   "score": 1,
-   "sources": 1,
-   "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the…",
-   "title_ar": "تيسلا قضت عام 2026 في التخلي بهدوء عن قطاع صناعة السيارات"
   },
   "tomshardware.com/desktops/mini-pcs/acemagics-new-retro-5-mini-pc-is-already-usd200-off-at-amazon-solid-performance-in-a-nostalgic-shell": {
    "at": "2026-12-22T01:45:32.194714+00:00",
@@ -11111,17 +11067,6 @@
    "summary": "The film is set to release in April",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival": {
-   "at": "2026-12-17T12:00:46.018399+00:00",
-   "title": "Original Halo veteran joins Activision’s new Halo studio for franchise revival",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Halo Studios has also seen a regime change",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold": {
    "at": "2026-12-23T12:45:34.898550+00:00",
    "title": "Platinum boss has ‘no regrets’ over major departures, confirms Project GG ‘on hold’",
@@ -11223,7 +11168,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-24T11:30:46.534190+00:00",
+  "AI": "2026-12-24T12:00:55.227427+00:00",
   "Anime": "2026-12-24T11:01:11.310425+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
   "Tech": "2026-12-24T11:45:38.062244+00:00"
