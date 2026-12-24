@@ -4280,17 +4280,6 @@
    "summary": "Peacock is bringing more 3D movies, including Jurassic Park, the Kung Fu Panda series and the Shrek films, to the Meta Quest.",
    "title_ar": "نظارات Meta Quest تحصل على المزيد من أفلام ثلاثية الأبعاد من Peacock"
   },
-  "engadget.com/2348841/apple-new-products-services-2027": {
-   "at": "2026-12-17T16:00:47.699468+00:00",
-   "title": "The new Apple products and services you can expect in 2027",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
-   "score": 1,
-   "sources": 1,
-   "summary": "In 2026, Apple released its first foldable iPhone, debuted Siri AI and brought OLED to the iPad Mini, among others.",
-   "title_ar": "منتجات وخدمات Apple الجديدة التي يمكنكم توقعها في عام 2027"
-  },
   "engadget.com/2348907/apple-top-free-iphone-apps-2026": {
    "at": "2026-12-17T21:31:09.202556+00:00",
    "title": "Here are Apple's 2026 top free iPhone apps in the US",
@@ -4708,6 +4697,17 @@
    "sources": 1,
    "summary": "It premieres January 14.",
    "title_ar": "نتفليكس تطلق عرضاً تشويقياً مليئاً بالحركة للموسم الثاني من مسلسل 3 Body Problem"
+  },
+  "engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first": {
+   "at": "2026-12-24T16:00:55.869399+00:00",
+   "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
+   "score": 1,
+   "sources": 1,
+   "summary": "As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again.",
+   "title_ar": "رئيس قطاع الهواتف الجديد في Samsung يقول إنه سيضع مستخدمي Galaxy الحاليين في المقام الأول"
   },
   "engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use": {
    "at": "2026-12-24T08:09:42.750454+00:00",
@@ -9824,6 +9824,17 @@
    "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software.",
    "title_ar": "هذا الهاتف الذي يبلغ سعره 99 دولاراً يمتلك نظام تشغيل قابلاً للبرمجة بالمشاعر"
   },
+  "theverge.com/gadgets/1062644/fcc-dji-white-label-ban": {
+   "at": "2026-12-24T16:00:55.869399+00:00",
+   "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+   "score": 0,
+   "sources": 1,
+   "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and…",
+   "title_ar": ""
+  },
   "theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon": {
    "at": "2026-12-18T00:30:38.049850+00:00",
    "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
@@ -10863,7 +10874,7 @@
   "AI": "2026-12-24T15:45:56.633873+00:00",
   "Anime": "2026-12-24T14:15:36.476125+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-24T15:46:42.088455+00:00"
+  "Tech": "2026-12-24T16:00:55.869399+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
