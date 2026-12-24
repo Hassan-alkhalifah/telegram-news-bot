@@ -1508,6 +1508,17 @@
    "summary": "Why does the software for your mouse need permission to access your photos, messages, and browsing history?",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs": {
+   "at": "2026-12-24T13:00:54.421633+00:00",
+   "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/",
+   "score": 1,
+   "sources": 1,
+   "summary": "We got a look at some dummy units of the iPhone 18 and iPhone 18e last week, and one of the key differences is the lack of a camera plateau.",
+   "title_ar": "أفضل نظرة حتى الآن على تصميمات آيفون 18 و18e ذات الطابع البسيط"
+  },
   "animecorner.me/%f0%9f%94%b4live-jump-festa-2027-all-announcements-and-highlights": {
    "at": "2026-12-19T02:45:38.135130+00:00",
    "title": "🔴LIVE Jump Festa 2027: All Announcements and Highlights",
@@ -4775,6 +4786,17 @@
    "summary": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.",
    "title_ar": "Roblox ستدفع 75 مليون دولار لتسوية دعوى قضائية رفعها المدعي العام لولاية Texas، Ken Paxton"
   },
+  "engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns": {
+   "at": "2026-12-24T13:00:54.421633+00:00",
+   "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A Dutch court has told Meta to stop selling its smart glasses in the Netherlands, claiming they lacked \"sufficiently effective safeguards to protect the privacy of others.\"",
+   "title_ar": ""
+  },
   "eurogamer.net/007-first-light-sequel-confirmed-ioi-developer": {
    "at": "2026-12-18T15:15:35.062957+00:00",
    "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
@@ -5369,17 +5391,6 @@
    "summary": "Square Enix will release a free update for Dragon Quest Monsters: The Withered World in …",
    "title_ar": ""
   },
-  "gematsu.com/2026/12/drapline-coming-to-switch-in-2027-version-1-1-0-update-announced": {
-   "at": "2026-12-17T13:00:48.579535+00:00",
-   "title": "DRAPLINE coming to Switch in 2027, version 1.1.0 update announced",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/drapline-coming-to-switch-in-2027-version-1-1-0-update-announced",
-   "score": 0,
-   "sources": 1,
-   "summary": "Publisher and developer Vaka Game Magazine, and developer Kanawo will release “dragon daughter raising roguelite” …",
-   "title_ar": ""
-  },
   "gematsu.com/2026/12/ever-after-again-a-stories-adventure-adds-switch-2-version-launches-january-28-2027": {
    "at": "2026-12-18T01:45:46.393504+00:00",
    "title": "Ever After Again: A Stories Adventure adds Switch 2 version, launches January 28, 2027",
@@ -5533,17 +5544,6 @@
    "sources": 2,
    "summary": "Total shipments and digital sales for Story of Seasons: Grand Bazaar have surpassed one million …",
    "title_ar": "شحن ومبيعات لعبة Story of Seasons: Grand Bazaar الرقمية تتجاوز مليون نسخة"
-  },
-  "gematsu.com/2026/12/storybook-series-the-liar-princess-the-cruel-king-announced-for-ps5-switch-2-and-switch": {
-   "at": "2026-12-17T13:00:48.579535+00:00",
-   "title": "Storybook Series: The Liar Princess / The Cruel King announced for PS5, Switch 2, and Switch",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/storybook-series-the-liar-princess-the-cruel-king-announced-for-ps5-switch-2-and-switch",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nippon Ichi Software has announced Storybook Series: The Liar Princess / The Cruel King, a …",
-   "title_ar": ""
   },
   "gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series": {
    "at": "2026-12-17T14:30:48.446755+00:00",
@@ -9648,17 +9648,6 @@
    "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission.",
    "title_ar": "جوجل ستمنع وكلاء الذكاء الاصطناعي من الوصول إلى منصات الإعلانات الخاصة بها بدءاً من يناير 2027"
   },
-  "the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption": {
-   "at": "2026-12-17T13:00:48.579535+00:00",
-   "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps.",
-   "title_ar": ""
-  },
   "the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation": {
    "at": "2026-12-19T09:00:48.568561+00:00",
    "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
@@ -10230,6 +10219,17 @@
    "sources": 1,
    "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show.",
    "title_ar": "موقد سامسونج الجديد يراقب قدرك لكي لا يفور"
+  },
+  "theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands": {
+   "at": "2026-12-24T13:00:54.421633+00:00",
+   "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+   "score": 0,
+   "sources": 1,
+   "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country.",
+   "title_ar": ""
   },
   "tomshardware.com/desktops/mini-pcs/acemagics-new-retro-5-mini-pc-is-already-usd200-off-at-amazon-solid-performance-in-a-nostalgic-shell": {
    "at": "2026-12-22T01:45:32.194714+00:00",
@@ -11127,7 +11127,7 @@
   "AI": "2026-12-24T12:30:43.947637+00:00",
   "Anime": "2026-12-24T11:01:11.310425+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-24T12:15:41.902263+00:00"
+  "Tech": "2026-12-24T13:00:54.421633+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
