@@ -1387,6 +1387,17 @@
    "summary": "Why does the software for your mouse need permission to access your photos, messages, and browsing history?",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot": {
+   "at": "2026-12-24T19:30:48.310641+00:00",
+   "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/",
+   "score": 2,
+   "sources": 1,
+   "summary": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows.",
+   "title_ar": "تقارير تفيد بأن Apple TV إلغت عدة عروض، بما في ذلك 'Dark Matter' و'Loot'"
+  },
   "9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in": {
    "at": "2026-12-24T18:15:39.275030+00:00",
    "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
@@ -2893,17 +2904,6 @@
    "sources": 1,
    "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
    "title_ar": ""
-  },
-  "arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors": {
-   "at": "2026-12-17T19:30:37.843866+00:00",
-   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-   "score": 1,
-   "sources": 1,
-   "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-   "title_ar": "LG تعلن عن برمجية \"AI sidekick\" لشاشاتها لعام 2027"
   },
   "arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use": {
    "at": "2026-12-17T22:30:40.608316+00:00",
@@ -5259,17 +5259,6 @@
    "summary": "Now, let us start by saying that this is not a cry for help or anything like that.",
    "title_ar": "روبوت ذكاء اصطناعي من Meta حاول قراءة إحدى مقالاتنا أكثر من 200,000 مرة"
   },
-  "gsmarena.com/apple_self_service_repair_india-news-75955.php": {
-   "at": "2026-12-17T19:25:02.554470+00:00",
-   "title": "Apple's Self Service Repair program expands to India",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/apple_self_service_repair_india-news-75955.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple announced the Self Service Repair program in 2021, launching it first in the US in 2022 and later expanding it to other countries.",
-   "title_ar": "برنامج Apple للإصلاح الذاتي يتوسع ليصل إلى الهند"
-  },
   "gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php": {
    "at": "2026-12-22T22:15:36.731283+00:00",
    "title": "China's AI giants are reportedly lining up for Intel chips instead of Nvidia's",
@@ -6204,17 +6193,6 @@
    "sources": 3,
    "summary": "As the holiday season steams ahead, it's inevitable that brands are going to try and stoke nostalgia on social media posts.",
    "title_ar": "بلايستيشن تحذف تغريدة عيد ميلاد حنينة بعد موجة غضب بسبب الألعاب الفيزيائية"
-  },
-  "ign.com/articles/ps6-not-planned-for-a-while": {
-   "at": "2026-12-17T19:30:37.843866+00:00",
-   "title": "When Will PS6 Come Out? Sony Says PS5 Is Doing So Well, It Doesn't Need to 'Push a Generational Transition Aggressively'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/ps6-not-planned-for-a-while",
-   "score": 0,
-   "sources": 1,
-   "summary": "When will PS6 come out?",
-   "title_ar": ""
   },
   "ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story": {
    "at": "2026-12-22T23:30:45.725941+00:00",
@@ -10390,7 +10368,7 @@
   "AI": "2026-12-24T15:45:56.633873+00:00",
   "Anime": "2026-12-24T17:00:51.084764+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-24T18:15:39.275030+00:00"
+  "Tech": "2026-12-24T19:30:48.310641+00:00"
  },
  "digest_day": "2026-12-24",
  "weekly_day": "2026-12-18"
