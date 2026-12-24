@@ -2333,17 +2333,6 @@
    "summary": "Yu Yu Hakusho franchise has announced a new mobile game titled Yu Yu Hakusho: Chojo Bujutsukai - BURNING SPIRIT -.",
    "title_ar": "الإعلان عن لعبة هاتف محمول جديدة لـ Yu Yu Hakusho بعنوان Burning Spirit"
   },
-  "animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926": {
-   "at": "2026-12-17T16:45:29.914310+00:00",
-   "title": "Giant Ojosama Anime Reveals Cast Member, Ending Theme Song",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
-   "score": 0,
-   "sources": 1,
-   "summary": "Hiroki Tōchi plays Orihito Fujido in January 11 anime",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-12-21/aniplus-launches-ai-animation-production-committee-with-15-korean-companies/.245053": {
    "at": "2026-12-21T16:00:53.399933+00:00",
    "title": "Aniplus Launches AI Animation Production Committee With 15 Korean Companies",
@@ -4268,17 +4257,6 @@
    "sources": 2,
    "summary": "Because gamers really need AI tips on demand.",
    "title_ar": "شاشة الألعاب OLED الجديدة مقاس 45 بوصة بدقة 5K2K من LG تضم مساعداً ذكياً لسبب ما"
-  },
-  "engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices": {
-   "at": "2026-12-17T16:45:29.914310+00:00",
-   "title": "Spotify will let you stream imported audio files on other devices",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/",
-   "score": 2,
-   "sources": 2,
-   "summary": "Spotify is revamping its Local Files feature, which will let you share uploads with up to 10 other people.",
-   "title_ar": "Spotify يتيح لك بث الملفات الصوتية المستوردة على الأجهزة الأخرى"
   },
   "engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers": {
    "at": "2026-12-17T17:00:49.909002+00:00",
@@ -8735,17 +8713,6 @@
    "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
    "title_ar": "تطبيق Readwise Books يطلق بديله الشامل لتطبيقي Kindle وGoodreads"
   },
-  "techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices": {
-   "at": "2026-12-17T16:45:29.914310+00:00",
-   "title": "Spotify now lets users upload and stream their own audio across devices",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
-   "score": 0,
-   "sources": 1,
-   "summary": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across…",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion": {
    "at": "2026-12-17T23:02:49.647852+00:00",
    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
@@ -10121,6 +10088,17 @@
    "summary": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
    "title_ar": "معدل متمرد يفك قفل بطاقة NVIDIA A30X لمضاعفة عدد أنوية وحدة المعالجة الرسومية باستخدام جهاز Raspberry Pi بقيمة 5 دولارات — بطاقة GA100 المعدلة تقفز من 56 إلى 112 وحدة بث متعدد، متجاوزة أداء بطاقة A100 القياسية"
   },
+  "tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders": {
+   "at": "2026-12-24T16:45:32.271716+00:00",
+   "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for SLC drives to Windows Insiders",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+   "score": 1,
+   "sources": 1,
+   "summary": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11.",
+   "title_ar": "مايكروسوفت توفر برنامج تشغيل NVMe مدمجاً في نظام Windows 11، مما يحسن أداء وحدات SSD بشكل كبير ويقلل استهلاك المعالج - برنامج التشغيل الجديد يتم إطلاقه بالتزامن مع تحسينات لوحدات SLC لمختبري برنامج Windows Insiders"
+  },
   "tomshardware.com/peripherals/controllers-gamepads/massive-37-percent-price-cut-lets-you-step-into-sim-racing-with-logitechs-racing-wheel-and-pedal-set-g29-and-g920-are-both-on-sale-making-an-ideal-christmas-gift": {
    "at": "2026-12-18T12:00:51.458480+00:00",
    "title": "Massive 37% price cut lets you step into sim racing with Logitech's racing wheel and pedal set",
@@ -10808,7 +10786,7 @@
   "AI": "2026-12-24T15:45:56.633873+00:00",
   "Anime": "2026-12-24T14:15:36.476125+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-24T16:00:55.869399+00:00"
+  "Tech": "2026-12-24T16:45:32.271716+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
