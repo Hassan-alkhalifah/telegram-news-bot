@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/17/android-18-beta-2-everything-new": {
-   "at": "2026-12-17T22:00:57.863935+00:00",
-   "title": "Here’s everything new in Android 18 Beta 2 [Gallery]",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/17/android-18-beta-2-everything-new/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Google is rolling out Android 18 Beta 2 just under two weeks after the initial release.",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/17/googlebook-better-together-updates": {
    "at": "2026-12-17T22:45:30.701065+00:00",
    "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
@@ -4808,17 +4797,6 @@
    "summary": "007 First Light used \"zero AI,\" but developer IO Interactive is interested in using the technology to improve workflows to make games more efficiently, according to IO CEO Hakan Abrak.",
    "title_ar": ""
   },
-  "gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life": {
-   "at": "2026-12-17T22:00:57.863935+00:00",
-   "title": "After Resident Evil’s Huge Success, Its Producer’s Next Gaming Movie Has New Life",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gamespot.com/articles/after-resident-evils-huge-success-its-producers-next-gaming-movie-has-new-life/",
-   "score": 2,
-   "sources": 1,
-   "summary": "A movie based on the horror game Outlast was announced in 2024 , with The Hunger Games and Twilight studio Lionsgate making a deal with developer Red Barrels for it.",
-   "title_ar": "بعد النجاح الهائل لـ Resident Evil، فيلم الألعاب القادم لمنتجها يعود إلى الحياة"
-  },
   "gamespot.com/articles/destiny-rising-is-shutting-down-less-than-two-years-after-launch": {
    "at": "2026-12-21T12:30:44.593275+00:00",
    "title": "Destiny: Rising Is Shutting Down Less Than Two Years After Launch",
@@ -6194,6 +6172,17 @@
    "summary": "The CEO of Saber Interactive has suggested a remake of Star Wars: Knights of the Old Republic 2 is highly likely.",
    "title_ar": ""
   },
+  "ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects": {
+   "at": "2026-12-24T22:15:31.699174+00:00",
+   "title": "Sugar, Dark Matter, Citadel, and More TV Shows Are Dead as Some of the Biggest Streamers Quietly Cancel Multiple Projects",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects",
+   "score": 0,
+   "sources": 1,
+   "summary": "Sugar, Dark Matter, Man on Fire, Citadel, and more TV shows are reportedly dead after some of the biggest streaming services quietly canceled an extensive list of series today.",
+   "title_ar": ""
+  },
   "ign.com/articles/the-internet-reacts-to-the-legend-of-zelda-movie-trailer-and-everyone-has-the-same-question-about-link": {
    "at": "2026-12-22T18:15:35.253918+00:00",
    "title": "The Internet Reacts to The Legend of Zelda Movie Trailer, and Everyone Has the Same Question About Link",
@@ -6819,17 +6808,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Paradox Interactive is moving forward with AI even as fans revolt",
-   "title_ar": ""
-  },
-  "kotaku.com/sony-says-ps5-is-doing-so-well-it-doesnt-need-to-aggressively-push-a-generational-transition-ahead-of-ps6-2001010413": {
-   "at": "2026-12-17T22:00:57.863935+00:00",
-   "title": "Sony Says PS5 Is Doing So Well It Doesn’t Need To ‘Aggressively’ Push A ‘Generational Transition’ Ahead Of PS6",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/sony-says-ps5-is-doing-so-well-it-doesnt-need-to-aggressively-push-a-generational-transition-ahead-of-ps6-2001010413",
-   "score": 0,
-   "sources": 1,
-   "summary": "The PlayStation maker seems content to build on its existing install base",
    "title_ar": ""
   },
   "kotaku.com/sony-tests-very-dirty-ps5-consoles-because-it-knows-you-never-dust-back-there-2001010822": {
@@ -7810,6 +7788,17 @@
    "sources": 2,
    "summary": "The MMO first debuted in the States way back in 2009.",
    "title_ar": "لعبة MMORPG الشهيرة Aion ستغلق أبوابها في أمريكا الشمالية العام القادم"
+  },
+  "pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says": {
+   "at": "2026-12-24T22:15:31.699174+00:00",
+   "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
+   "title_ar": ""
   },
   "pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies": {
    "at": "2026-12-19T02:15:35.032703+00:00",
@@ -10163,17 +10152,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Capcom leads share vague ideas for what the next Onimusha game could look like",
-   "title_ar": ""
-  },
-  "wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help": {
-   "at": "2026-12-17T22:00:57.863935+00:00",
-   "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude.",
    "title_ar": ""
   },
   "wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands": {
