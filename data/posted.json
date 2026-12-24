@@ -4819,6 +4819,17 @@
    "summary": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.",
    "title_ar": "SpaceX تقرر تقييد اتصال Starlink في أوكرانيا بسبب استخدام الطائرات بدون طيار بشكل غير مصرح به"
   },
+  "engadget.com/2356143/tesla-first-cybercab-delivery-external-customer": {
+   "at": "2026-12-24T09:45:32.817904+00:00",
+   "title": "Tesla makes its first Cybercab delivery to an external customer",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",
+   "title_ar": ""
+  },
   "eurogamer.net/007-first-light-sequel-confirmed-ioi-developer": {
    "at": "2026-12-18T15:15:35.062957+00:00",
    "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
@@ -8119,6 +8130,17 @@
    "summary": "Good Smile Company announced on Thursday that the second installment of its original mecha anime project, Gattai-shin Series (The God of Combined Series), is scheduled to premiere in 2027.",
    "title_ar": "الإعلان عن الجزء الثاني من سلسلة Gattai-shin Series في عام 2027"
   },
+  "myanimelist.net/news/75089757?_location=rss": {
+   "at": "2026-12-24T09:45:32.817904+00:00",
+   "title": "'Ma no Mono-tachi wa Kuwadateru' Reveals Additional Cast, Staff, Teaser Promo for Spring 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75089757?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "The official website of the Ma no Mono-tachi wa Kuwadateru (The Demons Are Planning Something Good!) television anime revealed additional cast, staff, and a teaser promotional video on Thursday.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/007-first-light-sequel-is-now-in-development-at-io-interactive": {
    "at": "2026-12-18T15:01:12.782313+00:00",
    "title": "007 First Light Sequel Is Now In Development At IO Interactive",
@@ -8316,6 +8338,17 @@
    "sources": 1,
    "summary": "It's been a busy one.",
    "title_ar": ""
+  },
+  "nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development": {
+   "at": "2026-12-24T09:45:32.817904+00:00",
+   "title": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
+   "score": 2,
+   "sources": 1,
+   "summary": "PUXtreme.",
+   "title_ar": "Nintendo تستحوذ على شركة تابعة جديدة لتعزيز تطوير الألعاب لديها"
   },
   "nintendolife.com/news/2026/12/peak-welcomes-smoother-switch-2-gameplay-in-new-update-here-are-the-full-patch-notes": {
    "at": "2026-12-18T18:01:15.217593+00:00",
@@ -9780,17 +9813,6 @@
    "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video.",
    "title_ar": ""
   },
-  "the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models": {
-   "at": "2026-12-17T09:45:31.071669+00:00",
-   "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images.",
-   "title_ar": ""
-  },
   "the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads": {
    "at": "2026-12-20T13:45:38.320511+00:00",
    "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
@@ -11247,7 +11269,7 @@
  "topic_last_posted": {
   "AI": "2026-12-24T09:00:55.194264+00:00",
   "Anime": "2026-12-24T09:30:44.519474+00:00",
-  "Games": "2026-12-23T22:45:38.918343+00:00",
+  "Games": "2026-12-24T09:45:32.817904+00:00",
   "Tech": "2026-12-24T09:30:44.519474+00:00"
  },
  "digest_day": "2026-12-23",
