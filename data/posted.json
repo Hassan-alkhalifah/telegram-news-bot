@@ -397,28 +397,6 @@
    "summary": "Following the split view Now Playing redesign on Android, YouTube Music is rolling out fullscreen cover art and Library pinning. more…",
    "title_ar": "YouTube Music يطلق وانية عرض الغلاف بملء الشاشة وتثبيت المكتبة"
   },
-  "9to5mac.com/2026/12/16/apple-tv-is-now-airing-two-hit-comedies-with-perfect-rotten-tomatoes-scores": {
-   "at": "2026-12-17T02:01:12.317445+00:00",
-   "title": "Apple TV is now airing two hit comedies with perfect Rotten Tomatoes scores",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/16/apple-tv-is-now-airing-two-hit-comedies-with-perfect-rotten-tomatoes-scores/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple TV is currently airing new seasons of two hit comedies— Bad Monkey and Stick —that have garnered 100% Rotten Tomatoes scores in their returns. more…",
-   "title_ar": "Apple TV يعرض الآن كوميديتين ناجحتين بحصولهما على تقييمات كاملة في موقع Rotten Tomatoes"
-  },
-  "9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video": {
-   "at": "2026-12-17T02:15:34.016961+00:00",
-   "title": "iPhone Duo after the honeymoon: Why I can’t go back [Video]",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video/",
-   "score": 1,
-   "sources": 1,
-   "summary": "I have been using the iPhone Duo for nearly two months now, and as the honeymoon period wears off, I’m starting to see what this device truly is.",
-   "title_ar": "آيفون ديُو بعد شهر العسل: لماذا لا يمكنني العودة للوراء [فيديو]"
-  },
   "9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more": {
    "at": "2026-12-17T18:45:29.194004+00:00",
    "title": "iOS 27.4 public beta 1 is out, here’s what’s new and how to install it",
@@ -3014,6 +2992,17 @@
    "sources": 1,
    "summary": "Staff also apologizes for being unclear on how earlier film is compilation of TV version",
    "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140": {
+   "at": "2026-12-24T02:15:51.569355+00:00",
+   "title": "Shiki Yamori, Nana Sorano Launch New Messhing App Manga",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140",
+   "score": 1,
+   "sources": 1,
+   "summary": "Rom-com manga about foodie on matchmaking app debuts on December 28",
+   "title_ar": "شيكي ياموري ونانا سورانو يطلقان مانغا جديدة لتطبيق مواعدة"
   },
   "arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option": {
    "at": "2026-12-18T16:45:39.806007+00:00",
@@ -8383,6 +8372,17 @@
    "summary": "\"The sleeping blades have woken!\".",
    "title_ar": ""
   },
+  "nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster": {
+   "at": "2026-12-24T02:15:51.569355+00:00",
+   "title": "ICYMI: Here's A Look At The Legend Of Zelda's Movie Poster",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/icymi-heres-a-look-at-the-legend-of-zeldas-movie-poster",
+   "score": 0,
+   "sources": 1,
+   "summary": "Link's live-action debut.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027": {
    "at": "2026-12-18T06:15:54.582336+00:00",
    "title": "Injustice 3 \"First Broadcast\" Teased For January 2027",
@@ -11367,7 +11367,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-23T22:30:49.037114+00:00",
-  "Anime": "2026-12-24T00:30:50.440320+00:00",
+  "Anime": "2026-12-24T02:15:51.569355+00:00",
   "Games": "2026-12-23T22:45:38.918343+00:00",
   "Tech": "2026-12-23T23:30:46.179979+00:00"
  },
