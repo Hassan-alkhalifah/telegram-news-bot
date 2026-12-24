@@ -2421,17 +2421,6 @@
    "summary": "Eri Kitamura performs opening theme for episode airing on December 31",
    "title_ar": "استعراض الحلقة الجديدة من أنمي Monogatari Off & Monster Season في فيديو"
   },
-  "animenewsnetwork.com/news/2026-12-17/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-ending-theme-/.244859": {
-   "at": "2026-12-17T09:00:51.361353+00:00",
-   "title": "Monster Strike Franchise's Mera×Death: Shinigami to Boku no Ijō na Koi TV Anime Reveals Ending Theme Song Artist",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-17/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-ending-theme-/.244859",
-   "score": 1,
-   "sources": 1,
-   "summary": "Kvi Baba performs \"Shinu Kurai ni\" ending song",
-   "title_ar": "أنمي Mera×Death: Shinigami to Boku no Ijō na Koi من فرع سلاسل Monster Strike يكشف عن فنان أغنية شارة النهاية"
-  },
   "animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922": {
    "at": "2026-12-17T10:15:34.831261+00:00",
    "title": "Sakana Sakatsuki's Star Tripper Manga Gets TV Anime in 2027",
@@ -2463,17 +2452,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Kikuko Inoue replaces late Atsuko Tanaka as Rose",
-   "title_ar": ""
-  },
-  "animenewsnetwork.com/news/2026-12-17/trails-beyond-the-horizon-ii-game-debuts-in-2027-for-ps5-switch-2-pc/.244918": {
-   "at": "2026-12-17T09:00:51.361353+00:00",
-   "title": "Trails Beyond the Horizon II Game Debuts in 2027 for PS5, Switch 2, PC",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-17/trails-beyond-the-horizon-ii-game-debuts-in-2027-for-ps5-switch-2-pc/.244918",
-   "score": 0,
-   "sources": 1,
-   "summary": "Trails in the Sky the 3rd , Trails from Zero also get remakes following 1st 2 Trails in the Sky games",
    "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-12-21/aniplus-launches-ai-animation-production-committee-with-15-korean-companies/.245053": {
@@ -9637,6 +9615,17 @@
    "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation.",
    "title_ar": "Arm و Anthropic تريدان معياراً موحداً لوكلاء الذكاء الاصطناعي في الروبوتات والصناعة"
   },
+  "the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks": {
+   "at": "2026-12-24T09:00:55.194264+00:00",
+   "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+   "score": 1,
+   "sources": 1,
+   "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech.",
+   "title_ar": "ChatGPT و Codex يحولان الآن نصوص الأوامر إلى مقاطع صوتية ستيريو متعددة الطبقات"
+  },
   "the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived": {
    "at": "2026-12-22T09:45:37.652352+00:00",
    "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
@@ -11256,7 +11245,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-23T22:30:49.037114+00:00",
+  "AI": "2026-12-24T09:00:55.194264+00:00",
   "Anime": "2026-12-24T08:09:42.750454+00:00",
   "Games": "2026-12-23T22:45:38.918343+00:00",
   "Tech": "2026-12-24T08:30:56.503671+00:00"
