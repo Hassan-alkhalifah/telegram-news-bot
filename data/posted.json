@@ -2993,17 +2993,6 @@
    "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
    "title_ar": ""
   },
-  "arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app": {
-   "at": "2026-12-17T14:45:31.388810+00:00",
-   "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-   "title_ar": "تجربة تطبيق Xbox للكمبيوتر من Microsoft الأسرع والأخف والمبني على لغة Rust"
-  },
   "arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors": {
    "at": "2026-12-17T19:30:37.843866+00:00",
    "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
@@ -5886,17 +5875,6 @@
    "summary": "As promised, OnePlus has unveiled the Turbo 7 series in China.",
    "title_ar": ""
   },
-  "gsmarena.com/oneplus_turbo_7_pro_announced_with_snapdragon_8_gen_5_and_a_case_with_a_cooling_fan-news-75956.php": {
-   "at": "2026-12-17T14:40:34.638053+00:00",
-   "title": "OnePlus Turbo 7 Pro announced with Snapdragon 8 Gen 5 and a case with a cooling fan",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_announced_with_snapdragon_8_gen_5_and_a_case_with_a_cooling_fan-news-75956.php",
-   "score": 2,
-   "sources": 1,
-   "summary": "OnePlus dabbled with built-in active cooling fans with the Ace 7 models, but the company has a different game plan for the OnePlus Turbo 7 Pro – moving the fan to the bundled case.",
-   "title_ar": "الإعلان عن هاتف OnePlus Turbo 7 Pro مع معالج Snapdragon 8 Gen 5 وغطاء مرفق يحتوي على مروحة تبريد"
-  },
   "gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php": {
    "at": "2026-12-24T14:00:53.415810+00:00",
    "title": "Oppo A7 Ultra goes official with a 12,000mAh battery",
@@ -6951,17 +6929,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Steam has dropped offline globally, impacting potentially millions of users as the platform's huge winter sale starts.",
-   "title_ar": ""
-  },
-  "insider-gaming.com/stranger-than-heaven-prologue-demo": {
-   "at": "2026-12-17T14:40:34.638053+00:00",
-   "title": "Stranger Than Heaven Gets Prologue Demo Ahead of Release",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/stranger-than-heaven-prologue-demo/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Sega and RGG Studio have released a prologue demo for its upcoming Stranger Than Heaven, which releases in January.",
    "title_ar": ""
   },
   "insider-gaming.com/the-game-awards-2026-is-the-most-watched-in-history": {
@@ -8777,17 +8744,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Oh, Goron then.",
-   "title_ar": ""
-  },
-  "pushsquare.com/news/2026/12/stranger-than-heaven-demo-punches-onto-ps5-progress-carries-to-next-months-full-release": {
-   "at": "2026-12-17T14:40:34.638053+00:00",
-   "title": "Stranger Than Heaven Demo Punches onto PS5, Progress Carries to Next Month's Full Release",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/stranger-than-heaven-demo-punches-onto-ps5-progress-carries-to-next-months-full-release",
-   "score": 0,
-   "sources": 1,
-   "summary": "A slice of Heaven.",
    "title_ar": ""
   },
   "pushsquare.com/news/2026/12/stranger-than-heavens-ps5-demo-roasted-as-rgg-studio-boss-is-put-on-blast": {
@@ -10715,6 +10671,17 @@
    "summary": "ASML and EU criticize U.S.",
    "title_ar": "شركة ASML والاتحاد الأوروبي يدينان الحظر الأمريكي الجديد على معدات صناعة الرقاقات الموجهة للصين، ويحذران من أن قيود الصيانة قد تفاقم نقص الرقاقات وتعرّض الملكية الفكرية للخطر"
   },
+  "tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys": {
+   "at": "2026-12-24T14:45:55.812785+00:00",
+   "title": "China's chipmaking equipment imports hit a record $31.5 billion — US suppliers pivot to Southeast Asia as tight ASML supply limits lithography buys",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinas-chipmaking-equipment-imports-hit-a-record-usd31-5-billion-us-suppliers-pivot-to-southeast-asia-as-tight-asml-supply-limits-lithography-buys",
+   "score": 1,
+   "sources": 1,
+   "summary": "China remains one of the key markets for wafer fabrication equipment despite tightening export controls.",
+   "title_ar": "واردات الصين من معدات تصنيع الرقاقات تسجل رقماً قياسياً بلغ 31.5 مليار دولار، والموردون الأمريكيون يتجهون نحو جنوب شرق آسيا بينما يحد شح إمدادات ASML من شراء أجهزة الطباعة الحجرية"
+  },
   "tomshardware.com/tech-industry/semiconductors/chinas-huawei-asks-customers-to-bring-their-own-hbm-memory-as-nvidia-pauses-shipments-targets-2-million-ai-chip-deliveries-but-chinas-homegrown-hbm3e-production-only-enough-for-800-000": {
    "at": "2026-12-18T19:45:34.742188+00:00",
    "title": "China's Huawei asks customers to bring their own HBM memory as Nvidia pauses shipments",
@@ -11017,7 +10984,7 @@
   "AI": "2026-12-24T13:15:40.548167+00:00",
   "Anime": "2026-12-24T14:15:36.476125+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-24T14:30:54.002497+00:00"
+  "Tech": "2026-12-24T14:45:55.812785+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
