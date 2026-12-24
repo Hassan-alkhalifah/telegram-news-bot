@@ -5490,17 +5490,6 @@
    "summary": "Total shipments and digital sales for Story of Seasons: Grand Bazaar have surpassed one million …",
    "title_ar": "شحن ومبيعات لعبة Story of Seasons: Grand Bazaar الرقمية تتجاوز مليون نسخة"
   },
-  "gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series": {
-   "at": "2026-12-17T14:30:48.446755+00:00",
-   "title": "STRANGER THAN HEAVEN ‘Prologue Demo’ now available for PS5, Xbox Series",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/stranger-than-heaven-prologue-demo-now-available-for-ps5-xbox-series",
-   "score": 0,
-   "sources": 1,
-   "summary": "A “Prologue Demo” for 50-year action adventure saga STRANGER THAN HEAVEN is now available for …",
-   "title_ar": ""
-  },
   "gematsu.com/2026/12/the-detectorist-guild-launches-february-25-2027": {
    "at": "2026-12-17T15:45:37.299990+00:00",
    "title": "The Detectorist Guild launches February 25, 2027",
@@ -8900,17 +8889,6 @@
    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when": {
-   "at": "2026-12-17T14:30:48.446755+00:00",
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies…",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app": {
    "at": "2026-12-17T18:00:51.672676+00:00",
    "title": "Meta’s Muse wants to be the voice of your app",
@@ -10220,6 +10198,17 @@
    "summary": "Developer shares AI-assisted patches for the GCC compiler that can provide an impressive processing performance boost for AMD’s decade+ old Bulldozer family CPUs.",
    "title_ar": "معالجات Piledriver و Excavator من AMD التي يمر على إصدارها أكثر من عقد تحصل على قفزات أداء تصل إلى 6.5 أضعاف بعد أن كشف الذكاء الاصطناعي عن تحسينات في مجمع الكود البرمجي - تصحيحات GCC المدعومة بالذكاء الاصطناعي تعالج أربعة تحسينات فائتة"
   },
+  "tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other": {
+   "at": "2026-12-24T14:30:54.002497+00:00",
+   "title": "Samsung and SK hynix show two ways past today’s DRAM",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung stacks DRAM cells 16 tiers high and SK hynix drops the capacitor in two approaches to what comes after today’s memory.",
+   "title_ar": "Samsung و SK hynix تَعرضان طريقين لتجاوز ذكريات DRAM الحالية"
+  },
   "tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix": {
    "at": "2026-12-18T22:00:53.674341+00:00",
    "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
@@ -11028,7 +11017,7 @@
   "AI": "2026-12-24T13:15:40.548167+00:00",
   "Anime": "2026-12-24T14:15:36.476125+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-24T14:00:53.415810+00:00"
+  "Tech": "2026-12-24T14:30:54.002497+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
