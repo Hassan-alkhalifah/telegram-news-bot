@@ -4104,6 +4104,17 @@
    "summary": "The third cour is set to premiere in July 2027",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/24/fall-in-love-you-false-angels-anime-april-2027-premiere": {
+   "at": "2026-12-24T03:30:45.706294+00:00",
+   "title": "Fall in Love, You False Angels Anime Confirms April 2027 Premiere",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://crunchyroll.com/news/latest/2026/12/24/fall-in-love-you-false-angels-anime-april-2027-premiere",
+   "score": 1,
+   "sources": 1,
+   "summary": "Yasutomo Okamoto serves as the director at MAPPA",
+   "title_ar": "أنمي Fall in Love, You False Angels يؤكد عرضه الأول في أبريل 2027"
+  },
   "crunchyroll.com/news/latest/2026/12/24/latair-the-earth-short-anime-season-2-march-2027": {
    "at": "2026-12-24T01:00:50.390095+00:00",
    "title": "Latair the Earth Short Anime Season 2 Slated for March 2027",
@@ -10748,17 +10759,6 @@
    "summary": "Shipments of custom AI accelerators from hyperscalers set to surpass shipments of AI GPUs from AMD and Nvidia in 2027, according to DigiTimes Research.",
    "title_ar": "تقرير يرجح تفوق مبيعات شحنات الذكاء الاصطناعي المخصصة على وحدات معالجة الرسوميات الخاصة بالذكاء الاصطناعي لأول مرة في عام 2027، وNvidia وGoogle ستستحوذان على 71.9% من الطلب العالمي على ذاكرة HBM"
   },
-  "tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations": {
-   "at": "2026-12-17T03:30:43.996679+00:00",
-   "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
-   "score": 1,
-   "sources": 1,
-   "summary": "Hygon claims its latest DCU-4G AI accelerators achieve 60% - 70% of Nvidia GB300 performance, but at 3,000W.",
-   "title_ar": "شركة Hygon تكشف عن مُسَرِّع ذكاء اصطناعي يضم 290 مليار ترانزستور وتدعي أنه يقدم حتى 70% من أداء GB300 على حساب كفاءة الطاقة"
-  },
   "tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators": {
    "at": "2026-12-22T15:15:34.646434+00:00",
    "title": "Intel reportedly lands up to $22 billion in Crescent Island AI GPU commitments from Chinese cloud giants",
@@ -11334,7 +11334,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-23T22:30:49.037114+00:00",
-  "Anime": "2026-12-24T03:00:53.934609+00:00",
+  "Anime": "2026-12-24T03:30:45.706294+00:00",
   "Games": "2026-12-23T22:45:38.918343+00:00",
   "Tech": "2026-12-23T23:30:46.179979+00:00"
  },
