@@ -23,17 +23,6 @@
    "summary": "Google is releasing one last preview before the holidays with Android 18 Beta 2 for Pixel devices.",
    "title_ar": ""
   },
-  "9to5google.com/2026/12/17/gemini-live-voice-speed": {
-   "at": "2026-12-17T19:45:39.416512+00:00",
-   "title": "You can now speed up or slow down Gemini Live’s voice on Android, iOS",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/17/gemini-live-voice-speed/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Gemini app updates continue this week with Google adding the ability to speed up the Gemini Live voice on Android and iOS. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/17/google-will-soon-let-parents-and-schools-block-ai-in-search": {
    "at": "2026-12-17T20:30:39.019881+00:00",
    "title": "Google will soon let parents and schools block AI in search",
@@ -6117,17 +6106,6 @@
    "summary": "Sony hasn't announced the PS6 yet, but it is in development, and a stream of new patents appear to suggest some of the features that could be coming to this next-gen system.",
    "title_ar": ""
   },
-  "ign.com/articles/nexus-mods-encourages-gta-6-pc-patience": {
-   "at": "2026-12-17T19:45:39.416512+00:00",
-   "title": "'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/nexus-mods-encourages-gta-6-pc-patience",
-   "score": 3,
-   "sources": 2,
-   "summary": "Nexus Mods has encouraged users to wait for an official GTA 6 PC port instead of messing with unofficial AI-generated ports of Rockstar’s open-world crime-’em-up.",
-   "title_ar": "\"انتظروا نسخة الحاسوب الرسمية\".. موقع Nexus Mods يدعو إلى الصبر بينما تنتشر مقاطع تعديلات GTA 6 كالنار في الهشيم على وسائل التواصل الاجتماعي"
-  },
   "ign.com/articles/nintendo-announces-legend-of-zelda-movie-direct-with-a-first-look-at-the-live-action-hyrule": {
    "at": "2026-12-18T16:30:45.999228+00:00",
    "title": "The Legend of Zelda Nintendo Direct Announced for Next Week, Giving First Look at the Live-Action Zelda Movie",
@@ -7844,6 +7822,17 @@
    "summary": "Grand Theft Articuno.",
    "title_ar": "لعبة Pearl Abyss التي تبدو وكأنها لعبة GTA لجمع المخلوقات تظهر من جديد بعد 5 سنوات لتؤكد موعد إصدارها في عام 2028."
   },
+  "pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government": {
+   "at": "2026-12-24T19:45:50.768311+00:00",
+   "title": "Fortnite players get another $48 million in refunds from the US government",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\"",
+   "title_ar": ""
+  },
   "pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening": {
    "at": "2026-12-22T11:45:38.480419+00:00",
    "title": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'",
@@ -7864,17 +7853,6 @@
    "score": 0,
    "sources": 1,
    "summary": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
-   "title_ar": ""
-  },
-  "pcgamer.com/games/grand-theft-auto/gta-6-mods": {
-   "at": "2026-12-17T19:45:39.416512+00:00",
-   "title": "The first 10 GTA 6 mods we want when it comes to PC",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch.",
    "title_ar": ""
   },
   "pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves": {
