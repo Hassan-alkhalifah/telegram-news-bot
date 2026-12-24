@@ -9912,6 +9912,17 @@
    "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years.",
    "title_ar": "OpenAI تدعي أن نموذج الذكاء الاصطناعي الداخلي الخاص بها قد حل مشكلة كبرى أخرى لم تُحل في الرياضيات"
   },
+  "the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai": {
+   "at": "2026-12-24T10:00:54.856767+00:00",
+   "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe.",
+   "title_ar": "OpenAI تدفع باتجاه إنشاء وكالة فيدرالية للإشراف على أقوى ذكاء اصطناعي في العالم"
+  },
   "the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners": {
    "at": "2026-12-21T17:45:36.303745+00:00",
    "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
@@ -11267,7 +11278,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-24T09:00:55.194264+00:00",
+  "AI": "2026-12-24T10:00:54.856767+00:00",
   "Anime": "2026-12-24T09:30:44.519474+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
   "Tech": "2026-12-24T09:30:44.519474+00:00"
