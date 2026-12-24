@@ -9527,6 +9527,17 @@
    "summary": "Japanese retailer discounts select AMD Radeon RX 9000-series graphics cards amid rumors about AMD's planned hikes of GPU and memory pricing in 2027.",
    "title_ar": "متجر تجزئة ياباني يخفض أسعار بطاقات AMD Radeon RX 9000 بنسبة تصل إلى 29% قبيل زيادات متوقعة في يناير"
   },
+  "tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers": {
+   "at": "2026-12-24T21:30:50.897041+00:00",
+   "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+   "score": 1,
+   "sources": 1,
+   "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
+   "title_ar": "رقائق الذكاء الاصطناعي من Nvidia تشهد تكدساً في أعقاب القيود الحكومية الأمريكية الجديدة — السوق المستعملة تُصاب بصدمة مع قلة العملاء لشراء الخوادم"
+  },
   "tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060": {
    "at": "2026-12-18T18:30:43.578082+00:00",
    "title": "Nvidia's RTX 3070 Ti is officially back from the dead in a limited run",
@@ -10214,7 +10225,7 @@
   "AI": "2026-12-24T15:45:56.633873+00:00",
   "Anime": "2026-12-24T17:00:51.084764+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-24T21:15:41.894504+00:00"
+  "Tech": "2026-12-24T21:30:50.897041+00:00"
  },
  "digest_day": "2026-12-24",
  "weekly_day": "2026-12-18"
