@@ -6161,6 +6161,17 @@
    "summary": "Samsung has announced the Exynos 2700 SoC, which comes with performance and efficiency improvements across the CPU, NPU, and GPU.",
    "title_ar": "الإعلان عن معالج Samsung Exynos 2700 بزيادة في أداء وحدة المعالجة المركزية تصل إلى 19% وتحسين في أداء معالج الرسوميات بنسبة 33%."
   },
+  "gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php": {
+   "at": "2026-12-24T08:30:56.503671+00:00",
+   "title": "Samsung Galaxy S23 FE finally gets One UI 9 beta",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung rolled out the stable One UI 9 update for the Galaxy S23 series in October, but it wasn't clear when it would release the update for the Galaxy S23 FE, since it wasn't even part of the beta…",
+   "title_ar": "هاتف Samsung Galaxy S23 FE يحصل أخيراً على النسخة التجريبية من واجهة One UI 9"
+  },
   "gsmarena.com/samsung_galaxy_s27_fe_development-news-75995.php": {
    "at": "2026-12-21T04:45:37.592852+00:00",
    "title": "Samsung might have already started working on the Galaxy S27 FE",
@@ -11248,7 +11259,7 @@
   "AI": "2026-12-23T22:30:49.037114+00:00",
   "Anime": "2026-12-24T08:09:42.750454+00:00",
   "Games": "2026-12-23T22:45:38.918343+00:00",
-  "Tech": "2026-12-24T08:09:42.750454+00:00"
+  "Tech": "2026-12-24T08:30:56.503671+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
