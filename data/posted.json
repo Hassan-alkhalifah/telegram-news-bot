@@ -430,17 +430,6 @@
    "summary": "OpenAI is rolling out its first ChatGPT app for Apple Watch.",
    "title_ar": "OpenAI تطلق أول تطبيق ChatGPT لساعة Apple Watch مع دعم ميزة Dots"
   },
-  "9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone": {
-   "at": "2026-12-17T18:15:30.303348+00:00",
-   "title": "Claude can now clean up your dictation in almost any Mac app",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Anthropic just announced that Claude can now take dictation in almost any Mac app, even on the free plan.",
-   "title_ar": "Claude أصبح بإمكانه الآن تنقيح النصوص الإملاكية في معظم تطبيقات Mac"
-  },
   "9to5mac.com/2026/12/17/happy-hour-621": {
    "at": "2026-12-17T22:15:38.229900+00:00",
    "title": "iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on",
@@ -1441,6 +1430,17 @@
    "sources": 1,
    "summary": "Why does the software for your mouse need permission to access your photos, messages, and browsing history?",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in": {
+   "at": "2026-12-24T18:15:39.275030+00:00",
+   "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg. $399 ).",
+   "title_ar": "ساعة Apple Watch تحصل على إعلان جديد يركز على اللياقة البدنية: 'الانسحاب مريح. لا تستسلم.'"
   },
   "9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs": {
    "at": "2026-12-24T13:00:54.421633+00:00",
@@ -5655,17 +5655,6 @@
    "summary": "The nubia Z80 Ultra was announced in October 2025 and then went on sale in global markets a month later.",
    "title_ar": "تسريب هاتف nubia Z90 يكشف عن الألوان والمواصفات وتلميحات حول موعد الإطلاق العالمي"
   },
-  "gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php": {
-   "at": "2026-12-17T18:00:51.672676+00:00",
-   "title": "OnePlus Turbo 7 is official with a 10,000mAh battery",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "As promised, OnePlus has unveiled the Turbo 7 series in China.",
-   "title_ar": ""
-  },
   "gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php": {
    "at": "2026-12-24T14:00:53.415810+00:00",
    "title": "Oppo A7 Ultra goes official with a 12,000mAh battery",
@@ -6667,17 +6656,6 @@
    "summary": "Sideshow Collectibles revealed a new partnership with Rockstar Games to create official sixth-scale GTA 6 figures.",
    "title_ar": "Sideshow و Rockstar تعلنان عن مجسمات رسمية لـ GTA 6"
   },
-  "insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says": {
-   "at": "2026-12-17T18:00:51.672676+00:00",
-   "title": "Sony in No Rush to Push Next-Gen PlayStation 6, CEO Says",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://insider-gaming.com/sony-in-no-rush-to-push-next-gen-playstation-6-ceo-says/",
-   "score": 3,
-   "sources": 2,
-   "summary": "In a new interview, Sony CEO Hiroki Totoki says that the company is in no rush to push the next-generation PlayStation 6.",
-   "title_ar": "الرئيس التنفيذي لشركة Sony يقول إن الشركة ليست في عجلة من أمرها لطرح جيل PlayStation 6 القادم"
-  },
   "insider-gaming.com/steam-down-globally-winter-sale-starts": {
    "at": "2026-12-18T23:00:57.980741+00:00",
    "title": "Steam Goes Down Globally as Winter Sale Kicks Off",
@@ -6863,17 +6841,6 @@
    "score": 0,
    "sources": 1,
    "summary": "'Oh hey, the Gorons actually look pretty coo-HOWARD WOLOWITZ?'",
-   "title_ar": ""
-  },
-  "kotaku.com/falcom-rpg-trails-remakes-3rd-beyond-horizon-2001010357": {
-   "at": "2026-12-17T18:15:30.303348+00:00",
-   "title": "Hurray! Even More Trails RPG Remakes Are On The Way",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/falcom-rpg-trails-remakes-3rd-beyond-horizon-2001010357",
-   "score": 0,
-   "sources": 1,
-   "summary": "Falcom revealed its upcoming roadmap for the sprawling series",
    "title_ar": ""
   },
   "kotaku.com/gacha-spin-off-destiny-rising-will-officially-go-offline-less-than-three-years-after-launching-2001011651": {
@@ -7644,17 +7611,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The name's Bond 2.0.",
-   "title_ar": ""
-  },
-  "nintendolife.com/news/2026/12/2026s-best-farm-sim-will-get-new-scares-and-characters-in-dlc-next-spring": {
-   "at": "2026-12-17T18:00:51.672676+00:00",
-   "title": "2026's Best Farm Sim Will Get New Scares & Characters In DLC Next Spring",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/2026s-best-farm-sim-will-get-new-scares-and-characters-in-dlc-next-spring",
-   "score": 0,
-   "sources": 1,
-   "summary": "Tilled to the bone.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/atlus-confirms-persona-3-reload-has-now-surpassed-4-million-units-sold": {
@@ -8482,17 +8438,6 @@
    "summary": "Dead True.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks": {
-   "at": "2026-12-17T18:00:51.672676+00:00",
-   "title": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks",
-   "score": 0,
-   "sources": 1,
-   "summary": "\"PS5 is doing very well\".",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/well-continue-to-make-games-that-resonate-with-grown-men-yakuza-boss-apologises-for-controversial-comments": {
    "at": "2026-12-21T13:45:54.437507+00:00",
    "title": "'We'll Continue to Make Games That Resonate with Grown Men': Yakuza Boss Apologises for Controversial Comments",
@@ -8546,17 +8491,6 @@
    "score": 0,
    "sources": 1,
    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-   "title_ar": ""
-  },
-  "techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app": {
-   "at": "2026-12-17T18:00:51.672676+00:00",
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The same model powering Muse's voice interactions is now available to developers.",
    "title_ar": ""
   },
   "techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models": {
@@ -10643,7 +10577,7 @@
   "AI": "2026-12-24T15:45:56.633873+00:00",
   "Anime": "2026-12-24T17:00:51.084764+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-24T16:45:32.271716+00:00"
+  "Tech": "2026-12-24T18:15:39.275030+00:00"
  },
  "digest_day": "2026-12-24",
  "weekly_day": "2026-12-18"
