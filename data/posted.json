@@ -4786,6 +4786,17 @@
    "summary": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",
    "title_ar": ""
   },
+  "engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton": {
+   "at": "2026-12-24T11:45:38.062244+00:00",
+   "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.",
+   "title_ar": "Roblox ستدفع 75 مليون دولار لتسوية دعوى قضائية رفعها المدعي العام لولاية Texas، Ken Paxton"
+  },
   "eurogamer.net/007-first-light-sequel-confirmed-ioi-developer": {
    "at": "2026-12-18T15:15:35.062957+00:00",
    "title": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
@@ -8339,17 +8350,6 @@
    "summary": "Inspired by titles like Crash Bash and Poy Poy.",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed": {
-   "at": "2026-12-17T11:30:46.900386+00:00",
-   "title": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/revamp-lets-you-rule-as-dracula-on-switch-2-full-physical-release-confirmed",
-   "score": 0,
-   "sources": 1,
-   "summary": "A reverse Castlevania?",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/sin-reloaded-updated-to-version-1-3-here-are-the-full-patch-notes": {
    "at": "2026-12-18T09:45:36.264379+00:00",
    "title": "SiN Reloaded Updated To Version 1.3, Here Are The Full Patch Notes",
@@ -10198,17 +10198,6 @@
    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
    "title_ar": ""
   },
-  "theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in": {
-   "at": "2026-12-17T11:30:46.900386+00:00",
-   "title": "Google is limiting Search results for users who aren’t signed in",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google is limiting access to Search for people who aren't signed into a Google account.",
-   "title_ar": "Google تقيد نتائج البحث للمستخدمين غير المسجلين"
-  },
   "theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features": {
    "at": "2026-12-17T13:15:34.717575+00:00",
    "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
@@ -10968,17 +10957,6 @@
    "summary": "Tesla's semiconductor R&D facility will be larger than the Albany NanoTech R&D complex and is set to cost $8 billion, according to a report.",
    "title_ar": "ارتفعت تكلفة مصنع شرائح R&D Terafab التابع لشركة Tesla بنسبة 167% لتصل إلى 8 مليارات دولار في أقل من ثمانية أشهر"
   },
-  "tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab": {
-   "at": "2026-12-17T11:45:32.225559+00:00",
-   "title": "TSMC announces a $22.6 billion 2nm-capable fab in Texas",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-announces-a-usd22-6-billion-2nm-capable-fab-in-texas-third-tsmc-us-facility-is-around-30-miles-from-elon-musks-terafab",
-   "score": 1,
-   "sources": 1,
-   "summary": "TSMC announces plans to build a $22.6-billion 2nm-capable fab in Brazos County, Texas.",
-   "title_ar": "TSMC تعلن عن مصنع جديد بقيمة 22.6 مليار دولار في تكساس يدعم تقنية 2nm"
-  },
   "tomshardware.com/tech-industry/superconductors/for-the-first-time-in-7-years-research-teams-unlock-new-superconductivity-record-exotic-material-shows-onset-of-superconductivity-at-temps-exceeding-26-6-degrees-fahrenheit": {
    "at": "2026-12-18T18:01:15.217593+00:00",
    "title": "For the first time in 7 years, research teams unlock new superconductivity record",
@@ -11248,7 +11226,7 @@
   "AI": "2026-12-24T11:30:46.534190+00:00",
   "Anime": "2026-12-24T11:01:11.310425+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-24T11:15:35.367406+00:00"
+  "Tech": "2026-12-24T11:45:38.062244+00:00"
  },
  "digest_day": "2026-12-23",
  "weekly_day": "2026-12-18"
