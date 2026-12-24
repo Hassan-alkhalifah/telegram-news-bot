@@ -2355,17 +2355,6 @@
    "summary": "Yu Yu Hakusho franchise has announced a new mobile game titled Yu Yu Hakusho: Chojo Bujutsukai - BURNING SPIRIT -.",
    "title_ar": "الإعلان عن لعبة هاتف محمول جديدة لـ Yu Yu Hakusho بعنوان Burning Spirit"
   },
-  "animenewsnetwork.com/news/2026-12-17/bang-dream-its-mygo-ave-mujica-anime-reveals-main-trailer/.244924": {
-   "at": "2026-12-17T12:15:42.526342+00:00",
-   "title": "BanG Dream! It's MyGo!!!!! // Ave Mujica Anime Reveals Main Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-17/bang-dream-its-mygo-ave-mujica-anime-reveals-main-trailer/.244924",
-   "score": 0,
-   "sources": 1,
-   "summary": "Trailer previews both opening theme songs",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926": {
    "at": "2026-12-17T16:45:29.914310+00:00",
    "title": "Giant Ojosama Anime Reveals Cast Member, Ending Theme Song",
@@ -8405,17 +8394,6 @@
    "summary": "That's a lot of rupees.",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027": {
-   "at": "2026-12-17T12:15:42.526342+00:00",
-   "title": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/the-next-new-entry-in-the-trails-series-launches-on-switch-2-in-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Worldwide release unconfirmed yet.",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g": {
    "at": "2026-12-23T10:45:53.617456+00:00",
    "title": "Unsurprisingly, PlatinumGames Halts Development On Project G.G.",
@@ -9923,17 +9901,6 @@
    "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information.",
    "title_ar": "تقرير: تأجيل إطلاق مكبر الصوت الذكي بتصميم الكعكة من OpenAI إلى مارس أو أبريل وسط مشاكل في سلاسل الإمداد"
   },
-  "the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time": {
-   "at": "2026-12-17T12:15:42.526342+00:00",
-   "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
-   "score": 1,
-   "sources": 1,
-   "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack.",
-   "title_ar": "\"برمجة الآلة الديناميكية الغريبة\" من OpenAI تتيح للذكاء الاصطناعي تكييف الهجمات السيبرانية في الوقت الفعلي"
-  },
   "the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents": {
    "at": "2026-12-18T10:45:37.559236+00:00",
    "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
@@ -10120,6 +10087,17 @@
    "sources": 1,
    "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
    "title_ar": "باحثو الأمان يحذرون من أن نماذج الذكاء الاصطناعي من Anthropic قد تصبح أفضل في تفادي الرقابة"
+  },
+  "theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
+   "at": "2026-12-24T12:30:43.947637+00:00",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they…",
+   "title_ar": "OpenAI تستأنف اختبار نموذج كتب الشعر وأقام حفل زفاف"
   },
   "theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban": {
    "at": "2026-12-18T16:45:39.806007+00:00",
@@ -11179,7 +11157,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-24T12:00:55.227427+00:00",
+  "AI": "2026-12-24T12:30:43.947637+00:00",
   "Anime": "2026-12-24T11:01:11.310425+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
   "Tech": "2026-12-24T12:15:41.902263+00:00"
