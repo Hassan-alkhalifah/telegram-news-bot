@@ -4115,17 +4115,6 @@
    "summary": "During a combative hearing, the Commerce Secretary repeatedly blamed others in the Trump Administration.",
    "title_ar": "ما تعلمناه من شهادة Howard Lutnick أمام مجلس الشيوخ بشأن NVIDIA"
   },
-  "engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us": {
-   "at": "2026-12-18T01:15:33.146922+00:00",
-   "title": "Scout Motors will manufacture an Audi vehicle in the US",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/",
-   "score": 2,
-   "sources": 2,
-   "summary": "The vehicle will be the first US-made Audi (whenever it actually goes to production).",
-   "title_ar": "شركة Scout Motors ستصنع مركبة تابعة لشركة Audi في الولايات المتحدة"
-  },
   "engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money": {
    "at": "2026-12-18T06:30:40.528530+00:00",
    "title": "Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money'",
@@ -5160,17 +5149,6 @@
    "summary": "Intel unveiled Crescent Island in October 2025, and customer sampling is underway for the data center AI chip, which it now markets as the GPU D-Series.",
    "title_ar": ""
   },
-  "gsmarena.com/entire_samsung_galaxy_s27_series_receives_one_more_certification-news-75962.php": {
-   "at": "2026-12-18T01:15:33.146922+00:00",
-   "title": "Entire Samsung Galaxy S27 series receives one more certification",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.gsmarena.com/entire_samsung_galaxy_s27_series_receives_one_more_certification-news-75962.php",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Galaxy S27 series previously cleared FCC certification in early December.",
-   "title_ar": ""
-  },
   "gsmarena.com/eu_hits_tiktok_with_a_massive_fine_over_its_addictive_design-news-75966.php": {
    "at": "2026-12-18T08:15:35.664384+00:00",
    "title": "EU hits TikTok with a massive fine over its addictive design",
@@ -5731,6 +5709,17 @@
    "sources": 1,
    "summary": "Xiaomi will launch the Redmi Note 17 Aura Edition in India on January 5.",
    "title_ar": ""
+  },
+  "gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php": {
+   "at": "2026-12-25T01:30:43.538581+00:00",
+   "title": "Your WhatsApp messages are getting protection against a future threat",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/your_whatsapp_messages_are_getting_protection_against_a_future_threat-news-76058.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "WhatsApp has protected your messages with end-to-end encryption by default for years, meaning only the people in a conversation can read them.",
+   "title_ar": "رسائل WhatsApp تحصل على حماية ضد تهديد مستقبلي"
   },
   "ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game": {
    "at": "2026-12-18T15:17:50.418536+00:00",
@@ -6456,17 +6445,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Not a box office flop by any measaure",
-   "title_ar": ""
-  },
-  "kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-2001010455": {
-   "at": "2026-12-18T01:15:33.146922+00:00",
-   "title": "Avengers: Doomsday Post-Credits Scenes, Explained",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-2001010455",
-   "score": 0,
-   "sources": 1,
-   "summary": "We’ll break down the ‘exclusive’ one for those who couldn’t see it",
    "title_ar": ""
   },
   "kotaku.com/cinema-protests-avengers-doomsdays-infinity-vision-dlc-post-credits-scene-mcu-disney-2001011097": {
@@ -8074,17 +8052,6 @@
    "sources": 1,
    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
    "title_ar": "شركة Thinking Machines تطلق نموذج الذكاء الاصطناعي الفوري الخاص بها في نسخة معاينة محدودة، بعد نحو 7 أشهر من عرضه لأول مرة"
-  },
-  "techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market": {
-   "at": "2026-12-18T01:15:33.146922+00:00",
-   "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-   "title_ar": ""
   },
   "techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension": {
    "at": "2026-12-18T22:30:39.350524+00:00",
@@ -10005,7 +9972,7 @@
   "AI": "2026-12-24T22:45:36.769798+00:00",
   "Anime": "2026-12-25T01:00:50.305246+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-25T01:15:16.445707+00:00"
+  "Tech": "2026-12-25T01:30:43.538581+00:00"
  },
  "digest_day": "2026-12-24",
  "weekly_day": "2026-12-18"
