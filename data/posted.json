@@ -7547,6 +7547,17 @@
    "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire.",
    "title_ar": "تقارير تفيد بأن المقرضين القلقين يغلقون الباب أمام القروض لمدة 5 سنوات لصالح OpenAI"
   },
+  "the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes": {
+   "at": "2026-12-25T19:15:34.352064+00:00",
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender.",
+   "title_ar": "وكيل nano-code2video مفتوح المصدر من Nvidia يحول الشفرة البرمجية إلى مشاهد ثلاثية الأبعاد قابلة للتعديل"
+  },
   "the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics": {
    "at": "2026-12-20T11:45:43.232885+00:00",
    "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
@@ -8660,7 +8671,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-25T14:45:55.087261+00:00",
+  "AI": "2026-12-25T19:15:34.352064+00:00",
   "Anime": "2026-12-25T16:45:46.808628+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
   "Tech": "2026-12-25T16:30:45.508543+00:00"
