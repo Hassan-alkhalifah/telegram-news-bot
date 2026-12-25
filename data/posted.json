@@ -1354,6 +1354,17 @@
    "summary": "Jump Festa 2027, the annual event organized by Shueisha, is taking place on December…",
    "title_ar": "🔴مباشر فعاليات Jump Festa 2027: كافة الإعلانات وأبرز اللقطات"
   },
+  "animecorner.me/a-1-pictures-bless-anime-gets-same-day-english-dub-on-crunchyroll-january-8": {
+   "at": "2026-12-25T09:30:46.634647+00:00",
+   "title": "A-1 Pictures' BLESS Anime Gets Same-Day English Dub on Crunchyroll, Premieres January 8",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/a-1-pictures-bless-anime-gets-same-day-english-dub-on-crunchyroll-january-8/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Crunchyroll will stream BLESS in Japanese and English on January 8.",
+   "title_ar": ""
+  },
   "animecorner.me/a-returners-magic-should-be-special-season-3-announced-with-trailer": {
    "at": "2026-12-23T18:00:50.745610+00:00",
    "title": "A Returner’s Magic Should Be Special Season 3 Announced With Trailer",
@@ -1452,17 +1463,6 @@
    "sources": 1,
    "summary": "The official BLEACH school-life spin-off novel DON'T BLEACH MY FIST is getting a manga adaptation, as announced at Jump Festa 2027.",
    "title_ar": "القصة الجانبية المدرسية BLEACH بعنوان DON'T BLEACH MY FIST تحظى اقتباس مانغا في ربيع 2027"
-  },
-  "animecorner.me/bride-of-the-barrier-master-anime-unveils-key-visual-trailer-additional-cast-ending-theme-song": {
-   "at": "2026-12-18T09:30:41.667399+00:00",
-   "title": "Bride of the Barrier Master Anime Unveils Key Visual, Trailer, Additional Cast, Ending Theme Song",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/bride-of-the-barrier-master-anime-unveils-key-visual-trailer-additional-cast-ending-theme-song/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Bride of the Barrier Master anime unveiled a new key visual and main trailer…",
-   "title_ar": ""
   },
   "animecorner.me/chainsaw-man-assassins-arc-tv-anime-reveals-trailer-summer-2027-release": {
    "at": "2026-12-20T03:45:36.006481+00:00",
@@ -4082,17 +4082,6 @@
    "summary": "Finding what you're looking for on Google doesn't have to be a pain.",
    "title_ar": "طرق يمكنك من خلالها تحسين نتائج بحث Google"
   },
-  "engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents": {
-   "at": "2026-12-18T09:30:41.667399+00:00",
-   "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
-   "score": 0,
-   "sources": 1,
-   "summary": "OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist.",
-   "title_ar": ""
-  },
   "engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries": {
    "at": "2026-12-18T11:45:52.500187+00:00",
    "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
@@ -5060,6 +5049,17 @@
    "sources": 1,
    "summary": "Now, let us start by saying that this is not a cry for help or anything like that.",
    "title_ar": "روبوت ذكاء اصطناعي من Meta حاول قراءة إحدى مقالاتنا أكثر من 200,000 مرة"
+  },
+  "gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php": {
+   "at": "2026-12-25T09:30:46.634647+00:00",
+   "title": "Apple reportedly isn't expecting the iPhone Air 2 to sell very well",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple is expected to launch the iPhone Air 2 next spring alongside the standard iPhone 18, but the two phones are apparently being planned at very different scales.",
+   "title_ar": "تشير التقارير إلى أن Apple لا تتوقع مبيعات قوية لهاتف iPhone Air 2"
   },
   "gsmarena.com/chinas_ai_giants_are_reportedly_lining_up_for_intel_chips_instead_of_nvidias-news-76024.php": {
    "at": "2026-12-22T22:15:36.731283+00:00",
@@ -9763,7 +9763,7 @@
   "AI": "2026-12-25T08:15:38.152652+00:00",
   "Anime": "2026-12-25T04:00:51.622688+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-25T03:45:36.306575+00:00"
+  "Tech": "2026-12-25T09:30:46.634647+00:00"
  },
  "digest_day": "2026-12-24",
  "weekly_day": "2026-12-18"
