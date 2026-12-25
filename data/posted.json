@@ -7360,6 +7360,17 @@
    "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services.",
    "title_ar": "معيار Google Deepmind الجديد يظهر أن حتى أفضل وكلاء الذكاء الاصطناعي لا يزالون يفشلون في نحو ثلث المهام اليومية"
   },
+  "the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use": {
+   "at": "2026-12-25T19:45:34.722013+00:00",
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training.",
+   "title_ar": "FlashCUA هو بديل سريع ومفتوح المصدر لأداة Skydive من OpenAI لاستخدام الحواسيب"
+  },
   "the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race": {
    "at": "2026-12-19T12:45:34.786380+00:00",
    "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
@@ -8616,7 +8627,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-25T19:15:34.352064+00:00",
+  "AI": "2026-12-25T19:45:34.722013+00:00",
   "Anime": "2026-12-25T16:45:46.808628+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
   "Tech": "2026-12-25T19:30:54.709030+00:00"
