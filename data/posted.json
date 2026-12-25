@@ -6623,17 +6623,6 @@
    "summary": "Ryu Ga Gotoku studio head Masayoshi Yokoyama says his dismissal of female fans was 'unintentional'",
    "title_ar": "رئيس سلسلة Yakuza يأسف لكيفية تفسير تعليقاته الأخيرة حول اللاعبات، ويقول إن الاستوديو سيستمر في صنع ألعاب \"نأمل أن تلقى صدى لدى الرجال البالغين\""
   },
-  "myanimelist.net/news/75067044?_location=rss": {
-   "at": "2026-12-18T12:00:51.458480+00:00",
-   "title": "'7-nin no Nemurihime' Reveals Additional Cast, Staff, Teaser Promo",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75067044?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "The official website for the television anime adaptation of Lee Fiok's 7-nin no Nemurihime (Seven Sleeping Beauties) revealed additional cast, staff and the teaser promotional video on Friday.",
-   "title_ar": ""
-  },
   "myanimelist.net/news/75067521?_location=rss": {
    "at": "2026-12-18T16:30:45.999228+00:00",
    "title": "Winter 2027 Preview",
@@ -7492,17 +7481,6 @@
    "summary": "The ruling also forbids Meta from using recordings of citizens in the country to train AI.",
    "title_ar": ""
   },
-  "pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors": {
-   "at": "2026-12-18T12:00:51.458480+00:00",
-   "title": "Holy crap, that Intel chip is mostly cache now. I guess someone finally told them we like AMD's X3D processors",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/hardware/processors/holy-crap-that-intel-chip-is-mostly-cache-now-i-guess-someone-finally-told-them-we-like-amds-x3d-processors/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Chip render 'die shot' shows a Nova Lake-S BFC chip with an absolutely monstrous amount of L3 cache in the compute tile.",
-   "title_ar": ""
-  },
   "pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died": {
    "at": "2026-12-21T12:00:54.471563+00:00",
    "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
@@ -8306,17 +8284,6 @@
    "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack…",
    "title_ar": "Microsoft تقدم موعد نهائي للتشفير الآمن ضد الكم إلى نهاية عام 2027 مشيرة إلى مخاطر الذكاء الاصطناعي"
   },
-  "the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china": {
-   "at": "2026-12-18T12:00:51.458480+00:00",
-   "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller.",
-   "title_ar": ""
-  },
   "the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai": {
    "at": "2026-12-20T16:15:38.781296+00:00",
    "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
@@ -8867,6 +8834,17 @@
    "summary": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
    "title_ar": "تقارير تفيد بأن تطبيق Nvidia App يعيد كتابة ملف واحد بحجم 5.3 ميجابايت حوالي 30 ألف مرة بعد التقاط لقطة شاشة واحدة - ويندوز سجل ما يقرب من 7 تيرابايت من عمليات كتابة الطبقة التداخلية في سبعة أسابيع."
   },
+  "tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker": {
+   "at": "2026-12-25T12:15:35.909764+00:00",
+   "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads — eBay buyer uncovers factory blunder behind intact AMD warranty sticker",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
+   "score": 1,
+   "sources": 1,
+   "summary": "One Reddit user took apart a used AMD Radeon VII from eBay and found factory plastic film still on its thermal pads.",
+   "title_ar": "بطاقة Radeon VII التي يبلغ عمرها 7 سنوات كان لا يزال عليها بلاستيك \"REMOVE\" الملتصق بوسائدها الحرارية من نوع VRM: مشتري على eBay يكتشف خطأً مصنعياً خلف ملصق ضمان AMD السليم"
+  },
   "tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps": {
    "at": "2026-12-19T11:15:31.679772+00:00",
    "title": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
@@ -8932,17 +8910,6 @@
    "sources": 1,
    "summary": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11.",
    "title_ar": "مايكروسوفت توفر برنامج تشغيل NVMe مدمجاً في نظام Windows 11، مما يحسن أداء وحدات SSD بشكل كبير ويقلل استهلاك المعالج - برنامج التشغيل الجديد يتم إطلاقه بالتزامن مع تحسينات لوحدات SLC لمختبري برنامج Windows Insiders"
-  },
-  "tomshardware.com/peripherals/controllers-gamepads/massive-37-percent-price-cut-lets-you-step-into-sim-racing-with-logitechs-racing-wheel-and-pedal-set-g29-and-g920-are-both-on-sale-making-an-ideal-christmas-gift": {
-   "at": "2026-12-18T12:00:51.458480+00:00",
-   "title": "Massive 37% price cut lets you step into sim racing with Logitech's racing wheel and pedal set",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/peripherals/controllers-gamepads/massive-37-percent-price-cut-lets-you-step-into-sim-racing-with-logitechs-racing-wheel-and-pedal-set-g29-and-g920-are-both-on-sale-making-an-ideal-christmas-gift",
-   "score": 1,
-   "sources": 1,
-   "summary": "Step into sim racing without breaking the bank",
-   "title_ar": "خصم هائل بنسبة 37% يتيح لك خوض عالم سباقات المحاكاة مع مجموعة عجلة القيادة والدواسات من Logitech"
   },
   "tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo": {
    "at": "2026-12-23T14:00:49.279775+00:00",
@@ -9565,7 +9532,7 @@
   "AI": "2026-12-25T08:15:38.152652+00:00",
   "Anime": "2026-12-25T10:15:35.841395+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-25T12:00:51.186181+00:00"
+  "Tech": "2026-12-25T12:15:35.909764+00:00"
  },
  "digest_day": "2026-12-24",
  "weekly_day": "2026-12-18"
