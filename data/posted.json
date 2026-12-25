@@ -430,17 +430,6 @@
    "summary": "OpenAI is bringing live video and screen sharing to GPT-Live on iPhone.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/18/cnn-the-vanishing-edge-apple-vision-pro": {
-   "at": "2026-12-18T14:45:37.202265+00:00",
-   "title": "Apple Vision Pro takes you to the Arctic in new immersive film",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/18/cnn-the-vanishing-edge-apple-vision-pro/",
-   "score": 2,
-   "sources": 1,
-   "summary": "CNN has a new immersive documentary out today that Apple Vision Pro users can experience.",
-   "title_ar": "Apple Vision Pro تأخذك إلى القطب الشمالي في فيلم غامر جديد"
-  },
   "9to5mac.com/2026/12/18/eve-thermostat-apple-home-adaptive-temperature": {
    "at": "2026-12-18T15:17:50.418536+00:00",
    "title": "Two of Apple Home’s smartest features are coming to a $130 thermostat",
@@ -2122,17 +2111,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The upcoming Ultimate Exorcist Kiyoshi anime has revealed its first teaser trailer at Jump…",
-   "title_ar": ""
-  },
-  "animecorner.me/welcome-to-demon-school-iruma-kun-irumafia-edition-anime-reveals-trailer": {
-   "at": "2026-12-18T14:45:37.202265+00:00",
-   "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition Anime Reveals Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/welcome-to-demon-school-iruma-kun-irumafia-edition-anime-reveals-trailer/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The previously announced spin-off anime Welcome to Demon School!",
    "title_ar": ""
   },
   "animecorner.me/witch-watch-season-2-reveals-teaser-trailer-october-2027-premiere-date": {
@@ -7943,6 +7921,17 @@
    "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps.",
    "title_ar": "Boris Cherny، مبتكر Claude Code، يقول إن \"تفرد البرمجيات\" قد وصل"
   },
+  "the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately": {
+   "at": "2026-12-25T14:45:55.087261+00:00",
+   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training.",
+   "title_ar": ""
+  },
   "the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds": {
    "at": "2026-12-25T08:15:38.152652+00:00",
    "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
@@ -8129,6 +8118,17 @@
    "sources": 1,
    "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years.",
    "title_ar": "OpenAI تدعي أن نموذج الذكاء الاصطناعي الداخلي الخاص بها قد حل مشكلة كبرى أخرى لم تُحل في الرياضيات"
+  },
+  "the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web": {
+   "at": "2026-12-25T14:45:55.087261+00:00",
+   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "score": 1,
+   "sources": 1,
+   "summary": "ChatGPT can personalize your search results even if you've turned off Memory.",
+   "title_ar": "OpenAI تشرح كيف تشكل بياناتك الشخصية ما يكتشفه ChatGPT على الويب"
   },
   "the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai": {
    "at": "2026-12-24T10:00:54.856767+00:00",
@@ -8381,17 +8381,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
-   "title_ar": ""
-  },
-  "theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak": {
-   "at": "2026-12-18T14:45:37.202265+00:00",
-   "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-   "score": 0,
-   "sources": 1,
-   "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone.",
    "title_ar": ""
   },
   "theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk": {
@@ -9309,7 +9298,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-25T08:15:38.152652+00:00",
+  "AI": "2026-12-25T14:45:55.087261+00:00",
   "Anime": "2026-12-25T14:30:48.056034+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
   "Tech": "2026-12-25T14:15:39.087223+00:00"
