@@ -9098,17 +9098,6 @@
    "summary": "Meta, the company behind Facebook, is looking at more AI-induced headaches, as it is now being accused of \"seeding\" a piracy repository, Anna's Archive.",
    "title_ar": "دعوى قضائية تزعم أن Meta نشرت 82 تيرابايت من الكتب القرصنة عبر Anna's Archive في أكبر عملية قرصنة معروفة — والدعوى تدعي أن 2000 خادم على AWS شغلت ملفات تورنت لمدة 21 شهراً"
   },
-  "tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship": {
-   "at": "2026-12-18T12:15:46.264723+00:00",
-   "title": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
-   "score": 0,
-   "sources": 1,
-   "summary": "Mistral 5 Flash and Nano, pretrained with Nvidia, score 40.4 and 35.6 on Artificial Analysis’ index, and Nano runs on one H100.",
-   "title_ar": ""
-  },
   "tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership": {
    "at": "2026-12-18T19:00:54.699021+00:00",
    "title": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China",
@@ -9251,17 +9240,6 @@
    "sources": 1,
    "summary": "Entergy has sued 14 owners of land in Lincoln Parish, 50 miles from Meta's north Louisiana Hyperion data center, in an attempt to force through the building of a high-voltage transmission line to…",
    "title_ar": "شركة كهرباء تقاضي 14 مالك أراضٍ لفرض خط طاقة عالي الجهد لصالح مركز بيانات Hyperion للذكاء الاصطناعي التابع لـ Meta بقيمة 50 مليار دولار - Entergy عرضت في البداية على المزارعين أقل من 2000 دولار مقابل خطوط الطاقة"
-  },
-  "tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony": {
-   "at": "2026-12-18T12:15:46.264723+00:00",
-   "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
-   "score": 0,
-   "sources": 1,
-   "summary": "Multiple members of the Nvidia board and its general counsel, Tim Teter, have been invited to the U.S.",
-   "title_ar": ""
   },
   "tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking": {
    "at": "2026-12-21T11:30:40.253977+00:00",
