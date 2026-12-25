@@ -9032,6 +9032,17 @@
    "summary": "A developer trained a 155,472-parameter \"tsundere\" chatbot from scratch in native 4-bit and ported it to a Casio fx-9750GIII graphing calculator, where it spits out rude and condescending responses…",
    "title_ar": ""
   },
+  "tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free": {
+   "at": "2026-12-25T11:45:38.349707+00:00",
+   "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
+   "score": 1,
+   "sources": 1,
+   "summary": "Windows Notepad and Paint now demand a Microsoft 365 subscription in addition to being a signed-in user",
+   "title_ar": "微软 تفرض رسوماً على 7 أدوات ذكاء اصطناعي في Notepad ومُنشئ الصور في Paint — الخطط تبدأ من 9.99 دولاراً شهرياً بينما تظل ميزة Generative Erase مجانية"
+  },
   "tomshardware.com/software/windows/modder-gets-windows-xp-and-longhorn-running-on-an-emulated-40-mhz-intel-386-install-took-12-hours-and-the-os-still-detects-the-1985-cpu": {
    "at": "2026-12-21T10:30:46.005066+00:00",
    "title": "Modder gets Windows XP and Longhorn running on an emulated 40 MHz Intel 386",
@@ -9576,7 +9587,7 @@
   "AI": "2026-12-25T08:15:38.152652+00:00",
   "Anime": "2026-12-25T10:15:35.841395+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-25T09:30:46.634647+00:00"
+  "Tech": "2026-12-25T11:45:38.349707+00:00"
  },
  "digest_day": "2026-12-24",
  "weekly_day": "2026-12-18"
