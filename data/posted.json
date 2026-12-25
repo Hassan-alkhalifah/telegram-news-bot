@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video": {
-   "at": "2026-12-18T17:00:50.652599+00:00",
-   "title": "Galaxy S26 Ultra long-term look: The year Samsung settled [Video]",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The de facto flag bearer for Android is, and likely always will be, Samsung, but after almost a year, just how good has the Galaxy S26 Ultra really been? more…",
-   "title_ar": "نظرة طويلة الأمد على هاتف Galaxy S26 Ultra: العام الذي استقرت فيه Samsung [فيديو]"
-  },
   "9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak": {
    "at": "2026-12-18T18:01:15.217593+00:00",
    "title": "Google Pixel Tablet 2’s stylus and keyboard were clearly almost finished when they were killed [Gallery]",
@@ -4313,17 +4302,6 @@
    "summary": "Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we're still being treated to brief, unfinished looks at what could've been.",
    "title_ar": ""
   },
-  "eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash": {
-   "at": "2026-12-18T17:00:50.652599+00:00",
-   "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan backlash",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
-   "score": 0,
-   "sources": 1,
-   "summary": "Paradox Interactive - the studio behind strategy darlings like the Crusader Kings series - has reportedly introduced a generative AI mandate to its developers forcing its use for future work.",
-   "title_ar": ""
-  },
   "eurogamer.net/platinum-games-project-gg-suspended-development": {
    "at": "2026-12-23T10:15:56.254294+00:00",
    "title": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
@@ -4399,17 +4377,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party.",
-   "title_ar": ""
-  },
-  "gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games": {
-   "at": "2026-12-18T17:00:50.652599+00:00",
-   "title": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
-   "score": 0,
-   "sources": 1,
-   "summary": "007 First Light used \"zero AI,\" but developer IO Interactive is interested in using the technology to improve workflows to make games more efficiently, according to IO CEO Hakan Abrak.",
    "title_ar": ""
   },
   "gamespot.com/articles/destiny-rising-is-shutting-down-less-than-two-years-after-launch": {
@@ -8952,5 +8919,5 @@
   "Tech": "2026-12-25T16:30:45.508543+00:00"
  },
  "digest_day": "2026-12-24",
- "weekly_day": "2026-12-18"
+ "weekly_day": "2026-12-25"
 }
