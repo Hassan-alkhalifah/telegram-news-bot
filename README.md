@@ -111,7 +111,7 @@ From then on, every story goes to both channels. If Gemini's free limit runs out
 
 ## Step 7 (recommended): A reliable timer with cron-job.org
 
-GitHub's built-in timer is "best effort" and can skip runs for hours. The free service [cron-job.org](https://cron-job.org) can instead ask GitHub to run the bot every 15 minutes, and runs started that way are reliable. GitHub's own timer stays on as a backup; if both start at once, the runs wait for each other and nothing is posted twice.
+GitHub's built-in timer is "best effort" and can skip runs for hours. The free service [cron-job.org](https://cron-job.org) can instead ask GitHub to run the bot every 15 minutes, and runs started that way are reliable. GitHub's own timer stays on as a backup, but it only runs the bot when cron-job.org has not started a run in the last 20 minutes. If two runs still start close together, the second one waits for the first and then starts from the newest posted list, so nothing is posted twice.
 
 1. **A token that can only start this bot:** on GitHub, open **Settings > Developer settings > Personal access tokens > Fine-grained tokens > Generate new token**.
    - Name: `news-bot-timer`. Expiration: 1 year.
@@ -154,7 +154,7 @@ To see what a change does without posting, run `.venv\Scripts\python -m newsbot 
 
 Add `--dry-run` on your PC to only see the result.
 
-**How often it checks** is set in `.github/workflows/news-bot.yml` (`cron: "7,22,37,52 * * * *"` means minutes 7, 22, 37 and 52 of every hour, UTC).
+**How often it checks** is set by the cron-job.org schedule (Step 7). GitHub's backup timer is in `.github/workflows/news-bot.yml` (`cron: "7,22,37,52 * * * *"` means minutes 7, 22, 37 and 52 of every hour, UTC); it is skipped while cron-job.org is working.
 
 **Pause the bot:** Actions tab > News bot > the `...` menu > **Disable workflow**. Enable it the same way.
 
@@ -171,7 +171,7 @@ Add `--dry-run` on your PC to only see the result.
    - If Telegram gives no clear answer (a timeout or a server error after sending), the bot counts the story as posted, so it can never appear twice.
 7. If the Arabic channel is set up, translates the headline and summary with Google Gemini, checks that the answer really is an Arabic translation, and posts the Arabic version.
 8. Sends the evening top 5 and the weekly top 10 when they are due. They list stories posted before the current run, so nothing is repeated a moment after it went out.
-9. Saves `data/posted.json` after every post. On GitHub, the workflow commits that file back, so the bot remembers between runs. You will see commits named "chore: update posted news list"; that is normal. Run `git pull` before you push your own changes.
+9. Saves `data/posted.json` after every post. On GitHub, the workflow adds the run's stories to the newest saved list and commits it back, so the bot remembers between runs and two runs close together never lose each other's stories. You will see commits named "chore: update posted news list"; that is normal. Run `git pull` before you push your own changes.
 
 ## Private channel
 
@@ -201,7 +201,7 @@ The language picker needs both channels to be public, because its buttons link t
 | `Feed failed: Games/IGN (HTTP 403)` | That site blocked the bot for now. The other feeds still post. If it keeps happening, turn that feed off in `config.yaml`. |
 | `All news feeds failed` | Internet problem, or the sites are all blocking. Check again later. |
 | `Nothing could be posted this run` (the run is red) | Every post this run was refused. Read the `WARNING` lines just above it in the log. |
-| `Could not save data/posted.json` | Settings > Actions > General > Workflow permissions: choose **Read and write permissions**, then run the workflow again. |
+| `Could not save data/posted.json` | The save was tried 4 times. Once in a while it is a GitHub outage (see githubstatus.com) and the next run is normal. If it keeps happening: Settings > Actions > General > Workflow permissions, choose **Read and write permissions**. |
 | `The posted-stories file could not be read` | Nothing to do. The bot set the broken file aside and re-learned the current stories without posting them; the next run is normal. |
 | No posts, `0 chosen for this run` | Nothing new since the last check. Normal. |
 | The channel feels too quiet | Lower `min_score` in `config.yaml` (for example to 1), or raise `max_posts_per_run`. The log line `... weak stories skipped for now` shows how many stories missed the bar. |
@@ -239,6 +239,7 @@ Code layout (`newsbot/`):
 | `poster.py` | Send the banner, or fall back to the photo, then text |
 | `setup_tools.py` | `--check`, `--find-chat-id`, `--setup-language-picker` |
 | `state.py` | Remember posted stories in `data/posted.json` |
+| `merge_state.py` | The workflow's save job: add the run's stories to the newest saved list, keeping old ones dropped |
 | `config.py` | Read and check `config.yaml` |
 | `text.py` | Clean HTML, shorten text, split sentences, normalise links |
 

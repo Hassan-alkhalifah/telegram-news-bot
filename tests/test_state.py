@@ -1,8 +1,18 @@
+from dataclasses import replace
 from datetime import timedelta
 
 import pytest
 
-from newsbot.state import BotState, PostedRecord, StateCorruptError, load_state, save_state, set_aside
+from newsbot.state import (
+    BotState,
+    PostedRecord,
+    StateCorruptError,
+    load_state,
+    merge_states,
+    save_state,
+    set_aside,
+    without_removed,
+)
 from tests.helpers import NOW
 
 
@@ -56,7 +66,19 @@ def test_pruned_drops_old_records():
     assert state.has("old")
 
 
-@pytest.mark.parametrize("content", ["{not json", '{"posted": {"k": {"title": "missing fields"}}}', "[1, 2]"])
+@pytest.mark.parametrize(
+    "content",
+    [
+        "{not json",
+        '{"posted": {"k": {"title": "missing fields"}}}',
+        "[1, 2]",
+        '{"posted": {"k": {"at": "2026-10-31T12:00:00+00:00", "title": "T", "topic": "AI", "status": "posted",'
+        ' "score": Infinity}}}',
+        "[" * 100_000 + "]" * 100_000,
+        '{"posted": {"k": {"at": "2026-10-31T12:00:00+00:00", "title": "\\ud800", "topic": "AI",'
+        ' "status": "posted"}}}',
+    ],
+)
 def test_unreadable_file_raises_and_stays_in_place(tmp_path, content):
     path = tmp_path / "posted.json"
     path.write_text(content, encoding="utf-8")
@@ -134,3 +156,66 @@ def test_arabic_title_and_weekly_day_are_saved(tmp_path):
     assert loaded.records["k"].title_ar == "عنوان"
     assert loaded.weekly_day == "2026-10-30"
     assert loaded.with_digest_day("2026-10-31").weekly_day == "2026-10-30"
+
+
+def test_merge_keeps_every_story_either_run_knew():
+    first = BotState.empty().with_record("a", record("A", at=NOW - timedelta(minutes=15)))
+    second = BotState.empty().with_record("b", record("B", topic="Tech"))
+    merged = merge_states(first, second)
+    assert set(merged.records) == {"a", "b"}
+    assert merged.topic_last_posted == {"AI": NOW - timedelta(minutes=15), "Tech": NOW}
+    assert set(first.records) == {"a"} and set(second.records) == {"b"}
+
+
+def test_merge_keeps_a_posted_story_posted_and_its_arabic_title():
+    seeded = record("Same", status="seeded", at=NOW + timedelta(minutes=1))
+    posted = replace(record("Same"), title_ar="عنوان")
+    for first, second in ((seeded, posted), (posted, seeded)):
+        merged = merge_states(
+            BotState.empty().with_record("k", first), BotState.empty().with_record("k", second)
+        )
+        assert merged.records["k"] == posted
+
+
+def test_merge_prefers_the_newer_record_when_both_have_the_same_status():
+    older, newer = record("Old", at=NOW - timedelta(minutes=5)), record("New")
+    first, second = BotState.empty().with_record("k", older), BotState.empty().with_record("k", newer)
+    assert merge_states(first, second).records["k"] == newer
+    assert merge_states(second, first).records["k"] == newer
+
+
+def test_merge_keeps_the_latest_topic_times_and_digest_days():
+    first = (
+        BotState.empty()
+        .with_record("a", record(topic="AI", at=NOW))
+        .with_record("g", record(topic="Games", at=NOW - timedelta(hours=2)))
+        .with_digest_day("2026-10-31")
+        .with_weekly_day("2026-10-23")
+    )
+    second = (
+        BotState.empty()
+        .with_record("a2", record(topic="AI", at=NOW - timedelta(hours=1)))
+        .with_record("g2", record(topic="Games", at=NOW - timedelta(minutes=30)))
+        .with_digest_day("2026-10-30")
+        .with_weekly_day("2026-10-30")
+    )
+    merged = merge_states(first, second)
+    assert merged.topic_last_posted == {"AI": NOW, "Games": NOW - timedelta(minutes=30)}
+    assert (merged.digest_day, merged.weekly_day) == ("2026-10-31", "2026-10-30")
+
+
+def test_merge_keeps_the_arabic_title_even_from_the_older_record():
+    with_arabic = replace(record("Same", at=NOW - timedelta(seconds=30)), title_ar="عنوان")
+    without = record("Same")
+    first, second = BotState.empty().with_record("k", with_arabic), BotState.empty().with_record("k", without)
+    assert merge_states(first, second).records["k"] == with_arabic
+    assert merge_states(second, first).records["k"] == with_arabic
+
+
+def test_without_removed_drops_only_what_the_run_dropped():
+    started = BotState.empty().with_record("old", record("Old")).with_record("kept", record("Kept"))
+    after_run = BotState.empty().with_record("kept", record("Kept")).with_record("new", record("New"))
+    saved = started.with_record("other_run", record("Other"))
+    result = without_removed(saved, before=started, after=after_run)
+    assert set(result.records) == {"kept", "other_run"}
+    assert set(saved.records) == {"old", "kept", "other_run"}

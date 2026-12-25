@@ -82,6 +82,43 @@ class BotState:
         return tuple(r.title for _, r in self.known_stories())
 
 
+def merge_states(first: BotState, second: BotState) -> BotState:
+    """Everything either state knows, for when two runs saved the list at about the same time.
+
+    Losing a run's records would let the next run post its stories again, so nothing is dropped.
+    For a story in both, a posted record wins (it is in the channel), then one with an Arabic title
+    (the Arabic top stories need it), then the newer one.
+    """
+    records = dict(first.records)
+    for key, theirs in second.records.items():
+        ours = records.get(key)
+        if ours is None or _merge_rank(theirs) > _merge_rank(ours):
+            records[key] = theirs
+    topic_times = dict(first.topic_last_posted)
+    for topic, at in second.topic_last_posted.items():
+        topic_times[topic] = max(at, topic_times.get(topic, at))
+    return BotState(
+        records=_frozen(records),
+        topic_last_posted=_frozen(topic_times),
+        digest_day=max(first.digest_day, second.digest_day),  # YYYY-MM-DD, so the later day sorts last
+        weekly_day=max(first.weekly_day, second.weekly_day),
+    )
+
+
+def without_removed(state: BotState, before: BotState, after: BotState) -> BotState:
+    """`state` minus the records that a run dropped (they were in `before`, not in `after`).
+
+    A run drops records older than state_retention_days; this keeps them dropped when the run's list is
+    merged with a saved list that still has them.
+    """
+    removed = set(before.records) - set(after.records)
+    return replace(state, records=_frozen({k: r for k, r in state.records.items() if k not in removed}))
+
+
+def _merge_rank(record: PostedRecord) -> tuple[bool, bool, datetime]:
+    return record.status == POSTED, bool(record.title_ar), record.at
+
+
 def _to_dict(state: BotState) -> dict[str, Any]:
     return {
         "version": STATE_VERSION,
@@ -140,8 +177,11 @@ def load_state(path: str | Path) -> BotState:
     if not state_path.exists():
         return BotState.empty()
     try:
-        return _from_dict(json.loads(state_path.read_text(encoding="utf-8")))
-    except (ValueError, KeyError, TypeError, AttributeError) as exc:
+        data = json.loads(state_path.read_text(encoding="utf-8"))
+        # A lone surrogate ("\ud800") loads but can never be saved, which would block every later save.
+        json.dumps(data, ensure_ascii=False).encode("utf-8")
+        return _from_dict(data)
+    except (ValueError, KeyError, TypeError, AttributeError, OverflowError, RecursionError) as exc:
         raise StateCorruptError(f"{state_path}: {type(exc).__name__}: {exc}") from exc
 
 

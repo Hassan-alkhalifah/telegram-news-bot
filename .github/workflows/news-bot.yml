@@ -3,7 +3,8 @@ name: News bot
 on:
   schedule:
     # Every 15 minutes (UTC), as a backup. GitHub often delays or skips these, so the main timer is
-    # cron-job.org starting the workflow_dispatch below (README Step 7).
+    # cron-job.org starting the workflow_dispatch below (README Step 7). The backup-timer-check job
+    # skips these runs while cron-job.org is working.
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
@@ -26,21 +27,58 @@ on:
 
 permissions: {}
 
-# Never run two copies at once; that could post the same story twice.
+# Never run two copies at once; that could post the same story twice. This stays on the whole workflow
+# (not on one job), so the next run cannot start before this run's save job has finished.
 concurrency:
   group: news-bot
   cancel-in-progress: false
 
 jobs:
+  # GitHub's own timer is only a backup for cron-job.org (README Step 7). GitHub starts it late, at
+  # random minutes, so it often landed a few seconds before a cron-job.org run. It is skipped while
+  # cron-job.org is working, and runs the bot when cron-job.org has gone quiet.
+  backup-timer-check:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read # to see when cron-job.org last started the bot
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - name: Skip if cron-job.org started the bot in the last 20 minutes
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow news-bot.yml --event workflow_dispatch \
+            --limit 5 --json createdAt,conclusion \
+            --jq '[.[] | select(.conclusion != "cancelled")][0].createdAt // empty') || last=""
+          if [ -n "$last" ] && [ $(( $(date +%s) - $(date -d "$last" +%s) )) -lt 1200 ]; then
+            echo "cron-job.org (or a manual run) started the bot at $last, so this backup run is not needed."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No cron-job.org run in the last 20 minutes (last one: ${last:-unknown}), so the backup runs the bot."
+          fi
+
   post-news:
+    needs: backup-timer-check
+    # The check above is skipped for cron-job.org and manual runs, so those always post. A backup run
+    # posts unless the check saw a recent cron-job.org run (if the check itself fails, it posts).
+    if: ${{ !cancelled() && needs.backup-timer-check.outputs.skip != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
-      contents: write # lets the "Save" step push data/posted.json
+      contents: read
+    outputs:
+      changed: ${{ steps.handover.outputs.changed }}
     steps:
-      # No git credentials on disk while packages install and the bot runs; only the Save step gets them.
+      # No git credentials on disk: this job installs packages and runs the bot, so it cannot push.
+      # ref: the newest commit when the run starts, not when it was triggered. A run that waited for
+      # another one would otherwise start from the old posted list and post the same story again.
       - uses: actions/checkout@v7
         with:
+          ref: ${{ github.ref_name }}
           persist-credentials: false
 
       - uses: actions/setup-python@v7
@@ -75,29 +113,81 @@ jobs:
           python -m newsbot "${args[@]}"
 
       # Runs even if posting failed halfway, so stories already sent are never sent again.
-      # These commits also count as repository activity, which stops GitHub from
-      # switching the schedule off after 60 quiet days.
-      - name: Save the list of posted stories
+      - name: Hand the posted list to the save job
+        id: handover
         if: always() && inputs.dry_run != true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          [ -f data/posted.json ] || exit 0
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/posted.json
-          if git diff --cached --quiet; then
+          if [ ! -f data/posted.json ] || [ -z "$(git status --porcelain -- data/posted.json)" ]; then
             echo "Nothing new to save."
             exit 0
           fi
-          git commit --quiet -m "chore: update posted news list"
+          mkdir -p "$RUNNER_TEMP/handover"
+          cp data/posted.json "$RUNNER_TEMP/handover/this-run.json"
+          # The list as this run found it, so the save job can tell what this run dropped as too old.
+          git show HEAD:data/posted.json > "$RUNNER_TEMP/handover/started-from.json" 2>/dev/null \
+            || rm -f "$RUNNER_TEMP/handover/started-from.json"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Upload the posted list
+        if: always() && steps.handover.outputs.changed == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: posted-list
+          path: ${{ runner.temp }}/handover/
+          if-no-files-found: error
+          retention-days: 1
+          overwrite: true # a re-run of this job replaces the list, it must not fail on the old one
+
+  # A separate fresh machine that installs nothing holds the token that can push, so nothing the bot
+  # installed from PyPI can reach it. always(): also after a run that failed halfway, so stories
+  # already sent are never sent again. These commits also count as repository activity, which stops
+  # GitHub from switching the schedule off after 60 quiet days.
+  save:
+    needs: post-news
+    if: ${{ always() && needs.post-news.outputs.changed == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write # to push data/posted.json
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+          persist-credentials: false
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: posted-list
+          path: ${{ runner.temp }}/handover
+
+      # Adds this run's stories to the newest saved list (newsbot/merge_state.py) instead of replaying a
+      # git commit, so a save never fails on a conflict and never loses another run's stories.
+      - name: Save the list of posted stories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HANDOVER: ${{ runner.temp }}/handover
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           remote="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          for attempt in 1 2 3; do
-            if git pull --rebase --quiet "$remote" "$GITHUB_REF_NAME" && git push --quiet "$remote" "HEAD:$GITHUB_REF_NAME"; then
-              exit 0
+          for wait in 10 30 60 0; do
+            if git fetch --quiet --depth 1 "$remote" "$GITHUB_REF_NAME" \
+              && git reset --quiet --hard FETCH_HEAD \
+              && env -u GITHUB_TOKEN python3 -m newsbot.merge_state \
+                "$HANDOVER/started-from.json" "$HANDOVER/this-run.json" data/posted.json; then
+              git add data/posted.json
+              if git diff --cached --quiet; then
+                echo "Nothing new to save."
+                exit 0
+              fi
+              if git commit --quiet -m "chore: update posted news list" \
+                && git push --quiet "$remote" "HEAD:$GITHUB_REF_NAME"; then
+                exit 0
+              fi
             fi
-            echo "Push attempt $attempt failed, retrying"
-            sleep 5
+            [ "$wait" -gt 0 ] || break
+            echo "Saving failed, trying again in ${wait}s"
+            sleep "$wait"
           done
-          echo "Could not save data/posted.json. Check Settings > Actions > General > Workflow permissions." >&2
+          echo "Could not save data/posted.json after 4 tries. If this keeps happening, check Settings > Actions > General > Workflow permissions." >&2
           exit 1
