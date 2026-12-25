@@ -1486,17 +1486,6 @@
    "summary": "Manga editor Shihei Lin, known for his work on Chainsaw Man, DAN DA DAN and SPY x FAMILY, has officially launched his new manga platform, 6B.",
    "title_ar": ""
   },
-  "animecorner.me/chainsaw-man-devil-crush-mobile-game-reveals-key-visual": {
-   "at": "2026-12-18T11:45:52.500187+00:00",
-   "title": "Chainsaw Man Devil Crush Mobile Game Reveals Key Visual",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/chainsaw-man-devil-crush-mobile-game-reveals-key-visual/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Chainsaw Man Devil Crush mobile game has revealed a new key visual.",
-   "title_ar": ""
-  },
   "animecorner.me/dan-da-dan-announces-movie-in-2028": {
    "at": "2026-12-20T05:01:05.645856+00:00",
    "title": "Dan Da Dan Announces Movie For 2028",
@@ -4027,17 +4016,6 @@
    "summary": "Finding what you're looking for on Google doesn't have to be a pain.",
    "title_ar": "طرق يمكنك من خلالها تحسين نتائج بحث Google"
   },
-  "engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries": {
-   "at": "2026-12-18T11:45:52.500187+00:00",
-   "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Molecular biologists and Claude agents unearthed tens of thousands of possible discoveries from publicly available genomics data, Anthropic said.",
-   "title_ar": ""
-  },
   "engadget.com/2350512/chatgpts-voice-mode-can-see-now-too": {
    "at": "2026-12-18T18:15:57.212254+00:00",
    "title": "ChatGPT's voice mode can see now too",
@@ -6270,17 +6248,6 @@
    "sources": 1,
    "summary": "While Frank Herbert's novels proposed more radical action, Chalamet deployed radical language in a message to lawmakers watching late night TV",
    "title_ar": ""
-  },
-  "kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459": {
-   "at": "2026-12-18T11:45:52.500187+00:00",
-   "title": "Fortnite Abruptly Cancels Planned Palworld Collaboration: ‘We Messed Something Up’",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459",
-   "score": 2,
-   "sources": 1,
-   "summary": "The partnership was announced just last week via a trailer at The Game Awards",
-   "title_ar": "لعبة Fortnite تلغي فجأة تعاونها المخطط له مع Palworld: \"لقد أفسدنا شيئاً ما\""
   },
   "kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050": {
    "at": "2026-12-23T22:45:38.918343+00:00",
@@ -9010,6 +8977,17 @@
    "summary": "SVT-AV2 released, potential adopters can now evaluate AV2 encoder for viability.",
    "title_ar": "مشفّر AV2 مفتوح المصدر المدعوم من Intel متاح الآن للاختبار"
   },
+  "tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added": {
+   "at": "2026-12-25T12:00:51.186181+00:00",
+   "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to 8% faster with no new code added",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+   "score": 1,
+   "sources": 1,
+   "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+   "title_ar": "معالجات AMD Zen 1 إلى Zen 4 تحظى بزيادة في الأداء بعد حذف 67 سطراً من كود Linux — بعض عمليات الذاكرة تصبح أسرع بنسبة تصل إلى 8% دون إضافة أي كود جديد"
+  },
   "tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process": {
    "at": "2026-12-23T13:45:37.720356+00:00",
    "title": "Latest SteamOS preview makes Nvidia GPUs workable at last — near-stable support comes with the caveat of an awkward installation process",
@@ -9587,7 +9565,7 @@
   "AI": "2026-12-25T08:15:38.152652+00:00",
   "Anime": "2026-12-25T10:15:35.841395+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-25T11:45:38.349707+00:00"
+  "Tech": "2026-12-25T12:00:51.186181+00:00"
  },
  "digest_day": "2026-12-24",
  "weekly_day": "2026-12-18"
