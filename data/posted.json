@@ -5314,6 +5314,17 @@
    "summary": "Samsung has announced the Exynos 2700 SoC, which comes with performance and efficiency improvements across the CPU, NPU, and GPU.",
    "title_ar": "الإعلان عن معالج Samsung Exynos 2700 بزيادة في أداء وحدة المعالجة المركزية تصل إلى 19% وتحسين في أداء معالج الرسوميات بنسبة 33%."
   },
+  "gsmarena.com/samsung_galaxy_a38_8gb_ram_key_specs_geekbench-news-76061.php": {
+   "at": "2026-12-25T13:15:35.047904+00:00",
+   "title": "Samsung Galaxy A38 appears on Geekbench with more RAM than before",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a38_8gb_ram_key_specs_geekbench-news-76061.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "The unannounced Samsung Galaxy A38 had popped up on Geekbench last month with 6GB RAM.",
+   "title_ar": "ظهور Samsung Galaxy A38 على منصة Geekbench بذاكرة وصول عشوائي أكبر من السابق"
+  },
   "gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php": {
    "at": "2026-12-24T08:30:56.503671+00:00",
    "title": "Samsung Galaxy S23 FE finally gets One UI 9 beta",
@@ -9510,7 +9521,7 @@
   "AI": "2026-12-25T08:15:38.152652+00:00",
   "Anime": "2026-12-25T13:00:56.340842+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-25T12:45:37.716633+00:00"
+  "Tech": "2026-12-25T13:15:35.047904+00:00"
  },
  "digest_day": "2026-12-24",
  "weekly_day": "2026-12-18"
