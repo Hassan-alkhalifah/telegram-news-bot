@@ -280,3 +280,23 @@ def test_connection_drop_on_a_safe_request_is_retried():
     responses.post(f"{API}/getMe", json={"ok": True, "result": {"id": 1}})
     sleeps = []
     assert make_client(sleeps).get_me() == {"id": 1}
+
+
+def test_posts_wait_longer_for_telegrams_answer():
+    """Telegram sometimes takes over 15 seconds to answer a photo post; giving up early leaves it
+    unclear whether the post went out."""
+    seen = []
+
+    class RecordingSession(requests.Session):
+        def post(self, url, **kwargs):
+            seen.append((url.rsplit("/", 1)[-1], kwargs["timeout"]))
+            return super().post(url, **kwargs)
+
+    with responses.RequestsMock() as mock:
+        for method in ("sendPhoto", "sendMessage", "getMe"):
+            mock.post(f"{API}/{method}", json={"ok": True, "result": {}})
+        client = TelegramClient(TOKEN, RecordingSession(), timeout=5)
+        client.send_photo("@chan", b"jpeg bytes", "caption")
+        client.send_message("@chan", "text")
+        client.get_me()
+    assert seen == [("sendPhoto", (5, 45)), ("sendMessage", (5, 45)), ("getMe", 5)]

@@ -16,6 +16,9 @@ MAX_FLOOD_WAIT = 60  # seconds; Telegram's retry_after can be longer than a run 
 DEFAULT_FLOOD_WAIT = 5
 # Methods that publish something. Repeating one after Telegram may have done it could post twice.
 _POSTING_METHODS = frozenset({"sendPhoto", "sendMessage", "sendPoll"})
+# Seconds to wait for Telegram to answer a post. It sometimes needs over 15 seconds for a photo, and a
+# post with no answer is counted as sent without being sure. Connecting still uses the normal timeout.
+POST_ANSWER_TIMEOUT = 45
 
 
 class TelegramError(Exception):
@@ -107,7 +110,7 @@ class TelegramClient:
         for attempt in range(1, self._max_attempts + 1):
             last_try = attempt == self._max_attempts
             try:
-                response = self._send(url, payload or {}, files)
+                response = self._send(url, payload or {}, files, posting)
             except requests.RequestException as exc:
                 # "from None" below: the original exception text contains the token.
                 reason = self._redact(str(exc))
@@ -143,12 +146,15 @@ class TelegramClient:
             raise _classify(method, code, description)
         raise TelegramError(f"{method}: gave up after {self._max_attempts} attempts")  # pragma: no cover
 
-    def _send(self, url: str, payload: dict[str, Any], files: dict | None) -> requests.Response:
+    def _send(
+        self, url: str, payload: dict[str, Any], files: dict | None, posting: bool
+    ) -> requests.Response:
+        timeout = (self._timeout, max(self._timeout, POST_ANSWER_TIMEOUT)) if posting else self._timeout
         if not files:
-            return self._session.post(url, json=payload, timeout=self._timeout)
+            return self._session.post(url, json=payload, timeout=timeout)
         # A file upload is multipart form data: every field is text, so objects go in as JSON text.
         form = {k: v if isinstance(v, str) else json.dumps(v) for k, v in payload.items()}
-        return self._session.post(url, data=form, files=files, timeout=self._timeout)
+        return self._session.post(url, data=form, files=files, timeout=timeout)
 
     def _redact(self, text: str) -> str:
         return text.replace(self._token, "<token>")

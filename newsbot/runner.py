@@ -3,7 +3,7 @@ remember them, and send the evening and weekly posts when they are due."""
 
 import logging
 import time
-from collections.abc import Callable, Iterable
+from collections.abc import Callable, Iterable, Mapping
 from dataclasses import dataclass, replace
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -16,7 +16,7 @@ from newsbot.feeds import collect_articles
 from newsbot.images import fetch_og_image
 from newsbot.models import Article, Config, Settings, Story
 from newsbot.publish import Target, render_post, send_story, story_tags, translate_story
-from newsbot.quality import first_sentence
+from newsbot.quality import blocked_reason, first_sentence
 from newsbot.scheduled import ScheduledOutcome, send_scheduled
 from newsbot.selector import Selection, select_stories
 from newsbot.state import (
@@ -37,6 +37,9 @@ from newsbot.translate import GeminiTranslator, TranslationError
 log = logging.getLogger(__name__)
 
 Out = Callable[[str], None]
+
+# How long an Arabic post that failed (Gemini busy, a timeout) is tried again in later runs.
+ARABIC_CATCH_UP = timedelta(hours=2)
 
 
 @dataclass(frozen=True)
@@ -78,6 +81,7 @@ class _PostOutcome:
     arabic_posted: int = 0
     fatal_error: str | None = None  # English setup problem: nothing else is sent this run
     arabic_error: str | None = None  # Arabic setup problem: English carries on, the run is still red
+    arabic_working: bool = False  # Arabic is set up and did not pause during this run
 
 
 def run_once(
@@ -141,6 +145,12 @@ def run_once(
         scheduled = send_scheduled(
             client, english, arabic, outcome.state, config, now, force_digest, force_weekly, out
         )
+        # After the top 5, so it never lists a late Arabic post a moment after it went out. Saved first,
+        # so a crash in the late posts cannot send the top 5 again next run.
+        if scheduled.fatal_error is None and outcome.arabic_working and arabic is not None:
+            save_state(state_path, scheduled.state)
+            outcome = _catch_up_arabic(run, arabic, feeds.articles, replace(outcome, state=scheduled.state))
+            scheduled = replace(scheduled, state=outcome.state)
     save_state(state_path, scheduled.state)
     return replace(
         base,
@@ -245,7 +255,63 @@ def _post_all(run: _Run, stories: list[Story], state: BotState) -> _PostOutcome:
         counts["failed"],
         counts["arabic"],
         arabic_error=arabic_problem,
+        arabic_working=arabic is not None,
     )
+
+
+def _catch_up_arabic(
+    run: _Run, target: Target, articles: Iterable[Article], outcome: _PostOutcome
+) -> _PostOutcome:
+    """Post in Arabic the recent stories whose Arabic version failed in an earlier run.
+
+    A story must still be in the feeds to be rebuilt. An Arabic post that Telegram may already have
+    shown is never tried again: it got its Arabic title when it was sent.
+    """
+    in_feeds: dict[str, Article] = {}
+    for article in articles:
+        record = outcome.state.records.get(article.key)
+        # A site can change an article after it was posted, so it must still be under the same topic and
+        # pass the 18+ filter: this text goes to the channel without the selector's other checks.
+        if record and article.topic == record.topic and not blocked_reason(article, run.config.filters):
+            in_feeds.setdefault(article.key, article)
+    settings = run.config.settings
+    state, sent, problem = outcome.state, 0, None
+    for key, record in _missed_arabic(state, in_feeds, run.now)[: settings.max_posts_per_run]:
+        lead = in_feeds[key]
+        story = Story(lead=lead, score=record.score, earlier_sources=record.sources)
+        story = _with_image(run.session, story, settings.request_timeout_seconds)
+        log.info("Posting the Arabic version that failed earlier: %s", lead.title)
+        run.sleep(settings.post_delay_seconds)
+        photo = (
+            download_photo(run.session, story.lead.image_url, settings.request_timeout_seconds)
+            if run.config.style.banner
+            else None
+        )
+        state, posted, stop = _post_arabic(run, target, story, photo, story_tags(story, run.config), state)
+        sent += posted
+        save_state(run.state_path, state)
+        if stop:
+            problem = stop if stop.startswith("Arabic channel") else None
+            break
+    return replace(
+        outcome,
+        state=state,
+        arabic_posted=outcome.arabic_posted + sent,
+        arabic_error=outcome.arabic_error or problem,
+    )
+
+
+def _missed_arabic(
+    state: BotState, in_feeds: Mapping[str, Article], now: datetime
+) -> list[tuple[str, PostedRecord]]:
+    """Stories posted in English in an earlier run (not this one) within ARABIC_CATCH_UP, oldest first."""
+    since = now - ARABIC_CATCH_UP
+    missed = [
+        (key, record)
+        for key, record in state.records.items()
+        if record.status == POSTED and not record.title_ar and key in in_feeds and since <= record.at < now
+    ]
+    return sorted(missed, key=lambda item: item[1].at)
 
 
 def _post_english(
@@ -285,32 +351,51 @@ def _post_arabic(
     if run.translator is None:  # only happens if the Arabic channel was set up without a translator
         return state, 0, None
     try:
-        arabic_story = translate_story(run.translator, story, run.config)
+        return _translate_and_send(run, run.translator, target, story, photo, tags, state)
+    except Exception:  # a surprise in the Arabic step must never undo or repeat the English post
+        log.exception("Arabic version of %s failed unexpectedly", story.lead.url)
+        return state, 0, None
+
+
+def _translate_and_send(
+    run: _Run,
+    translator: GeminiTranslator,
+    target: Target,
+    story: Story,
+    photo: bytes | None,
+    tags: list[str],
+    state: BotState,
+) -> tuple[BotState, int, str | None]:
+    try:
+        arabic_story = translate_story(translator, story, run.config)
+    except TranslationError as exc:
+        log.warning("Arabic version skipped: %s", exc)
+        if exc.setup_problem:
+            return state, 0, f"Arabic channel: {exc}"
+        return state, 0, (str(exc) if exc.pauses_run else None)
+    title = arabic_story.lead.title
+    try:
         send_story(
             run.client,
             target,
             arabic_story,
             render_post(arabic_story, target.edition, run.config, photo, tags),
         )
-    except TranslationError as exc:
-        log.warning("Arabic version skipped: %s", exc)
-        if exc.setup_problem:
-            return state, 0, f"Arabic channel: {exc}"
-        return state, 0, (str(exc) if exc.pauses_run else None)
     except FatalTelegramError as exc:
         return state, 0, f"Arabic channel: {exc}"
     except UncertainDeliveryError as exc:
-        log.warning("Arabic: %s. It may already be in the channel.", exc)
-        return state, 0, None
+        log.warning("Arabic: %s. It may already be in the channel, so it will not be sent again.", exc)
+        return _with_arabic_title(state, story, title), 0, None
     except TelegramError as exc:
         log.warning("Could not post the Arabic version of %s: %s", story.lead.url, exc)
         return state, 0, None
-    except Exception:  # a surprise in the Arabic step must never undo or repeat the English post
-        log.exception("Arabic version of %s failed unexpectedly", story.lead.url)
-        return state, 0, None
-    record = state.records[story.lead.key]
-    log.info("Posted in Arabic: %s", arabic_story.lead.title)
-    return state.with_record(story.lead.key, replace(record, title_ar=arabic_story.lead.title)), 1, None
+    log.info("Posted in Arabic: %s", title)
+    return _with_arabic_title(state, story, title), 1, None
+
+
+def _with_arabic_title(state: BotState, story: Story, title: str) -> BotState:
+    """Marks the story as being in the Arabic channel (the Arabic top stories also use the title)."""
+    return state.with_record(story.lead.key, replace(state.records[story.lead.key], title_ar=title))
 
 
 def _remember_story(state: BotState, story: Story, status: str, now: datetime) -> BotState:

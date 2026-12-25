@@ -168,8 +168,8 @@ Add `--dry-run` on your PC to only see the result.
 6. Draws the banner and posts it with the caption and buttons. If Telegram refuses the banner, it tries the plain news photo, then a text post with a link preview.
    - If Telegram rejects a story completely, the bot remembers that and does not try it again.
    - If the network fails, the story is tried again in the next run.
-   - If Telegram gives no clear answer (a timeout or a server error after sending), the bot counts the story as posted, so it can never appear twice.
-7. If the Arabic channel is set up, translates the headline and summary with Google Gemini, checks that the answer really is an Arabic translation, and posts the Arabic version.
+   - If Telegram gives no clear answer (no reply within 45 seconds, or a server error after sending), the bot counts the story as posted, so it can never appear twice.
+7. If the Arabic channel is set up, translates the headline and summary with Google Gemini, checks that the answer really is an Arabic translation, and posts the Arabic version. If that fails (Gemini busy, a timeout), later runs post the Arabic version late, for up to 2 hours, while the story is still in its feed. If Telegram gave no clear answer, the Arabic post is never sent again.
 8. Sends the evening top 5 and the weekly top 10 when they are due. They list stories posted before the current run, so nothing is repeated a moment after it went out.
 9. Saves `data/posted.json` after every post. On GitHub, the workflow adds the run's stories to the newest saved list and commits it back, so the bot remembers between runs and two runs close together never lose each other's stories. You will see commits named "chore: update posted news list"; that is normal. Run `git pull` before you push your own changes.
 
@@ -195,7 +195,7 @@ The language picker needs both channels to be public, because its buttons link t
 | `Arabic channel is off` | Only one of `TELEGRAM_ARABIC_CHANNEL_ID` and `GEMINI_API_KEY` is set. Set both. |
 | `Gemini's free limit is used up for now` | The Arabic channel pauses and tries again next run. The daily limit resets at midnight Pacific time (about 10:00 to 11:00 Saudi time). English goes on. |
 | `Gemini does not know this model` | Google retired the model. Put a newer free Flash-Lite model in `config.yaml` under `arabic`, `model`. |
-| `Arabic version skipped: Gemini's answer ...` | Gemini gave an odd answer for one story, so its Arabic post was skipped. Nothing to do. |
+| `Arabic version skipped: ...` | Gemini was busy or gave an odd answer for one story. Nothing to do: the next runs try again for up to 2 hours (`Posting the Arabic version that failed earlier`). |
 | Language picker posted but not pinned | Give the bot **Edit Messages** in that channel (Step 3) and run it again, or pin the post by hand. |
 | Hours pass with no new posts | Open the **Actions** tab. If no run started in that time, GitHub skipped its timer: set up Step 7, or check that the cron-job.org job is still on (it switches a job off after many failures, for example an expired token). |
 | `Feed failed: Games/IGN (HTTP 403)` | That site blocked the bot for now. The other feeds still post. If it keeps happening, turn that feed off in `config.yaml`. |

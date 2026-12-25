@@ -1,4 +1,5 @@
 import feedparser
+import pytest
 import requests
 import responses
 
@@ -91,6 +92,16 @@ class TestFetchOgImage:
             LINK,
             body='<head><meta property="og:image" content="https://cdn.com/og.jpg"></head>',
             content_type="text/html; charset=utf-8",
+        )
+        assert fetch_og_image(make_session(), LINK, 5) == "https://cdn.com/og.jpg"
+
+    @pytest.mark.parametrize("charset", ["no-such-charset", "idna", "undefined"])
+    @responses.activate
+    def test_unknown_or_unusable_character_set_is_read_as_utf8(self, charset):
+        responses.get(
+            LINK,
+            body='<head><meta property="og:image" content="https://cdn.com/og.jpg"></head>',
+            content_type=f"text/html; charset={charset}",
         )
         assert fetch_og_image(make_session(), LINK, 5) == "https://cdn.com/og.jpg"
 

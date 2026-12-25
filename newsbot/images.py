@@ -129,7 +129,11 @@ def fetch_og_image(session: requests.Session, url: str, timeout: float) -> str |
     except requests.RequestException as exc:
         log.info("No image: could not open %s (%s)", url, exc)
         return None
-    return og_image_from_html(raw.decode(encoding, errors="replace"), url)
+    try:
+        page = raw.decode(encoding, errors="replace")
+    except (LookupError, UnicodeError):  # a character set Python does not know, or one unfit for a page
+        page = raw.decode("utf-8", errors="replace")
+    return og_image_from_html(page, url)
 
 
 def _read_head(response: requests.Response) -> bytes:

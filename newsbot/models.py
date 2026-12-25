@@ -167,7 +167,10 @@ class Story:
     lead: Article
     others: tuple[Article, ...] = ()
     score: int = 0
+    # How many sites had reported it when the English version went out. A late Arabic post has only the
+    # lead, so this keeps its TOP STORY label.
+    earlier_sources: int = 0
 
     @property
     def sources(self) -> int:
-        return len({a.source for a in (self.lead, *self.others)})
+        return max(self.earlier_sources, len({a.source for a in (self.lead, *self.others)}))
