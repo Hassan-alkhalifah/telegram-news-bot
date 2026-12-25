@@ -408,17 +408,6 @@
    "summary": "This week the Television Critics Association named its 20 best TV shows of the year, and Apple TV topped all other streamers and studios with five series making the list. more…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/18/apple-tv-hit-greyhound-sequel-release-date": {
-   "at": "2026-12-18T12:30:47.772072+00:00",
-   "title": "Apple TV’s hit film Greyhound is getting a sequel, release date announced",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/18/apple-tv-hit-greyhound-sequel-release-date/",
-   "score": 2,
-   "sources": 1,
-   "summary": "The Apple TV hit film Greyhound , starring Tom Hanks and released during the pandemic, has been one of its most successful original movies and still charts highly on its Top 10 movies list, six…",
-   "title_ar": "الفيلم الناجح Greyhound على Apple TV يحصل على جزء ثانٍ والإعلان عن موعد الإصدار"
-  },
   "9to5mac.com/2026/12/18/apple-watch-ai-apps-chatgpt-claude-grok-bot-muse-siri": {
    "at": "2026-12-18T13:15:36.195506+00:00",
    "title": "Apple Watch keeps getting better with these four new AI apps",
@@ -9153,6 +9142,17 @@
    "summary": "OpenAI's new Voyager program unlocks the GPT-Ada AI model for select partners, which has applications in chip design, game development, robotics, and more.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus": {
+   "at": "2026-12-25T12:45:37.716633+00:00",
+   "title": "World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+   "score": 2,
+   "sources": 1,
+   "summary": "A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings represented.",
+   "title_ar": "دعوى قضائية تزعم أن أكبر رقاقة في العالم تتآكل أسرع بكثير مما أخبرت به Cerebras المستثمرين — ومقرئ البيع على المكشوف يقدر العمر الافتراضي الحقيقي بـ 1.5 إلى 2.5 سنة، مع قياس نظام رقاقة السيليكون وهو في وضع الخمول عند 80% من طاقته المقدرة، مقابل 20% لوحدات معالجة الرسومات من Nvidia"
+  },
   "tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement": {
    "at": "2026-12-18T20:15:39.389735+00:00",
    "title": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
@@ -9510,7 +9510,7 @@
   "AI": "2026-12-25T08:15:38.152652+00:00",
   "Anime": "2026-12-25T10:15:35.841395+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-25T12:15:35.909764+00:00"
+  "Tech": "2026-12-25T12:45:37.716633+00:00"
  },
  "digest_day": "2026-12-24",
  "weekly_day": "2026-12-18"
