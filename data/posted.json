@@ -1101,6 +1101,17 @@
    "summary": "Apple Pay is making its way back to Walmart’s online channels.",
    "title_ar": "إطلاق خدمة Apple Pay من Walmart يعود إلى مساره الصحيح للمتسوقين عبر الإنترنت"
   },
+  "9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch": {
+   "at": "2026-12-26T16:00:51.947481+00:00",
+   "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
+   "score": 1,
+   "sources": 1,
+   "summary": "This fall, Apple released its first ever touchscreen MacBook Pro .",
+   "title_ar": "أبل تُصنع أخيراً جهاز MacBook بشاشة تعمل باللمس: إليكم متى قد يتبعها باقي الأجهزة"
+  },
   "animecorner.me/a-1-pictures-bless-anime-gets-same-day-english-dub-on-crunchyroll-january-8": {
    "at": "2026-12-25T09:30:46.634647+00:00",
    "title": "A-1 Pictures' BLESS Anime Gets Same-Day English Dub on Crunchyroll, Premieres January 8",
@@ -1198,6 +1209,17 @@
    "score": 0,
    "sources": 1,
    "summary": "AOASHI Season 2 anime revealed a new trailer for Part 2, which is scheduled to premiere in April 2027.",
+   "title_ar": ""
+  },
+  "animecorner.me/black-clover-season-2-finale-answer-kaf-thank-you-video": {
+   "at": "2026-12-26T16:00:51.947481+00:00",
+   "title": "Black Clover Season 2 Releases Finale Scene of Asta Proposing to Sister Lily, Thank-You Video From Cast",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/black-clover-season-2-finale-answer-kaf-thank-you-video/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Black Clover Season 2 released the finale scene of Asta proposing to Sister Lily, set to \"Answer\" by KAF, and a thank-you video from nine cast members.",
    "title_ar": ""
   },
   "animecorner.me/black-clover-season-2-reveals-episode-13-finale-preview-confirms-december-26-broadcast-time-change": {
@@ -2540,6 +2562,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Event also announced for July 11",
+   "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241": {
+   "at": "2026-12-26T16:00:51.947481+00:00",
+   "title": "Black Clover Anime Gets 'Final Season'",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
+   "score": 0,
+   "sources": 1,
+   "summary": "Announced after season 2's finale",
    "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237": {
@@ -7657,17 +7690,6 @@
    "summary": "Meta, the company behind Facebook, is looking at more AI-induced headaches, as it is now being accused of \"seeding\" a piracy repository, Anna's Archive.",
    "title_ar": "دعوى قضائية تزعم أن Meta نشرت 82 تيرابايت من الكتب القرصنة عبر Anna's Archive في أكبر عملية قرصنة معروفة — والدعوى تدعي أن 2000 خادم على AWS شغلت ملفات تورنت لمدة 21 شهراً"
   },
-  "tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays": {
-   "at": "2026-12-19T16:00:50.587501+00:00",
-   "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
-   "score": 1,
-   "sources": 1,
-   "summary": "Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.",
-   "title_ar": "قواعد Nvidia الجديدة تجبر سحابات الذكاء الاصطناعي على تتبع من يقوم بتأجير وحدات معالجة الرسوميات للذكاء الاصطناعي حقاً"
-  },
   "tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram": {
    "at": "2026-12-21T15:15:33.303359+00:00",
    "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD — claims 6 tokens per second with just 32GB of RAM",
@@ -7992,7 +8014,7 @@
   "AI": "2026-12-26T13:45:34.630444+00:00",
   "Anime": "2026-12-26T15:01:01.670520+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-26T15:45:35.568910+00:00"
+  "Tech": "2026-12-26T16:00:51.947481+00:00"
  },
  "digest_day": "2026-12-25",
  "weekly_day": "2026-12-25"
