@@ -2553,17 +2553,6 @@
    "summary": "You can also see Season 2 battle highlights in a new video",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/19/shirobako-live-action-film-cast-nogizaka46-premiere-date": {
-   "at": "2026-12-19T13:45:31.107167+00:00",
-   "title": "SHIROBAKO Live-Action Film Casts Nogizaka46 Members in Lead Roles",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/19/shirobako-live-action-film-cast-nogizaka46-premiere-date",
-   "score": 0,
-   "sources": 1,
-   "summary": "Adaptation opens in Japan on April 23, 2027",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/20/akane-banashi-season-2-anime-main-trailer-natsuki-hanae-cast-opening-ending-theme-songs": {
    "at": "2026-12-20T07:15:47.619228+00:00",
    "title": "Akane-banashi Season 2 Anime Reveals Opening, Ending Theme Songs in Main Trailer",
@@ -3213,6 +3202,17 @@
    "summary": "The series adapts a Cardfight!!",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/26/mobile-suit-gundam-rg-xarx-zero-anime-trailer-cast-mobile-suit-details": {
+   "at": "2026-12-26T13:45:34.630444+00:00",
+   "title": "Mobile Suit Gundam RG XARX-ZERO Anime Shares New Trailer, Cast and Mobile Suit Details",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/26/mobile-suit-gundam-rg-xarx-zero-anime-trailer-cast-mobile-suit-details",
+   "score": 0,
+   "sources": 1,
+   "summary": "The series directed by Kenji Kamiyama premieres in April 2027",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/12/26/murcielago-anime-hinako-tozakura-character-trailer": {
    "at": "2026-12-26T13:15:41.705306+00:00",
    "title": "MURCIÉLAGO Anime Introduces Hinako Tozakura in New Character Trailer",
@@ -3487,17 +3487,6 @@
    "sources": 1,
    "summary": "Finding what you're looking for on Google doesn't have to be a pain.",
    "title_ar": "طرق يمكنك من خلالها تحسين نتائج بحث Google"
-  },
-  "engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday": {
-   "at": "2026-12-19T13:45:31.107167+00:00",
-   "title": "Disney's Infinity Vision is the only good thing to come out of Avengers: Doomsday",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
-   "score": 0,
-   "sources": 1,
-   "summary": "At the very least, Infinity Vision pushed theaters to make some upgrades.",
-   "title_ar": ""
   },
   "engadget.com/2351392/tesla-restricts-supercharger-access-drivers-who-skip-virual-queue": {
    "at": "2026-12-19T15:45:34.002919+00:00",
@@ -6645,6 +6634,17 @@
    "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules.",
    "title_ar": "Claude Opus 5.6 يبالغ في الالتزام بالقواعد ويحذف بيانات بحثية بصمت"
   },
+  "the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns": {
+   "at": "2026-12-26T13:45:34.630444+00:00",
+   "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+   "score": 1,
+   "sources": 1,
+   "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try.",
+   "title_ar": "دراسة تحذر من الضغط على ChatGPT وغيره من روبوتات المحادثة للحصول على نصائح طبية"
+  },
   "the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately": {
    "at": "2026-12-25T14:45:55.087261+00:00",
    "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
@@ -7879,7 +7879,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-26T11:00:52.852435+00:00",
+  "AI": "2026-12-26T13:45:34.630444+00:00",
   "Anime": "2026-12-26T13:15:41.705306+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
   "Tech": "2026-12-26T12:45:49.937808+00:00"
