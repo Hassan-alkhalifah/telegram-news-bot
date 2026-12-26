@@ -3367,17 +3367,6 @@
    "summary": "Test your anime knowledge with our latest puzzle collection!",
    "title_ar": "أخبار Crunchyroll: الألغاز المجلد 86: طلب ابتزاز وأجراس فضية"
   },
-  "engadget.com/2339685/phone-photos-reveal-location-through-metadata": {
-   "at": "2026-12-19T18:30:45.763278+00:00",
-   "title": "How your phone's photos reveal your location through metadata",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Your coordinates are embedded into your photos, but you can wipe them clean.",
-   "title_ar": "كيف تكشف صور هاتفك عن موقعك من خلال البيانات الوصفية"
-  },
   "engadget.com/2342217/one-component-follow-you-from-one-pc-to-next": {
    "at": "2026-12-23T01:30:49.185937+00:00",
    "title": "This is one component that can follow you from one PC build to the next",
@@ -6655,6 +6644,17 @@
    "sources": 1,
    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
    "title_ar": "تطبيق المهام الشهير Things يعمل الآن مع ChatGPT و Claude"
+  },
+  "techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": {
+   "at": "2026-12-26T18:30:57.404755+00:00",
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "score": 0,
+   "sources": 1,
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "title_ar": ""
   },
   "technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border": {
    "at": "2026-12-23T17:45:36.593737+00:00",
