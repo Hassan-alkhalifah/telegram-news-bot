@@ -2520,6 +2520,17 @@
    "summary": "Volume 1 ships in November 2027",
    "title_ar": ""
   },
+  "animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238": {
+   "at": "2026-12-26T14:30:42.450950+00:00",
+   "title": "A Tale of the Secret Saint Anime Gets 2nd Season",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
+   "score": 0,
+   "sources": 1,
+   "summary": "Event also announced for July 11",
+   "title_ar": ""
+  },
   "animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237": {
    "at": "2026-12-26T14:15:37.274246+00:00",
    "title": "Cosmic Princess Kaguya! Film's Spinoff Manga Gets Anime",
@@ -7514,6 +7525,17 @@
    "summary": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
    "title_ar": "نظام Windows 11 يحصل على سجل تشغيل وإيقاف مفصل مستوحى من Linux عبر تعديل جديد من NTDEV — الأداة تستبدل شعار البدء بتشخيصات فورية أعمق من تلك الموجودة في Windows الأساسي"
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops": {
+   "at": "2026-12-26T14:30:42.450950+00:00",
+   "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+   "score": 1,
+   "sources": 1,
+   "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
+   "title_ar": "شركة ناشئة في مجال الذكاء الاصطناعي تضغط نموذج استدلال بحجم 26.4 مليار معامل في ملف بحجم 4.8 جيجابايت لأجهزة MacBook Air بدون مروحة ومعالجات Nvidia الرسومية بسعة 8 جيجابايت - Neutrino-2 يبلغ 102 رمز في الثانية، لكن المختبرين الأوائل يبلغون عن حلقات لا نهائية"
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter": {
    "at": "2026-12-20T13:00:52.100796+00:00",
    "title": "AMD runs DeepSeek’s 763-billion-parameter V4.1 Flash AI model on a single 192GB Ryzen chip",
@@ -7959,7 +7981,7 @@
   "AI": "2026-12-26T13:45:34.630444+00:00",
   "Anime": "2026-12-26T14:15:37.274246+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-26T14:00:52.229428+00:00"
+  "Tech": "2026-12-26T14:30:42.450950+00:00"
  },
  "digest_day": "2026-12-25",
  "weekly_day": "2026-12-25"
