@@ -6788,17 +6788,6 @@
    "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook.",
    "title_ar": ""
   },
-  "the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory": {
-   "at": "2026-12-19T10:00:47.104129+00:00",
-   "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card.",
-   "title_ar": "نموذج Muse Glimmer 1.5 من Meta يعمل محلياً على بطاقة رسومية واحدة بذاكرة 24 جيجابايت"
-  },
   "the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense": {
    "at": "2026-12-20T16:45:33.675351+00:00",
    "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
@@ -6930,6 +6919,17 @@
    "sources": 1,
    "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform.",
    "title_ar": "شانغهاي تطلق إعانات شهرية تلقائية لرموز الذكاء الاصطناعي تصل إلى 5000 يوان للشركات الصغيرة"
+  },
+  "the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less": {
+   "at": "2026-12-26T10:00:54.973433+00:00",
+   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use.",
+   "title_ar": "تنسينت تزعم أن نموذج Hy4.1 Flash يقارب أداء Deepseek في مهام العمل المكتبية بتكلفة أقل بكثير"
   },
   "the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help": {
    "at": "2026-12-22T19:15:35.815943+00:00",
@@ -7901,7 +7901,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-26T09:45:37.045105+00:00",
+  "AI": "2026-12-26T10:00:54.973433+00:00",
   "Anime": "2026-12-26T08:45:37.039436+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
   "Tech": "2026-12-26T03:15:38.711424+00:00"
