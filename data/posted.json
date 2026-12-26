@@ -3565,17 +3565,6 @@
    "summary": "Finding what you're looking for on Google doesn't have to be a pain.",
    "title_ar": "طرق يمكنك من خلالها تحسين نتائج بحث Google"
   },
-  "engadget.com/2351392/tesla-restricts-supercharger-access-drivers-who-skip-virual-queue": {
-   "at": "2026-12-19T15:45:34.002919+00:00",
-   "title": "Tesla may restrict Supercharger access for drivers who skip the virtual queue",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2351392/tesla-restricts-supercharger-access-drivers-who-skip-virual-queue/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Tesla is warning drivers that their access to busy Supercharger sites could be cut off if they repeatedly jump queues.",
-   "title_ar": "شركة Tesla قد تقيد الوصول إلى محطات Supercharger للسائقين الذين يتخطون قائمة الانتظار الافتراضية"
-  },
   "engadget.com/2351398/google-released-gemini-decision-2-whats-new-better": {
    "at": "2026-12-19T16:45:35.676913+00:00",
    "title": "Google released Gemini Decision 2 — here's what's new and better than before",
@@ -5809,6 +5798,17 @@
    "summary": "The 13th and final episode of Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu (A Tale of the Secret Saint) ended with an announcement on Saturday that a second season is in production.",
    "title_ar": ""
   },
+  "myanimelist.net/news/75097560?_location=rss": {
+   "at": "2026-12-26T15:45:35.568910+00:00",
+   "title": "'Black Clover' Final Season in Production",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75097560?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "The 12th and final episode of Black Clover 2nd Season ended with an announcement on Saturday that a final season is in production.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit": {
    "at": "2026-12-22T02:01:12.500270+00:00",
    "title": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
@@ -7426,6 +7426,17 @@
    "summary": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
    "title_ar": "معدل متمرد يفك قفل بطاقة NVIDIA A30X لمضاعفة عدد أنوية وحدة المعالجة الرسومية باستخدام جهاز Raspberry Pi بقيمة 5 دولارات — بطاقة GA100 المعدلة تقفز من 56 إلى 112 وحدة بث متعدد، متجاوزة أداء بطاقة A100 القياسية"
   },
+  "tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price": {
+   "at": "2026-12-26T15:45:35.568910+00:00",
+   "title": "Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off– upgrade your monitor to the premium G80SH OLED for only $679, an all-time low price",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung's 32-inch Odyssey OLED G8 4K 240Hz gaming monitor is $420 off at W00t!",
+   "title_ar": "شاشة الألعاب Odyssey G8 مقاس 32 بوصة بدقة 4K ومعدل 240 هرتز وتقنية QD-OLED من Samsung تتوفر بتخفيض هائل بنسبة 38% (420 دولاراً)، قم ترقية شاشتك إلى طراز G80SH OLED الفاخر مقابل 679 دولاراً فقط، وهو أدنى سعر على الإطلاق"
+  },
   "tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders": {
    "at": "2026-12-24T16:45:32.271716+00:00",
    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for SLC drives to Windows Insiders",
@@ -7981,7 +7992,7 @@
   "AI": "2026-12-26T13:45:34.630444+00:00",
   "Anime": "2026-12-26T15:01:01.670520+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-26T15:30:45.770088+00:00"
+  "Tech": "2026-12-26T15:45:35.568910+00:00"
  },
  "digest_day": "2026-12-25",
  "weekly_day": "2026-12-25"
