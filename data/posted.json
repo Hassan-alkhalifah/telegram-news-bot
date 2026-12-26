@@ -3422,17 +3422,6 @@
    "summary": "Got an old Apple Watch in a drawer?",
    "title_ar": "كيف يمكنك منح ساعتك القديمة Apple Watch غرضاً جديداً في منزلك"
   },
-  "engadget.com/2345251/amazon-echo-dont-get-rid-of-do-this-instead": {
-   "at": "2026-12-19T17:30:43.078939+00:00",
-   "title": "Don't get rid of your old Amazon Echo, do this instead",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2345251/amazon-echo-dont-get-rid-of-do-this-instead/",
-   "score": 1,
-   "sources": 1,
-   "summary": "An older speaker can still be useful, even if it isn't getting the latest feature updates.",
-   "title_ar": "لا تتخلص من جهاز Amazon Echo القديم الخاص بك، وافعل هذا بدلاً من ذلك"
-  },
   "engadget.com/2345256/why-windows-updates-take-so-long-make-next-faster": {
    "at": "2026-12-20T23:15:34.772990+00:00",
    "title": "Why Windows updates take so long (and how to make the next one faster)",
@@ -4554,6 +4543,17 @@
    "sources": 1,
    "summary": "The unannounced Samsung Galaxy A38 had popped up on Geekbench last month with 6GB RAM.",
    "title_ar": "ظهور Samsung Galaxy A38 على منصة Geekbench بذاكرة وصول عشوائي أكبر من السابق"
+  },
+  "gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php": {
+   "at": "2026-12-26T17:30:46.224785+00:00",
+   "title": "Samsung Galaxy A58 bags one more certification",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung unveiled the Galaxy A57 in March, and we expect the brand to announce the Galaxy A58 around the same time next year.",
+   "title_ar": "Samsung Galaxy A58 يحصل على شهادة جديدة"
   },
   "gsmarena.com/samsung_galaxy_s23_fe_android_17_one_ui_9_beta-news-76047.php": {
    "at": "2026-12-24T08:30:56.503671+00:00",
@@ -7992,7 +7992,7 @@
   "AI": "2026-12-26T13:45:34.630444+00:00",
   "Anime": "2026-12-26T17:15:37.012868+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-26T17:00:53.346170+00:00"
+  "Tech": "2026-12-26T17:30:46.224785+00:00"
  },
  "digest_day": "2026-12-25",
  "weekly_day": "2026-12-25"
