@@ -1640,17 +1640,6 @@
    "summary": "SEKIRO: NO DEFEAT TV anime has revealed its main trailer, confirming a January 6, 2027 premiere date and the opening theme song “KIN-GYO” by KITAMI.",
    "title_ar": ""
   },
-  "animecorner.me/seven-sleeping-beauties-reveals-teaser-visual-and-trailer": {
-   "at": "2026-12-19T12:00:48.191211+00:00",
-   "title": "Seven Sleeping Beauties Reveals Teaser Visual and Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/seven-sleeping-beauties-reveals-teaser-visual-and-trailer/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Seven Sleeping Beauties anime revealed a teaser visual and trailer on Friday.",
-   "title_ar": ""
-  },
   "animecorner.me/smoking-behind-the-supermarket-firefly-wedding-creators-and-more-draw-special-illustrations-for-the-apothecary-diaries-movie": {
    "at": "2026-12-22T05:45:36.189887+00:00",
    "title": "Smoking Behind the Supermarket, Firefly Wedding Creators and More Draw Special Illustrations for The Apothecary Diaries Movie",
@@ -7404,6 +7393,17 @@
    "summary": "Bob Pony’s WINNT386 patches get Windows XP SP3 running on an emulated Intel 386, with setup taking 12 hours in 86Box.",
    "title_ar": "مُعدِّل يتمكن من تشغيل نظامي Windows XP و Longhorn على معالج Intel 386 محاكى بتردد 40 ميجاهرتز"
   },
+  "tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows": {
+   "at": "2026-12-26T12:00:59.497646+00:00",
+   "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
+   "score": 1,
+   "sources": 1,
+   "summary": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
+   "title_ar": "نظام Windows 11 يحصل على سجل تشغيل وإيقاف مفصل مستوحى من Linux عبر تعديل جديد من NTDEV — الأداة تستبدل شعار البدء بتشخيصات فورية أعمق من تلك الموجودة في Windows الأساسي"
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter": {
    "at": "2026-12-20T13:00:52.100796+00:00",
    "title": "AMD runs DeepSeek’s 763-billion-parameter V4.1 Flash AI model on a single 192GB Ryzen chip",
@@ -7734,17 +7734,6 @@
    "summary": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
    "title_ar": "أجهزة أندرويد محمولة جديدة كلياً تُشحن مع تآكل في مساحة التخزين بنسبة تصل إلى 60%، مما يشير إلى استخدام شرائح ذاكرة فلاش معاد تدويرها في أجهزة جديدة — أداة FlashScope ترصد شرائح Samsung UFS تعود لعامي 2021 و2022"
   },
-  "tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration": {
-   "at": "2026-12-19T12:00:48.191211+00:00",
-   "title": "Open-source tool brings multi-threaded PhysX effects to AMD and Intel gaming PCs",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
-   "score": 1,
-   "sources": 1,
-   "summary": "The new open-source tool, called UnhobbleX, unlocks multi-threaded CPU support for classic PhysX PC games.",
-   "title_ar": "أداة مفتوحة المصدر تجلب تأثيرات PhysX متعددة الخيوط لأجهزة ألعاب AMD و Intel"
-  },
   "tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen": {
    "at": "2026-12-23T20:15:38.879888+00:00",
    "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
@@ -7882,7 +7871,7 @@
   "AI": "2026-12-26T11:00:52.852435+00:00",
   "Anime": "2026-12-26T08:45:37.039436+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-26T10:45:41.990036+00:00"
+  "Tech": "2026-12-26T12:00:59.497646+00:00"
  },
  "digest_day": "2026-12-25",
  "weekly_day": "2026-12-25"
