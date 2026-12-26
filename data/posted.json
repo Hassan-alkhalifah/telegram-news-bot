@@ -1354,17 +1354,6 @@
    "summary": "Firefly Wedding Season 2 has been officially announced for 2027, with a teaser visual and video released right after the Season 1 finale.",
    "title_ar": ""
   },
-  "animecorner.me/good-day-to-you-how-about-a-game-anime-reveals-teaser-visual-trailer-main-cast": {
-   "at": "2026-12-19T09:45:36.769172+00:00",
-   "title": "Good Day to You, How About a Game? Anime Reveals Teaser Visual, Trailer, Main Cast",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/good-day-to-you-how-about-a-game-anime-reveals-teaser-visual-trailer-main-cast/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Good Day to You, How About a Game? anime revealed a teaser visual and…",
-   "title_ar": ""
-  },
   "animecorner.me/haikyu-movie-2-reveals-teaser-trailer-jun-4-2027-premiere-date": {
    "at": "2026-12-20T03:15:35.429491+00:00",
    "title": "Haikyu!! Movie 2 Reveals Teaser Trailer, June 4 2027 Premiere Date",
@@ -2551,17 +2540,6 @@
    "score": 0,
    "sources": 1,
    "summary": "You can also see Season 2 battle highlights in a new video",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/19/gokigenyo-ikkyoku-ikaga-anime-2027-release-date-teaser-trailer-visual-cast": {
-   "at": "2026-12-19T09:30:45.850807+00:00",
-   "title": "Gokigenyo, Ikkyoku Ikaga? Anime Reveals 2027 Broadcast, Teaser Trailer and Visual",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/19/gokigenyo-ikkyoku-ikaga-anime-2027-release-date-teaser-trailer-visual-cast",
-   "score": 0,
-   "sources": 1,
-   "summary": "The slice-of-life series' main cast was also revealed",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/19/shirobako-live-action-film-cast-nogizaka46-premiere-date": {
@@ -5479,17 +5457,6 @@
    "summary": "Ryu Ga Gotoku studio head Masayoshi Yokoyama says his dismissal of female fans was 'unintentional'",
    "title_ar": "رئيس سلسلة Yakuza يأسف لكيفية تفسير تعليقاته الأخيرة حول اللاعبات، ويقول إن الاستوديو سيستمر في صنع ألعاب \"نأمل أن تلقى صدى لدى الرجال البالغين\""
   },
-  "myanimelist.net/news/75069736?_location=rss": {
-   "at": "2026-12-19T09:30:45.850807+00:00",
-   "title": "'Gokigen You, Ikkyoku Ikaga?' Reveals Main Cast Pair, Staff, Teaser Promo, 2027 Debut",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75069736?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "The official website for the television anime adaptation of Tsukasa Unohana's Gokigen You Ikkyoku Ikaga (Good Day to You, How About a Game?) revealed the main cast pair, additional staff, a teaser…",
-   "title_ar": ""
-  },
   "myanimelist.net/news/75072027?_location=rss": {
    "at": "2026-12-20T03:30:37.475179+00:00",
    "title": "Manga 'Katekyou Hitman Reborn!' Gets New Anime Project",
@@ -6688,6 +6655,17 @@
    "sources": 1,
    "summary": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps.",
    "title_ar": "Boris Cherny، مبتكر Claude Code، يقول إن \"تفرد البرمجيات\" قد وصل"
+  },
+  "the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data": {
+   "at": "2026-12-26T09:45:37.045105+00:00",
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules.",
+   "title_ar": "Claude Opus 5.6 يبالغ في الالتزام بالقواعد ويحذف بيانات بحثية بصمت"
   },
   "the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately": {
    "at": "2026-12-25T14:45:55.087261+00:00",
@@ -7923,7 +7901,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-25T19:45:34.722013+00:00",
+  "AI": "2026-12-26T09:45:37.045105+00:00",
   "Anime": "2026-12-26T08:45:37.039436+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
   "Tech": "2026-12-26T03:15:38.711424+00:00"
