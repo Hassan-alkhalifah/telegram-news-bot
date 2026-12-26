@@ -6656,17 +6656,6 @@
    "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training.",
    "title_ar": "FlashCUA هو بديل سريع ومفتوح المصدر لأداة Skydive من OpenAI لاستخدام الحواسيب"
   },
-  "the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race": {
-   "at": "2026-12-19T12:45:34.786380+00:00",
-   "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure.",
-   "title_ar": "باحثون سابقون يتهمون OpenAI و Anthropic بثني معايير الأمان لمجاراة سباق الذكاء الاصطناعي"
-  },
   "the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense": {
    "at": "2026-12-24T12:00:55.227427+00:00",
    "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
@@ -7249,6 +7238,17 @@
    "sources": 1,
    "summary": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
    "title_ar": "تقارير تفيد بأن تطبيق Nvidia App يعيد كتابة ملف واحد بحجم 5.3 ميجابايت حوالي 30 ألف مرة بعد التقاط لقطة شاشة واحدة - ويندوز سجل ما يقرب من 7 تيرابايت من عمليات كتابة الطبقة التداخلية في سبعة أسابيع."
+  },
+  "tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project": {
+   "at": "2026-12-26T12:45:49.937808+00:00",
+   "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+   "score": 1,
+   "sources": 1,
+   "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
+   "title_ar": "مهندس في Nvidia يرفض برنامج تشغيل مجاني لمشاركة وحدة معالجة الرسومات GeForce لنواة Linux، ويصف بريد مطوره بأنه سلطة كلمات ناتجة عن نموذج لغوي كبير غير معقول - ومطور Open-IOV يدعي وجود تضارب مصالح ويُطلب منه التوقف عن مضايقة هذا المشروع."
   },
   "tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker": {
    "at": "2026-12-25T12:15:35.909764+00:00",
@@ -7860,7 +7860,7 @@
   "AI": "2026-12-26T11:00:52.852435+00:00",
   "Anime": "2026-12-26T12:31:03.222524+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-26T12:00:59.497646+00:00"
+  "Tech": "2026-12-26T12:45:49.937808+00:00"
  },
  "digest_day": "2026-12-25",
  "weekly_day": "2026-12-25"
