@@ -3356,17 +3356,6 @@
    "summary": "Some Samsung Galaxy phone owners are having issues with Android Auto.",
    "title_ar": "تم إصلاح مشكلة في واجهة Samsung One UI 9 كانت تؤدي إلى تعطل Android Auto"
   },
-  "engadget.com/2345205/why-ios-27-take-up-so-much-storage-how-clear-space": {
-   "at": "2026-12-19T14:45:11.966297+00:00",
-   "title": "Why does iOS 27 take up so much storage? (And how to clear space)",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2345205/why-ios-27-take-up-so-much-storage-how-clear-space/",
-   "score": 1,
-   "sources": 1,
-   "summary": "iOS 27 introduced a bunch of welcome improvements and great new features, but takes up a chunk of extra storage in return.",
-   "title_ar": "لماذا يستهلك نظام iOS 27 مساحة كبيرة من التخزين؟ (وكيفية توفير المساحة)"
-  },
   "engadget.com/2345214/apple-unsold-products": {
    "at": "2026-12-21T01:15:39.888210+00:00",
    "title": "This website sells Apple products you can't buy from Apple itself",
@@ -6622,17 +6611,6 @@
    "sources": 1,
    "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat.",
    "title_ar": ""
-  },
-  "the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level": {
-   "at": "2026-12-19T14:30:57.338582+00:00",
-   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code.",
-   "title_ar": "أنتروبيك تطور Rattle، وهي لغة مستوحاة من Rust تتحقق رسمياً من الشيفرة البرمجية وصولاً إلى مستوى آلة الحاسب"
   },
   "the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company": {
    "at": "2026-12-22T15:00:53.725441+00:00",
