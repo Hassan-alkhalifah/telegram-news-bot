@@ -6799,6 +6799,17 @@
    "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists.",
    "title_ar": "الرئيس التنفيذي لشركة Microsoft ساتيا ناديلا يحذر من أن الذكاء الاصطناعي يخدم مخترقي الأنظمة ويحث المختبرات على إعطاء الأولوية للدفاع"
   },
+  "the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update": {
+   "at": "2026-12-26T10:15:33.949016+00:00",
+   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+   "score": 1,
+   "sources": 1,
+   "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index.",
+   "title_ar": "Mistral 5 Nano يتقدم بـ 11 نقطة في اختبار وكيل البرمجة بعد تحديث Vibe"
+  },
   "the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai": {
    "at": "2026-12-20T16:15:38.781296+00:00",
    "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
@@ -7901,7 +7912,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-26T10:00:54.973433+00:00",
+  "AI": "2026-12-26T10:15:33.949016+00:00",
   "Anime": "2026-12-26T08:45:37.039436+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
   "Tech": "2026-12-26T03:15:38.711424+00:00"
