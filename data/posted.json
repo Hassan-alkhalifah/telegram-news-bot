@@ -331,17 +331,6 @@
    "summary": "Welcome to Indie App Spotlight .",
    "title_ar": "تسليط الضوء على التطبيقات المستقلة: تطبيق Health Stats يمنحك ملخصاً نهاية العام لبيانات Apple Health"
   },
-  "9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code": {
-   "at": "2026-12-19T18:00:48.496186+00:00",
-   "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Perplexity launched its own AI coding agent this week.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline": {
    "at": "2026-12-20T21:45:36.769827+00:00",
    "title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
@@ -3630,6 +3619,17 @@
    "sources": 1,
    "summary": "Skipping the slow parts of your PC is the goal this time.",
    "title_ar": "أبرز التحديثات المفيدة في تصحيح ديسمبر لنظام Windows 11"
+  },
+  "engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working": {
+   "at": "2026-12-26T18:00:51.928489+00:00",
+   "title": "The simple reason your iPhone's Notification swipe isn't working",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working/",
+   "score": 1,
+   "sources": 1,
+   "summary": "With iOS 27, the way to access the notification center has changed -- but only for some phones.",
+   "title_ar": "السبب البسيط وراء عدم عمل ميزة التمرير للإشعارات في هاتف iPhone الخاص بك"
   },
   "engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models": {
    "at": "2026-12-21T17:45:36.303745+00:00",
@@ -8003,8 +8003,8 @@
   "AI": "2026-12-26T13:45:34.630444+00:00",
   "Anime": "2026-12-26T17:15:37.012868+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-26T17:45:38.870850+00:00"
+  "Tech": "2026-12-26T18:00:51.928489+00:00"
  },
- "digest_day": "2026-12-25",
+ "digest_day": "2026-12-26",
  "weekly_day": "2026-12-25"
 }
