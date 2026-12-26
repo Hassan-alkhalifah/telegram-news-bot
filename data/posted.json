@@ -7228,6 +7228,17 @@
    "summary": "Apple's M5-powered MacBook Air lineup gets a Christmas discount, with the base 13-inch model dropping to $999 and the larger 15-inch version starting at $1,199.",
    "title_ar": "احصل على جهاز MacBook Air المزود بمعالج M5 بتخفيض قدره 300 دولار - متجر Best Buy يقدم خصومات على جميع طرازات مقاس 13 بوصة و15 بوصة بمناسبة عيد الميلاد"
   },
+  "tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message": {
+   "at": "2026-12-26T10:45:41.990036+00:00",
+   "title": "Battery-free holiday card lights up 21 Charlieplexed LEDs using only your phone's NFC — complete with a hidden Android easter egg and custom web message",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/maker-stem/battery-free-holiday-card-lights-up-21-charlieplexed-leds-using-only-your-phones-nfc-complete-with-a-hidden-android-easter-egg-and-custom-web-message",
+   "score": 1,
+   "sources": 1,
+   "summary": "Holiday card with 21 LED blinkenlights powers up with only NFC scanning — complete with customized digital message",
+   "title_ar": "بطاقة تهنئة للعطلات بدون بطارية تضيء 21 مؤشراً ضوئياً بتقنية Charlieplexing باستخدام تقنية NFC لهاتفك فقط - مع ميزة خفية لنظام Android ورسالة ويب مخصصة"
+  },
   "tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations": {
    "at": "2026-12-24T14:00:53.415810+00:00",
    "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations — pending AI-assisted GCC patches fix four missed optimizations",
@@ -7904,7 +7915,7 @@
   "AI": "2026-12-26T10:15:33.949016+00:00",
   "Anime": "2026-12-26T08:45:37.039436+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
-  "Tech": "2026-12-26T03:15:38.711424+00:00"
+  "Tech": "2026-12-26T10:45:41.990036+00:00"
  },
  "digest_day": "2026-12-25",
  "weekly_day": "2026-12-25"
