@@ -320,17 +320,6 @@
    "summary": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone.",
    "title_ar": "Apple تقول إن فريق Siri الخاص بها يبني \"الجيل القادم من الوكلاء\""
   },
-  "9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps": {
-   "at": "2026-12-19T17:15:32.251054+00:00",
-   "title": "Grok Build can now run Xcode on a virtual Mac",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Grok Build now gives its AI coding agents their own virtual Macs to build and test iPhone apps.",
-   "title_ar": "Grok Build أصبح بإمكانه تشغيل Xcode على جهاز Mac افتراضي"
-  },
   "9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data": {
    "at": "2026-12-19T20:31:03.979758+00:00",
    "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
@@ -5820,6 +5809,17 @@
    "summary": "The 12th and final episode of Black Clover 2nd Season ended with an announcement on Saturday that a final season is in production.",
    "title_ar": ""
   },
+  "myanimelist.net/news/75097842?_location=rss": {
+   "at": "2026-12-26T17:15:37.012868+00:00",
+   "title": "Horror Manga Creator Hideshi Hino Dies at 80",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://myanimelist.net/news/75097842?_location=rss",
+   "score": 1,
+   "sources": 1,
+   "summary": "Hideshi Hino, the manga creator known for Zouroku no Kibyou and Jigokuhen, died on December 21.",
+   "title_ar": "وفاة مبتكر مانغا الرعب Hideshi Hino عن عمر يناهز 80 عاماً"
+  },
   "nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit": {
    "at": "2026-12-22T02:01:12.500270+00:00",
    "title": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
@@ -7990,7 +7990,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-26T13:45:34.630444+00:00",
-  "Anime": "2026-12-26T15:01:01.670520+00:00",
+  "Anime": "2026-12-26T17:15:37.012868+00:00",
   "Games": "2026-12-24T09:45:32.817904+00:00",
   "Tech": "2026-12-26T17:00:53.346170+00:00"
  },
