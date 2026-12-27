@@ -2542,17 +2542,6 @@
    "summary": "JUJUTSU KAISEN Season 4 in October, DAN DA DAN film, and way more!",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/20/love-live-hasunosora-jyogakuin-school-idol-club-anime-story-teaser": {
-   "at": "2026-12-20T13:45:38.320511+00:00",
-   "title": "Love Live! Hasunosora Jyogakuin School Idol Club Anime Shares Story Teaser",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/20/love-live-hasunosora-jyogakuin-school-idol-club-anime-story-teaser",
-   "score": 0,
-   "sources": 1,
-   "summary": "The TV anime premieres January 10",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/20/tank-chair-season-2-anime-announced-for-2027": {
    "at": "2026-12-20T15:15:35.628306+00:00",
    "title": "Tank Chair Season 2 Anime Announced for 2027",
@@ -3443,6 +3432,17 @@
    "sources": 1,
    "summary": "You don't have to cede your focus to the apps vying for your attention.",
    "title_ar": "ميزة مخفية في نظام Android للوقت الذي تشعر فيه بضغط الإشعارات"
+  },
+  "engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy": {
+   "at": "2026-12-27T14:01:04.622460+00:00",
+   "title": "Android XR is more than just headsets and glasses",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google's Android XR comeback covers three very different devices.",
+   "title_ar": "Android XR ليس مجرد سماعات رأس ونظارات"
   },
   "engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training": {
    "at": "2026-12-21T21:45:36.957896+00:00",
@@ -6007,17 +6007,6 @@
    "summary": "Henriksen was 86.",
    "title_ar": ""
   },
-  "pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed": {
-   "at": "2026-12-20T13:45:38.320511+00:00",
-   "title": "Free PS5 Open World Ananta's Microtransactions Revealed",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
-   "score": 2,
-   "sources": 1,
-   "summary": "Cosmix invasion.",
-   "title_ar": "الكشف عن المعاملات الدقيقة ل لعبة العالم المفتوح المجانية PS5 Ananta"
-  },
   "pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video": {
    "at": "2026-12-24T00:00:54.736949+00:00",
    "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
@@ -6622,17 +6611,6 @@
    "sources": 1,
    "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures.",
    "title_ar": "علماء رياضيات يدعون إلى مقاطعة باحث في Anthropic بسبب ملايين أُنفقت على إثباتات تاريخية مزعومة وصفوها بأنها Leanslop"
-  },
-  "the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads": {
-   "at": "2026-12-20T13:45:38.320511+00:00",
-   "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook.",
-   "title_ar": ""
   },
   "the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense": {
    "at": "2026-12-20T16:45:33.675351+00:00",
@@ -7750,7 +7728,7 @@
   "AI": "2026-12-27T11:00:56.311653+00:00",
   "Anime": "2026-12-27T09:45:39.024229+00:00",
   "Games": "2026-12-27T13:30:44.011258+00:00",
-  "Tech": "2026-12-27T13:45:35.487695+00:00"
+  "Tech": "2026-12-27T14:01:04.622460+00:00"
  },
  "digest_day": "2026-12-26",
  "weekly_day": "2026-12-25"
