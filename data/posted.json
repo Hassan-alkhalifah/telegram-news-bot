@@ -6711,6 +6711,17 @@
    "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada.",
    "title_ar": "OpenAI تقيد نموذج أبحاث GPT-Ada الجديد الخاص بها ليقتصر على شركدات محددة ضمن برنامج Voyager"
   },
+  "the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem": {
+   "at": "2026-12-27T11:00:56.311653+00:00",
+   "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days.",
+   "title_ar": "OpenAI تقول إن ذكاءها الاصطناعي حلّ الآن النسخة الأقوى من إحدى مسائل جائزة الألفية"
+  },
   "the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about": {
    "at": "2026-12-20T14:15:36.101949+00:00",
    "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
@@ -7725,7 +7736,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-26T19:15:33.820102+00:00",
+  "AI": "2026-12-27T11:00:56.311653+00:00",
   "Anime": "2026-12-27T09:45:39.024229+00:00",
   "Games": "2026-12-26T18:45:35.268859+00:00",
   "Tech": "2026-12-27T05:45:37.288770+00:00"
