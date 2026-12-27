@@ -7580,6 +7580,17 @@
    "summary": "China remains one of the key markets for wafer fabrication equipment despite tightening export controls.",
    "title_ar": "واردات الصين من معدات تصنيع الرقاقات تسجل رقماً قياسياً بلغ 31.5 مليار دولار، والموردون الأمريكيون يتجهون نحو جنوب شرق آسيا بينما يحد شح إمدادات ASML من شراء أجهزة الطباعة الحجرية"
   },
+  "tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas": {
+   "at": "2026-12-27T12:45:38.654955+00:00",
+   "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+   "score": 1,
+   "sources": 1,
+   "summary": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.",
+   "title_ar": "نموذج الذكاء الاصطناعي الصيني MiniMax يصمم معالج تسريع ذكاء اصطناعي بدقة 55 نانومتر باستخدام برمجيات رقاقات صينية الصنع - ويدعي أنه يحقق كفاءة في استهلاك الطاقة تصل إلى 7.86 أضعاف كفاءة بطاقة Nvidia RTX PRO 6000، رغم أنه لم يُختبر إلا على وحدات FPGA"
+  },
   "tomshardware.com/tech-industry/semiconductors/samsungs-semiconductor-employees-get-a-100-percent-bonus-on-base-salary-for-h2-2026-alongside-usd340-000-payouts-previous-bonus-payouts-reduced-productivity-in-other-samsung-electronics-divisions": {
    "at": "2026-12-23T14:15:34.926245+00:00",
    "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts — previous bonus payouts reduced productivity in other Samsung Electronics divisions",
@@ -7750,7 +7761,7 @@
   "AI": "2026-12-27T11:00:56.311653+00:00",
   "Anime": "2026-12-27T09:45:39.024229+00:00",
   "Games": "2026-12-26T18:45:35.268859+00:00",
-  "Tech": "2026-12-27T12:30:47.567679+00:00"
+  "Tech": "2026-12-27T12:45:38.654955+00:00"
  },
  "digest_day": "2026-12-26",
  "weekly_day": "2026-12-25"
