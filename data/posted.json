@@ -3213,17 +3213,6 @@
    "summary": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases.",
    "title_ar": "نظام iOS من Apple لن يقوم بالتصحيح التلقائي لبعض الكلمات والعبارات نيابة عنك - إليك السبب"
   },
-  "engadget.com/2345390/set-up-automatic-apple-tv-software-updates": {
-   "at": "2026-12-20T14:01:04.828658+00:00",
-   "title": "You can easily set your Apple TV to automatically update",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2345390/set-up-automatic-apple-tv-software-updates/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple's streaming box gets a new version of tvOS every year with some smaller patches in between.",
-   "title_ar": "يمكنك بسهولة ضبط جهاز Apple TV الخاص بك ليتم تحديثه تلقائياً"
-  },
   "engadget.com/2345412/what-little-satellite-icon-means-iphone": {
    "at": "2026-12-20T15:30:44.397741+00:00",
    "title": "What the little satellite icon means on your iPhone",
@@ -6700,17 +6689,6 @@
    "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days.",
    "title_ar": "OpenAI تقول إن ذكاءها الاصطناعي حلّ الآن النسخة الأقوى من إحدى مسائل جائزة الألفية"
   },
-  "the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about": {
-   "at": "2026-12-20T14:15:36.101949+00:00",
-   "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-   "score": 1,
-   "sources": 1,
-   "summary": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data.",
-   "title_ar": "OpenAI توضح إمكانات التحسين الذاتي للذكاء الاصطناعي التي حذرت منها Anthropic"
-  },
   "the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding": {
    "at": "2026-12-21T13:30:47.424336+00:00",
    "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
@@ -7382,6 +7360,17 @@
    "summary": "Meta, the company behind Facebook, is looking at more AI-induced headaches, as it is now being accused of \"seeding\" a piracy repository, Anna's Archive.",
    "title_ar": "دعوى قضائية تزعم أن Meta نشرت 82 تيرابايت من الكتب القرصنة عبر Anna's Archive في أكبر عملية قرصنة معروفة — والدعوى تدعي أن 2000 خادم على AWS شغلت ملفات تورنت لمدة 21 شهراً"
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers": {
+   "at": "2026-12-27T14:15:52.435720+00:00",
+   "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+   "score": 1,
+   "sources": 1,
+   "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+   "title_ar": "تخطط Nvidia لتصبح شركة نماذج رائدة، وستقوم بتأجير عتاد الذكاء الاصطناعي ومراقبة الرقاقات لعقود - جنسن هوانغ يتطلع إلى إيرادات متكررة ضخمة بينما ينافس كبار العملاء"
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram": {
    "at": "2026-12-21T15:15:33.303359+00:00",
    "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD — claims 6 tokens per second with just 32GB of RAM",
@@ -7728,7 +7717,7 @@
   "AI": "2026-12-27T11:00:56.311653+00:00",
   "Anime": "2026-12-27T09:45:39.024229+00:00",
   "Games": "2026-12-27T13:30:44.011258+00:00",
-  "Tech": "2026-12-27T14:01:04.622460+00:00"
+  "Tech": "2026-12-27T14:15:52.435720+00:00"
  },
  "digest_day": "2026-12-26",
  "weekly_day": "2026-12-25"
