@@ -3147,17 +3147,6 @@
    "summary": "An Android Work Profile separates your work and personal data on one phone.",
    "title_ar": "معنى أيقونة الحقيبة على هاتفك الأندرويد"
   },
-  "engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed": {
-   "at": "2026-12-20T16:30:43.190779+00:00",
-   "title": "A Samsung One UI 9 issue that broke Android Auto has been fixed",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Some Samsung Galaxy phone owners are having issues with Android Auto.",
-   "title_ar": "تم إصلاح مشكلة في واجهة Samsung One UI 9 كانت تؤدي إلى تعطل Android Auto"
-  },
   "engadget.com/2345214/apple-unsold-products": {
    "at": "2026-12-21T01:15:39.888210+00:00",
    "title": "This website sells Apple products you can't buy from Apple itself",
@@ -6623,17 +6612,6 @@
    "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index.",
    "title_ar": "Mistral 5 Nano يتقدم بـ 11 نقطة في اختبار وكيل البرمجة بعد تحديث Vibe"
   },
-  "the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai": {
-   "at": "2026-12-20T16:15:38.781296+00:00",
-   "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire.",
-   "title_ar": "تقارير تفيد بأن المقرضين القلقين يغلقون الباب أمام القروض لمدة 5 سنوات لصالح OpenAI"
-  },
   "the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes": {
    "at": "2026-12-25T19:15:34.352064+00:00",
    "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
@@ -7426,6 +7404,17 @@
    "summary": "OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.",
    "title_ar": "برمجة \"الآلة الغريبة الديناميكية\" من OpenAI توضح كيف يمكن لـ GPT-6 Cyber إعادة صياغة وتعديل شفرات استغلال تلف الذاكرة مباشرة، مما يقلص الوقت اللازم للوصول إلى تنفيذ عن بُعد (RCE) بشكل أكبر."
   },
+  "tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it": {
+   "at": "2026-12-27T16:30:48.620481+00:00",
+   "title": "Popular torrent site EZTV hijacked with Windows malware — 498 of 500 tested listings affected, some antivirus tools fail to flag it",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+   "score": 1,
+   "sources": 1,
+   "summary": "Torrent site EZTV has been compromised, with magnet and .torrent links swapped for malicious .zip files carrying a Windows executable.",
+   "title_ar": "اختراق موقع التورنت الشهير EZTV ببرمجيات خبيثة لنظام Windows - تأثر 498 رابطاً من أصل 500 تم اختبارها، وبعض أدوات مكافحة الفيروسات تفشل في رصدها"
+  },
   "tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal": {
    "at": "2026-12-22T18:00:52.587648+00:00",
    "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal",
@@ -7717,7 +7706,7 @@
   "AI": "2026-12-27T15:15:38.273729+00:00",
   "Anime": "2026-12-27T09:45:39.024229+00:00",
   "Games": "2026-12-27T13:30:44.011258+00:00",
-  "Tech": "2026-12-27T15:30:48.369340+00:00"
+  "Tech": "2026-12-27T16:30:48.620481+00:00"
  },
  "digest_day": "2026-12-26",
  "weekly_day": "2026-12-25"
