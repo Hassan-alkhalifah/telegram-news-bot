@@ -5985,17 +5985,6 @@
    "summary": "\"I consider all of you fans\".",
    "title_ar": ""
   },
-  "techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls": {
-   "at": "2026-12-20T23:30:46.492961+00:00",
-   "title": "US Senate passes new chip export controls",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The House could take up the bill on Monday.",
-   "title_ar": ""
-  },
   "techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out": {
    "at": "2026-12-21T15:45:37.673479+00:00",
    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
@@ -6248,6 +6237,17 @@
    "sources": 1,
    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
    "title_ar": ""
+  },
+  "techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable": {
+   "at": "2026-12-27T23:31:00.850930+00:00",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "score": 2,
+   "sources": 2,
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "title_ar": "ترامب يحذر الجمهوريين من أن مشروع قانون تصدير الرقائق سيجعل الهجوم على تايوان حتمياً"
   },
   "technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border": {
    "at": "2026-12-23T17:45:36.593737+00:00",
@@ -7459,6 +7459,17 @@
    "summary": "Samsung Electronics will pay semiconductor workers performance bonuses up to 100% of their base salary for the second half of 2026.",
    "title_ar": "مملوكو قطاع أشباه المحولات في شركة Samsung يحصلون على مكافأة بنسبة 100% من الراتب الأساسي للنصف الثاني من عام 2026 إلى جانب مدفوعات بقيمة 340,000 دولار — مكافآت الأداء السابقة أدت إلى انخفاض الإنتاجية في أقسام أخرى بشركة Samsung Electronics"
   },
+  "tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress": {
+   "at": "2026-12-27T23:31:00.850930+00:00",
+   "title": "Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+   "score": 0,
+   "sources": 1,
+   "summary": "Trump believes that export restrictions on advanced processors not only stimulates China to gain semiconductor independence, but could spark World War III.",
+   "title_ar": ""
+  },
   "tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively": {
    "at": "2026-12-21T21:30:44.867310+00:00",
    "title": "PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans",
@@ -7626,7 +7637,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-27T15:15:38.273729+00:00",
+  "AI": "2026-12-27T23:31:00.850930+00:00",
   "Anime": "2026-12-27T18:30:45.474697+00:00",
   "Games": "2026-12-27T18:15:32.399825+00:00",
   "Tech": "2026-12-27T22:45:36.188376+00:00"
