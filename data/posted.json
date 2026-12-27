@@ -2531,17 +2531,6 @@
    "summary": "Check out the new The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life interview in collaboration with Newtype Magazine and Crunchyroll News!",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/20/jujutsu-kaisen-rumble-survivaton-game-panda-aoi": {
-   "at": "2026-12-20T13:15:33.989275+00:00",
-   "title": "JUJUTSU KAISEN RUMBLE: SURVIVATON Game Adds Panda and Aoi",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/latest/2026/12/20/jujutsu-kaisen-rumble-survivaton-game-panda-aoi",
-   "score": 1,
-   "sources": 1,
-   "summary": "Game from Vampire Survivors developer poncle launches in 2027",
-   "title_ar": "لعبة JUJUTSU KAISEN RUMBLE: SURVIVATON تضيف الشخصيتين Panda و Aoi"
-  },
   "crunchyroll.com/news/latest/2026/12/20/jump-festa-2027-anime-manga-news-recap": {
    "at": "2026-12-20T17:00:53.767492+00:00",
    "title": "Jump Festa 2027: All the Big News from the Event!",
@@ -4367,6 +4356,17 @@
    "sources": 1,
    "summary": "As promised, Xiaomi has unveiled its new Redmi Note 18 lineup in China, headlined by the Note 18 Pro Max, which packs a massive 10,080mAh battery, the largest ever fitted to a Redmi smartphone.",
    "title_ar": ""
+  },
+  "gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php": {
+   "at": "2026-12-27T13:15:37.512170+00:00",
+   "title": "Redmi Turbo 6 specs leak",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "We have heard a lot about the Redmi Turbo 6 Max over the past few months, including its screen details, design, and over 10,000 mAh battery.",
+   "title_ar": "تسريب مواصفات Redmi Turbo 6"
   },
   "gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php": {
    "at": "2026-12-22T13:45:36.260059+00:00",
@@ -7739,7 +7739,7 @@
   "AI": "2026-12-27T11:00:56.311653+00:00",
   "Anime": "2026-12-27T09:45:39.024229+00:00",
   "Games": "2026-12-26T18:45:35.268859+00:00",
-  "Tech": "2026-12-27T12:45:38.654955+00:00"
+  "Tech": "2026-12-27T13:15:37.512170+00:00"
  },
  "digest_day": "2026-12-26",
  "weekly_day": "2026-12-25"
