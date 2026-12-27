@@ -2542,17 +2542,6 @@
    "summary": "JUJUTSU KAISEN Season 4 in October, DAN DA DAN film, and way more!",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/20/tank-chair-season-2-anime-announced-for-2027": {
-   "at": "2026-12-20T15:15:35.628306+00:00",
-   "title": "Tank Chair Season 2 Anime Announced for 2027",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/20/tank-chair-season-2-anime-announced-for-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Visual and trailer arrive to preview the continuation",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/21/from-far-away-anime-second-cour-premiere-date": {
    "at": "2026-12-21T16:45:34.698500+00:00",
    "title": "From Far Away Anime's Second Cour to Start on January 3",
@@ -6414,6 +6403,17 @@
    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office.",
    "title_ar": "قد تكشف كاميرات المراقبة الفيدرالية الحقيقة حول حالات الوفاة على الحدود، لكن المحققين المحليين لا يروها."
   },
+  "the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont": {
+   "at": "2026-12-27T15:15:38.273729+00:00",
+   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+   "score": 1,
+   "sources": 1,
+   "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time.",
+   "title_ar": "نماذج الذكاء الاصطناعي ترى أن GPT-6.2 Astra مضحك للغاية، بينما البشر لا يرون ذلك"
+  },
   "the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct": {
    "at": "2026-12-22T14:30:43.788731+00:00",
    "title": "Amazon opens its product catalog to AI assistant Instinct",
@@ -7758,7 +7758,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-27T11:00:56.311653+00:00",
+  "AI": "2026-12-27T15:15:38.273729+00:00",
   "Anime": "2026-12-27T09:45:39.024229+00:00",
   "Games": "2026-12-27T13:30:44.011258+00:00",
   "Tech": "2026-12-27T14:45:34.012037+00:00"
