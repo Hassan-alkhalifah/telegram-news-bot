@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents": {
-   "at": "2026-12-20T21:30:45.636225+00:00",
-   "title": "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The latest release of Google Antigravity introduces custom UI themes, while free users now have access to Remote Agents. more…",
-   "title_ar": "Google Antigravity يتيح لك الآن إنشاء سمات واجهة مستخدم مخصصة مع حصول الفئة المجانية على Remote Agents"
-  },
   "9to5google.com/2026/12/20/samsung-android-xr-display-glasses-report": {
    "at": "2026-12-20T23:45:35.324238+00:00",
    "title": "Samsung reportedly aims to launch Android XR glasses with a display in October 2027",
@@ -3542,6 +3531,17 @@
    "sources": 1,
    "summary": "Safari is a solid browser, but alternatives offer better extension support, more AI features and other advantages.",
    "title_ar": "5 بدائل لمتصفح Safari لمن يرغبون في التخلي عن متصفح الويب الخاص بـ Apple"
+  },
+  "engadget.com/2354325/every-new-iphone-expected-in-2027": {
+   "at": "2026-12-27T21:30:46.928144+00:00",
+   "title": "Every new iPhone expected in 2027",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The iPhone is celebrating 20 years in 2027, and Apple has a lot planned for the big anniversary.",
+   "title_ar": "كل هواتف iPhone الجديدة المتوقعة في عام 2027"
   },
   "engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons": {
    "at": "2026-12-25T16:00:49.584763+00:00",
@@ -7695,7 +7695,7 @@
   "AI": "2026-12-27T15:15:38.273729+00:00",
   "Anime": "2026-12-27T18:30:45.474697+00:00",
   "Games": "2026-12-27T18:15:32.399825+00:00",
-  "Tech": "2026-12-27T21:15:47.469520+00:00"
+  "Tech": "2026-12-27T21:30:46.928144+00:00"
  },
  "digest_day": "2026-12-27",
  "weekly_day": "2026-12-25"
