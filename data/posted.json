@@ -331,6 +331,17 @@
    "summary": "For whatever reason, Android, as customizable as it is, has a ton of settings disabled by default.",
    "title_ar": "يجب عليك بنسبة 100% تغيير إعدادات أجهزة Android هذه حالياً [فيديو]"
   },
+  "9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores": {
+   "at": "2026-12-27T12:00:52.466161+00:00",
+   "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
+   "score": 1,
+   "sources": 1,
+   "summary": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on…",
+   "title_ar": "Walmart تضيف Google Pay في تطبيقاتها بعد طرح ميزة الدفع باللمس في المتاجر"
+  },
   "9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline": {
    "at": "2026-12-20T21:45:36.769827+00:00",
    "title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
@@ -6667,17 +6678,6 @@
    "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender.",
    "title_ar": "وكيل nano-code2video مفتوح المصدر من Nvidia يحول الشفرة البرمجية إلى مشاهد ثلاثية الأبعاد قابلة للتعديل"
   },
-  "the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics": {
-   "at": "2026-12-20T11:45:43.232885+00:00",
-   "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
-   "score": 1,
-   "sources": 1,
-   "summary": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years.",
-   "title_ar": "OpenAI تدعي أن نموذج الذكاء الاصطناعي الداخلي الخاص بها قد حل مشكلة كبرى أخرى لم تُحل في الرياضيات"
-  },
   "the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web": {
    "at": "2026-12-25T14:45:55.087261+00:00",
    "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
@@ -6797,17 +6797,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips.",
-   "title_ar": ""
-  },
-  "theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": {
-   "at": "2026-12-20T12:00:27.881414+00:00",
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "score": 0,
-   "sources": 1,
-   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
    "title_ar": ""
   },
   "theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
@@ -7750,7 +7739,7 @@
   "AI": "2026-12-27T11:00:56.311653+00:00",
   "Anime": "2026-12-27T09:45:39.024229+00:00",
   "Games": "2026-12-26T18:45:35.268859+00:00",
-  "Tech": "2026-12-27T11:15:40.509992+00:00"
+  "Tech": "2026-12-27T12:00:52.466161+00:00"
  },
  "digest_day": "2026-12-26",
  "weekly_day": "2026-12-25"
