@@ -7184,17 +7184,6 @@
    "summary": "Open-source driver dev Mike Lothian ran afoul of Synaptics' legal team when he sought help troubleshooting bugs in his code.",
    "title_ar": "مطور تعريف DisplayLink مفتوح المصدر يتحدى براءات اختراع شركة Synaptics بعد تهديد قانوني بقيمة 25,000 دولار أسبوعياً - ينفق أمواله الخاصة لتحدي براءتي اختراع لـ DisplayLink في مكتب الملكية الفكرية البريطاني"
   },
-  "tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1": {
-   "at": "2026-12-20T15:45:44.633334+00:00",
-   "title": "Intel-backed open-source AV2 encoder is now available for testing",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
-   "score": 1,
-   "sources": 1,
-   "summary": "SVT-AV2 released, potential adopters can now evaluate AV2 encoder for viability.",
-   "title_ar": "مشفّر AV2 مفتوح المصدر المدعوم من Intel متاح الآن للاختبار"
-  },
   "tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added": {
    "at": "2026-12-25T12:00:51.186181+00:00",
    "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to 8% faster with no new code added",
@@ -7326,17 +7315,6 @@
    "sources": 1,
    "summary": "An update to Epic Games' terms of service bans users from using its code or content as training data or prompt inputs for generative AI, despite its otherwise pro-AI stance.",
    "title_ar": ""
-  },
-  "tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results": {
-   "at": "2026-12-20T16:00:47.909821+00:00",
-   "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
-   "score": 1,
-   "sources": 1,
-   "summary": "Available today for all major browsers, Just the Links scrubs AI overviews from Google Search and Bing without breaking useful quality-of-life features or impacting the quality of search results.",
-   "title_ar": "منظمة EFF تحجب ملخصات Google Search الذكية باستخدام إضافة متصفح مفتوحة المصدر ومن صنع البشر"
   },
   "tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027": {
    "at": "2026-12-22T17:30:45.742709+00:00",
