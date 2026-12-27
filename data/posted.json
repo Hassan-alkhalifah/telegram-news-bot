@@ -5589,6 +5589,17 @@
    "summary": "The official website for the television anime adaptation of Akira Kazugai's Odoru Sennen Kazoku (Millennium Family) manga revealed additional staff and first promotional video on Sunday.",
    "title_ar": "أنمي Odoru Sennen Kazoku يكشف عن طاقم عمل إضافي، العرض الترويجي الأول، وموعد العرض في ربيع 2027"
   },
+  "myanimelist.net/news/75101386?_location=rss": {
+   "at": "2026-12-27T12:30:47.567679+00:00",
+   "title": "Additional Cast for 'Spirit Circle' Announced",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75101386?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "The official website for the television anime adaptation of Satoshi Mizukami's Spirit Circle manga announced additional cast on Sunday.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit": {
    "at": "2026-12-22T02:01:12.500270+00:00",
    "title": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
@@ -7272,6 +7283,17 @@
    "summary": "Bob Pony’s WINNT386 patches get Windows XP SP3 running on an emulated Intel 386, with setup taking 12 hours in 86Box.",
    "title_ar": "مُعدِّل يتمكن من تشغيل نظامي Windows XP و Longhorn على معالج Intel 386 محاكى بتردد 40 ميجاهرتز"
   },
+  "tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus": {
+   "at": "2026-12-27T12:30:47.567679+00:00",
+   "title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement — now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
+   "score": 1,
+   "sources": 1,
+   "summary": "WinPOPBit 1.1 patches Windows 11 to boot on AMD’s Athlon 64 and Intel’s Core 2 Duo by emulating CPU instructions they lack.",
+   "title_ar": "معدلو الألعاب يكسرون متطلبات المعالج \"غير القابلة للاختراق\" في نظام Windows 11 — والنظام الآن يعمل على معالجات Core 2 Duo و Athlon 64 و Pentium 4 ذات 64 بت"
+  },
   "tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows": {
    "at": "2026-12-26T12:00:59.497646+00:00",
    "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
@@ -7728,7 +7750,7 @@
   "AI": "2026-12-27T11:00:56.311653+00:00",
   "Anime": "2026-12-27T09:45:39.024229+00:00",
   "Games": "2026-12-26T18:45:35.268859+00:00",
-  "Tech": "2026-12-27T12:00:52.466161+00:00"
+  "Tech": "2026-12-27T12:30:47.567679+00:00"
  },
  "digest_day": "2026-12-26",
  "weekly_day": "2026-12-25"
