@@ -3224,17 +3224,6 @@
    "summary": "A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases.",
    "title_ar": "نظام iOS من Apple لن يقوم بالتصحيح التلقائي لبعض الكلمات والعبارات نيابة عنك - إليك السبب"
   },
-  "engadget.com/2345412/what-little-satellite-icon-means-iphone": {
-   "at": "2026-12-20T15:30:44.397741+00:00",
-   "title": "What the little satellite icon means on your iPhone",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple's off-grid tech works best outdoors, yet comes with catches.",
-   "title_ar": "ما تعنيه أيقونة القمر الصناعي الصغيرة على هاتف iPhone الخاص بك"
-  },
   "engadget.com/2345442/recent-gmail-features-every-android-user-should-know": {
    "at": "2026-12-20T17:15:32.797466+00:00",
    "title": "5 recent Gmail features every Android user should know",
@@ -5325,28 +5314,6 @@
    "summary": "Ryu Ga Gotoku studio head Masayoshi Yokoyama says his dismissal of female fans was 'unintentional'",
    "title_ar": "رئيس سلسلة Yakuza يأسف لكيفية تفسير تعليقاته الأخيرة حول اللاعبات، ويقول إن الاستوديو سيستمر في صنع ألعاب \"نأمل أن تلقى صدى لدى الرجال البالغين\""
   },
-  "myanimelist.net/news/75073450?_location=rss": {
-   "at": "2026-12-20T15:30:44.397741+00:00",
-   "title": "'Tank Chair' Gets Second Season in 2027",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75073450?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "The 12th and final episode of Tank Chair ended with an announcement on Sunday that a second season is in production.",
-   "title_ar": ""
-  },
-  "myanimelist.net/news/75073547?_location=rss": {
-   "at": "2026-12-20T15:30:44.397741+00:00",
-   "title": "'Black Torch' Creator Launches New Manga 'VATZ'",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://myanimelist.net/news/75073547?_location=rss",
-   "score": 1,
-   "sources": 1,
-   "summary": "Tsuyoshi Takaki, the creator of Black Torch, began serializing a new manga, titled VATZ, on a new platform, 6B, on Monday.",
-   "title_ar": "مبتكر Black Torch يطلق مانغا جديدة بعنوان VATZ"
-  },
   "myanimelist.net/news/75073792?_location=rss": {
    "at": "2026-12-20T17:13:28.596112+00:00",
    "title": "'One Piece Film: God Valley' Reveals Main Staff, Teaser Trailer for August 6 Opening",
@@ -7173,6 +7140,17 @@
    "summary": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
    "title_ar": "معدل متمرد يفك قفل بطاقة NVIDIA A30X لمضاعفة عدد أنوية وحدة المعالجة الرسومية باستخدام جهاز Raspberry Pi بقيمة 5 دولارات — بطاقة GA100 المعدلة تقفز من 56 إلى 112 وحدة بث متعدد، متجاوزة أداء بطاقة A100 القياسية"
   },
+  "tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead": {
+   "at": "2026-12-27T15:30:48.369340+00:00",
+   "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables — AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+   "score": 1,
+   "sources": 1,
+   "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
+   "title_ar": "لوحة أم لخوادم Asus تتخلى تماماً عن فتحات PCIe المدمجة لصالح الكابلات النحوية — وخادم AMD EPYC الذي يحمل اسم Venice يستخدم موصلات MCIO و MXIO لتوجيه 192 مساراً من نوع PCIe 6.0"
+  },
   "tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price": {
    "at": "2026-12-26T15:45:35.568910+00:00",
    "title": "Samsung’s 32-inch Odyssey G8 240Hz 4K QD-OLED gaming monitor is a ridiculous 38% ($420) off– upgrade your monitor to the premium G80SH OLED for only $679, an all-time low price",
@@ -7761,7 +7739,7 @@
   "AI": "2026-12-27T15:15:38.273729+00:00",
   "Anime": "2026-12-27T09:45:39.024229+00:00",
   "Games": "2026-12-27T13:30:44.011258+00:00",
-  "Tech": "2026-12-27T14:45:34.012037+00:00"
+  "Tech": "2026-12-27T15:30:48.369340+00:00"
  },
  "digest_day": "2026-12-26",
  "weekly_day": "2026-12-25"
