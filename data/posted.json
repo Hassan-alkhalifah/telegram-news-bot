@@ -3686,17 +3686,6 @@
    "summary": "Team Cherry has announced a second expansion coming to Hollow Knight: Silksong next year, just weeks after dropping the awesome and unsurprisingly beefy Sea of Sorrow DLC.",
    "title_ar": ""
   },
-  "eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien": {
-   "at": "2026-12-21T13:15:37.874307+00:00",
-   "title": "Lance Henriksen, the actor famed for Bishop in Aliens, and who starred in Mass Effect, has died",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/lance-henriksen-actor-dies-mass-effect-bishop-alien",
-   "score": 0,
-   "sources": 1,
-   "summary": "Lance Henriksen, the actor famed for playing Bishop in the Aliens film and Frank Black in Millennium, and who appeared in numerous video games, has died.",
-   "title_ar": ""
-  },
   "eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill": {
    "at": "2026-12-22T14:45:33.993899+00:00",
    "title": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
@@ -5171,17 +5160,6 @@
    "summary": "Ryu Ga Gotoku studio head Masayoshi Yokoyama says his dismissal of female fans was 'unintentional'",
    "title_ar": "رئيس سلسلة Yakuza يأسف لكيفية تفسير تعليقاته الأخيرة حول اللاعبات، ويقول إن الاستوديو سيستمر في صنع ألعاب \"نأمل أن تلقى صدى لدى الرجال البالغين\""
   },
-  "myanimelist.net/news/75076797?_location=rss": {
-   "at": "2026-12-21T13:30:47.424336+00:00",
-   "title": "New 'Magic Knight Rayearth' TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://myanimelist.net/news/75076797?_location=rss",
-   "score": 1,
-   "sources": 1,
-   "summary": "The official website for the new Magic Knight Rayearth (Mahou Kishi Rayearth) television anime revealed the supporting cast, theme songs, a key visual (pictured right), and the main promotional…",
-   "title_ar": "الإعلان عن طاقم الممثلين المساعدين والعرض الترويجي الرئيسي وأغاني الشارة للنصف الثاني لأنمي التلفزيون الجديد Magic Knight Rayearth"
-  },
   "myanimelist.net/news/75080522?_location=rss": {
    "at": "2026-12-22T10:30:47.187288+00:00",
    "title": "Webtoon 'Not Your Typical Reincarnation Story' Gets TV Anime",
@@ -6480,17 +6458,6 @@
    "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days.",
    "title_ar": "OpenAI تقول إن ذكاءها الاصطناعي حلّ الآن النسخة الأقوى من إحدى مسائل جائزة الألفية"
   },
-  "the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding": {
-   "at": "2026-12-21T13:30:47.424336+00:00",
-   "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\"…",
-   "title_ar": ""
-  },
   "the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development": {
    "at": "2026-12-21T18:00:54.060969+00:00",
    "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
@@ -6854,6 +6821,17 @@
    "summary": "Samsung stacks DRAM cells 16 tiers high and SK hynix drops the capacitor in two approaches to what comes after today’s memory.",
    "title_ar": "Samsung و SK hynix تَعرضان طريقين لتجاوز ذكريات DRAM الحالية"
   },
+  "tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply": {
+   "at": "2026-12-28T13:30:47.737942+00:00",
+   "title": "SK hynix starts HBM4E mass production months ahead of Samsung’s reported March target — 32GB stacks use eight DRAM dies instead of 12 as AI chipmakers chase supply",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply",
+   "score": 2,
+   "sources": 1,
+   "summary": "SK hynix has started mass production of its 8-high 32GB HBM4E memory for AI chips, ahead of Samsung’s reported March target.",
+   "title_ar": "شركة SK hynix تبدأ الإنتاج التجاري لشرائح HBM4E قبل أشهر من موعد سامسونج المستهدف المعلن في مارس - تكديس 32GB يتيح استخدام ثماني شرائح DRAM بدلاً من 12 بينما تسعى شركات رقائق الذكاء الاصطناعي وراء الإمدادات"
+  },
   "tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch": {
    "at": "2026-12-21T15:30:54.093689+00:00",
    "title": "AMD’s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs — a forum user found the looping bug in a test build days before launch",
@@ -7139,17 +7117,6 @@
    "sources": 1,
    "summary": "Intel hopes to sell at least two million Crescend Island AI accelerators to China, but export controls and import restrictions could complicate Intel's plans.",
    "title_ar": "تقرير: إنتل تحصد التزامات بحدود 22 مليار دولار لشرائح Crescent Island المخصصة للذكاء الاصطناعي من شركات السحاب الكبرى في الصين"
-  },
-  "tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months": {
-   "at": "2026-12-21T13:15:37.874307+00:00",
-   "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation — lawsuit claims 2,000 AWS servers ran torrents for 21 months",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-   "score": 2,
-   "sources": 1,
-   "summary": "Meta, the company behind Facebook, is looking at more AI-induced headaches, as it is now being accused of \"seeding\" a piracy repository, Anna's Archive.",
-   "title_ar": "دعوى قضائية تزعم أن Meta نشرت 82 تيرابايت من الكتب القرصنة عبر Anna's Archive في أكبر عملية قرصنة معروفة — والدعوى تدعي أن 2000 خادم على AWS شغلت ملفات تورنت لمدة 21 شهراً"
   },
   "tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers": {
    "at": "2026-12-27T14:15:52.435720+00:00",
@@ -7508,7 +7475,7 @@
   "AI": "2026-12-28T12:00:54.513231+00:00",
   "Anime": "2026-12-28T13:15:36.795904+00:00",
   "Games": "2026-12-28T13:00:54.051284+00:00",
-  "Tech": "2026-12-28T12:45:40.304462+00:00"
+  "Tech": "2026-12-28T13:30:47.737942+00:00"
  },
  "digest_day": "2026-12-27",
  "weekly_day": "2026-12-25"
