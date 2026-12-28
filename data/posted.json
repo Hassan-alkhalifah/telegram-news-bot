@@ -3279,17 +3279,6 @@
    "summary": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI.",
    "title_ar": "أبرز 5 ميزات جديدة رائعة في نظام iOS 27 والتي صدرت في عام 2026"
   },
-  "engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces": {
-   "at": "2026-12-21T23:15:35.802061+00:00",
-   "title": "Samsung unveils 2027 soundbar lineup ahead of CES",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Samsung's HW-Q1000J will adds \"ground-level effects\" like footsteps and impacts to the audio field.",
-   "title_ar": "Samsung تكشف عن تشكيلة مكبرات الصوت لعام 2027 قبيل معرض CES"
-  },
   "engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone": {
    "at": "2026-12-26T23:30:59.851971+00:00",
    "title": "The QR code iPhone and Android feature most people probably overlook",
@@ -3465,6 +3454,17 @@
    "sources": 1,
    "summary": "The company said this in a blog post that it quickly deleted.",
    "title_ar": ""
+  },
+  "engadget.com/2354281/amazon-ebooks-without-kindle": {
+   "at": "2026-12-28T23:15:57.219502+00:00",
+   "title": "You don't need a Kindle to read Amazon ebooks",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
+   "score": 1,
+   "sources": 1,
+   "summary": "A new Kindle ereader starts at $150, while a top model costs more than $600.",
+   "title_ar": "لا تحتاج إلى جهاز Kindle قراءة كتب Amazon الإلكترونية"
   },
   "engadget.com/2354311/apps-we-want-on-android-auto": {
    "at": "2026-12-26T18:15:38.743067+00:00",
@@ -6359,17 +6359,6 @@
    "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and…",
    "title_ar": ""
   },
-  "theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
-   "at": "2026-12-21T23:15:35.802061+00:00",
-   "title": "Nvidia scandal propels Congress to crack down on chip exports",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-   "score": 0,
-   "sources": 1,
-   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
-   "title_ar": ""
-  },
   "theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk": {
    "at": "2026-12-22T21:45:42.624161+00:00",
    "title": "The smart home in 2026 was all talk",
@@ -7211,7 +7200,7 @@
   "AI": "2026-12-28T20:45:37.792188+00:00",
   "Anime": "2026-12-28T22:15:40.660182+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
-  "Tech": "2026-12-28T23:00:58.158748+00:00"
+  "Tech": "2026-12-28T23:15:57.219502+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
