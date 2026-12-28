@@ -6931,17 +6931,6 @@
    "summary": "One Reddit user took apart a used AMD Radeon VII from eBay and found factory plastic film still on its thermal pads.",
    "title_ar": "بطاقة Radeon VII التي يبلغ عمرها 7 سنوات كان لا يزال عليها بلاستيك \"REMOVE\" الملتصق بوسائدها الحرارية من نوع VRM: مشتري على eBay يكتشف خطأً مصنعياً خلف ملصق ضمان AMD السليم"
   },
-  "tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc": {
-   "at": "2026-12-21T12:15:37.503965+00:00",
-   "title": "Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc",
-   "score": 1,
-   "sources": 1,
-   "summary": "Japanese retailer discounts select AMD Radeon RX 9000-series graphics cards amid rumors about AMD's planned hikes of GPU and memory pricing in 2027.",
-   "title_ar": "متجر تجزئة ياباني يخفض أسعار بطاقات AMD Radeon RX 9000 بنسبة تصل إلى 29% قبيل زيادات متوقعة في يناير"
-  },
   "tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers": {
    "at": "2026-12-24T21:30:50.897041+00:00",
    "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
@@ -7062,6 +7051,17 @@
    "sources": 1,
    "summary": "Windows Notepad and Paint now demand a Microsoft 365 subscription in addition to being a signed-in user",
    "title_ar": "微软 تفرض رسوماً على 7 أدوات ذكاء اصطناعي في Notepad ومُنشئ الصور في Paint — الخطط تبدأ من 9.99 دولاراً شهرياً بينما تظل ميزة Generative Erase مجانية"
+  },
+  "tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper": {
+   "at": "2026-12-28T12:15:42.431114+00:00",
+   "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage — 'If it’s not your thing, that’s perfectly fine,' says VP of design of recreated Bliss wallpaper",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper",
+   "score": 1,
+   "sources": 1,
+   "summary": "Windows 11's recent homage to the iconic XP-era Bliss wallpaper wasn't generated with AI.",
+   "title_ar": "مايكروسوفت تقول إنه \"لم يتم استخدام الذكاء الاصطناعي\" في خلفية Windows XP Bliss المعاد صياغتها والتي وصفت بأنها \"باهتة\" - نائب رئيس التصميم يعلق على الخلفية المعاد إنتاجها قائلاً: \"إذا لم تكن من ذوقك فلا بأس في ذلك\""
   },
   "tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus": {
    "at": "2026-12-27T12:30:47.567679+00:00",
@@ -7519,7 +7519,7 @@
   "AI": "2026-12-28T12:00:54.513231+00:00",
   "Anime": "2026-12-27T18:30:45.474697+00:00",
   "Games": "2026-12-27T18:15:32.399825+00:00",
-  "Tech": "2026-12-28T09:31:08.116677+00:00"
+  "Tech": "2026-12-28T12:15:42.431114+00:00"
  },
  "digest_day": "2026-12-27",
  "weekly_day": "2026-12-25"
