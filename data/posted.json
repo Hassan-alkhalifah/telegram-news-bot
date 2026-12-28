@@ -34,17 +34,6 @@
    "summary": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS. more…",
    "title_ar": "غوغل تطلق تطبيق Antigravity على أندرويد وآيفون"
   },
-  "9to5google.com/2026/12/21/google-confirms-what-vehicles-support-android-auto-video-apps-and-how-to-check": {
-   "at": "2026-12-21T19:15:35.425159+00:00",
-   "title": "Google confirms cars that support Android Auto video apps and how to check",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/21/google-confirms-what-vehicles-support-android-auto-video-apps-and-how-to-check/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Following the start of video apps on Android Auto with YouTube, Google has confirmed additional details including when to expect support on select vehicles, and why you might not be able to use it…",
-   "title_ar": "جوجل تؤكد السيارات التي تدعم تطبيقات الفيديو على Android Auto وكيفية التحقق من ذلك"
-  },
   "9to5google.com/2026/12/21/google-home-automations-help-me-create-update": {
    "at": "2026-12-22T01:15:38.736018+00:00",
    "title": "Google Home update brings big Automations upgrade, Nest Cam video improvements",
@@ -1122,6 +1111,17 @@
    "sources": 1,
    "summary": "If you have a little downtime with family over the holidays, here’s a Mac project recommendation.",
    "title_ar": "استخدام جهازي Mac للبحث في تاريخ العائلة"
+  },
+  "9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews": {
+   "at": "2026-12-28T19:15:51.456175+00:00",
+   "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI has added live iPhone and iPad app previews to Codex Cloud.",
+   "title_ar": "ChatGPT يتيح لك الآن تصميم نماذج أولية لتطبيقات iPhone مباشرة على جهازك الـ iPhone"
   },
   "9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design": {
    "at": "2026-12-28T14:00:53.860411+00:00",
@@ -2463,6 +2463,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Okamoto directs new anime project at TRiF Studio",
+   "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295": {
+   "at": "2026-12-28T19:15:51.456175+00:00",
+   "title": "OceanVeil Streams Flip Flappers Anime From January 1",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295",
+   "score": 0,
+   "sources": 1,
+   "summary": "Series originally aired in Japan in 2016",
    "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-12-28/oceanveil-streams-in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked-anime/.245187": {
@@ -7332,7 +7343,7 @@
   "AI": "2026-12-28T15:45:37.844314+00:00",
   "Anime": "2026-12-28T18:30:47.728783+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
-  "Tech": "2026-12-28T19:00:55.721438+00:00"
+  "Tech": "2026-12-28T19:15:51.456175+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
