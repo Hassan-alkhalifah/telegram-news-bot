@@ -1695,17 +1695,6 @@
    "summary": "Yūki Hayama, Rintaraō Hinotsu join cast",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-12-21/magic-knight-rayearth-anime-2nd-part-reveals-promo-video-cast-theme-songs-by-fictionjunction-yuuka-/.245068": {
-   "at": "2026-12-21T16:30:45.634979+00:00",
-   "title": "Magic Knight Rayearth Anime's 2nd Part Reveals Promo Video, Cast, Theme Songs by FictionJunction YUUKA, Polkadot Stingray",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-21/magic-knight-rayearth-anime-2nd-part-reveals-promo-video-cast-theme-songs-by-fictionjunction-yuuka-/.245068",
-   "score": 0,
-   "sources": 1,
-   "summary": "1st new anime song for Yuki Kajiura, Yuuka Nanri under FictionJunction YUUKA name in almost 20 years",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096": {
    "at": "2026-12-21T20:30:43.314992+00:00",
    "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
@@ -6777,17 +6766,6 @@
    "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
    "title_ar": "رقائق الذكاء الاصطناعي من Nvidia تشهد تكدساً في أعقاب القيود الحكومية الأمريكية الجديدة — السوق المستعملة تُصاب بصدمة مع قلة العملاء لشراء الخوادم"
   },
-  "tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100": {
-   "at": "2026-12-21T16:30:45.634979+00:00",
-   "title": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi — hacked GA100 jumps from 56 to 112 SMs, out-speccing a stock A100",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
-   "score": 2,
-   "sources": 1,
-   "summary": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
-   "title_ar": "معدل متمرد يفك قفل بطاقة NVIDIA A30X لمضاعفة عدد أنوية وحدة المعالجة الرسومية باستخدام جهاز Raspberry Pi بقيمة 5 دولارات — بطاقة GA100 المعدلة تقفز من 56 إلى 112 وحدة بث متعدد، متجاوزة أداء بطاقة A100 القياسية"
-  },
   "tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead": {
    "at": "2026-12-27T15:30:48.369340+00:00",
    "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables — AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead",
@@ -7250,6 +7228,17 @@
    "summary": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
    "title_ar": "أجهزة أندرويد محمولة جديدة كلياً تُشحن مع تآكل في مساحة التخزين بنسبة تصل إلى 60%، مما يشير إلى استخدام شرائح ذاكرة فلاش معاد تدويرها في أجهزة جديدة — أداة FlashScope ترصد شرائح Samsung UFS تعود لعامي 2021 و2022"
   },
+  "tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly": {
+   "at": "2026-12-28T16:30:48.963819+00:00",
+   "title": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console — Ounce86 runs Linux with Windows and x86 translation layers to play various 3D titles smoothly",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+   "score": 1,
+   "sources": 1,
+   "summary": "Ounce86 is an upcoming homebrew for the Switch 2, making PC games playable using Linux and Windows compatibility layers.",
+   "title_ar": "تداول أنباء عن أداة تعديل غير صادرة بعد لجهاز Nintendo Switch 2 تتيح تشغيل ألعاب الحاسب على الجهاز - Ounce86 يشغل نظام Linux مع طبقات ترجمة لـ Windows و x86 لتشغيل عناوين ثلاثية الأبعاد متنوعة بسلاسة"
+  },
   "tomshardware.com/video-games/pc-gaming/youtuber-plays-gta-6-on-a-pregnancy-test-before-rockstar-announces-the-pc-version-custom-software-sends-xbox-gameplay-to-a-160-x-80-screen": {
    "at": "2026-12-23T20:15:38.879888+00:00",
    "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
@@ -7387,7 +7376,7 @@
   "AI": "2026-12-28T15:45:37.844314+00:00",
   "Anime": "2026-12-28T16:00:56.270093+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
-  "Tech": "2026-12-28T16:15:48.832816+00:00"
+  "Tech": "2026-12-28T16:30:48.963819+00:00"
  },
  "digest_day": "2026-12-27",
  "weekly_day": "2026-12-25"
