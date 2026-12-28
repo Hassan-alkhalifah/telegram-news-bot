@@ -2465,17 +2465,6 @@
    "summary": "Crunchyroll streams the shoujo fantasy adaptation",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/21/magic-knight-rayearth-cour-2-anime-trailer-visual-cast-theme-songs": {
-   "at": "2026-12-21T14:45:35.731987+00:00",
-   "title": "Magic Knight Rayearth Cour 2 Anime Trailer, Visual, Cast Additions and Theme Songs Revealed",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/21/magic-knight-rayearth-cour-2-anime-trailer-visual-cast-theme-songs",
-   "score": 0,
-   "sources": 1,
-   "summary": "Latest adaptation continues on January 6",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/21/pui-pui-molcar-fifth-anniversary-special-visual-teaser": {
    "at": "2026-12-21T19:30:44.272567+00:00",
    "title": "Pui Pui Molcar Shares New Trailer and Visual for Fifth Anniversary Special",
@@ -5303,6 +5292,17 @@
    "summary": "Production company Shochiku opened an official website for the Ruri Dragon television anime on Monday, revealing the lead cast, main staff, teaser visual (pictured right), and teaser promotional…",
    "title_ar": ""
   },
+  "myanimelist.net/news/75105563?_location=rss": {
+   "at": "2026-12-28T14:45:39.018860+00:00",
+   "title": "New 'Gridman' Anime Project Announced",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75105563?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Ultraman×Gridman Special Night: Yume no Hero Show special event at Tokyo Dome City announced a new Gridman anime project, titled Next Gridman Project on Sunday, revealing the main staff, a…",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit": {
    "at": "2026-12-22T02:01:12.500270+00:00",
    "title": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
@@ -5699,6 +5699,17 @@
    "summary": "The ruling also forbids Meta from using recordings of citizens in the country to train AI.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video": {
+   "at": "2026-12-28T14:45:39.018860+00:00",
+   "title": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video",
+   "score": 2,
+   "sources": 1,
+   "summary": "But is it shameless?",
+   "title_ar": "الكشف عن أسلوب اللعب المستوحى من Watch Dogs في لعبة Ananta في فيديو ترويجي جديد لجهاز PS5"
+  },
   "pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video": {
    "at": "2026-12-24T00:00:54.736949+00:00",
    "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
@@ -5830,17 +5841,6 @@
    "sources": 1,
    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
    "title_ar": "OpenAI تخفف القيود المفروضة على نماذجها المخصصة لخبراء الأمن السيبراني"
-  },
-  "techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots": {
-   "at": "2026-12-21T14:45:35.731987+00:00",
-   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-   "title_ar": "OpenAI ترى أن \"Perplexity\" قد تساعد في وضع حد أقصى لسرعة الذكاء الاصطناعي، والباحثون يرون بعض الثغرات"
   },
   "techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model": {
    "at": "2026-12-21T18:15:38.459641+00:00",
@@ -7408,7 +7408,7 @@
  "topic_last_posted": {
   "AI": "2026-12-28T12:00:54.513231+00:00",
   "Anime": "2026-12-28T13:15:36.795904+00:00",
-  "Games": "2026-12-28T14:15:37.756675+00:00",
+  "Games": "2026-12-28T14:45:39.018860+00:00",
   "Tech": "2026-12-28T14:30:50.319031+00:00"
  },
  "digest_day": "2026-12-27",
