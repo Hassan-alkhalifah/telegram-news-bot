@@ -1420,6 +1420,17 @@
    "summary": "The Millennium Family anime premieres in April 2027 on TBS and BS11.",
    "title_ar": ""
   },
+  "animecorner.me/new-gridman-anime-announced": {
+   "at": "2026-12-28T15:15:35.139274+00:00",
+   "title": "New Gridman Anime Announced With Mecha-Ude Director Okamoto, Reveals First Trailer",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/new-gridman-anime-announced/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A new Gridman anime is in production at Mecha-Ude studio TriF, with a first trailer, concept visual and main staff revealed.",
+   "title_ar": ""
+  },
   "animecorner.me/nia-liston-the-merciless-maiden-cour-2-reveals-key-visual-january-5-premiere": {
    "at": "2026-12-22T13:30:47.352140+00:00",
    "title": "Nia Liston: The Merciless Maiden Cour 2 Reveals Key Visual, January 5 Premiere",
@@ -4676,17 +4687,6 @@
    "summary": "We finally have our first official The Legend of Zelda movie trailer, and with it a good look at the main characters in the film.",
    "title_ar": ""
   },
-  "ign.com/articles/tim-sweeney-defends-decision-to-ban-people-from-using-fortnite-content-to-train-ai-models-amid-hypocrite-claims": {
-   "at": "2026-12-21T15:15:33.303359+00:00",
-   "title": "Tim Sweeney Defends Decision to Ban People From Using Fortnite Content to Train AI Models, Amid 'Hypocrite' Claims",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/tim-sweeney-defends-decision-to-ban-people-from-using-fortnite-content-to-train-ai-models-amid-hypocrite-claims",
-   "score": 2,
-   "sources": 1,
-   "summary": "Epic Games CEO Tim Sweeney has defended the company's updated Terms of Service to ban people from training AI models on Fortnite, amid a backlash from some who have called the controversial…",
-   "title_ar": "Tim Sweeney يدفاع عن قرار حظر استخدام محتوى Fortnite لتدريب نماذج الذكاء الاصطناعي وسط اتقادات بوصفه \"منافقاً\""
-  },
   "insider-gaming.com/007-first-light-sequel-to-have-its-own-story": {
    "at": "2026-12-21T19:30:44.272567+00:00",
    "title": "007 First Light Sequel To Have Its Own Story",
@@ -6887,6 +6887,17 @@
    "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
    "title_ar": "معالجات AMD Zen 1 إلى Zen 4 تحظى بزيادة في الأداء بعد حذف 67 سطراً من كود Linux — بعض عمليات الذاكرة تصبح أسرع بنسبة تصل إلى 8% دون إضافة أي كود جديد"
   },
+  "tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump": {
+   "at": "2026-12-28T15:15:35.139274+00:00",
+   "title": "Early Linux 7.5 benchmarks deliver up to 35% gains on AMD Strix Halo — synthetic system workloads lead while lighter games see a 3% bump",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/software/linux/early-linux-7-5-benchmarks-deliver-up-to-35-percent-gains-on-amd-strix-halo-synthetic-system-workloads-lead-while-lighter-games-see-a-3-percent-bump",
+   "score": 1,
+   "sources": 1,
+   "summary": "Real application gains will be smaller, but performance boosts from software upgrades are always welcome, no matter what.",
+   "title_ar": "اختبارات الأداء المبكرة لنظام Linux 7.5 تحقق مكاسب تصل إلى 35% على معالجات AMD Strix Halo، حيث تتصدر أحمال العمل النظامية الاصطناعية بينما تشهد الألعاب الخفيفة زيادة بنسبة 3%"
+  },
   "tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process": {
    "at": "2026-12-23T13:45:37.720356+00:00",
    "title": "Latest SteamOS preview makes Nvidia GPUs workable at last — near-stable support comes with the caveat of an awkward installation process",
@@ -7040,17 +7051,6 @@
    "sources": 1,
    "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
    "title_ar": "تخطط Nvidia لتصبح شركة نماذج رائدة، وستقوم بتأجير عتاد الذكاء الاصطناعي ومراقبة الرقاقات لعقود - جنسن هوانغ يتطلع إلى إيرادات متكررة ضخمة بينما ينافس كبار العملاء"
-  },
-  "tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram": {
-   "at": "2026-12-21T15:15:33.303359+00:00",
-   "title": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD — claims 6 tokens per second with just 32GB of RAM",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
-   "score": 0,
-   "sources": 1,
-   "summary": "Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.",
-   "title_ar": ""
   },
   "tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model": {
    "at": "2026-12-21T20:15:39.108623+00:00",
@@ -7409,7 +7409,7 @@
   "AI": "2026-12-28T12:00:54.513231+00:00",
   "Anime": "2026-12-28T15:00:56.631332+00:00",
   "Games": "2026-12-28T14:45:39.018860+00:00",
-  "Tech": "2026-12-28T14:30:50.319031+00:00"
+  "Tech": "2026-12-28T15:15:35.139274+00:00"
  },
  "digest_day": "2026-12-27",
  "weekly_day": "2026-12-25"
