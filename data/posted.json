@@ -1673,17 +1673,6 @@
    "summary": "The YouTube channel for the franchise based on Kazuma Kamachi's A Certain Magical Index light novel series presented a new teaser promotional video on...",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-12-21/aniplus-launches-ai-animation-production-committee-with-15-korean-companies/.245053": {
-   "at": "2026-12-21T16:00:53.399933+00:00",
-   "title": "Aniplus Launches AI Animation Production Committee With 15 Korean Companies",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-21/aniplus-launches-ai-animation-production-committee-with-15-korean-companies/.245053",
-   "score": 1,
-   "sources": 1,
-   "summary": "Committee will adapt Korean IP into animation using what Aniplus calls “AI hybrid” method",
-   "title_ar": "شركة Aniplus تطلق لجنة لإنتاج الرسوم المتحركة بالذكاء الاصطناعي بالتعاون مع 15 شركة كورية"
-  },
   "animenewsnetwork.com/news/2026-12-21/from-far-away-anime-announces-start-of-2nd-part-on-january-3/.245094": {
    "at": "2026-12-21T17:00:51.698005+00:00",
    "title": "From Far Away Anime Announces Start of 2nd Part on January 3",
@@ -5281,6 +5270,17 @@
    "summary": "The Ultraman×Gridman Special Night: Yume no Hero Show special event at Tokyo Dome City announced a new Gridman anime project, titled Next Gridman Project on Sunday, revealing the main staff, a…",
    "title_ar": ""
   },
+  "myanimelist.net/news/75105760?_location=rss": {
+   "at": "2026-12-28T16:00:56.270093+00:00",
+   "title": "Pop Band fhána Announces Hiatus Following April 2027 Concert",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://myanimelist.net/news/75105760?_location=rss",
+   "score": 1,
+   "sources": 1,
+   "summary": "Pop band fhána has announced that they will suspend their activities following a final live concert on April 7, 2027, at EX Theater Roppongi in Tokyo.",
+   "title_ar": "فرقة البوب fhána تعلن عن توقفها مؤقتاً بعد حفل أبريل 2027"
+  },
   "nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit": {
    "at": "2026-12-22T02:01:12.500270+00:00",
    "title": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
@@ -6942,6 +6942,17 @@
    "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
    "title_ar": "شركة ناشئة في مجال الذكاء الاصطناعي تضغط نموذج استدلال بحجم 26.4 مليار معامل في ملف بحجم 4.8 جيجابايت لأجهزة MacBook Air بدون مروحة ومعالجات Nvidia الرسومية بسعة 8 جيجابايت - Neutrino-2 يبلغ 102 رمز في الثانية، لكن المختبرين الأوائل يبلغون عن حلقات لا نهائية"
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse": {
+   "at": "2026-12-28T16:00:56.270093+00:00",
+   "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+   "score": 0,
+   "sources": 1,
+   "summary": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and…",
+   "title_ar": ""
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks": {
    "at": "2026-12-22T21:00:56.625724+00:00",
    "title": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork",
@@ -7374,7 +7385,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-28T15:45:37.844314+00:00",
-  "Anime": "2026-12-28T15:00:56.631332+00:00",
+  "Anime": "2026-12-28T16:00:56.270093+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
   "Tech": "2026-12-28T15:15:35.139274+00:00"
  },
