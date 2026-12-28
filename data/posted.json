@@ -386,17 +386,6 @@
    "summary": "iOS 27 is packed with new features, including several for the Find My app .",
    "title_ar": "تطبيق Find My في iOS 27 يضيف ميزة مريحة انتظرتها طويلاً"
   },
-  "9to5mac.com/2026/12/21/meta-muse-network-dinner-plans": {
-   "at": "2026-12-21T22:30:41.435224+00:00",
-   "title": "Meta launches AI agent collaboration with Muse Network, WhatsApp support coming",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Meta introduced Muse Network today, letting your personal AI agent talk to a friend’s Muse to find a night you’re both free for dinner. more…",
-   "title_ar": "ميتا تطلق تعاون وكلاء الذكاء الاصطناعي مع Muse Network، ودعم WhatsApp قادم"
-  },
   "9to5mac.com/2026/12/21/shrinking-season-4-is-coming-heres-everything-we-know-so-far": {
    "at": "2026-12-22T02:45:41.667274+00:00",
    "title": "Shrinking season 4 is coming: Here’s everything we know so far",
@@ -2564,17 +2553,6 @@
    "summary": "Frieren: Beyond Journey's End—Prelude: The Manga debuted on December 2",
    "title_ar": "شركة Viz تضيف سلسلة المانغا القصيرة Frieren: Beyond Journey's End باللغة الإنجليزية"
   },
-  "arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links": {
-   "at": "2026-12-21T22:15:42.487671+00:00",
-   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-   "title_ar": ""
-  },
   "arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition": {
    "at": "2026-12-23T17:45:36.593737+00:00",
    "title": "Roku's home screen is recommending Fox apps following acquisition",
@@ -4412,6 +4390,17 @@
    "summary": "Oura filed a patent infringement complaint against Samsung over the Galaxy Ring in November 2025, and the first ruling in that case was due on December 22.",
    "title_ar": "معركة براءات الاختراع الخاصة بالخاتم الذكي بين Samsung و Oura تأجلت إلى العام المقبل"
   },
+  "gsmarena.com/the_galaxy_z_fold9_lineup_may_bring_back_s_pen_support-news-76084.php": {
+   "at": "2026-12-28T22:30:47.566292+00:00",
+   "title": "The Galaxy Z Fold9 lineup may bring back S Pen support",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/the_galaxy_z_fold9_lineup_may_bring_back_s_pen_support-news-76084.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung dropped S Pen support with the Galaxy Z Fold7, having offered it on the Galaxy Z Fold3, Fold4, Fold5, and Fold6.",
+   "title_ar": "تشكيلة Galaxy Z Fold9 قد تعيد دعم قلم S Pen"
+  },
   "gsmarena.com/the_next_galaxy_watch_could_ditch_oled_for_something_brighter-news-76010.php": {
    "at": "2026-12-22T00:15:37.583420+00:00",
    "title": "The next Galaxy Watch could ditch OLED for something brighter",
@@ -5753,17 +5742,6 @@
    "sources": 1,
    "summary": "It's not sitting well.",
    "title_ar": ""
-  },
-  "techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": {
-   "at": "2026-12-21T22:15:42.487671+00:00",
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "score": 1,
-   "sources": 1,
-   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "title_ar": "المدير التنفيذي لشركة Microsoft يهاجم مختبرات الذكاء الاصطناعي لتسببها في أزمات بالأمن السيبراني ثم تحقيق أرباح منها"
   },
   "techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness": {
    "at": "2026-12-22T21:00:56.625724+00:00",
@@ -7233,7 +7211,7 @@
   "AI": "2026-12-28T20:45:37.792188+00:00",
   "Anime": "2026-12-28T22:15:40.660182+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
-  "Tech": "2026-12-28T22:00:53.266136+00:00"
+  "Tech": "2026-12-28T22:30:47.566292+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
