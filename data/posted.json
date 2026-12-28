@@ -3631,17 +3631,6 @@
    "summary": "The FCC has banned sales of Xtra cameras and products from eight drone companies it says are \"rebranded\" DJI gear.",
    "title_ar": "لجنة الاتصالات الفيدرالية FCC تحظر استيراد ومبيعات طائرات DJI ومُسيّراتها وكاميراتها \"المعاد تسميتها\""
   },
-  "eurogamer.net/doom-studio-head-fallout-fps-perfect-dark": {
-   "at": "2026-12-21T20:45:34.371867+00:00",
-   "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
-   "score": 2,
-   "sources": 1,
-   "summary": "Beloved Doom and Quake developer id Software was heavily impacted by recent mass layoffs aimed at several Xbox-owned studios .",
-   "title_ar": "رئيس استوديو Doom يستبعد فكرة صنع لعبة Fallout بنظام منظور الشخص الأول، لكنه يؤكد أن id Software عبثت مسبقاً بأفكار للعبة Perfect Dark جديدة."
-  },
   "eurogamer.net/epic-games-update-terms-of-service-no-ai-training": {
    "at": "2026-12-22T11:15:36.797546+00:00",
    "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
@@ -4775,17 +4764,6 @@
    "summary": "Saber Interactive CEO Matt Karch has explained why Star Wars: KOTOR Remake was pulled from Aspyr and handed to Mad Head Studios.",
    "title_ar": ""
   },
-  "insider-gaming.com/new-mass-effect-universe-development-footage-surfaces-online": {
-   "at": "2026-12-21T20:45:34.371867+00:00",
-   "title": "New Mass Effect Universe Development Footage Surfaces Online",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/new-mass-effect-universe-development-footage-surfaces-online/",
-   "score": 0,
-   "sources": 1,
-   "summary": "New in-development footage for Mass Effect Universe has surfaced online, showcasing the cancelled title's gameplay.",
-   "title_ar": ""
-  },
   "insider-gaming.com/the-legend-of-zelda-movie-new-cast-members-revealed": {
    "at": "2026-12-22T15:15:34.646434+00:00",
    "title": "The Legend of Zelda Movie New Cast Members Revealed",
@@ -5611,17 +5589,6 @@
    "summary": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
    "title_ar": ""
   },
-  "pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases": {
-   "at": "2026-12-21T20:45:34.371867+00:00",
-   "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The judge on the case dismissed the complaint entirely, although he gave the plaintiffs 45 days to amend and refile.",
-   "title_ar": ""
-  },
   "pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games": {
    "at": "2026-12-24T16:15:37.750612+00:00",
    "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
@@ -5951,6 +5918,17 @@
    "sources": 2,
    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
    "title_ar": "ترامب يحذر الجمهوريين من أن مشروع قانون تصدير الرقائق سيجعل الهجوم على تايوان حتمياً"
+  },
+  "techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": {
+   "at": "2026-12-28T20:45:37.792188+00:00",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "score": 1,
+   "sources": 1,
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "title_ar": "عندما تنفذ OpenAI خارطة طريقك: 5 دروس لمؤسسي الذكاء الاصطناعي في عام 2027"
   },
   "technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border": {
    "at": "2026-12-23T17:45:36.593737+00:00",
@@ -7296,7 +7274,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-28T15:45:37.844314+00:00",
+  "AI": "2026-12-28T20:45:37.792188+00:00",
   "Anime": "2026-12-28T20:15:39.436474+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
   "Tech": "2026-12-28T20:31:06.834229+00:00"
