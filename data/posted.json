@@ -309,17 +309,6 @@
    "summary": "In addition to asking the court to dismiss OpenAI’s counterclaims in its own trade secret theft lawsuit, Apple has filed a separate motion asking the court to pause discovery related to those…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like": {
-   "at": "2026-12-21T14:30:48.746819+00:00",
-   "title": "Apple Photos could soon get another app redesign, here’s what it looks like",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple Photos last got a big redesign in iOS 18, and it proved controversial.",
-   "title_ar": "تطبيق Apple Photos قد يحصل قريبًا على إعادة تصميم أخرى، وإليك شكلها"
-  },
   "9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new": {
    "at": "2026-12-21T20:20:19.490644+00:00",
    "title": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
@@ -2485,17 +2474,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Latest adaptation continues on January 6",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/21/magical-buffs-anime-adds-cast-additions": {
-   "at": "2026-12-21T14:30:48.746819+00:00",
-   "title": "Magical Buffs: The Support Caster is Stronger Than He Realized! Anime Adds 3 More Cast Members",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/21/magical-buffs-anime-adds-cast-additions",
-   "score": 0,
-   "sources": 1,
-   "summary": "Crunchyroll streams fantasy light novel adaptation beginning in January",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/21/pui-pui-molcar-fifth-anniversary-special-visual-teaser": {
@@ -6733,6 +6711,17 @@
    "summary": "Developer shares AI-assisted patches for the GCC compiler that can provide an impressive processing performance boost for AMD’s decade+ old Bulldozer family CPUs.",
    "title_ar": "معالجات Piledriver و Excavator من AMD التي يمر على إصدارها أكثر من عقد تحصل على قفزات أداء تصل إلى 6.5 أضعاف بعد أن كشف الذكاء الاصطناعي عن تحسينات في مجمع الكود البرمجي - تصحيحات GCC المدعومة بالذكاء الاصطناعي تعالج أربعة تحسينات فائتة"
   },
+  "tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices": {
+   "at": "2026-12-28T14:30:50.319031+00:00",
+   "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713 — Core Ultra 9 4970K and Core Ultra 7 4870K hint at higher prices",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices",
+   "score": 1,
+   "sources": 1,
+   "summary": "A British retailer has shared pricing for the new Intel Nova Lake BFC chips, but there are still question marks over accuracy and availability.",
+   "title_ar": "قوائم مبكرة في المملكة المتحدة تحدد أسعار معالجات Intel من جيل Nova Lake BFC بذاكرة مخبأة سعة 144 ميجابايت بين 500 و713 دولاراً — معالجا Core Ultra 9 4970K وCore Ultra 7 4870K يلمحان إلى أسعار أعلى"
+  },
   "tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other": {
    "at": "2026-12-24T14:30:54.002497+00:00",
    "title": "Samsung and SK hynix show two ways past today’s DRAM",
@@ -7420,7 +7409,7 @@
   "AI": "2026-12-28T12:00:54.513231+00:00",
   "Anime": "2026-12-28T13:15:36.795904+00:00",
   "Games": "2026-12-28T14:15:37.756675+00:00",
-  "Tech": "2026-12-28T14:00:53.860411+00:00"
+  "Tech": "2026-12-28T14:30:50.319031+00:00"
  },
  "digest_day": "2026-12-27",
  "weekly_day": "2026-12-25"
