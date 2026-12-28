@@ -1508,6 +1508,17 @@
    "summary": "Promise Me the Spotlight anime released a new trailer on Friday.",
    "title_ar": ""
   },
+  "animecorner.me/psyren-anime-new-episodes-announced": {
+   "at": "2026-12-28T18:00:57.368300+00:00",
+   "title": "Psyren Anime Returns March 28, 2027 With Three New Episodes",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/psyren-anime-new-episodes-announced/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Psyren anime is set to return on March 28, 2027, with three Kagetora Rescue Arc episodes airing back to back.",
+   "title_ar": ""
+  },
   "animecorner.me/reincarnated-as-a-sword-season-3-announced": {
    "at": "2026-12-23T15:45:36.431440+00:00",
    "title": "Reincarnated as a Sword Season 3 Announced After Season 2 Finale",
@@ -2397,6 +2408,39 @@
    "score": 0,
    "sources": 1,
    "summary": "Okamoto directs new anime project at TRiF Studio",
+   "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-28/oceanveil-streams-in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked-anime/.245187": {
+   "at": "2026-12-28T18:00:57.368300+00:00",
+   "title": "Oceanveil Streams 'In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked' Anime",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked-anime/.245187",
+   "score": 0,
+   "sources": 1,
+   "summary": "Series debuts on January 1",
+   "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-28/psyren-tv-anime-delays-episodes-11-13-to-march-28/.245302": {
+   "at": "2026-12-28T18:00:57.368300+00:00",
+   "title": "Psyren TV Anime Delays Episodes 11-13 to March 28",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-28/psyren-tv-anime-delays-episodes-11-13-to-march-28/.245302",
+   "score": 3,
+   "sources": 2,
+   "summary": "Kagetora Rescue Arc to air 3 episodes on same day following delays; 4 new cast members revealed",
+   "title_ar": "أنمي Psyren يؤجل الحلقات من 11 إلى 13 إلى 28 مارس"
+  },
+  "animenewsnetwork.com/news/2026-12-28/ruridragon-tv-anime-reveals-main-cast-staff-fall-debut-in-teaser-video/.245296": {
+   "at": "2026-12-28T18:00:57.368300+00:00",
+   "title": "RuriDragon TV Anime Reveals Main Cast, Staff, Fall Debut in Teaser Video",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-28/ruridragon-tv-anime-reveals-main-cast-staff-fall-debut-in-teaser-video/.245296",
+   "score": 0,
+   "sources": 1,
+   "summary": "Chiaki Omigawa reprises role as Ruri Aoki from voice comic",
    "title_ar": ""
   },
   "arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links": {
@@ -5567,17 +5611,6 @@
    "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
    "title_ar": "Spike Chunsoft تقول إنها ستتخذ \"إجراءات حازمة\" ضد تسريبات مقاطع Danganronya 2x2 و\"ستتخذ إجراءات قانونية إضافية\" في الحالات الأكثر خطورة"
   },
-  "pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio": {
-   "at": "2026-12-21T18:00:54.060969+00:00",
-   "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Larkspur Interactive will announce its debut title next year.",
-   "title_ar": "بعد تسريحها من Xbox في عام 2024، مصممة لعبة Portal الشهيرة Kim Swift تؤسس استوديو جديداً"
-  },
   "pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it": {
    "at": "2026-12-23T16:00:54.506112+00:00",
    "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
@@ -6270,17 +6303,6 @@
    "sources": 1,
    "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days.",
    "title_ar": "OpenAI تقول إن ذكاءها الاصطناعي حلّ الآن النسخة الأقوى من إحدى مسائل جائزة الألفية"
-  },
-  "the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development": {
-   "at": "2026-12-21T18:00:54.060969+00:00",
-   "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
-   "score": 0,
-   "sources": 1,
-   "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds.",
-   "title_ar": ""
   },
   "the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses": {
    "at": "2026-12-23T12:15:36.272632+00:00",
@@ -7319,10 +7341,10 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-28T15:45:37.844314+00:00",
-  "Anime": "2026-12-28T16:45:38.937930+00:00",
+  "Anime": "2026-12-28T18:00:57.368300+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
   "Tech": "2026-12-28T17:45:39.383071+00:00"
  },
- "digest_day": "2026-12-27",
+ "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
 }
