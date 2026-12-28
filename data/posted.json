@@ -7162,6 +7162,17 @@
    "summary": "A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings represented.",
    "title_ar": "دعوى قضائية تزعم أن أكبر رقاقة في العالم تتآكل أسرع بكثير مما أخبرت به Cerebras المستثمرين — ومقرئ البيع على المكشوف يقدر العمر الافتراضي الحقيقي بـ 1.5 إلى 2.5 سنة، مع قياس نظام رقاقة السيليكون وهو في وضع الخمول عند 80% من طاقته المقدرة، مقابل 20% لوحدات معالجة الرسومات من Nvidia"
   },
+  "tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds": {
+   "at": "2026-12-28T13:45:41.260636+00:00",
+   "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+   "score": 1,
+   "sources": 1,
+   "summary": "Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.",
+   "title_ar": "ميغاسبييد، عميلة Nvidia السابقة التي تواجه أزمات، تُتوجّه لها تهم في سنغافورة بسبب مزاعم حول تحركات خوادم ذكاء اصطناعي بقيمة 162 مليون دولار"
+  },
   "tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack": {
    "at": "2026-12-22T12:30:57.793816+00:00",
    "title": "Chinese-linked hackers reportedly hijacked The Intercept’s Signal tip line to harvest U.S. intelligence",
@@ -7475,7 +7486,7 @@
   "AI": "2026-12-28T12:00:54.513231+00:00",
   "Anime": "2026-12-28T13:15:36.795904+00:00",
   "Games": "2026-12-28T13:00:54.051284+00:00",
-  "Tech": "2026-12-28T13:30:47.737942+00:00"
+  "Tech": "2026-12-28T13:45:41.260636+00:00"
  },
  "digest_day": "2026-12-27",
  "weekly_day": "2026-12-25"
