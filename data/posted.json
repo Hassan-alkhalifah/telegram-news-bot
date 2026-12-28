@@ -5820,17 +5820,6 @@
    "summary": "The ruling also forbids Meta from using recordings of citizens in the country to train AI.",
    "title_ar": ""
   },
-  "pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died": {
-   "at": "2026-12-21T12:00:54.471563+00:00",
-   "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Henriksen was 86.",
-   "title_ar": ""
-  },
   "pushsquare.com/news/2026/12/gta-6s-lucia-actress-stars-in-new-travis-scott-music-video": {
    "at": "2026-12-24T00:00:54.736949+00:00",
    "title": "GTA 6's Lucia Actress Stars in New Travis Scott Music Video",
@@ -6413,6 +6402,17 @@
    "sources": 1,
    "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy.",
    "title_ar": ""
+  },
+  "the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027": {
+   "at": "2026-12-28T12:00:54.513231+00:00",
+   "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager.",
+   "title_ar": "غوغل ستحظر وكلاء الذكاء الاصطناعي من الوصول إلى منصات إدارة الإعلانات الخاصة بها بدءاً من يناير 2027"
   },
   "the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool": {
    "at": "2026-12-24T15:15:35.319402+00:00",
@@ -7294,17 +7294,6 @@
    "summary": "A new smuggling method has emerged, with Nvidia servers making their way to China.",
    "title_ar": "تقارير تفيد بظهور خوادم Nvidia التي قيل إنه تم \"تدميرها في حريق\" داخل الصين بحالة ممتازة"
   },
-  "tomshardware.com/tech-industry/data-centers/south-carolina-county-approves-three-new-ai-data-centers-despite-its-own-ban-outgoing-council-members-face-backlash-as-65-mw-threshold-clears-projects": {
-   "at": "2026-12-21T12:00:54.471563+00:00",
-   "title": "South Carolina county approves three new AI data centers despite its own ban",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/south-carolina-county-approves-three-new-ai-data-centers-despite-its-own-ban-outgoing-council-members-face-backlash-as-65-mw-threshold-clears-projects",
-   "score": 1,
-   "sources": 1,
-   "summary": "The ban has previously been described as ‘toothless.’",
-   "title_ar": "مقاطعة في South Carolina توافق على ثلاثة مراكز بيانات جديدة للذكاء الاصطناعي على الرغم من حظرها الذاتي"
-  },
   "tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines": {
    "at": "2026-12-24T12:15:41.902263+00:00",
    "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farmers less than $2,000 for power lines",
@@ -7527,7 +7516,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-28T11:15:37.315348+00:00",
+  "AI": "2026-12-28T12:00:54.513231+00:00",
   "Anime": "2026-12-27T18:30:45.474697+00:00",
   "Games": "2026-12-27T18:15:32.399825+00:00",
   "Tech": "2026-12-28T09:31:08.116677+00:00"
