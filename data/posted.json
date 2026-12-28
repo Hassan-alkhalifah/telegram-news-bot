@@ -2454,6 +2454,17 @@
    "summary": "Asian Kung-fu Generation perform theme song \"Watashi o Mamoranaide/Don't Fix Me\"",
    "title_ar": "الإعلان الدعائي لمسلسل الواقع الحي This World is Worth Fighting For يکشف عن أغنية الشارة من أداء Asian Kung-fu Generation وموعد العرض في 7 يناير"
   },
+  "animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304": {
+   "at": "2026-12-28T21:45:35.244818+00:00",
+   "title": "Monster Strike's Mera×Death: Shinigami to Boku no Ijō na Koi Anime Streams 1st 2 Episodes Early on YouTube",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304",
+   "score": 0,
+   "sources": 1,
+   "summary": "1st 2 episodes stream on Tuesday ahead of series' debut on January 5",
+   "title_ar": ""
+  },
   "animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295": {
    "at": "2026-12-28T19:15:51.456175+00:00",
    "title": "OceanVeil Streams Flip Flappers Anime From January 1",
@@ -2508,6 +2519,17 @@
    "sources": 1,
    "summary": "Chiaki Omigawa reprises role as Ruri Aoki from voice comic",
    "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183": {
+   "at": "2026-12-28T21:45:35.244818+00:00",
+   "title": "Viz Adds Frieren: Beyond Journey's End Manga Mini-Series in English",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183",
+   "score": 1,
+   "sources": 1,
+   "summary": "Frieren: Beyond Journey's End—Prelude: The Manga debuted on December 2",
+   "title_ar": "شركة Viz تضيف سلسلة المانغا القصيرة Frieren: Beyond Journey's End باللغة الإنجليزية"
   },
   "arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links": {
    "at": "2026-12-21T22:15:42.487671+00:00",
@@ -6513,6 +6535,17 @@
    "summary": "Holiday card with 21 LED blinkenlights powers up with only NFC scanning — complete with customized digital message",
    "title_ar": "بطاقة تهنئة للعطلات بدون بطارية تضيء 21 مؤشراً ضوئياً بتقنية Charlieplexing باستخدام تقنية NFC لهاتفك فقط - مع ميزة خفية لنظام Android ورسالة ويب مخصصة"
   },
+  "tomshardware.com/monitors/samsung-preps-first-1-100-hz-qd-oled-panel-for-ces-2027-new-lineup-also-includes-5k-and-ultrawide-displays": {
+   "at": "2026-12-28T21:45:35.244818+00:00",
+   "title": "Samsung preps first 1,100 Hz QD-OLED panel for CES 2027",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/monitors/samsung-preps-first-1-100-hz-qd-oled-panel-for-ces-2027-new-lineup-also-includes-5k-and-ultrawide-displays",
+   "score": 0,
+   "sources": 1,
+   "summary": "The upcoming QD-OLED panel supports both 600Hz and 1,100Hz modes, while Samsung's expanded lineup also includes a 5K display and new anti-reflection technology for office monitors.",
+   "title_ar": ""
+  },
   "tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations": {
    "at": "2026-12-24T14:00:53.415810+00:00",
    "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations — pending AI-assisted GCC patches fix four missed optimizations",
@@ -7220,7 +7253,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-28T20:45:37.792188+00:00",
-  "Anime": "2026-12-28T20:15:39.436474+00:00",
+  "Anime": "2026-12-28T21:45:35.244818+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
   "Tech": "2026-12-28T21:30:47.448469+00:00"
  },
