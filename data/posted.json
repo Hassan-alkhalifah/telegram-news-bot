@@ -364,28 +364,6 @@
    "summary": "In addition to asking the court to dismiss OpenAI’s counterclaims in its own trade secret theft lawsuit, Apple has filed a separate motion asking the court to pause discovery related to those…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new": {
-   "at": "2026-12-21T20:20:19.490644+00:00",
-   "title": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple has released a new software update for iPhone users today: iOS 27.3.1.",
-   "title_ar": ""
-  },
-  "9to5mac.com/2026/12/21/apple-releases-macos-golden-gate-27-3-1-alongside-updates-to-older-macos-versions": {
-   "at": "2026-12-21T20:30:43.314992+00:00",
-   "title": "Apple releases macOS Golden Gate 27.3.1, alongside updates to older macOS versions [U]",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/21/apple-releases-macos-golden-gate-27-3-1-alongside-updates-to-older-macos-versions/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Just a week after releasing macOS Golden Gate 27.3 , Apple is now rolling out macOS 27.3.1, alongside security updates for three older versions of macOS.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/21/apple-tv-just-broke-viewership-records-with-two-new-premieres": {
    "at": "2026-12-21T21:00:52.051264+00:00",
    "title": "Apple TV just broke viewership records with two new premieres",
@@ -1804,17 +1782,6 @@
    "sources": 1,
    "summary": "Yūki Hayama, Rintaraō Hinotsu join cast",
    "title_ar": ""
-  },
-  "animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096": {
-   "at": "2026-12-21T20:30:43.314992+00:00",
-   "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
-   "score": 2,
-   "sources": 1,
-   "summary": "Netflix accounted for 62.1% of US$8.1 billion in anime streaming revenue across 10 services analyzed worldwide",
-   "title_ar": "Parrot Analytics: الأنمي ساهم بمبلغ 5.04 مليار دولار من إيرادات البث العالمية لشركة Netflix في عام 2025"
   },
   "animenewsnetwork.com/news/2026-12-22/ai-generated-live-action-series-of-the-long-way-of-the-warrior-webtoon-to-launch-globally-on-/.245050": {
    "at": "2026-12-22T14:15:34.150439+00:00",
@@ -4269,6 +4236,17 @@
    "summary": "As promised, Xiaomi has unveiled its new Redmi Note 18 lineup in China, headlined by the Note 18 Pro Max, which packs a massive 10,080mAh battery, the largest ever fitted to a Redmi smartphone.",
    "title_ar": ""
   },
+  "gsmarena.com/redmi_starts_teasing_the_a8_pro_5g_heres_when_it_will_launch-news-76082.php": {
+   "at": "2026-12-28T20:31:06.834229+00:00",
+   "title": "Redmi starts teasing the A8 Pro 5G, here's when it will launch",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/redmi_starts_teasing_the_a8_pro_5g_heres_when_it_will_launch-news-76082.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Redmi launched the A7 Pro 5G in April, and now it's almost time for its successor to arrive.",
+   "title_ar": "Redmi تبدأ التشويق لهاتف A8 Pro 5G، وإليك موعد إطلاقه"
+  },
   "gsmarena.com/redmi_turbo_6_specs_leak-news-76071.php": {
    "at": "2026-12-27T13:15:37.512170+00:00",
    "title": "Redmi Turbo 6 specs leak",
@@ -4609,6 +4587,17 @@
    "sources": 3,
    "summary": "As the holiday season steams ahead, it's inevitable that brands are going to try and stoke nostalgia on social media posts.",
    "title_ar": "بلايستيشن تحذف تغريدة عيد ميلاد حنينة بعد موجة غضب بسبب الألعاب الفيزيائية"
+  },
+  "ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information": {
+   "at": "2026-12-28T20:31:06.834229+00:00",
+   "title": "PlayStation Privacy Policy Update Allows Sony to Develop and Train AI With Users' Personal Information",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
+   "score": 0,
+   "sources": 1,
+   "summary": "PlayStation has just notified users of a privacy policy update that allows Sony to utilize their personal information for \"developing and training\" AI – but the changes were put into effect months…",
+   "title_ar": ""
   },
   "ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite": {
    "at": "2026-12-28T13:00:54.051284+00:00",
@@ -5819,17 +5808,6 @@
    "sources": 1,
    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
    "title_ar": "OpenAI تخفف القيود المفروضة على نماذجها المخصصة لخبراء الأمن السيبراني"
-  },
-  "techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service": {
-   "at": "2026-12-21T20:20:19.490644+00:00",
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-   "title_ar": "Proton تتحدى Google Translate بخدمة ترجمة تركز على خصوصية المستخدم"
   },
   "techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness": {
    "at": "2026-12-22T21:00:56.625724+00:00",
@@ -7321,7 +7299,7 @@
   "AI": "2026-12-28T15:45:37.844314+00:00",
   "Anime": "2026-12-28T20:15:39.436474+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
-  "Tech": "2026-12-28T20:00:55.542501+00:00"
+  "Tech": "2026-12-28T20:31:06.834229+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
