@@ -6744,6 +6744,17 @@
    "summary": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
    "title_ar": "رقائق الذكاء الاصطناعي من Nvidia تشهد تكدساً في أعقاب القيود الحكومية الأمريكية الجديدة — السوق المستعملة تُصاب بصدمة مع قلة العملاء لشراء الخوادم"
   },
+  "tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens": {
+   "at": "2026-12-28T17:00:50.299690+00:00",
+   "title": "ASRock shows off new Intel Z990 motherboards, other PC components ahead of CES 2027 — next-gen boards, 520Hz triple-mode gaming monitor, 3,000W supply,and more teased before the show opens",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens",
+   "score": 1,
+   "sources": 1,
+   "summary": "ASRock's sneak peek gives us a lot to look forward to at CES 2027.",
+   "title_ar": "شركة ASRock تستعرض لوحات أم جديدة بمعمارية Intel Z990 ومكونات حاسوب أخرى قبيل معرض CES 2027 — حيث تم التشويق للوحات من الجيل القادم، وشاشة ألعاب بثلاثة أوضاع بتردد 520 هرتز، ومزود طاقة بقوة 3000 واط، والمزيد قبل افتتاح المعرض"
+  },
   "tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead": {
    "at": "2026-12-27T15:30:48.369340+00:00",
    "title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables — AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead",
@@ -7354,7 +7365,7 @@
   "AI": "2026-12-28T15:45:37.844314+00:00",
   "Anime": "2026-12-28T16:45:38.937930+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
-  "Tech": "2026-12-28T16:30:48.963819+00:00"
+  "Tech": "2026-12-28T17:00:50.299690+00:00"
  },
  "digest_day": "2026-12-27",
  "weekly_day": "2026-12-25"
