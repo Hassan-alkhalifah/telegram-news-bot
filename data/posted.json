@@ -408,17 +408,6 @@
    "summary": "WhatsApp is testing a new feature that will let users receive email notifications about messages and calls that couldn’t be delivered to their devices.",
    "title_ar": "WhatsApp تختبر طريقة جديدة لتنبيهك بشأن الرسائل والمكالمات الواردة"
   },
-  "9to5mac.com/2026/12/21/x-liquid-glass-iphone": {
-   "at": "2026-12-21T23:00:57.468820+00:00",
-   "title": "X for iPhone gets its long-overdue Liquid Glass redesign",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/",
-   "score": 1,
-   "sources": 1,
-   "summary": "After a lengthy limited test, X is finally rolling out its long-overdue Liquid Glass update to everyone on iPhone. more…",
-   "title_ar": "تطبيق X لنظام iPhone يحصل أخيرًا على إعادة تصميم Liquid Glass المنتظرة منذ فترة طويلة"
-  },
   "9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo": {
    "at": "2026-12-22T17:00:54.805154+00:00",
    "title": "Apple explains how to take care of your iPhone Duo",
@@ -6689,6 +6678,17 @@
    "summary": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11.",
    "title_ar": "مايكروسوفت توفر برنامج تشغيل NVMe مدمجاً في نظام Windows 11، مما يحسن أداء وحدات SSD بشكل كبير ويقلل استهلاك المعالج - برنامج التشغيل الجديد يتم إطلاقه بالتزامن مع تحسينات لوحدات SLC لمختبري برنامج Windows Insiders"
   },
+  "tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data": {
+   "at": "2026-12-28T23:00:58.158748+00:00",
+   "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data",
+   "score": 1,
+   "sources": 1,
+   "summary": "YouTuber details a difficult warranty process that turned around when the case blew up online.",
+   "title_ar": "Seagate تستبدل وحدة تخزين SSD النادرة من نوع Cyberpunk 2077 البالغ قيمتها 1000 دولار بعد موجة غضب على YouTube"
+  },
   "tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo": {
    "at": "2026-12-23T14:00:49.279775+00:00",
    "title": "Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat — spends own money to challenge two DisplayLink patents at the UK IPO",
@@ -7211,7 +7211,7 @@
   "AI": "2026-12-28T20:45:37.792188+00:00",
   "Anime": "2026-12-28T22:15:40.660182+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
-  "Tech": "2026-12-28T22:45:42.730338+00:00"
+  "Tech": "2026-12-28T23:00:58.158748+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
