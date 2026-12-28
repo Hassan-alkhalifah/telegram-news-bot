@@ -397,17 +397,6 @@
    "summary": "If you’ve got a few minutes to spare today, make sure to check out this independent project that lets you walk through Apple’s first two offices as they looked nearly 50 years ago.",
    "title_ar": "مجسم ثلاثي الأبعاد تفاعلي يتيح لك التجول داخل أول مكتبين لشركة Apple"
   },
-  "9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls": {
-   "at": "2026-12-21T23:30:42.530328+00:00",
-   "title": "WhatsApp is testing a new way to alert you about incoming messages and calls",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls/",
-   "score": 1,
-   "sources": 1,
-   "summary": "WhatsApp is testing a new feature that will let users receive email notifications about messages and calls that couldn’t be delivered to their devices.",
-   "title_ar": "WhatsApp تختبر طريقة جديدة لتنبيهك بشأن الرسائل والمكالمات الواردة"
-  },
   "9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo": {
    "at": "2026-12-22T17:00:54.805154+00:00",
    "title": "Apple explains how to take care of your iPhone Duo",
@@ -3191,6 +3180,17 @@
    "summary": "Apple TV works well out of the box, but its menus hide plenty of tricks.",
    "title_ar": "حسّن تجربة استخدام Apple TV 4K من خلال القيام بهذه الأمور البسيطة"
   },
+  "engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones": {
+   "at": "2026-12-28T23:31:03.597275+00:00",
+   "title": "The features that will make you want to keep your older Samsung Galaxy phones",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Don't trash your old Samsung Galaxy phone.",
+   "title_ar": "الميزات التي ستجعلك ترغب في الاحتفاظ بهواتف Samsung Galaxy القديمة"
+  },
   "engadget.com/2347928/ios-27-vs-ios-26-performance-comparison": {
    "at": "2026-12-23T00:45:45.001612+00:00",
    "title": "How iOS 27's performance compares to iOS 26",
@@ -4927,17 +4927,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Turns out the real Lucia is just as cool and awesome as the one you hung out with in Vice City",
-   "title_ar": ""
-  },
-  "kotaku.com/playstation-deletes-christmas-tweet-referencing-physical-games-as-backlash-to-sony-killing-discs-shows-no-signs-of-stopping-2001011797": {
-   "at": "2026-12-21T23:30:42.530328+00:00",
-   "title": "PlayStation Deletes Christmas Tweet Referencing Physical Games As Backlash To Sony Killing Discs Shows No Signs Of Stopping",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/playstation-deletes-christmas-tweet-referencing-physical-games-as-backlash-to-sony-killing-discs-shows-no-signs-of-stopping-2001011797",
-   "score": 0,
-   "sources": 1,
-   "summary": "Turns out people are still not happy about Sony's decision to end physical game production in 2028",
    "title_ar": ""
   },
   "kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206": {
@@ -7200,7 +7189,7 @@
   "AI": "2026-12-28T20:45:37.792188+00:00",
   "Anime": "2026-12-28T22:15:40.660182+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
-  "Tech": "2026-12-28T23:15:57.219502+00:00"
+  "Tech": "2026-12-28T23:31:03.597275+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
