@@ -3532,17 +3532,6 @@
    "summary": "The FCC has banned sales of Xtra cameras and products from eight drone companies it says are \"rebranded\" DJI gear.",
    "title_ar": "لجنة الاتصالات الفيدرالية FCC تحظر استيراد ومبيعات طائرات DJI ومُسيّراتها وكاميراتها \"المعاد تسميتها\""
   },
-  "eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies": {
-   "at": "2026-12-21T16:15:37.448512+00:00",
-   "title": "New 007 First Light game won't be linked to the new Robert Pattinson Bond films, IOI says",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.eurogamer.net/007-first-light-sequel-not-related-to-robert-pattinson-movies",
-   "score": 3,
-   "sources": 2,
-   "summary": "IO Interactive boss Hakan Abrak has emphasised that the James Bond films and games remain \"completely different things\", as Hollywood actor Robert Pattinson becomes the next cinematic Bond and…",
-   "title_ar": "شركة IOI توضح أن لعبة 007 First Light الجديدة لن تكون مرتبطة بأفلام Bond الجديدة من بطولة Robert Pattinson"
-  },
   "eurogamer.net/doom-studio-head-fallout-fps-perfect-dark": {
    "at": "2026-12-21T20:45:34.371867+00:00",
    "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
@@ -3938,6 +3927,17 @@
    "sources": 1,
    "summary": "Honor launched the Robot Phone in August, months after first showing it off, but the sequel may have a much shorter runway.",
    "title_ar": "إليك موعد إطلاق Honor لهاتف Robot Phone 2"
+  },
+  "gsmarena.com/honor_x90_pro_max_with_7inch_display_and_13500mah_battery_launching_january_4-news-76081.php": {
+   "at": "2026-12-28T16:15:48.832816+00:00",
+   "title": "Honor X90 Pro Max with 7-inch display and 13,500mAh battery launching January 4",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/honor_x90_pro_max_with_7inch_display_and_13500mah_battery_launching_january_4-news-76081.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "After revealing the phone’s design and color options last week, Honor has now revealed the launch date for the X90 Pro Max.",
+   "title_ar": "الإعلان عن إطلاق Honor X90 Pro Max بشاشة قياس 7 بوصات وبطارية سعة 13500 ميللي أمبير في 4 يناير"
   },
   "gsmarena.com/huawei_mate_90_pro_max_with_active_cooling_fan_said_to_launch_soon-news-76044.php": {
    "at": "2026-12-24T04:45:36.896214+00:00",
@@ -5281,6 +5281,17 @@
    "summary": "Pop band fhána has announced that they will suspend their activities following a final live concert on April 7, 2027, at EX Theater Roppongi in Tokyo.",
    "title_ar": "فرقة البوب fhána تعلن عن توقفها مؤقتاً بعد حفل أبريل 2027"
   },
+  "myanimelist.net/news/75105820?_location=rss": {
+   "at": "2026-12-28T16:15:48.832816+00:00",
+   "title": "'Psyren' Announces Additional Cast, \"Kagetora Dakkan-hen\" Airs in Winter 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://myanimelist.net/news/75105820?_location=rss",
+   "score": 0,
+   "sources": 1,
+   "summary": "The official X (formerly Twitter) account for the television anime adaptation of Toshiaki Iwashiro's Psyren manga revealed additional cast on Monday.",
+   "title_ar": ""
+  },
   "nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit": {
    "at": "2026-12-22T02:01:12.500270+00:00",
    "title": "Capcom Officially Reveals Pragmata X Cup Noodle Diana Outfit",
@@ -5456,17 +5467,6 @@
    "sources": 1,
    "summary": "Trailer time, baby.",
    "title_ar": "شاهد: بث مباشر لحدث The Legend Of Zelda Movie Direct!"
-  },
-  "pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things": {
-   "at": "2026-12-21T16:15:37.448512+00:00",
-   "title": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
-   "score": 0,
-   "sources": 1,
-   "summary": "\"It was very important for us that we could put some part of ourselves into it.\"",
-   "title_ar": ""
   },
   "pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good": {
    "at": "2026-12-23T17:30:45.600938+00:00",
@@ -7387,7 +7387,7 @@
   "AI": "2026-12-28T15:45:37.844314+00:00",
   "Anime": "2026-12-28T16:00:56.270093+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
-  "Tech": "2026-12-28T15:15:35.139274+00:00"
+  "Tech": "2026-12-28T16:15:48.832816+00:00"
  },
  "digest_day": "2026-12-27",
  "weekly_day": "2026-12-25"
