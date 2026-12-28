@@ -3851,17 +3851,6 @@
    "summary": "MOSS has announced Raiden I•II•DX Collection, a tentatively titled collection featuring nine versions of the …",
    "title_ar": ""
   },
-  "gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027": {
-   "at": "2026-12-21T20:00:52.773541+00:00",
-   "title": "Saturday AM: Battle Manga adds PS5 version, launches in 2027",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027",
-   "score": 2,
-   "sources": 1,
-   "summary": "Two-versus-two tag-team fighting game Saturday AM: Battle Manga will launch for PlayStation 5 and PC …",
-   "title_ar": "صباح السبت: لعبة Battle Manga تحصل على نسخة لـ PS5 وتصدر في عام 2027"
-  },
   "gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027": {
    "at": "2026-12-23T04:00:51.983433+00:00",
    "title": "Sonic Racing: CrossWorlds DLC ‘EVANGELION Pack’ launches January 13, 2027",
@@ -6359,17 +6348,6 @@
    "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips.",
    "title_ar": ""
   },
-  "theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": {
-   "at": "2026-12-21T20:00:52.773541+00:00",
-   "title": "Anthropic debuts new models with controversial restrictions on AI research",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-   "score": 0,
-   "sources": 1,
-   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about…",
-   "title_ar": ""
-  },
   "theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
    "at": "2026-12-22T20:15:36.868597+00:00",
    "title": "Mathematicians challenge OpenAI to show its receipts",
@@ -6997,6 +6975,17 @@
    "summary": "Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.",
    "title_ar": "ميغاسبييد، عميلة Nvidia السابقة التي تواجه أزمات، تُتوجّه لها تهم في سنغافورة بسبب مزاعم حول تحركات خوادم ذكاء اصطناعي بقيمة 162 مليون دولار"
   },
+  "tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo": {
+   "at": "2026-12-28T20:00:55.542501+00:00",
+   "title": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+   "score": 1,
+   "sources": 1,
+   "summary": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims that a senior employee has been bribed in exchange for the company's AI chips.",
+   "title_ar": "كرتيل Kinahan الأيرلندي الخاضع للعقوبات الأمريكية رشى على ما يُزعُم موظفاً رفيع المستوى في Nvidia للحصول على شرائح AI لصالح سلسلة توريد في الشرق الأوسط"
+  },
   "tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack": {
    "at": "2026-12-22T12:30:57.793816+00:00",
    "title": "Chinese-linked hackers reportedly hijacked The Intercept’s Signal tip line to harvest U.S. intelligence",
@@ -7321,7 +7310,7 @@
   "AI": "2026-12-28T15:45:37.844314+00:00",
   "Anime": "2026-12-28T18:30:47.728783+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
-  "Tech": "2026-12-28T19:45:52.011905+00:00"
+  "Tech": "2026-12-28T20:00:55.542501+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
