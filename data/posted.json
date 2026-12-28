@@ -397,17 +397,6 @@
    "summary": "Apple has a huge roadmap of new products rumored to launch in 2027.",
    "title_ar": "أبل ستطلق أكثر من 22 منتجاً جديداً العام القادم، وإليك ما سيتم إصداره"
   },
-  "9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6": {
-   "at": "2026-12-21T19:45:43.985590+00:00",
-   "title": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6 today with a focus on coding and design.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for": {
    "at": "2026-12-21T22:45:34.502907+00:00",
    "title": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
@@ -1155,6 +1144,17 @@
    "sources": 1,
    "summary": "If you just unwrapped a new iPhone this holiday season, it’s time to shop for new accessories.",
    "title_ar": ""
+  },
+  "9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users": {
+   "at": "2026-12-28T19:45:52.011905+00:00",
+   "title": "WhatsApp is bringing post-quantum protection to iPhone users",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/",
+   "score": 1,
+   "sources": 1,
+   "summary": "WABetaInfo reports that WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade.",
+   "title_ar": "WhatsApp يوفر حماية ما بعد الكم لمستخدمي iPhone"
   },
   "animecorner.me/a-1-pictures-bless-anime-gets-same-day-english-dub-on-crunchyroll-january-8": {
    "at": "2026-12-25T09:30:46.634647+00:00",
@@ -4962,6 +4962,17 @@
    "summary": "Turns out people are still not happy about Sony's decision to end physical game production in 2028",
    "title_ar": ""
   },
+  "kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206": {
+   "at": "2026-12-28T19:45:52.011905+00:00",
+   "title": "Pokémon Winds And Waves Leak Sends The Turn-Based Combat Debate Into Overdrive",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206",
+   "score": 0,
+   "sources": 1,
+   "summary": "Game Freak has said it plans to move on from turn-based battles, but when?",
+   "title_ar": ""
+  },
   "kotaku.com/prepare-to-learn-who-princess-donut-is-because-dungeon-crawler-carl-is-getting-a-movie-2001011761": {
    "at": "2026-12-21T21:15:37.558811+00:00",
    "title": "Prepare To Learn Who Princess Donut Is Because Dungeon Crawler Carl Is Getting A Movie",
@@ -5764,17 +5775,6 @@
    "sources": 1,
    "summary": "It's not sitting well.",
    "title_ar": ""
-  },
-  "techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills": {
-   "at": "2026-12-21T19:45:43.985590+00:00",
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "score": 3,
-   "sources": 2,
-   "summary": "Pricing will remain the same for both models.",
-   "title_ar": "شركة Anthropic تطلق نموذجي Sonnet و Opus الجديدين بقدرات ثلاثية الأبعاد محسنة"
   },
   "techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines": {
    "at": "2026-12-21T20:15:39.108623+00:00",
@@ -7321,7 +7321,7 @@
   "AI": "2026-12-28T15:45:37.844314+00:00",
   "Anime": "2026-12-28T18:30:47.728783+00:00",
   "Games": "2026-12-28T15:30:49.845392+00:00",
-  "Tech": "2026-12-28T19:30:47.690931+00:00"
+  "Tech": "2026-12-28T19:45:52.011905+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
