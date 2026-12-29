@@ -23,28 +23,6 @@
    "summary": "Following the Googlebook launch in October, Google Antigravity is now available on Android and iOS. more…",
    "title_ar": "غوغل تطلق تطبيق Antigravity على أندرويد وآيفون"
   },
-  "9to5google.com/2026/12/21/google-home-automations-help-me-create-update": {
-   "at": "2026-12-22T01:15:38.736018+00:00",
-   "title": "Google Home update brings big Automations upgrade, Nest Cam video improvements",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/21/google-home-automations-help-me-create-update/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Just a few days after its last update, Google Home is rolling out another update with a big upgrade for Automations, Nest fixes, and more. more…",
-   "title_ar": "تحديث Google Home يجلب ترقية كبيرة للأتمتة وتحسينات على فيديو Nest Cam"
-  },
-  "9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter": {
-   "at": "2026-12-22T01:30:46.925336+00:00",
-   "title": "Samsung’s new mobile chief wants to focus on existing Galaxy owners first",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/21/samsung-galaxy-owners-first-letter/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Samsung has a new man in charge of its mobile division and, in a new letter, Won-Joon Choi outlines a vision for the future that primarily focuses on existing Galaxy owners. more…",
-   "title_ar": "رئيس قطاع الهواتف المحمولة الجديد في Samsung يريد التركيز على مالكي أجهزة Galaxy الحاليين أولاً"
-  },
   "9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud": {
    "at": "2026-12-22T19:00:51.850515+00:00",
    "title": "Google finally says the quiet part out loud",
@@ -275,6 +253,17 @@
    "sources": 1,
    "summary": "After holding out on the tech for years, Walmart finally rolled out NFC tap-to-pay support in stores this year and, now, it’s also adding Google Pay support to its Android app (and Apple Pay on…",
    "title_ar": "Walmart تضيف Google Pay في تطبيقاتها بعد طرح ميزة الدفع باللمس في المتاجر"
+  },
+  "9to5google.com/2026/12/28/december-2026-google-system-updates": {
+   "at": "2026-12-29T01:30:47.544871+00:00",
+   "title": "What’s new in Android’s December 2026 Google System Updates",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/",
+   "score": 1,
+   "sources": 1,
+   "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
+   "title_ar": "ما الجديد في تحديثات نظام Google لشهر ديسمبر 2026 لنظام Android"
   },
   "9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design": {
    "at": "2026-12-28T17:30:48.439763+00:00",
@@ -7134,7 +7123,7 @@
   "AI": "2026-12-28T20:45:37.792188+00:00",
   "Anime": "2026-12-29T00:15:39.998858+00:00",
   "Games": "2026-12-29T00:15:39.998858+00:00",
-  "Tech": "2026-12-28T23:31:03.597275+00:00"
+  "Tech": "2026-12-29T01:30:47.544871+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
