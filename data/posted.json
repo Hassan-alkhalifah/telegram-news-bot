@@ -2377,6 +2377,17 @@
    "summary": "Hoshikuzu Cross launches on January 10",
    "title_ar": "مؤلف 'Ippon' Again! يو موراوكا يطلق مانغا جديدة للكروس لاكروس"
   },
+  "animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314": {
+   "at": "2026-12-29T18:00:54.981740+00:00",
+   "title": "Mihona Fujii Launches New Pappara-legal! Romantic Comedy Manga",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
+   "score": 1,
+   "sources": 1,
+   "summary": "Legal rom-com manga debuts on January 28",
+   "title_ar": "Mihona Fujii تطلق مانغا كوميديا رومانسية جديدة بعنوان Pappara-legal!"
+  },
   "animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303": {
    "at": "2026-12-29T06:45:54.853794+00:00",
    "title": "Moriarty the Patriot Manga Takes 1-Issue Break",
@@ -6667,17 +6678,6 @@
    "summary": "Torrent site EZTV has been compromised, with magnet and .torrent links swapped for malicious .zip files carrying a Windows executable.",
    "title_ar": "اختراق موقع التورنت الشهير EZTV ببرمجيات خبيثة لنظام Windows - تأثر 498 رابطاً من أصل 500 تم اختبارها، وبعض أدوات مكافحة الفيروسات تفشل في رصدها"
   },
-  "tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal": {
-   "at": "2026-12-22T18:00:52.587648+00:00",
-   "title": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
-   "score": 1,
-   "sources": 1,
-   "summary": "The deal looks at the feasibility of deploying SMRs to add up to 960 megawatts of capacity to Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania.",
-   "title_ar": "أمازون تتجه نحو الطاقة النووية بصفقة لإنشاء 12 مفاعلاً قياسياً مصغراً لمراكز بيانات الذكاء الاصطناعي - مشروع بقدرة تصل إلى 960 ميجاوات يعد الصفقة النووية الثالثة لأمازون نحو تحقيق هدفها البالغ 5 جيجاوات"
-  },
   "tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums": {
    "at": "2026-12-29T14:30:47.175062+00:00",
    "title": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums",
@@ -6901,10 +6901,10 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-29T16:16:03.905712+00:00",
-  "Anime": "2026-12-29T16:30:48.550787+00:00",
+  "Anime": "2026-12-29T18:00:54.981740+00:00",
   "Games": "2026-12-29T15:30:47.616105+00:00",
   "Tech": "2026-12-29T17:45:39.788590+00:00"
  },
- "digest_day": "2026-12-28",
+ "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
 }
