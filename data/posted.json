@@ -331,17 +331,6 @@
    "summary": "Following a recent ruling by South Korea’s telecommunications regulator that resulted in a $15.5 million fine, Apple has published a mandatory disclosure of its App Store violations on its website.",
    "title_ar": "إصدار أمر لأبل بالاعتراف علناً بانتهاكات App Store في كوريا الجنوبية"
   },
-  "9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history": {
-   "at": "2026-12-22T20:45:35.474241+00:00",
-   "title": "OpenAI brings shared ChatGPT history to Microsoft Office",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
-   "score": 1,
-   "sources": 1,
-   "summary": "OpenAI is updating ChatGPT for Microsoft Office so you can start a conversation on your iPhone and pick up where you left off in Word, Excel, or PowerPoint on your Mac.",
-   "title_ar": "OpenAI تضيف ميزة سجل محادثات ChatGPT المشترك إلى Microsoft Office"
-  },
   "9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac": {
    "at": "2026-12-22T22:45:35.005838+00:00",
    "title": "Claude can now sign in to websites for you on iPhone and Mac",
@@ -3719,6 +3708,17 @@
    "summary": "Now, let us start by saying that this is not a cry for help or anything like that.",
    "title_ar": "روبوت ذكاء اصطناعي من Meta حاول قراءة إحدى مقالاتنا أكثر من 200,000 مرة"
   },
+  "gsmarena.com/another_leak_says_the_iphone_18e_could_gain_camera_control-news-76100.php": {
+   "at": "2026-12-29T20:45:39.367305+00:00",
+   "title": "Another leak says the iPhone 18e could gain Camera Control",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/another_leak_says_the_iphone_18e_could_gain_camera_control-news-76100.php",
+   "score": 2,
+   "sources": 1,
+   "summary": "A recent leak suggested that the iPhone 18e would feature Apple's Camera Control button, and now a well-known tipster has backed up that claim.",
+   "title_ar": "تسريب جديد يوضح أن iPhone 18e قد يحصل على ميزة Camera Control"
+  },
   "gsmarena.com/apple_reportedly_isnt_expecting_the_iphone_air_2_to_sell_very_well-news-76054.php": {
    "at": "2026-12-25T09:30:46.634647+00:00",
    "title": "Apple reportedly isn't expecting the iPhone Air 2 to sell very well",
@@ -6727,7 +6727,7 @@
   "AI": "2026-12-29T16:16:03.905712+00:00",
   "Anime": "2026-12-29T20:30:50.756183+00:00",
   "Games": "2026-12-29T15:30:47.616105+00:00",
-  "Tech": "2026-12-29T20:15:38.000645+00:00"
+  "Tech": "2026-12-29T20:45:39.367305+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
