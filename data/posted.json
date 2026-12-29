@@ -848,6 +848,17 @@
    "summary": "Select users on WhatsApp’s TestFlight beta can now access a new hub that centralizes recently received photos, videos, and links across all of their conversations.",
    "title_ar": "WhatsApp تختبر طريقة أسهل للعثور على الصور والفيديوهات والروابط الحديثة على iPhone"
   },
+  "9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone": {
+   "at": "2026-12-29T23:30:48.456351+00:00",
+   "title": "You can now control your self-hosted Hermes Agent from your iPhone",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes…",
+   "title_ar": "يمكنك الآن التحكم بوكيل Hermes الخاص بك من جهاز iPhone الخاص بك"
+  },
   "animecorner.me/a-1-pictures-bless-anime-gets-same-day-english-dub-on-crunchyroll-january-8": {
    "at": "2026-12-25T09:30:46.634647+00:00",
    "title": "A-1 Pictures' BLESS Anime Gets Same-Day English Dub on Crunchyroll, Premieres January 8",
@@ -4379,17 +4390,6 @@
    "summary": "Pokémon fans are reacting to fresh Winds and Waves leaks that were shared online over the holidays, although they revolve around an old build of the game.",
    "title_ar": ""
   },
-  "ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story": {
-   "at": "2026-12-22T23:30:45.725941+00:00",
-   "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
-   "score": 0,
-   "sources": 1,
-   "summary": "Rockstar Games has shed some light on its decision to bring back a key legacy character in GTA 6.",
-   "title_ar": ""
-  },
   "ign.com/articles/sekiro-no-defeat-anime-producer-apologizes-for-misleading-fans-about-movie": {
    "at": "2026-12-23T12:45:34.898550+00:00",
    "title": "Sekiro: No Defeat Anime Producer Apologizes for Misleading Fans About Movie",
@@ -6639,7 +6639,7 @@
   "AI": "2026-12-29T22:45:38.579894+00:00",
   "Anime": "2026-12-29T23:00:59.326461+00:00",
   "Games": "2026-12-29T21:15:40.285090+00:00",
-  "Tech": "2026-12-29T23:15:58.546984+00:00"
+  "Tech": "2026-12-29T23:30:48.456351+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
