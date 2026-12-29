@@ -309,6 +309,17 @@
    "summary": "Google announced today that a “cyber intrusion” last week resulted in the attacker obtaining the code of Gemini 4 Hydrogen and Gemini 4 Carbon. more…",
    "title_ar": "Google تتعرض لاختراق سيبراني خلال عيد الميلاد وسرقة شيفرة Gemini Carbon & Hydrogen"
   },
+  "9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak": {
+   "at": "2026-12-29T16:30:48.550787+00:00",
+   "title": "Galaxy S27 Ultra’s replacement for missing 3x telephoto camera sounds bad",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Samsung’s Galaxy S27 Ultra is bringing some notable changes, but one of those is the removal of its 3x telephoto camera and the replacement, according to one leaker, sounds pretty… bad . more…",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo": {
    "at": "2026-12-22T17:00:54.805154+00:00",
    "title": "Apple explains how to take care of your iPhone Duo",
@@ -385,17 +396,6 @@
    "sources": 1,
    "summary": "Anthropic is rolling out saved logins for Claude and Claude Duet on iPhone and Mac.",
    "title_ar": "تطبيق Claude أصبح بإمكانه تسجيل الدخول إلى المواقع نيابة عنك على iPhone وMac"
-  },
-  "9to5mac.com/2026/12/22/happy-hour-622": {
-   "at": "2026-12-22T16:16:07.057719+00:00",
-   "title": "iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/22/happy-hour-622/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Benjamin and Chance return for the penultimate episode of the year, with a big Ask9to5Mac segment covering your questions, about the future of Apple, AI, weather apps, and so much more.",
-   "title_ar": "تغييرات المهام المتعددة في iOS 18، شائعات تجديد Apple Watch، وقسم Ask9to5Mac"
   },
   "9to5mac.com/2026/12/22/heres-everything-new-apple-tv-has-coming-in-january-2": {
    "at": "2026-12-22T16:45:40.406883+00:00",
@@ -2432,6 +2432,17 @@
    "summary": "Series returns on February 4",
    "title_ar": ""
   },
+  "animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318": {
+   "at": "2026-12-29T16:30:48.550787+00:00",
+   "title": "New Konosuba Game Launches for Smartphones, PC on February 28",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-29/new-konosuba-game-launches-for-smartphones-pc-on-february-28/.245318",
+   "score": 1,
+   "sources": 1,
+   "summary": "Trailer previews game's theme song by Machico",
+   "title_ar": "إطلاق لعبة Konosuba الجديدة للهواتف الذكية والحواسيب في 28 فبراير"
+  },
   "animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329": {
    "at": "2026-12-29T10:45:36.794772+00:00",
    "title": "Nia Liston: The Merciless Maiden Anime's New Video Reveals More Cast, New Theme Songs",
@@ -3542,6 +3553,17 @@
    "sources": 1,
    "summary": "Google is responding to the government's warnings around AI and cybersecurity.",
    "title_ar": "جوجل تتعهد أخيراً بمنع نموذج Gemini من كسر تقنيات التشفير واسعة الاستخدام"
+  },
+  "engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models": {
+   "at": "2026-12-29T16:30:48.550787+00:00",
+   "title": "Google says a hacker stole code from two of its Gemini AI models",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+   "score": 0,
+   "sources": 1,
+   "summary": "It's unclear exactly what the attacker obtained.",
+   "title_ar": ""
   },
   "eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns": {
    "at": "2026-12-24T11:30:46.534190+00:00",
@@ -6956,7 +6978,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-29T16:16:03.905712+00:00",
-  "Anime": "2026-12-29T15:15:36.179492+00:00",
+  "Anime": "2026-12-29T16:30:48.550787+00:00",
   "Games": "2026-12-29T15:30:47.616105+00:00",
   "Tech": "2026-12-29T16:00:53.755247+00:00"
  },
