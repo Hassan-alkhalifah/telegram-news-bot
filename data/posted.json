@@ -386,17 +386,6 @@
    "summary": "In a somewhat rare move, Apple is rolling out updated builds of macOS 27.4 beta 1 and its counterparts to developers and public beta testers, rather than releasing a second beta.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/22/apple-work-podcast-what-23-years-of-mac-consulting-teaches-you-about-vendors-device-management-and-ai-support": {
-   "at": "2026-12-22T11:00:51.261121+00:00",
-   "title": "Apple @ Work Podcast: What 23 years of Mac consulting teaches you about vendors, device management, and AI support",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/22/apple-work-podcast-what-23-years-of-mac-consulting-teaches-you-about-vendors-device-management-and-ai-support/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform.",
-   "title_ar": "بودكاست Apple @ Work: ما تعلّمه لك 23 عاماً من استشارات Mac حول الموردين، وإدارة الأجهزة، ودعم الذكاء الاصطناعي"
-  },
   "9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history": {
    "at": "2026-12-22T20:45:35.474241+00:00",
    "title": "OpenAI brings shared ChatGPT history to Microsoft Office",
@@ -1035,6 +1024,17 @@
    "summary": "WABetaInfo reports that WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade.",
    "title_ar": "WhatsApp يوفر حماية ما بعد الكم لمستخدمي iPhone"
   },
+  "9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins": {
+   "at": "2026-12-29T11:00:54.374934+00:00",
+   "title": "Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform.",
+   "title_ar": "بودكاست Apple @ Work: شركة Fleet 5 تعتمد بالكامل على الذكاء الاصطناعي مع مدير تقنية المعلومات Allen Houchins"
+  },
   "animecorner.me/a-1-pictures-bless-anime-gets-same-day-english-dub-on-crunchyroll-january-8": {
    "at": "2026-12-25T09:30:46.634647+00:00",
    "title": "A-1 Pictures' BLESS Anime Gets Same-Day English Dub on Crunchyroll, Premieres January 8",
@@ -1573,17 +1573,6 @@
    "sources": 1,
    "summary": "The Apothecary Diaries’ first movie has sold over 1.91 million tickets in Japan since its December 11 premiere.",
    "title_ar": "فيلم The Apothecary Diaries يتجاوز 2.8 مليار ين في 17 يوماً في اليابان"
-  },
-  "animecorner.me/the-crow-donghua-reveals-spring-2027-global-premiere-new-trailer-and-japanese-voice-cast": {
-   "at": "2026-12-22T10:45:54.867691+00:00",
-   "title": "The Crow Donghua Reveals Spring 2027 Global Premiere, New Trailer and Japanese Voice Cast",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://animecorner.me/the-crow-donghua-reveals-spring-2027-global-premiere-new-trailer-and-japanese-voice-cast/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The upcoming Chinese animated series THE CROW (Chu Wu) has revealed a new teaser…",
-   "title_ar": "أنمي The Crow Donghua يكشف عن عرضه العالمي الأول في ربيع 2027 وعرض تشويقي جديد وطاقم الأداء الصوتي الياباني"
   },
   "animecorner.me/the-exiled-heavy-knight-knows-how-to-game-the-system-episode-26-finale-preview-revealed": {
    "at": "2026-12-22T16:30:51.801809+00:00",
@@ -2562,17 +2551,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The new cour kicks off on January 5",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/22/the-crow-donghua-japanese-dub-cast-spring-2027-release-date": {
-   "at": "2026-12-22T11:00:51.261121+00:00",
-   "title": "THE CROW Donghua Reveals Simultaneous Japanese Dub Release for Spring 2027",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/22/the-crow-donghua-japanese-dub-cast-spring-2027-release-date",
-   "score": 0,
-   "sources": 1,
-   "summary": "The series follows a young delivery worker roped into the fight against ghouls",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-thug-arc-announcement": {
@@ -3971,6 +3949,17 @@
    "sources": 1,
    "summary": "Honor launched the Robot Phone in August, months after first showing it off, but the sequel may have a much shorter runway.",
    "title_ar": "إليك موعد إطلاق Honor لهاتف Robot Phone 2"
+  },
+  "gsmarena.com/honor_x6f_launches_with_a_screen_on_the_back_and_a_7000_mah_battery-news-76094.php": {
+   "at": "2026-12-29T11:00:54.374934+00:00",
+   "title": "Honor X6f launches with a screen on the back and a 7,000 mAh battery",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/honor_x6f_launches_with_a_screen_on_the_back_and_a_7000_mah_battery-news-76094.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Honor's X6 series keeps growing, and the latest addition is the X6f, now on sale in Kazakhstan through the Honor Authorized Store on Kaspi.",
+   "title_ar": ""
   },
   "gsmarena.com/honor_x90_pro_max_with_7inch_display_and_13500mah_battery_launching_january_4-news-76081.php": {
    "at": "2026-12-28T16:15:48.832816+00:00",
@@ -6348,17 +6337,6 @@
    "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem.",
    "title_ar": "المنزل الذكي في عام 2026 كان مجرد كلام"
   },
-  "theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": {
-   "at": "2026-12-22T10:45:54.867691+00:00",
-   "title": "Meta Muses can now talk to each other",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "score": 0,
-   "sources": 1,
-   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals.",
-   "title_ar": ""
-  },
   "theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
    "at": "2026-12-22T13:30:47.352140+00:00",
    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -7156,7 +7134,7 @@
   "AI": "2026-12-29T10:30:47.069407+00:00",
   "Anime": "2026-12-29T10:45:36.794772+00:00",
   "Games": "2026-12-29T05:15:39.447679+00:00",
-  "Tech": "2026-12-29T10:15:47.700317+00:00"
+  "Tech": "2026-12-29T11:00:54.374934+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
