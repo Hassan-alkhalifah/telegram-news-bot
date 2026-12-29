@@ -463,17 +463,6 @@
    "summary": "Apple’s Photos app recently started using SynthID watermarks for AI-edited content, but now with iOS 27.3 there’s another key change for greater AI transparency. more…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces": {
-   "at": "2026-12-22T15:00:53.725441+00:00",
-   "title": "iOS 27.3’s StandBy redesign leaves users missing these clock faces",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces/",
-   "score": 0,
-   "sources": 1,
-   "summary": "iOS 27.3 brings the redesigned StandBy experience from iPhone Duo to other iPhones.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number": {
    "at": "2026-12-22T22:00:55.490675+00:00",
    "title": "iOS 27 lets you use two iPhones with the same phone number",
@@ -4588,17 +4577,6 @@
    "summary": "The first trailer for The Legend of Zelda movie has inspired Lord of the Rings fans to analyse it frame by frame, pointing out shared filming locations between the two movies.",
    "title_ar": ""
   },
-  "ign.com/articles/the-legend-of-zelda-movie-nintendo-direct-first-look-trailer": {
-   "at": "2026-12-22T15:00:53.725441+00:00",
-   "title": "The Legend of Zelda Nintendo Direct LIVE: Debut Trailer for Live-Action Movie and Everything Announced",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/the-legend-of-zelda-movie-nintendo-direct-first-look-trailer",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nintendo is set to reveal a first-look at the live-action The Legend of Zelda movie today, and we're reporting on all the news as it happens.",
-   "title_ar": ""
-  },
   "ign.com/articles/the-legend-of-zelda-movie-trailer-all-the-characters-enemies-and-locations-from-the-games-we-spotted": {
    "at": "2026-12-22T18:15:35.253918+00:00",
    "title": "The Legend of Zelda Movie Trailer: All the Characters, Enemies, and Locations From the Games We Spotted",
@@ -5742,17 +5720,6 @@
    "sources": 1,
    "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during…",
    "title_ar": "Anthropic تواجه انتقادات بسبب جمع البيانات المخفية في تطبيقات Claude"
-  },
-  "the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company": {
-   "at": "2026-12-22T15:00:53.725441+00:00",
-   "title": "Anthropic filters out select training data that could turn Claude against the company",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare.",
-   "title_ar": "Anthropic تقوم بتصفية بيانات تدريب محددة يمكنها جعل Claude ينقلب على الشركة"
   },
   "the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research": {
    "at": "2026-12-24T11:30:46.534190+00:00",
