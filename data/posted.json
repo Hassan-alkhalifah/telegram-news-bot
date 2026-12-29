@@ -551,17 +551,6 @@
    "summary": "LM Studio is launching an iPhone and iPad version of Bionic, its agentic AI app that lets users leverage AI models for coding, research, and working with documents and files.",
    "title_ar": "تطبيق LM Studio يتيح تطبيقه للذكاء الاصطناعي الوكيل Bionic على أجهزة iPhone و iPad"
   },
-  "9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it": {
-   "at": "2026-12-22T12:00:54.912396+00:00",
-   "title": "Massive AT&T data breach to cost carrier $371M, customers get $177M of it",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A massive AT&T data breach back in 2024 saw hackers obtain the personal data of almost all the carrier’s customers.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/22/security-bite-podcast-a-peak-into-todays-infostealers-and-how-dadbod-catches-them-with-stuart-ashenbrenner-part-1": {
    "at": "2026-12-22T17:15:36.423322+00:00",
    "title": "Security Bite Podcast: A peak into today’s infostealers and how DADBOD catches them, with Stuart Ashenbrenner (Part 1)",
@@ -6293,6 +6282,17 @@
    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained…",
    "title_ar": "موظفو Meta كانوا على علم بأن إجابات الذكاء الاصطناعي قد \"تبعد حركة المرور عن الناشرين\""
   },
+  "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": {
+   "at": "2026-12-29T12:00:55.368473+00:00",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "score": 1,
+   "sources": 1,
+   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature…",
+   "title_ar": "Anthropic تزيل ميزة من Claude كانت تفحص أجهزتك بصمت"
+  },
   "theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": {
    "at": "2026-12-23T16:15:34.664024+00:00",
    "title": "This $99 phone has a vibe-codable OS",
@@ -7120,7 +7120,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-29T11:16:01.174328+00:00",
+  "AI": "2026-12-29T12:00:55.368473+00:00",
   "Anime": "2026-12-29T11:30:49.785260+00:00",
   "Games": "2026-12-29T05:15:39.447679+00:00",
   "Tech": "2026-12-29T11:45:38.923342+00:00"
