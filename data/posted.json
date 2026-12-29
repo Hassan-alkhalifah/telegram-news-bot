@@ -375,17 +375,6 @@
    "summary": "Apple has expanded Enhanced Safety Alerts to iPhone users in Canada with iOS 27.3 .",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new": {
-   "at": "2026-12-22T19:15:35.815943+00:00",
-   "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple’s Photos app recently started using SynthID watermarks for AI-edited content, but now with iOS 27.3 there’s another key change for greater AI transparency. more…",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number": {
    "at": "2026-12-22T22:00:55.490675+00:00",
    "title": "iOS 27 lets you use two iPhones with the same phone number",
@@ -2311,6 +2300,17 @@
    "summary": "Frieren: Beyond Journey's End—Prelude: The Manga debuted on December 2",
    "title_ar": "شركة Viz تضيف سلسلة المانغا القصيرة Frieren: Beyond Journey's End باللغة الإنجليزية"
   },
+  "animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313": {
+   "at": "2026-12-29T19:15:40.109417+00:00",
+   "title": "Hideyoshico Launches New Seventh Sense Fantasy Manga",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
+   "score": 1,
+   "sources": 1,
+   "summary": "Otherworld fantasy BL story debuts on February 25",
+   "title_ar": "Hideyoshico تطلق مانغا الخيال الجديدة Seventh Sense"
+  },
   "animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328": {
    "at": "2026-12-29T10:45:36.794772+00:00",
    "title": "'Ippon' Again! Creator Yu Muraoka Launches Lacrosse Manga",
@@ -4225,6 +4225,17 @@
    "summary": "Samsung dropped S Pen support with the Galaxy Z Fold7, having offered it on the Galaxy Z Fold3, Fold4, Fold5, and Fold6.",
    "title_ar": "تشكيلة Galaxy Z Fold9 قد تعيد دعم قلم S Pen"
   },
+  "gsmarena.com/the_motorola_razr_flex_27_gets_prematurely_listed_on_ebay-news-76102.php": {
+   "at": "2026-12-29T19:15:40.109417+00:00",
+   "title": "The Motorola Razr Flex 27 gets prematurely listed on eBay",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/the_motorola_razr_flex_27_gets_prematurely_listed_on_ebay-news-76102.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "The Motorola Razr Flex 27, Moto’s first wide foldable, will debut at CES 2027.",
+   "title_ar": ""
+  },
   "gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php": {
    "at": "2026-12-25T14:15:39.087223+00:00",
    "title": "The OnePlus N7 Lite could fix its predecessor's biggest limitation",
@@ -5930,17 +5941,6 @@
    "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios.",
    "title_ar": ""
   },
-  "the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help": {
-   "at": "2026-12-22T19:15:35.815943+00:00",
-   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-   "score": 1,
-   "sources": 1,
-   "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code.",
-   "title_ar": "تقنية الـ Vibe hacking تسمح لنموذج GPT-6.2 Cyber باختراق البرمجيات الثابتة لجهاز توجيه (راوتر) بدون مساعدة بشرية تقريبا"
-  },
   "the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say": {
    "at": "2026-12-28T11:15:37.315348+00:00",
    "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
@@ -6802,7 +6802,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-29T16:16:03.905712+00:00",
-  "Anime": "2026-12-29T18:00:54.981740+00:00",
+  "Anime": "2026-12-29T19:15:40.109417+00:00",
   "Games": "2026-12-29T15:30:47.616105+00:00",
   "Tech": "2026-12-29T19:00:54.254883+00:00"
  },
