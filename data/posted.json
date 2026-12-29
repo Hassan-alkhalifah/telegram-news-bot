@@ -342,17 +342,6 @@
    "summary": "Following a recent ruling by South Korea’s telecommunications regulator that resulted in a $15.5 million fine, Apple has published a mandatory disclosure of its App Store violations on its website.",
    "title_ar": "إصدار أمر لأبل بالاعتراف علناً بانتهاكات App Store في كوريا الجنوبية"
   },
-  "9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more": {
-   "at": "2026-12-22T18:45:34.834200+00:00",
-   "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple has just released a revision to iOS 27.4 beta 1 and a variety of related updates.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions": {
    "at": "2026-12-22T19:00:51.850515+00:00",
    "title": "Apple rolls out updated macOS 27.4 beta 1, plus new betas for older macOS versions",
@@ -429,17 +418,6 @@
    "sources": 1,
    "summary": "9to5Mac is brought to you by Tello Mobile.",
    "title_ar": "تحديث iOS 27 يتيح لك استخدام هاتفي iPhone بنفس رقم الهاتف"
-  },
-  "9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far": {
-   "at": "2026-12-22T18:45:34.834200+00:00",
-   "title": "iPhone Air 2 is coming, here’s everything we know so far",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple is working on a second-generation iPhone Air, and it could address several key limitations of the current model.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates": {
    "at": "2026-12-22T21:53:41.879917+00:00",
@@ -891,6 +869,17 @@
    "sources": 1,
    "summary": "WABetaInfo reports that WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade.",
    "title_ar": "WhatsApp يوفر حماية ما بعد الكم لمستخدمي iPhone"
+  },
+  "9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one": {
+   "at": "2026-12-29T18:45:37.033072+00:00",
+   "title": "Apple TV’s latest canceled shows make sense, except for one",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Last week we learned that Apple TV quietly canceled nearly 10 series over the last couple years that went unreported.",
+   "title_ar": "العروض الأخيرة الملغاة من Apple TV منطقية، باستثناء عرض واحد"
   },
   "9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins": {
    "at": "2026-12-29T11:00:54.374934+00:00",
@@ -4533,17 +4522,6 @@
    "summary": "Hotly anticipated cRPG Warhammer: 40,000: Dark Heresy suffers month-long delay.",
    "title_ar": ""
   },
-  "insider-gaming.com/aion-shutting-down-in-north-america-after-17-years": {
-   "at": "2026-12-22T18:45:34.834200+00:00",
-   "title": "Aion Shutting Down in North America After 17 Years",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/aion-shutting-down-in-north-america-after-17-years/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Popular MMO Aion is shutting down the servers for good on January 19, 2027 a few months after the release of Aion 2.",
-   "title_ar": ""
-  },
   "insider-gaming.com/best-gifts-for-hardcore-gamers-2026-ultimate-gift-ideas": {
    "at": "2026-12-23T18:30:45.275063+00:00",
    "title": "Best Gifts for Hardcore Gamers 2026: Ultimate Gift Ideas",
@@ -5247,17 +5225,6 @@
    "sources": 2,
    "summary": "It's not the first time she's expressed her gaming frustrations on social media.",
    "title_ar": "دوجا كات تصرّح: \"سكوير إنكس، موقعكم الإلكتروني سيء للغاية\""
-  },
-  "pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year": {
-   "at": "2026-12-22T18:45:34.834200+00:00",
-   "title": "Long-running MMORPG Aion is shutting down in North America next year",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
-   "score": 3,
-   "sources": 2,
-   "summary": "The MMO first debuted in the States way back in 2009.",
-   "title_ar": "لعبة MMORPG الشهيرة Aion ستغلق أبوابها في أمريكا الشمالية العام القادم"
   },
   "pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says": {
    "at": "2026-12-24T22:15:31.699174+00:00",
@@ -6837,7 +6804,7 @@
   "AI": "2026-12-29T16:16:03.905712+00:00",
   "Anime": "2026-12-29T18:00:54.981740+00:00",
   "Games": "2026-12-29T15:30:47.616105+00:00",
-  "Tech": "2026-12-29T18:30:49.463207+00:00"
+  "Tech": "2026-12-29T18:45:37.033072+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
