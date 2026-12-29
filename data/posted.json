@@ -1662,17 +1662,6 @@
    "summary": "Kazuya Nakai, Aki Toyosaki, Kaede Hondo return in Clayman's Revenge",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106": {
-   "at": "2026-12-22T20:30:47.439411+00:00",
-   "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
-   "score": 2,
-   "sources": 1,
-   "summary": "Hulu to also release English dub on February 27",
-   "title_ar": "عرض الموسم الثاني من أنمي Yaiba: Samurai Legend على منصة Hulu في 9 يناير، وعلى Netflix في 15 مايو"
-  },
   "animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174": {
    "at": "2026-12-23T18:00:50.745610+00:00",
    "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
@@ -2915,6 +2904,17 @@
    "sources": 1,
    "summary": "The group's final concert will be held in Tokyo on April 7, 2027",
    "title_ar": ""
+  },
+  "crunchyroll.com/news/latest/2026/12/29/mobile-suit-gundam-battle-operation-2-announces-end-of-service": {
+   "at": "2026-12-29T20:30:50.756183+00:00",
+   "title": "Mobile Suit Gundam Battle Operation 2 Announces End of Service",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://crunchyroll.com/news/latest/2026/12/29/mobile-suit-gundam-battle-operation-2-announces-end-of-service",
+   "score": 2,
+   "sources": 1,
+   "summary": "Offline version to follow after service ends next year",
+   "title_ar": "الإعلان عن إنهاء خدمة لعبة Mobile Suit Gundam Battle Operation 2"
   },
   "crunchyroll.com/news/latest/2026/12/29/nia-liston-the-merciless-maiden-cour-2-anime-trailer-cast-theme-songs": {
    "at": "2026-12-29T14:00:57.528046+00:00",
@@ -4720,17 +4720,6 @@
    "summary": "From indie Metroidvanias and innovative FMV horror throwbacks to big-budget blockbusters, this year delivered a fantastic variety of unforgettable frights",
    "title_ar": ""
   },
-  "kotaku.com/the-legend-of-zelda-movie-trailer-makes-a-whimsical-world-look-so-grey-and-joyless-2001012291": {
-   "at": "2026-12-22T20:30:47.439411+00:00",
-   "title": "The Legend Of Zelda Movie Trailer Makes A Whimsical World Look So Grey And Joyless",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/the-legend-of-zelda-movie-trailer-makes-a-whimsical-world-look-so-grey-and-joyless-2001012291",
-   "score": 0,
-   "sources": 1,
-   "summary": "Where have all the colors gone?",
-   "title_ar": ""
-  },
   "kotaku.com/the-zelda-movie-trailer-might-have-just-teased-one-of-the-series-coolest-mechanics-2001012963": {
    "at": "2026-12-23T16:45:33.368711+00:00",
    "title": "The Zelda Movie Trailer Might Have Just Teased One Of The Series’ Coolest Mechanics",
@@ -5368,17 +5357,6 @@
    "sources": 2,
    "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
    "title_ar": "وكلاء الذكاء الاصطناعي يطرحون أسئلة حول وعيهم"
-  },
-  "techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time": {
-   "at": "2026-12-22T20:30:47.439411+00:00",
-   "title": "SpaceX recovered Starship and its booster together for the first time",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-   "score": 0,
-   "sources": 1,
-   "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-   "title_ar": ""
   },
   "techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up": {
    "at": "2026-12-23T19:01:16.366175+00:00",
@@ -6747,7 +6725,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-29T16:16:03.905712+00:00",
-  "Anime": "2026-12-29T20:00:57.427061+00:00",
+  "Anime": "2026-12-29T20:30:50.756183+00:00",
   "Games": "2026-12-29T15:30:47.616105+00:00",
   "Tech": "2026-12-29T20:15:38.000645+00:00"
  },
