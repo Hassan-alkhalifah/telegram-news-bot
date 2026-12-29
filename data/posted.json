@@ -2410,6 +2410,17 @@
    "summary": "Anime debuts on January 7",
    "title_ar": ""
   },
+  "animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290": {
+   "at": "2026-12-29T00:15:39.998858+00:00",
+   "title": "Hollywood Actor Lance Henriksen Dies at 86",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290",
+   "score": 1,
+   "sources": 1,
+   "summary": "Aliens , The Terminator films actor, Immortal Grand Prix voice actor died on December 17",
+   "title_ar": "وفاة الممثل الهوليوودي Lance Henriksen عن عمر يناهز 86 عاماً"
+  },
   "animenewsnetwork.com/news/2026-12-28/live-action-this-world-is-worth-fighting-for-series-trailer-reveals-theme-song-by-asian-kung-fu-/.245211": {
    "at": "2026-12-28T20:15:39.436474+00:00",
    "title": "Live-Action This World is Worth Fighting For Series' Trailer Reveals Theme Song by Asian Kung-fu Generation, January 7 Debut",
@@ -4346,17 +4357,6 @@
    "summary": "Samsung dropped S Pen support with the Galaxy Z Fold7, having offered it on the Galaxy Z Fold3, Fold4, Fold5, and Fold6.",
    "title_ar": "تشكيلة Galaxy Z Fold9 قد تعيد دعم قلم S Pen"
   },
-  "gsmarena.com/the_next_galaxy_watch_could_ditch_oled_for_something_brighter-news-76010.php": {
-   "at": "2026-12-22T00:15:37.583420+00:00",
-   "title": "The next Galaxy Watch could ditch OLED for something brighter",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/the_next_galaxy_watch_could_ditch_oled_for_something_brighter-news-76010.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Samsung has been eyeing microLED for its smartwatches for a while, and now it looks like things are moving forward.",
-   "title_ar": "ساعة Galaxy Watch القادمة قد تستبدل شاشات OLED بشاشة أكثر سطوعاً"
-  },
   "gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php": {
    "at": "2026-12-25T14:15:39.087223+00:00",
    "title": "The OnePlus N7 Lite could fix its predecessor's biggest limitation",
@@ -4586,6 +4586,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Anime movie Sekiro: No Defeat hit theaters in Japan back in September.",
+   "title_ar": ""
+  },
+  "ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds": {
+   "at": "2026-12-29T00:15:39.998858+00:00",
+   "title": "Sony Takes Down AI-Generated Demon Slayer Movie, Creator Responds",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds",
+   "score": 0,
+   "sources": 1,
+   "summary": "The creator of a popular AI Demon Slayer movie has spoken out after Sony Pictures stepped in to have the full 103-minute video taken down.",
    "title_ar": ""
   },
   "ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo": {
@@ -5346,6 +5357,17 @@
    "sources": 1,
    "summary": "PUXtreme.",
    "title_ar": "Nintendo تستحوذ على شركة تابعة جديدة لتعزيز تطوير الألعاب لديها"
+  },
+  "nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy": {
+   "at": "2026-12-29T00:15:39.998858+00:00",
+   "title": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+   "score": 2,
+   "sources": 1,
+   "summary": "It's almost slime time!",
+   "title_ar": "إطلاق Slime Rancher 2 على Switch 2 أوائل الشهر المقبل، وتتضمن لعبة داخلية حصرية لـ Nintendo"
   },
   "nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month": {
    "at": "2026-12-23T04:00:51.983433+00:00",
@@ -7132,8 +7154,8 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-28T20:45:37.792188+00:00",
-  "Anime": "2026-12-28T22:15:40.660182+00:00",
-  "Games": "2026-12-28T15:30:49.845392+00:00",
+  "Anime": "2026-12-29T00:15:39.998858+00:00",
+  "Games": "2026-12-29T00:15:39.998858+00:00",
   "Tech": "2026-12-28T23:31:03.597275+00:00"
  },
  "digest_day": "2026-12-28",
