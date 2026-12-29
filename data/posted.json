@@ -12,17 +12,6 @@
    "summary": "Good morning.",
    "title_ar": "Google تقر أخيرًا بالسر البالغ"
   },
-  "9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera": {
-   "at": "2026-12-22T16:59:42.653788+00:00",
-   "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Add a wearable AI device to Motorola’s growing list of launches at the start of the new year, according to a new leak for the Moto AI Pin. more…",
-   "title_ar": "جهاز Motorola Moto AI Pin المسرب يستخدم غطاءً ماديًا لحجب الكاميرا"
-  },
   "9to5google.com/2026/12/22/pixel-now-playing-explore": {
    "at": "2026-12-23T01:45:33.006149+00:00",
    "title": "Pixel Now Playing app rolling out ‘Tap to explore this song’",
@@ -298,6 +287,17 @@
    "summary": "The Samsung ISOCELL HPU introduces 0.7µm pixels, 360FPS video capture, and a massive 1/1.1-inch size. more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/29/fitbit-air-breathing-quality-stats": {
+   "at": "2026-12-29T17:00:52.787269+00:00",
+   "title": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/29/fitbit-air-breathing-quality-stats/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google Health’s new breathing quality metric is promised to come to Fitbit Air eventually and, as it turns out, trackers are already collecting this data. more…",
+   "title_ar": "Fitbit Air يتتبع بالفعل إحصاءات جودة التنفس لديك تمهيداً لدعم Google Health"
+  },
   "9to5google.com/2026/12/29/google-intrusion-gemini-copied": {
    "at": "2026-12-29T16:00:53.755247+00:00",
    "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
@@ -396,17 +396,6 @@
    "sources": 1,
    "summary": "Anthropic is rolling out saved logins for Claude and Claude Duet on iPhone and Mac.",
    "title_ar": "تطبيق Claude أصبح بإمكانه تسجيل الدخول إلى المواقع نيابة عنك على iPhone وMac"
-  },
-  "9to5mac.com/2026/12/22/heres-everything-new-apple-tv-has-coming-in-january-2": {
-   "at": "2026-12-22T16:45:40.406883+00:00",
-   "title": "Here’s everything new Apple TV has coming in January",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/22/heres-everything-new-apple-tv-has-coming-in-january-2/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple TV will kick off the new year with three big series premieres in January, including the highly anticipated sci-fi epic Neuromancer.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw": {
    "at": "2026-12-22T21:45:42.624161+00:00",
@@ -528,17 +517,6 @@
    "sources": 1,
    "summary": "Snowy for Mac, the free app I wrote about last Christmas , now lets you fling snow around your desktop. more…",
    "title_ar": "تطبيق مجاني لنظام Mac يتيح لك إزالة الثلوج عن شريط التطبيقات والنوافذ"
-  },
-  "9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp": {
-   "at": "2026-12-22T16:45:40.406883+00:00",
-   "title": "Things 3.26 lets ChatGPT and Claude manage your to-dos on Mac",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Things 3.26 is out today with a public beta that lets you connect ChatGPT and Claude to the task manager.",
-   "title_ar": "تحديث Things 3.26 يتيح لكل من ChatGPT و Claude إدارة مهامكم على Mac"
   },
   "9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage": {
    "at": "2026-12-22T22:30:51.151349+00:00",
@@ -1585,6 +1563,17 @@
    "summary": "Kengo Hanazawa’s Under Ninja manga will take a break ahead of its final arc, which is scheduled to begin on March 29, 2027.",
    "title_ar": ""
   },
+  "animecorner.me/winter-2027-anime-streaming-guide-premiere-dates": {
+   "at": "2026-12-29T17:00:52.787269+00:00",
+   "title": "Where to Watch Winter 2027 Anime: US Streaming Guide and Premiere Dates",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/winter-2027-anime-streaming-guide-premiere-dates/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Find Winter 2027 anime premiere dates by streaming service in the US, including Crunchyroll, Netflix, HIDIVE, Hulu and Disney+.",
+   "title_ar": ""
+  },
   "animecorner.me/you-and-i-are-polar-opposites-and-the-ramparts-of-ice-reveal-joint-finale-illustration": {
    "at": "2026-12-24T17:00:51.084764+00:00",
    "title": "You and I Are Polar Opposites and The Ramparts of Ice Reveal Joint Finale Illustration",
@@ -2509,28 +2498,6 @@
    "summary": "Check out the new The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life interview in collaboration with Newtype Magazine and Crunchyroll News!",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/22/nia-liston-the-merciless-maiden-anime-second-cour-visual": {
-   "at": "2026-12-22T16:45:40.406883+00:00",
-   "title": "Nia Liston: The Merciless Maiden Anime Shares High-Flying Second Cour Visual",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/22/nia-liston-the-merciless-maiden-anime-second-cour-visual",
-   "score": 0,
-   "sources": 1,
-   "summary": "The new cour kicks off on January 5",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-thug-arc-announcement": {
-   "at": "2026-12-22T16:59:42.653788+00:00",
-   "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Anime Announces THUG Arc in Production",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-thug-arc-announcement",
-   "score": 0,
-   "sources": 1,
-   "summary": "The series aired the latest Episode 12 on December 22",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/23/a-returners-magic-should-be-special-season-3-anime-announced": {
    "at": "2026-12-23T17:00:53.040851+00:00",
    "title": "A Returner's Magic Should Be Special Season 3 Anime Announced",
@@ -3311,17 +3278,6 @@
    "sources": 1,
    "summary": "Your old Fitbit still tracks steps, sleep, and heart rate in the Google Health app.",
    "title_ar": "لا تتخلص من جهاز Fitbit القديم: إليك ما يزال يعمل بعد الانتقال إلى Google Health"
-  },
-  "engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search": {
-   "at": "2026-12-22T16:59:42.653788+00:00",
-   "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The company said this in a blog post that it quickly deleted.",
-   "title_ar": ""
   },
   "engadget.com/2354281/amazon-ebooks-without-kindle": {
    "at": "2026-12-28T23:15:57.219502+00:00",
@@ -4906,28 +4862,6 @@
    "sources": 2,
    "summary": "That's a bummer",
    "title_ar": "لعبة تقمص الأدوار Warhammer 40K Dark Heresy تؤجل لمدة شهر والمعجبون يشعرون بالارتياح"
-  },
-  "myanimelist.net/news/75081533?_location=rss": {
-   "at": "2026-12-22T16:45:40.406883+00:00",
-   "title": "'Gensou Suikoden' Reveals Additional Cast Pair",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75081533?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "The official website of Gensou Suikoden (Suikoden: The Anime) revealed an additional cast pair on Tuesday.",
-   "title_ar": ""
-  },
-  "myanimelist.net/news/75081559?_location=rss": {
-   "at": "2026-12-22T16:59:42.653788+00:00",
-   "title": "Webtoon 'My Bias is Obsessed with Me' Gets TV Anime in Spring 2027",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://myanimelist.net/news/75081559?_location=rss",
-   "score": 0,
-   "sources": 1,
-   "summary": "The official X account for Azusa Izumi, Rin Natsukawa, and Aile's My Bias is Obsessed with Me (Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai) webtoon announced a television anime…",
-   "title_ar": ""
   },
   "myanimelist.net/news/75083946?_location=rss": {
    "at": "2026-12-23T03:15:38.300681+00:00",
@@ -6980,7 +6914,7 @@
   "AI": "2026-12-29T16:16:03.905712+00:00",
   "Anime": "2026-12-29T16:30:48.550787+00:00",
   "Games": "2026-12-29T15:30:47.616105+00:00",
-  "Tech": "2026-12-29T16:45:38.027291+00:00"
+  "Tech": "2026-12-29T17:00:52.787269+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
