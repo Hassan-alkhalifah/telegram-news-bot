@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud": {
-   "at": "2026-12-22T19:00:51.850515+00:00",
-   "title": "Google finally says the quiet part out loud",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Good morning.",
-   "title_ar": "Google تقر أخيرًا بالسر البالغ"
-  },
   "9to5google.com/2026/12/22/pixel-now-playing-explore": {
    "at": "2026-12-23T01:45:33.006149+00:00",
    "title": "Pixel Now Playing app rolling out ‘Tap to explore this song’",
@@ -341,17 +330,6 @@
    "sources": 1,
    "summary": "Following a recent ruling by South Korea’s telecommunications regulator that resulted in a $15.5 million fine, Apple has published a mandatory disclosure of its App Store violations on its website.",
    "title_ar": "إصدار أمر لأبل بالاعتراف علناً بانتهاكات App Store في كوريا الجنوبية"
-  },
-  "9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions": {
-   "at": "2026-12-22T19:00:51.850515+00:00",
-   "title": "Apple rolls out updated macOS 27.4 beta 1, plus new betas for older macOS versions",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions/",
-   "score": 0,
-   "sources": 1,
-   "summary": "In a somewhat rare move, Apple is rolling out updated builds of macOS 27.4 beta 1 and its counterparts to developers and public beta testers, rather than releasing a second beta.",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history": {
    "at": "2026-12-22T20:45:35.474241+00:00",
@@ -3257,6 +3235,17 @@
    "summary": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
    "title_ar": "الأسباب الشائعة لنفاذ بطارية آيفون أثناء الشحن"
   },
+  "engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network": {
+   "at": "2026-12-29T19:00:54.254883+00:00",
+   "title": "The best AirTag alternative that still uses Apple's Find My network",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple's Find My network now works with various third-party Bluetooth trackers.",
+   "title_ar": "أفضل بديل لجهاز AirTag والذي ما زال يستخدم شبكة Find My من Apple"
+  },
   "engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas": {
    "at": "2026-12-29T18:30:49.463207+00:00",
    "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
@@ -5303,6 +5292,17 @@
    "summary": "The ruling also forbids Meta from using recordings of citizens in the country to train AI.",
    "title_ar": ""
   },
+  "pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out": {
+   "at": "2026-12-29T19:00:54.254883+00:00",
+   "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+   "score": 0,
+   "sources": 1,
+   "summary": "I am altering the deal, pray I don't alter it any further.",
+   "title_ar": ""
+  },
   "pushsquare.com/news/2026/12/anantas-watch-dogs-inspired-gameplay-revealed-in-new-ps5-promo-video": {
    "at": "2026-12-28T14:45:39.018860+00:00",
    "title": "Ananta's Watch Dogs-Inspired Gameplay Revealed in New PS5 Promo Video",
@@ -6804,7 +6804,7 @@
   "AI": "2026-12-29T16:16:03.905712+00:00",
   "Anime": "2026-12-29T18:00:54.981740+00:00",
   "Games": "2026-12-29T15:30:47.616105+00:00",
-  "Tech": "2026-12-29T18:45:37.033072+00:00"
+  "Tech": "2026-12-29T19:00:54.254883+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
