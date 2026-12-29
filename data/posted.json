@@ -4148,17 +4148,6 @@
    "summary": "Oppo has announced that it will be launching its Reno17 series in India on January 7.",
    "title_ar": "إطلاق سلسلة Oppo Reno17 في 7 يناير. إليكم بعض عينات الكاميرا."
   },
-  "gsmarena.com/redmi_note_17_aura_edition_launch_confirmed_design_revealed-news-76018.php": {
-   "at": "2026-12-22T11:30:51.699118+00:00",
-   "title": "Redmi Note 17 Aura Edition launch confirmed, design revealed",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/redmi_note_17_aura_edition_launch_confirmed_design_revealed-news-76018.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Earlier this month, a leak suggested that Xiaomi was planning to introduce a new model in its Redmi Note 17 lineup in India, dubbed the Note 17 Aura.",
-   "title_ar": "تأكيد إطلاق هاتف Redmi Note 17 Aura Edition والكشف عن تصميمه"
-  },
   "gsmarena.com/redmi_note_18_and_note_18_pro_debut_with_bigger_batteries_the_pro_switches_to_mediatek-news-76025.php": {
    "at": "2026-12-22T18:15:35.253918+00:00",
    "title": "Redmi Note 18 and Note 18 Pro debut with bigger batteries, the Pro switches to MediaTek",
@@ -5490,17 +5479,6 @@
    "summary": "It's not the first time she's expressed her gaming frustrations on social media.",
    "title_ar": "دوجا كات تصرّح: \"سكوير إنكس، موقعكم الإلكتروني سيء للغاية\""
   },
-  "pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening": {
-   "at": "2026-12-22T11:45:38.480419+00:00",
-   "title": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
-   "score": 0,
-   "sources": 1,
-   "summary": "\"We do that kind of stuff all the time.\"",
-   "title_ar": ""
-  },
   "pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves": {
    "at": "2026-12-22T14:45:33.993899+00:00",
    "title": "Halo: Combat Evolved's development will be adapted into a satirical comedy movie about how Bungie 'got swallowed whole by Microsoft and very nearly destroyed themselves'",
@@ -6667,6 +6645,17 @@
    "summary": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds.",
    "title_ar": "أحدث معاينة لنظام SteamOS تجعل وحدات معالجة الرسوميات من Nvidia قابلة للاستخدام أخيرًا - دعم شبه مستقر يأتي مع تحذير بشأن عملية تثبيت معقدة"
   },
+  "tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries": {
+   "at": "2026-12-29T11:45:38.923342+00:00",
+   "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU — experimental gpucc hits 61x in SQLite, with major performance catches",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
+   "score": 1,
+   "sources": 1,
+   "summary": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
+   "title_ar": "بطاقة RTX 3090 تومض 1.46 مليون سطر من كود نواة Linux بسرعة أكبر بـ 49 مرة من معالج AMD EPYC - أداة gpucc التجريبية تصل إلى 61 مرة في SQLite، مع عيوب رئيسية في الأداء"
+  },
   "tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math": {
    "at": "2026-12-24T13:30:46.373514+00:00",
    "title": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator — chats at 1 token per second and has no manners, 155K-parameter model refuses to do math",
@@ -6753,17 +6742,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Anthropic says one of its internal AI agent teams asked another agent for permission 61,435 times in a single day.",
-   "title_ar": ""
-  },
-  "tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power": {
-   "at": "2026-12-22T11:30:51.699118+00:00",
-   "title": "Congress unanimously passes three-bill China AI chip crackdown — package targets ASML chipmaking tools, adds smuggling safeguards, and curbs Trump's license power",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
-   "score": 0,
-   "sources": 1,
-   "summary": "Congress unanimously approves tighter semiconductor export controls, puts President Trump in a difficult position amid trade negotiations with China.",
    "title_ar": ""
   },
   "tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom": {
@@ -7145,7 +7123,7 @@
   "AI": "2026-12-29T11:16:01.174328+00:00",
   "Anime": "2026-12-29T11:30:49.785260+00:00",
   "Games": "2026-12-29T05:15:39.447679+00:00",
-  "Tech": "2026-12-29T11:00:54.374934+00:00"
+  "Tech": "2026-12-29T11:45:38.923342+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
