@@ -397,17 +397,6 @@
    "summary": "Two more Apple Arcade games now take advantage of both displays on iPhone Duo.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad": {
-   "at": "2026-12-22T20:00:55.424521+00:00",
-   "title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/",
-   "score": 1,
-   "sources": 1,
-   "summary": "LM Studio is launching an iPhone and iPad version of Bionic, its agentic AI app that lets users leverage AI models for coding, research, and working with documents and files.",
-   "title_ar": "تطبيق LM Studio يتيح تطبيقه للذكاء الاصطناعي الوكيل Bionic على أجهزة iPhone و iPad"
-  },
   "9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories": {
    "at": "2026-12-22T21:45:42.624161+00:00",
    "title": "Siri AI on HomePod comes with a catch for some smart home accessories",
@@ -2354,6 +2343,17 @@
    "sources": 1,
    "summary": "Ryōta Ōsaka, Jun Kasama, Mariya Ise, Daisuke Hirakawa join cast in 2nd part",
    "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294": {
+   "at": "2026-12-29T20:00:57.427061+00:00",
+   "title": "Ryōma Kitada Launches Yua-san wa (Kakko) Kawaii Manga",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
+   "score": 1,
+   "sources": 1,
+   "summary": "Manga about cute boy that wants to be cool, along with his beautiful older neighbor",
+   "title_ar": "ريوما كيتابدا يطلق مانغا Yua-san wa (Kakko) Kawaii"
   },
   "animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326": {
    "at": "2026-12-29T12:45:37.229205+00:00",
@@ -4643,17 +4643,6 @@
    "summary": "Steelslayer features the long-awaited Steel Assassin, teased since 2017",
    "title_ar": ""
   },
-  "kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830": {
-   "at": "2026-12-22T19:45:39.360342+00:00",
-   "title": "Japanese Industry Figures Choose Ocarina Of Time Over GTA 6 As Game Of The Year",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830",
-   "score": 3,
-   "sources": 2,
-   "summary": "Famitsu' s yearly ballot of the Japanese games industry puts Rockstar's epic in second place",
-   "title_ar": "شخصيات صناعة الألعاب اليابانية تختار Ocarina Of Time على حساب GTA 6 كعبة العام"
-  },
   "kotaku.com/kotor-wont-be-on-game-pass-day-one-2001012366": {
    "at": "2026-12-22T21:45:42.624161+00:00",
    "title": "KOTOR Won’t Be On Game Pass Day One",
@@ -5048,17 +5037,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Link's live-action debut.",
-   "title_ar": ""
-  },
-  "nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year": {
-   "at": "2026-12-22T19:45:39.360342+00:00",
-   "title": "Japan's Top Industry Figures Vote Zelda: Ocarina Of Time As Their Favourite Game Of The Year",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/japans-top-industry-figures-vote-zelda-ocarina-of-time-as-their-favourite-game-of-the-year",
-   "score": 0,
-   "sources": 1,
-   "summary": "About time this little game got some recognition.",
    "title_ar": ""
   },
   "nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed": {
@@ -6780,7 +6758,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-29T16:16:03.905712+00:00",
-  "Anime": "2026-12-29T19:15:40.109417+00:00",
+  "Anime": "2026-12-29T20:00:57.427061+00:00",
   "Games": "2026-12-29T15:30:47.616105+00:00",
   "Tech": "2026-12-29T19:45:37.334561+00:00"
  },
