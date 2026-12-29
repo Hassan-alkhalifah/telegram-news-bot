@@ -2443,6 +2443,17 @@
    "summary": "Godzilla Minus Zero drops to #6, The Witch on the Holy Night anime film to #9",
    "title_ar": "فيلم الأنمي The Apothecary Diaries يتراجع إلى المركز 3، وفيلم الأنمي Chiikawa يستقر في المركز 4"
   },
+  "animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308": {
+   "at": "2026-12-29T12:45:37.229205+00:00",
+   "title": "The Happiest In The World! Manga Ends in Next Chapter",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
+   "score": 0,
+   "sources": 1,
+   "summary": "Series debuted on January 26",
+   "title_ar": ""
+  },
   "animenewsnetwork.com/news/2026-12-28/variety-sony-removes-103-minute-unofficial-ai-generated-demon-slayer-video/.245315": {
    "at": "2026-12-29T03:15:42.819979+00:00",
    "title": "Variety: Sony Removes 103-Minute Unofficial AI-Generated Demon Slayer Video",
@@ -2497,6 +2508,17 @@
    "sources": 1,
    "summary": "Ryōta Ōsaka, Jun Kasama, Mariya Ise, Daisuke Hirakawa join cast in 2nd part",
    "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326": {
+   "at": "2026-12-29T12:45:37.229205+00:00",
+   "title": "Silent Hill f Manga About Fox Mask Delayed to February 2027",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326",
+   "score": 1,
+   "sources": 1,
+   "summary": "Manga originally slated for late 2026",
+   "title_ar": "تأجيل مانغا Silent Hill f التي تتناول قناع الثعلب إلى فبراير 2027"
   },
   "animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327": {
    "at": "2026-12-29T12:15:36.341702+00:00",
@@ -6832,17 +6854,6 @@
    "summary": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims that a senior employee has been bribed in exchange for the company's AI chips.",
    "title_ar": "كرتيل Kinahan الأيرلندي الخاضع للعقوبات الأمريكية رشى على ما يُزعُم موظفاً رفيع المستوى في Nvidia للحصول على شرائح AI لصالح سلسلة توريد في الشرق الأوسط"
   },
-  "tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack": {
-   "at": "2026-12-22T12:30:57.793816+00:00",
-   "title": "Chinese-linked hackers reportedly hijacked The Intercept’s Signal tip line to harvest U.S. intelligence",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack",
-   "score": 1,
-   "sources": 1,
-   "summary": "Chinese intelligence operatives allegedly hijacked The Intercept’s confidential Signal tip line for months via a username vulnerability to steal U.S. intelligence secrets, according to a five-month…",
-   "title_ar": "تقرير: قراصنة مرتبطون بالصين اخترقوا خط نصائح Signal التابع لـ The Intercept لجمع معلومات استخباراتية أمريكية"
-  },
   "tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous": {
    "at": "2026-12-27T17:15:36.498689+00:00",
    "title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail — navigation and onboard system hacks can prove dangerous",
@@ -7121,7 +7132,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-29T12:00:55.368473+00:00",
-  "Anime": "2026-12-29T12:15:36.341702+00:00",
+  "Anime": "2026-12-29T12:45:37.229205+00:00",
   "Games": "2026-12-29T05:15:39.447679+00:00",
   "Tech": "2026-12-29T12:30:45.351368+00:00"
  },
