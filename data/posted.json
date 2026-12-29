@@ -1827,17 +1827,6 @@
    "summary": "Manga about shut-in man who entered politics for revenge launched in 2025",
    "title_ar": "مانغا Makai no Gijō للمؤلفين Norifusa Mita و Osamu Uoto تنتهي في الفصل القادم"
   },
-  "animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125": {
-   "at": "2026-12-22T10:15:37.939433+00:00",
-   "title": "Not Your Typical Reincarnation Story Webcomic Gets TV Anime",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125",
-   "score": 0,
-   "sources": 1,
-   "summary": "Angel Next Door Spoils Me Rotten season 2's Chihiro Kumano helms anime at 100studio × NAMU Animation",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149": {
    "at": "2026-12-23T04:00:51.983433+00:00",
    "title": "Shin Ikki Tousen Manga Gets Ikki Tousen Archetype Advent Anime in 2027",
@@ -2551,17 +2540,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The new cour kicks off on January 5",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/22/not-your-typical-reincarnation-story-anime-adaptation-announced": {
-   "at": "2026-12-22T10:15:37.939433+00:00",
-   "title": "Not Your Typical Reincarnation Story Anime Adaptation Announced",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/22/not-your-typical-reincarnation-story-anime-adaptation-announced",
-   "score": 0,
-   "sources": 1,
-   "summary": "A teaser visual and staff details were also revealed",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/22/the-crow-donghua-japanese-dub-cast-spring-2027-release-date": {
@@ -3608,6 +3586,17 @@
    "sources": 1,
    "summary": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military.",
    "title_ar": ""
+  },
+  "engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography": {
+   "at": "2026-12-29T10:15:47.700317+00:00",
+   "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google is responding to the government's warnings around AI and cybersecurity.",
+   "title_ar": "جوجل تتعهد أخيراً بمنع نموذج Gemini من كسر تقنيات التشفير واسعة الاستخدام"
   },
   "eurogamer.net/epic-games-update-terms-of-service-no-ai-training": {
    "at": "2026-12-22T11:15:36.797546+00:00",
@@ -7145,7 +7134,7 @@
   "AI": "2026-12-28T20:45:37.792188+00:00",
   "Anime": "2026-12-29T10:01:06.904860+00:00",
   "Games": "2026-12-29T05:15:39.447679+00:00",
-  "Tech": "2026-12-29T09:30:46.666844+00:00"
+  "Tech": "2026-12-29T10:15:47.700317+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
