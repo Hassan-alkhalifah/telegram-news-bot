@@ -3312,17 +3312,6 @@
    "summary": "Think iOS 27 has little to offer your older iPhone?",
    "title_ar": ""
   },
-  "engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16": {
-   "at": "2026-12-22T02:15:56.463520+00:00",
-   "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
-   "score": 1,
-   "sources": 1,
-   "summary": "SpaceX has successfully captured Flight 16's Super Heavy booster.",
-   "title_ar": "SpaceX تستعيد معزز Super Heavy في محاولتها الثانية للإمساك المزدوج بمركبة Starship"
-  },
   "engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting": {
    "at": "2026-12-27T17:30:48.856462+00:00",
    "title": "YouTube's new messaging feature can doxx you if you don't change this one setting",
@@ -4313,6 +4302,17 @@
    "summary": "Alongside the Exynos 2700 chipset it announced earlier today, Samsung has unveiled the Exynos Modem 2700, its newest and most advanced 5G modem for smartphones.",
    "title_ar": "مودم Exynos Modem 2700 من سامسونج يجلب الذكاء الاصطناعي إلى اتصال هاتف Galaxy S27"
   },
+  "gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php": {
+   "at": "2026-12-29T02:30:48.007740+00:00",
+   "title": "Samsung's first over-ear headphones and ear-hook earbuds leak in images",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/samsungs_first_overear_headphones_and_earhook_earbuds_leak_in_images-news-76085.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Samsung is preparing two new audio products, the Galaxy Studio over-ear headphones and the Galaxy Buds Active ear-hook earbuds, and today both have leaked in clear images.",
+   "title_ar": ""
+  },
   "gsmarena.com/samsungs_newest_flagship_chip_is_missing_one_key_upgrade_for_the_galaxy_s27_line-news-76026.php": {
    "at": "2026-12-22T23:00:54.476488+00:00",
    "title": "Samsung's newest flagship chip is missing one key upgrade for the Galaxy S27 line",
@@ -4400,6 +4400,17 @@
    "sources": 1,
    "summary": "WhatsApp has protected your messages with end-to-end encryption by default for years, meaning only the people in a conversation can read them.",
    "title_ar": "رسائل WhatsApp تحصل على حماية ضد تهديد مستقبلي"
+  },
+  "ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie": {
+   "at": "2026-12-29T02:30:48.007740+00:00",
+   "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+   "score": 2,
+   "sources": 1,
+   "summary": "Actor George Anthony Richardson has sued Rockstar Games, alleging the developer used his likeness in GTA 6 for Boobie.",
+   "title_ar": "الممثل يقاضي Rockstar Games ويزعم أن المطور استخدم ملامحه لشخصية Boobie في GTA 6"
   },
   "ign.com/articles/after-major-leads-departed-the-studio-platinumgames-boss-has-no-regrets-confirms-project-gg-on-hold": {
    "at": "2026-12-23T12:45:34.898550+00:00",
@@ -7111,7 +7122,7 @@
  "topic_last_posted": {
   "AI": "2026-12-28T20:45:37.792188+00:00",
   "Anime": "2026-12-29T00:15:39.998858+00:00",
-  "Games": "2026-12-29T00:15:39.998858+00:00",
+  "Games": "2026-12-29T02:30:48.007740+00:00",
   "Tech": "2026-12-29T01:30:47.544871+00:00"
  },
  "digest_day": "2026-12-28",
