@@ -892,6 +892,17 @@
    "summary": "watchOS 27 packs a variety of new Apple Watch features, including three improvements for watch faces.",
    "title_ar": "تحديث watchOS 27 يجلب ثلاثة تحديثات جديدة لوجوه Apple Watch"
   },
+  "9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone": {
+   "at": "2026-12-29T21:30:50.935183+00:00",
+   "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Select users on WhatsApp’s TestFlight beta can now access a new hub that centralizes recently received photos, videos, and links across all of their conversations.",
+   "title_ar": "WhatsApp تختبر طريقة أسهل للعثور على الصور والفيديوهات والروابط الحديثة على iPhone"
+  },
   "animecorner.me/a-1-pictures-bless-anime-gets-same-day-english-dub-on-crunchyroll-january-8": {
    "at": "2026-12-25T09:30:46.634647+00:00",
    "title": "A-1 Pictures' BLESS Anime Gets Same-Day English Dub on Crunchyroll, Premieres January 8",
@@ -1584,17 +1595,6 @@
    "sources": 1,
    "summary": "Yūki Hayama, Rintaraō Hinotsu join cast",
    "title_ar": ""
-  },
-  "animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137": {
-   "at": "2026-12-22T21:30:45.660671+00:00",
-   "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
-   "score": 1,
-   "sources": 1,
-   "summary": "Kowloon Jyōsai: Tatsuki Dai Ittō debuts on December 23",
-   "title_ar": "Mari Okazaki تطلق مانغا فرعية جديدة مستوحاة من Kowloon Walled City"
   },
   "animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138": {
    "at": "2026-12-22T23:15:37.093077+00:00",
@@ -4566,28 +4566,6 @@
    "summary": "Hollow Knight Silksong players have barely had time to digest Sea of Sorrow, and now Steelslayer DLC has been announced for 2027.",
    "title_ar": ""
   },
-  "insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch": {
-   "at": "2026-12-22T21:15:48.308427+00:00",
-   "title": "Star Wars: KOTOR Remake Won’t Be a Day-One Xbox Game Pass Release",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://insider-gaming.com/kotor-remake-not-coming-to-game-pass-at-launch/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Saber CEO Matt Karch confirms Star Wars: KOTOR Remake won't launch on Xbox Game Pass despite the leaked trailer mentioning the service.",
-   "title_ar": "لعبة Star Wars: KOTOR Remake لن تتوفر على خدمة Xbox Game Pass في يوم الإصدار"
-  },
-  "insider-gaming.com/kotor-remake-why-development-changed-developers": {
-   "at": "2026-12-22T21:30:45.660671+00:00",
-   "title": "Saber CEO Explains Why Star Wars: KOTOR Remake Changed Developers",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://insider-gaming.com/kotor-remake-why-development-changed-developers/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Saber Interactive CEO Matt Karch has explained why Star Wars: KOTOR Remake was pulled from Aspyr and handed to Mad Head Studios.",
-   "title_ar": ""
-  },
   "kotaku.com/103-minute-ai-generated-demon-slayer-movie-earns-over-a-million-views-before-being-nuked-by-sony-2001014169": {
    "at": "2026-12-28T20:15:39.436474+00:00",
    "title": "103-Minute AI-Generated Demon Slayer ‘Movie’ Earns Over A Million Views Before Being Nuked By Sony",
@@ -6738,7 +6716,7 @@
   "AI": "2026-12-29T16:16:03.905712+00:00",
   "Anime": "2026-12-29T21:00:57.415398+00:00",
   "Games": "2026-12-29T21:15:40.285090+00:00",
-  "Tech": "2026-12-29T20:45:39.367305+00:00"
+  "Tech": "2026-12-29T21:30:50.935183+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
