@@ -4192,17 +4192,6 @@
    "summary": "We have heard a lot about the Redmi Turbo 6 Max over the past few months, including its screen details, design, and over 10,000 mAh battery.",
    "title_ar": "تسريب مواصفات Redmi Turbo 6"
   },
-  "gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php": {
-   "at": "2026-12-22T13:45:36.260059+00:00",
-   "title": "Samsung Exynos 2700 announced with up to 19% higher CPU performance and 33% better GPU performance",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/samsung_exynos_2700_features_specs-news-76019.php",
-   "score": 2,
-   "sources": 1,
-   "summary": "Samsung has announced the Exynos 2700 SoC, which comes with performance and efficiency improvements across the CPU, NPU, and GPU.",
-   "title_ar": "الإعلان عن معالج Samsung Exynos 2700 بزيادة في أداء وحدة المعالجة المركزية تصل إلى 19% وتحسين في أداء معالج الرسوميات بنسبة 33%."
-  },
   "gsmarena.com/samsung_galaxy_a18_5g_certifications_point_to_satellite_support_in_more_markets-news-76086.php": {
    "at": "2026-12-29T06:31:02.268281+00:00",
    "title": "Samsung Galaxy A18 5G certifications point to satellite support in more markets",
@@ -6447,6 +6436,17 @@
    "summary": "A British retailer has shared pricing for the new Intel Nova Lake BFC chips, but there are still question marks over accuracy and availability.",
    "title_ar": "قوائم مبكرة في المملكة المتحدة تحدد أسعار معالجات Intel من جيل Nova Lake BFC بذاكرة مخبأة سعة 144 ميجابايت بين 500 و713 دولاراً — معالجا Core Ultra 9 4970K وCore Ultra 7 4870K يلمحان إلى أسعار أعلى"
   },
+  "tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy": {
+   "at": "2026-12-29T13:45:40.798868+00:00",
+   "title": "Researchers stand 48 DRAM dies on edge, aim to put 336GB of memory directly atop a GPU — rivals HBM4E without TSVs, targets 84GB and 3.1 TB/s per stack at less than half the energy",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/dram/researchers-stand-48-dram-dies-on-edge-aim-to-put-336gb-of-memory-directly-atop-a-gpu-rivals-hbm4e-without-tsvs-targets-84gb-and-3-1-tb-s-per-stack-at-less-than-half-the-energy",
+   "score": 1,
+   "sources": 1,
+   "summary": "Japanese researchers propose HBM-like memory cubes that offer 84GB capacity and 3.1 TB/s bandwidth.",
+   "title_ar": "باحثون يضعون 48 شريحة DRAM بشكل عمودي بهدف وضع 336 جيجابايت من الذاكرة مباشرة فوق وحدة معالجة الرسوميات GPU، منافسين تقنية HBM4E بدون وصلات سيليكونية عبر الرقاقة TSVs، ومستهدفين سعة 84 جيجابايت ونطاق تمرير 3.1 تيرابايت/ثانية لكل حزمة بأقل من نصف الطاقة"
+  },
   "tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other": {
    "at": "2026-12-24T14:30:54.002497+00:00",
    "title": "Samsung and SK hynix show two ways past today’s DRAM",
@@ -7101,7 +7101,7 @@
   "AI": "2026-12-29T13:01:09.266653+00:00",
   "Anime": "2026-12-29T12:45:37.229205+00:00",
   "Games": "2026-12-29T13:01:09.266653+00:00",
-  "Tech": "2026-12-29T13:31:03.630469+00:00"
+  "Tech": "2026-12-29T13:45:40.798868+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
