@@ -4478,6 +4478,17 @@
    "summary": "Anime movie Sekiro: No Defeat hit theaters in Japan back in September.",
    "title_ar": ""
   },
+  "ign.com/articles/sonic-the-hedgehog-4-movie-toys-jakks-pacific": {
+   "at": "2026-12-29T21:15:40.285090+00:00",
+   "title": "Sonic the Hedgehog 4 Toys Revealed: First Look at Amy, Metal Sonic, and Knuckles with a T-Rex",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/sonic-the-hedgehog-4-movie-toys-jakks-pacific",
+   "score": 3,
+   "sources": 2,
+   "summary": "IGN exclusively reveals JAKKS Pacific's Sonic the Hedgehog 4 toys, including a 9-inch Sonic with an LCD helmet, plus Shadow, Amy and Metal Sonic figures.",
+   "title_ar": "الكشف عن ألعاب Sonic the Hedgehog 4: نظرة أولى على شخصيات Amy و Metal Sonic و Knuckles مع ديناصور T-Rex"
+  },
   "ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds": {
    "at": "2026-12-29T00:15:39.998858+00:00",
    "title": "Sony Takes Down AI-Generated Demon Slayer Movie, Creator Responds",
@@ -5104,6 +5115,17 @@
    "sources": 1,
    "summary": "It's almost slime time!",
    "title_ar": "إطلاق Slime Rancher 2 على Switch 2 أوائل الشهر المقبل، وتتضمن لعبة داخلية حصرية لـ Nintendo"
+  },
+  "nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores": {
+   "at": "2026-12-29T21:15:40.285090+00:00",
+   "title": "Sonic 4 Movie Toys Are Already Showing Up In Stores",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores",
+   "score": 0,
+   "sources": 1,
+   "summary": "Gotta sell fast.",
+   "title_ar": ""
   },
   "nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month": {
    "at": "2026-12-23T04:00:51.983433+00:00",
@@ -6715,7 +6737,7 @@
  "topic_last_posted": {
   "AI": "2026-12-29T16:16:03.905712+00:00",
   "Anime": "2026-12-29T21:00:57.415398+00:00",
-  "Games": "2026-12-29T15:30:47.616105+00:00",
+  "Games": "2026-12-29T21:15:40.285090+00:00",
   "Tech": "2026-12-29T20:45:39.367305+00:00"
  },
  "digest_day": "2026-12-29",
