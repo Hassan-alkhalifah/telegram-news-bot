@@ -1123,17 +1123,6 @@
    "summary": "AnimeJapan’s 10th Manga We Want to See Animated poll features 48 nominees, including Centuria and WITCHRIV.",
    "title_ar": "معرض AnimeJapan 2027: صوّت للمانغا التي تريد تحويلها إلى أنمي، والكشف عن جميع المرشحين الـ 48"
   },
-  "animecorner.me/aoashi-season-2-part-2-reveals-trailer-ahead-of-april-2027-release": {
-   "at": "2026-12-22T06:30:50.770548+00:00",
-   "title": "Aoashi Season 2 Part 2 Reveals Trailer Ahead of April 2027 Release",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/aoashi-season-2-part-2-reveals-trailer-ahead-of-april-2027-release/",
-   "score": 0,
-   "sources": 1,
-   "summary": "AOASHI Season 2 anime revealed a new trailer for Part 2, which is scheduled to premiere in April 2027.",
-   "title_ar": ""
-  },
   "animecorner.me/black-clover-season-2-ending-chapter-where-to-continue-manga": {
    "at": "2026-12-26T17:45:38.870850+00:00",
    "title": "What Chapter Does Black Clover Season 2 End On? Where to Start the Manga After the Anime",
@@ -1683,6 +1672,17 @@
    "sources": 1,
    "summary": "From Takemichi’s first leap back in time to his attempt to save Mikey, Tokyo Revengers has aired 63 episodes across four seasons since April 2021.",
    "title_ar": "أنمي Tokyo Revengers يختتم موسمه الرابع بعد 63 حلقة في خمس سنوات"
+  },
+  "animecorner.me/under-ninja-manga-to-enter-final-arc-in-march-after-3-month-hiatus": {
+   "at": "2026-12-29T06:31:02.268281+00:00",
+   "title": "Under Ninja Manga to Enter Final Arc in March After 3-Month Hiatus",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/under-ninja-manga-to-enter-final-arc-in-march-after-3-month-hiatus/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Kengo Hanazawa’s Under Ninja manga will take a break ahead of its final arc, which is scheduled to begin on March 29, 2027.",
+   "title_ar": ""
   },
   "animecorner.me/you-and-i-are-polar-opposites-and-the-ramparts-of-ice-reveal-joint-finale-illustration": {
    "at": "2026-12-24T17:00:51.084764+00:00",
@@ -2387,6 +2387,17 @@
    "sources": 1,
    "summary": "Okamoto directs new anime project at TRiF Studio",
    "title_ar": ""
+  },
+  "animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189": {
+   "at": "2026-12-29T06:31:02.268281+00:00",
+   "title": "Heavenly Delusion Manga Enters Final Arc",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
+   "score": 2,
+   "sources": 2,
+   "summary": "Manga skips 1 issue, returns in February 2027",
+   "title_ar": "مانغا Heavenly Delusion تدخل آركها الأخير"
   },
   "animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306": {
    "at": "2026-12-28T20:15:39.436474+00:00",
@@ -4224,6 +4235,17 @@
    "sources": 1,
    "summary": "Samsung has announced the Exynos 2700 SoC, which comes with performance and efficiency improvements across the CPU, NPU, and GPU.",
    "title_ar": "الإعلان عن معالج Samsung Exynos 2700 بزيادة في أداء وحدة المعالجة المركزية تصل إلى 19% وتحسين في أداء معالج الرسوميات بنسبة 33%."
+  },
+  "gsmarena.com/samsung_galaxy_a18_5g_certifications_point_to_satellite_support_in_more_markets-news-76086.php": {
+   "at": "2026-12-29T06:31:02.268281+00:00",
+   "title": "Samsung Galaxy A18 5G certifications point to satellite support in more markets",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/samsung_galaxy_a18_5g_certifications_point_to_satellite_support_in_more_markets-news-76086.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung's Galaxy A18 5G is still unannounced, but it keeps collecting certifications, and today a new round of listings has revealed more about its connectivity.",
+   "title_ar": "شهادات Samsung Galaxy A18 5G تشير إلى دعم الأقمار الصناعية في المزيد من الأسواق"
   },
   "gsmarena.com/samsung_galaxy_a38_8gb_ram_key_specs_geekbench-news-76061.php": {
    "at": "2026-12-25T13:15:35.047904+00:00",
@@ -7154,9 +7176,9 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-28T20:45:37.792188+00:00",
-  "Anime": "2026-12-29T05:30:44.083951+00:00",
+  "Anime": "2026-12-29T06:31:02.268281+00:00",
   "Games": "2026-12-29T05:15:39.447679+00:00",
-  "Tech": "2026-12-29T04:31:00.826494+00:00"
+  "Tech": "2026-12-29T06:31:02.268281+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
