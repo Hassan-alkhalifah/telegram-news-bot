@@ -507,17 +507,6 @@
    "summary": "AI-assisted coding work is producing some impressive and sometimes surprising results – among them, managing to get iOS 27 running on an Android phone.",
    "title_ar": "تشغيل نظام iOS 27 على هاتف Samsung Galaxy S26 بدون محاكي"
   },
-  "9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker": {
-   "at": "2026-12-22T12:15:38.737858+00:00",
-   "title": "iPhone 18 camera changes intended to cut costs, says leaker",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/",
-   "score": 2,
-   "sources": 1,
-   "summary": "Last week gave us a look at some iPhone 18 dummy models with a notable change: the camera bump is completely missing, with the two lenses protruding directly from the back of the case.",
-   "title_ar": "مُسرب يوضح أن تغييرات كاميرا iPhone 18 تهدف إلى خفض التكاليف"
-  },
   "9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far": {
    "at": "2026-12-22T18:45:34.834200+00:00",
    "title": "iPhone Air 2 is coming, here’s everything we know so far",
@@ -4335,6 +4324,17 @@
    "summary": "Oura filed a patent infringement complaint against Samsung over the Galaxy Ring in November 2025, and the first ruling in that case was due on December 22.",
    "title_ar": "معركة براءات الاختراع الخاصة بالخاتم الذكي بين Samsung و Oura تأجلت إلى العام المقبل"
   },
+  "gsmarena.com/the_dive_computer_features_on_the_galaxy_watch_ultra2_are_still_coming_soon-news-76095.php": {
+   "at": "2026-12-29T12:30:45.351368+00:00",
+   "title": "The dive computer features on the Galaxy Watch Ultra2 are still coming soon",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/the_dive_computer_features_on_the_galaxy_watch_ultra2_are_still_coming_soon-news-76095.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "When Samsung unveiled the Galaxy Watch Ultra2, it announced a partnership with scuba gear maker Mares whose smartwatch app promised exclusive features.",
+   "title_ar": "ميزات كمبيوتر الغوص في ساعة Galaxy Watch Ultra2 ستتوفر قريباً"
+  },
   "gsmarena.com/the_galaxy_z_fold9_lineup_may_bring_back_s_pen_support-news-76084.php": {
    "at": "2026-12-28T22:30:47.566292+00:00",
    "title": "The Galaxy Z Fold9 lineup may bring back S Pen support",
@@ -7052,17 +7052,6 @@
    "summary": "There’s a new scam trending in the world of Steam games where a dodgy dev will publish a remaster or reboot of a classic video game with no right to do so.",
    "title_ar": "مطور مارق يبيع نسخة مجهزة بالذكاء الاصطناعي وغير مرخصة للعبة كلاسيكية على PS1 مليئة بالأخطاء البرمجية - المطور المشبوه يتخلى عن الإفصاح عن استخدام الذكاء الاصطناعي، ويطرح 32 مستوى من أصل 40 معلنة، ويحظري أحد النقاد"
   },
-  "videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features": {
-   "at": "2026-12-22T12:15:38.737858+00:00",
-   "title": "Mass Effect 5 footage appears online, showing planned features",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Former BioWare animator showcases new combat features planned for cancelled Mass Effect Universe",
-   "title_ar": ""
-  },
   "videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie": {
    "at": "2026-12-22T14:15:34.150439+00:00",
    "title": "Nintendo reveals the first trailer from The Legend of Zelda movie",
@@ -7134,7 +7123,7 @@
   "AI": "2026-12-29T12:00:55.368473+00:00",
   "Anime": "2026-12-29T12:15:36.341702+00:00",
   "Games": "2026-12-29T05:15:39.447679+00:00",
-  "Tech": "2026-12-29T11:45:38.923342+00:00"
+  "Tech": "2026-12-29T12:30:45.351368+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
