@@ -430,17 +430,6 @@
    "summary": "9to5Mac is brought to you by Tello Mobile.",
    "title_ar": "تحديث iOS 27 يتيح لك استخدام هاتفي iPhone بنفس رقم الهاتف"
   },
-  "9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator": {
-   "at": "2026-12-22T18:30:46.649129+00:00",
-   "title": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator/",
-   "score": 1,
-   "sources": 1,
-   "summary": "AI-assisted coding work is producing some impressive and sometimes surprising results – among them, managing to get iOS 27 running on an Android phone.",
-   "title_ar": "تشغيل نظام iOS 27 على هاتف Samsung Galaxy S26 بدون محاكي"
-  },
   "9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far": {
    "at": "2026-12-22T18:45:34.834200+00:00",
    "title": "iPhone Air 2 is coming, here’s everything we know so far",
@@ -3278,6 +3267,17 @@
    "sources": 1,
    "summary": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
    "title_ar": "الأسباب الشائعة لنفاذ بطارية آيفون أثناء الشحن"
+  },
+  "engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas": {
+   "at": "2026-12-29T18:30:49.463207+00:00",
+   "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/",
+   "score": 1,
+   "sources": 1,
+   "summary": "As annoying as it is when wireless Apple CarPlay suddenly disconnects, it isn't without explanation.",
+   "title_ar": "إليك السبب الحقيقي وراء انقطاع نظام Apple CarPlay في بعض المناطق"
   },
   "engadget.com/2354889/google-home-christmas-update-what-is-different": {
    "at": "2026-12-23T00:00:54.752628+00:00",
@@ -6837,7 +6837,7 @@
   "AI": "2026-12-29T16:16:03.905712+00:00",
   "Anime": "2026-12-29T18:00:54.981740+00:00",
   "Games": "2026-12-29T15:30:47.616105+00:00",
-  "Tech": "2026-12-29T18:15:47.360867+00:00"
+  "Tech": "2026-12-29T18:30:49.463207+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
