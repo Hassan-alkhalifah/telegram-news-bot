@@ -3598,17 +3598,6 @@
    "summary": "Google is responding to the government's warnings around AI and cybersecurity.",
    "title_ar": "جوجل تتعهد أخيراً بمنع نموذج Gemini من كسر تقنيات التشفير واسعة الاستخدام"
   },
-  "eurogamer.net/epic-games-update-terms-of-service-no-ai-training": {
-   "at": "2026-12-22T11:15:36.797546+00:00",
-   "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
-   "score": 0,
-   "sources": 1,
-   "summary": "Epic Games might be all-in on supporting generative AI tools and language models, but it doesn't want them trained on games it publishes.",
-   "title_ar": ""
-  },
   "eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns": {
    "at": "2026-12-24T11:30:46.534190+00:00",
    "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
@@ -6172,6 +6161,17 @@
    "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe.",
    "title_ar": "OpenAI تدفع باتجاه إنشاء وكالة فيدرالية للإشراف على أقوى ذكاء اصطناعي في العالم"
   },
+  "the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo": {
+   "at": "2026-12-29T11:16:01.174328+00:00",
+   "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+   "score": 2,
+   "sources": 1,
+   "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times.",
+   "title_ar": "OpenAI تعطي الأولوية للإيرادات والكفاءة على حساب نمو المستخدمين استعداداً لطرحها العام الأولي المخطط له"
+  },
   "the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem": {
    "at": "2026-12-27T11:00:56.311653+00:00",
    "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
@@ -7131,7 +7131,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-29T10:30:47.069407+00:00",
+  "AI": "2026-12-29T11:16:01.174328+00:00",
   "Anime": "2026-12-29T10:45:36.794772+00:00",
   "Games": "2026-12-29T05:15:39.447679+00:00",
   "Tech": "2026-12-29T11:00:54.374934+00:00"
