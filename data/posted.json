@@ -749,6 +749,17 @@
    "summary": "WABetaInfo reports that WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade.",
    "title_ar": "WhatsApp يوفر حماية ما بعد الكم لمستخدمي iPhone"
   },
+  "9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone": {
+   "at": "2026-12-29T23:15:58.546984+00:00",
+   "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
+   "score": 1,
+   "sources": 1,
+   "summary": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed. more…",
+   "title_ar": "خطأ غريب في AirPods Pro 3 قد يسرق مساحة تخزين iPhone"
+  },
   "9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one": {
    "at": "2026-12-29T18:45:37.033072+00:00",
    "title": "Apple TV’s latest canceled shows make sense, except for one",
@@ -1507,17 +1518,6 @@
    "sources": 1,
    "summary": "Kaoru Kobayashi returns as Master after season 6 ended on Tuesday",
    "title_ar": "مسلسل الواقع الحي Midnight Diner يحصل على موسم سابع في عام 2027"
-  },
-  "animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138": {
-   "at": "2026-12-22T23:15:37.093077+00:00",
-   "title": "Misuho Kobota Launches New Isekai FIRE Fantasy Manga",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138",
-   "score": 1,
-   "sources": 1,
-   "summary": "Isekai Fire Heimin Shōjo wa Konse koso Nonbiri Inkyo ga Shitai! launched on November 19",
-   "title_ar": "ميسوهو كوبوتا تطلق مانغا خيال إيسيكاي جديدة بعنوان Isekai FIRE"
   },
   "animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143": {
    "at": "2026-12-23T01:16:03.383460+00:00",
@@ -4390,17 +4390,6 @@
    "summary": "Rockstar Games has shed some light on its decision to bring back a key legacy character in GTA 6.",
    "title_ar": ""
   },
-  "ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working": {
-   "at": "2026-12-22T23:15:37.093077+00:00",
-   "title": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working",
-   "score": 2,
-   "sources": 1,
-   "summary": "Rockstar Games attempted to have GTA 6's endgame take place after the events of the main story, but felt it wasn't working.",
-   "title_ar": "Rockstar تكشف عن محاولتها جعل مرحلة النهاية في لعبة GTA 6 تمتد إلى ما بعد المهمة الأخيرة، لكنها لم تكن تعمل بشكل مناسب"
-  },
   "ign.com/articles/sekiro-no-defeat-anime-producer-apologizes-for-misleading-fans-about-movie": {
    "at": "2026-12-23T12:45:34.898550+00:00",
    "title": "Sekiro: No Defeat Anime Producer Apologizes for Misleading Fans About Movie",
@@ -6650,7 +6639,7 @@
   "AI": "2026-12-29T22:45:38.579894+00:00",
   "Anime": "2026-12-29T23:00:59.326461+00:00",
   "Games": "2026-12-29T21:15:40.285090+00:00",
-  "Tech": "2026-12-29T22:30:48.355318+00:00"
+  "Tech": "2026-12-29T23:15:58.546984+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
