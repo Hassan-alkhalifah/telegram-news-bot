@@ -980,6 +980,17 @@
    "summary": "A variety of new reports and leaks today offer updates on what to expect from the iPhone 20 Pro, iPhone Air 2, and a potential iPhone 18e upgrade. more…",
    "title_ar": ""
   },
+  "9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak": {
+   "at": "2026-12-29T16:45:38.027291+00:00",
+   "title": "New Home Screen changes in the works for iPhone, per leak",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Apple is working on a variety of changes for the iPhone’s Home Screen, and leaker pdfu has just uncovered them in iOS 27 code.",
+   "title_ar": "تسريبات تشير إلى تغييرات قادمة في الشاشة الرئيسية لهاتف iPhone"
+  },
   "9to5mac.com/2026/12/29/three-new-iphones-will-launch-early-next-year-heres-whats-coming": {
    "at": "2026-12-29T14:15:40.491251+00:00",
    "title": "Three new iPhones will launch early next year, here’s what’s coming",
@@ -1540,17 +1551,6 @@
    "sources": 1,
    "summary": "The Apothecary Diaries’ first movie has sold over 1.91 million tickets in Japan since its December 11 premiere.",
    "title_ar": "فيلم The Apothecary Diaries يتجاوز 2.8 مليار ين في 17 يوماً في اليابان"
-  },
-  "animecorner.me/the-exiled-heavy-knight-knows-how-to-game-the-system-episode-26-finale-preview-revealed": {
-   "at": "2026-12-22T16:30:51.801809+00:00",
-   "title": "The Exiled Heavy Knight Knows How to Game the System Episode 26 (Finale) Preview Revealed",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://animecorner.me/the-exiled-heavy-knight-knows-how-to-game-the-system-episode-26-finale-preview-revealed/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The Exiled Heavy Knight Knows How to Game the System revealed the preview images and synopsis for Episode 26, the final episode of the anime.",
-   "title_ar": "الكشف عن معاينة الحلقة 26 والأخيرة من أنمي The Exiled Heavy Knight Knows How to Game the System"
   },
   "animecorner.me/the-vermilion-mask-first-cour-finale-illustration-april-2027-return": {
    "at": "2026-12-26T13:15:41.705306+00:00",
@@ -3565,6 +3565,17 @@
    "summary": "It's unclear exactly what the attacker obtained.",
    "title_ar": ""
   },
+  "engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps": {
+   "at": "2026-12-29T16:45:38.027291+00:00",
+   "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The company says fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test.",
+   "title_ar": ""
+  },
   "eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns": {
    "at": "2026-12-24T11:30:46.534190+00:00",
    "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
@@ -4465,17 +4476,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Saber CEO Matt Karch says the company has already discussed making a Mass Effect game, as long as it respects BioWare.",
-   "title_ar": ""
-  },
-  "ign.com/articles/nintendo-finally-releases-first-official-the-legend-of-zelda-live-action-movie-trailer": {
-   "at": "2026-12-22T16:30:51.801809+00:00",
-   "title": "Nintendo Finally Releases First Official The Legend of Zelda Live-Action Movie Trailer",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.ign.com/articles/nintendo-finally-releases-first-official-the-legend-of-zelda-live-action-movie-trailer",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nintendo has finally released the debut trailer for The Legend of Zelda live-action movie.",
    "title_ar": ""
   },
   "ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information": {
@@ -6980,7 +6980,7 @@
   "AI": "2026-12-29T16:16:03.905712+00:00",
   "Anime": "2026-12-29T16:30:48.550787+00:00",
   "Games": "2026-12-29T15:30:47.616105+00:00",
-  "Tech": "2026-12-29T16:00:53.755247+00:00"
+  "Tech": "2026-12-29T16:45:38.027291+00:00"
  },
  "digest_day": "2026-12-28",
  "weekly_day": "2026-12-25"
