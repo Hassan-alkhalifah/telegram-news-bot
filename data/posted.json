@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/21/december-2026-google-system-updates": {
-   "at": "2026-12-21T23:45:36.320914+00:00",
-   "title": "What’s new in Android’s December 2026 Google System Updates [U: Transitive Pairing]",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/21/december-2026-google-system-updates/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The monthly “ Google System Release Notes ” primarily detail what’s new in Play services, Play Store, and Play system update across Android phones/tablets, Wear OS, Google/Android TV, Auto, and PC.",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted": {
    "at": "2026-12-22T08:15:34.475282+00:00",
    "title": "Google said ‘the contract is breaking’ for websites amid AI search, then deleted it",
@@ -385,17 +374,6 @@
    "sources": 1,
    "summary": "Apple TV’s hit comedy Shrinking is coming back soon for season 4.",
    "title_ar": "الموسم الرابع من Shrinking قادم: إليكم كل ما نعرفه حتى الآن"
-  },
-  "9to5mac.com/2026/12/21/this-interactive-3d-recreation-lets-you-walk-through-apples-first-two-offices": {
-   "at": "2026-12-22T00:00:52.952090+00:00",
-   "title": "This interactive 3D recreation lets you walk through Apple’s first two offices",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/21/this-interactive-3d-recreation-lets-you-walk-through-apples-first-two-offices/",
-   "score": 1,
-   "sources": 1,
-   "summary": "If you’ve got a few minutes to spare today, make sure to check out this independent project that lets you walk through Apple’s first two offices as they looked nearly 50 years ago.",
-   "title_ar": "مجسم ثلاثي الأبعاد تفاعلي يتيح لك التجول داخل أول مكتبين لشركة Apple"
   },
   "9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo": {
    "at": "2026-12-22T17:00:54.805154+00:00",
@@ -3345,28 +3323,6 @@
    "summary": "Think iOS 27 has little to offer your older iPhone?",
    "title_ar": ""
   },
-  "engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited": {
-   "at": "2026-12-21T23:45:36.320914+00:00",
-   "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\"",
-   "title_ar": "تحديثات نظام التشغيل الأخيرة من Apple تصلح ثغرة أمنية \"قد يكون تم استغلالها\""
-  },
-  "engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together": {
-   "at": "2026-12-22T00:00:52.952090+00:00",
-   "title": "Meta launches Muse Network, letting users' personal AI agents work together",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
-   "score": 0,
-   "sources": 1,
-   "summary": "For making plans via AI assistants, rather than actually talking to people you know.",
-   "title_ar": ""
-  },
   "engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16": {
    "at": "2026-12-22T02:15:56.463520+00:00",
    "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
@@ -4817,17 +4773,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Will someone on tech support please help the ‘Say So’ songstress log back in?",
-   "title_ar": ""
-  },
-  "kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804": {
-   "at": "2026-12-22T00:00:52.952090+00:00",
-   "title": "Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804",
-   "score": 0,
-   "sources": 1,
-   "summary": "Turns out those rumors were sort of true, actually",
    "title_ar": ""
   },
   "kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050": {
