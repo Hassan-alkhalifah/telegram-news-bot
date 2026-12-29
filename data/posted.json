@@ -342,17 +342,6 @@
    "summary": "Samsung is rolling out a new FDA-approved update to Galaxy Buds 4 Pro and Galaxy Buds 3 Pro users in the US designed around both improving your current ability to hear and protecting your hearing in…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac": {
-   "at": "2026-12-22T22:45:35.005838+00:00",
-   "title": "Claude can now sign in to websites for you on iPhone and Mac",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Anthropic is rolling out saved logins for Claude and Claude Duet on iPhone and Mac.",
-   "title_ar": "تطبيق Claude أصبح بإمكانه تسجيل الدخول إلى المواقع نيابة عنك على iPhone وMac"
-  },
   "9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters": {
    "at": "2026-12-23T03:45:39.630061+00:00",
    "title": "This free Mac app lets you fling snow off your Dock and windows",
@@ -363,17 +352,6 @@
    "sources": 1,
    "summary": "Snowy for Mac, the free app I wrote about last Christmas , now lets you fling snow around your desktop. more…",
    "title_ar": "تطبيق مجاني لنظام Mac يتيح لك إزالة الثلوج عن شريط التطبيقات والنوافذ"
-  },
-  "9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage": {
-   "at": "2026-12-22T22:30:51.151349+00:00",
-   "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
-   "score": 1,
-   "sources": 1,
-   "summary": "If you’re getting together with friends and family over the holidays, Apple recently introduced a handy new Photos feature that lets everyone share their favorite shots without taking up any of your…",
-   "title_ar": "ميزة مخفية في تطبيق Apple Photos تتيح لك مشاركة صور العطلات دون استخدام مساحة تخزين iCloud"
   },
   "9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused": {
    "at": "2026-12-23T21:15:37.021152+00:00",
@@ -5886,6 +5864,17 @@
    "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature…",
    "title_ar": "Anthropic تزيل ميزة من Claude كانت تفحص أجهزتك بصمت"
   },
+  "theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": {
+   "at": "2026-12-29T22:45:38.579894+00:00",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "score": 1,
+   "sources": 1,
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities…",
+   "title_ar": "مدير الذكاء الاصطناعي في Meta يصف البشر \"بالأغبياء\" ويتوقع مجتمعاً ما بعد الذكاء الاصطناعي لا يعمل فيه البشر"
+  },
   "theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": {
    "at": "2026-12-23T16:15:34.664024+00:00",
    "title": "This $99 phone has a vibe-codable OS",
@@ -6647,7 +6636,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-29T16:16:03.905712+00:00",
+  "AI": "2026-12-29T22:45:38.579894+00:00",
   "Anime": "2026-12-29T22:15:42.716583+00:00",
   "Games": "2026-12-29T21:15:40.285090+00:00",
   "Tech": "2026-12-29T22:30:48.355318+00:00"
