@@ -287,6 +287,17 @@
    "summary": "Samsung is aware of a bug that effectively breaks HRV readings on Galaxy Watches running One UI 9.",
    "title_ar": "ساعة Galaxy Watch تقرأ معدل تقلب نبضات القلب HRV بشكل غير صحيح لدى بعض المستخدمين بسبب خلل مؤكد، والتحديث قادم للإصلاح"
   },
+  "9to5google.com/2026/12/30/gmail-settings-redesign-android": {
+   "at": "2026-12-30T22:15:52.037811+00:00",
+   "title": "Gmail for Android gets big M3 Expressive settings redesign",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/",
+   "score": 1,
+   "sources": 1,
+   "summary": "A quality-of-life update to Gmail for Android redesigns settings with Material 3 Expressive for a more streamlined and user-friendly experience. more…",
+   "title_ar": "تطبيق Gmail لنظام Android يحصل على إعادة تصميم كبيرة للإعدادات بأسلوب M3 Expressive"
+  },
   "9to5google.com/2026/12/30/google-antigravity-million-downloads": {
    "at": "2026-12-30T19:30:48.998370+00:00",
    "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
@@ -5160,17 +5171,6 @@
    "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week.",
    "title_ar": ""
   },
-  "theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration": {
-   "at": "2026-12-23T22:15:38.924097+00:00",
-   "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-   "score": 1,
-   "sources": 1,
-   "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show.",
-   "title_ar": "موقد سامسونج الجديد يراقب قدرك لكي لا يفور"
-  },
   "theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands": {
    "at": "2026-12-24T13:00:54.421633+00:00",
    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
@@ -5869,7 +5869,7 @@
   "AI": "2026-12-30T15:00:56.630169+00:00",
   "Anime": "2026-12-30T18:15:34.962702+00:00",
   "Games": "2026-12-30T16:45:38.235975+00:00",
-  "Tech": "2026-12-30T21:45:56.516474+00:00"
+  "Tech": "2026-12-30T22:15:52.037811+00:00"
  },
  "digest_day": "2026-12-30",
  "weekly_day": "2026-12-25"
