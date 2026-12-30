@@ -353,17 +353,6 @@
    "summary": "Apple has 22+ products rumored to launch next year, including two new Apple Home devices.",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children": {
-   "at": "2026-12-23T12:30:47.051184+00:00",
-   "title": "FTC sues Roblox for ‘devastating consequences’ of failing to protect children",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The Federal Trade Commission (FTC) is suing both Roblox and its CEO, alleging failure to implement child protection promises, with children as young as five placed at significant risk from predators.",
-   "title_ar": "لجنة التجارة الفيدرالية الأمريكية تقاضي Roblox بسبب \"العواقب المدمرة\" لفشلها في حماية الأطفال"
-  },
   "9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026": {
    "at": "2026-12-23T21:30:48.592982+00:00",
    "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
@@ -3983,6 +3972,17 @@
    "summary": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link.",
    "title_ar": ""
   },
+  "ign.com/articles/everything-we-know-about-alex-garlands-elden-ring-movie-and-our-burning-questions": {
+   "at": "2026-12-30T12:31:01.562251+00:00",
+   "title": "Everything We Know About Alex Garland's Elden Ring Movie — and Our Burning Questions",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/everything-we-know-about-alex-garlands-elden-ring-movie-and-our-burning-questions",
+   "score": 2,
+   "sources": 1,
+   "summary": "We’re getting an Elden Ring movie in 2028 and despite a secretive filming process and very little press from the creatives behind it, there’s actually plenty to deduce about the adaptation from…",
+   "title_ar": "كل ما نعرفه عن فيلم Elden Ring للمخرج Alex Garland وأبرز تساؤلاتنا الملحة"
+  },
   "ign.com/articles/gears-of-war-creator-everyone-is-using-ai": {
    "at": "2026-12-23T16:00:54.506112+00:00",
    "title": "Cliff Bleszinski Compares Developers Using AI to Hollywood and Ozempic",
@@ -4126,6 +4126,17 @@
    "summary": "Sugar, Dark Matter, Man on Fire, Citadel, and more TV shows are reportedly dead after some of the biggest streaming services quietly canceled an extensive list of series today.",
    "title_ar": ""
   },
+  "ign.com/articles/the-warhammer-40000-community-is-pushing-back-against-the-flood-of-ai-generated-animations": {
+   "at": "2026-12-30T12:31:01.562251+00:00",
+   "title": "The Warhammer 40,000 Community Is Pushing Back Against the Flood of AI-generated Animations",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.ign.com/articles/the-warhammer-40000-community-is-pushing-back-against-the-flood-of-ai-generated-animations",
+   "score": 0,
+   "sources": 1,
+   "summary": "It was inevitable that the AI animations would come for Warhammer 40,000, as they have come for most things, but the community is pushing back.",
+   "title_ar": ""
+  },
   "ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation": {
    "at": "2026-12-29T17:15:40.295266+00:00",
    "title": "Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
@@ -4212,17 +4223,6 @@
    "score": 0,
    "sources": 1,
    "summary": "What new challenges will Ramza Beoulve face 30 years later?",
-   "title_ar": ""
-  },
-  "kotaku.com/hollow-night-silksong-steelslayer-dlc-free-team-cherry-teaser-trailer-2001012911": {
-   "at": "2026-12-23T12:30:47.051184+00:00",
-   "title": "Steel Yourself: Hollow Knight: Silksong’s Next Free DLC Announced For 2027",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://kotaku.com/hollow-night-silksong-steelslayer-dlc-free-team-cherry-teaser-trailer-2001012911",
-   "score": 0,
-   "sources": 1,
-   "summary": "Steelslayer features the long-awaited Steel Assassin, teased since 2017",
    "title_ar": ""
   },
   "kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035": {
@@ -5765,6 +5765,17 @@
    "summary": "Not the first in the world, but one of the first platforms from a renowned maker to feature MCIO and MXIO connectors to route 192 PCIe 6.0 lanes.",
    "title_ar": "لوحة أم لخوادم Asus تتخلى تماماً عن فتحات PCIe المدمجة لصالح الكابلات النحوية — وخادم AMD EPYC الذي يحمل اسم Venice يستخدم موصلات MCIO و MXIO لتوجيه 192 مساراً من نوع PCIe 6.0"
   },
+  "tomshardware.com/pc-components/motherboards/developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-source-tool-rebios-lets-modern-machines-boot-windows-98-xp-and-other-legacy-operating-systems": {
+   "at": "2026-12-30T12:31:01.562251+00:00",
+   "title": "Developer brings legacy BIOS back to UEFI-only PCs with open-source tool — ReBIOS lets modern machines boot Windows 98, XP, and other legacy operating systems",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/motherboards/developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-source-tool-rebios-lets-modern-machines-boot-windows-98-xp-and-other-legacy-operating-systems",
+   "score": 1,
+   "sources": 1,
+   "summary": "ReBIOS is a free, open-source tool that allows legacy BIOS booting back from UEFI-only PCs by running SeaBIOS under a minimal hypervisor.",
+   "title_ar": "مطور يعيد نظام BIOS القديم إلى حواسيب UEFI فقط بأداة مفتوحة المصدر — ReBIOS يتيح للأجهزة الحديثة الإقلاع بنظام Windows 98 و XP وأنظمة التشغيل القديمة الأخرى."
+  },
   "tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199": {
    "at": "2026-12-27T18:30:45.474697+00:00",
    "title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
@@ -6264,8 +6275,8 @@
  "topic_last_posted": {
   "AI": "2026-12-30T12:00:55.450181+00:00",
   "Anime": "2026-12-30T10:00:56.759893+00:00",
-  "Games": "2026-12-30T02:30:47.603755+00:00",
-  "Tech": "2026-12-30T11:30:59.502245+00:00"
+  "Games": "2026-12-30T12:31:01.562251+00:00",
+  "Tech": "2026-12-30T12:31:01.562251+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
