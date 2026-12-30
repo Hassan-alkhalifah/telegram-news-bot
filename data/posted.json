@@ -3224,17 +3224,6 @@
    "summary": "After waiting for what feels like a bajillion years for one KOTOR remake to release, developer Saber Interactive has said the chances of another KOTOR remake are high - talking, of course, about…",
    "title_ar": ""
   },
-  "gematsu.com/2026/12/arcade-archives-gaiapolis-launches-december-24": {
-   "at": "2026-12-23T13:00:54.010061+00:00",
-   "title": "Arcade Archives Gaiapolis launches December 24",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.gematsu.com/2026/12/arcade-archives-gaiapolis-launches-december-24",
-   "score": 0,
-   "sources": 1,
-   "summary": "Arcade Archives 2 Gaiapolis will launch for PlayStation 5, Xbox Series, and Switch 2, and Arcade …",
-   "title_ar": ""
-  },
   "gematsu.com/2026/12/console-archives-raiden-dx-launches-december-24": {
    "at": "2026-12-23T13:15:36.652947+00:00",
    "title": "Console Archives Raiden DX launches December 24",
@@ -5446,6 +5435,17 @@
    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained…",
    "title_ar": "موظفو Meta كانوا على علم بأن إجابات الذكاء الاصطناعي قد \"تبعد حركة المرور عن الناشرين\""
   },
+  "theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": {
+   "at": "2026-12-30T13:00:54.164778+00:00",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "score": 1,
+   "sources": 1,
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
+   "title_ar": ""
+  },
   "theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": {
    "at": "2026-12-29T12:00:55.368473+00:00",
    "title": "Anthropic removes Claude feature that silently scanned your devices",
@@ -5500,17 +5500,6 @@
    "sources": 1,
    "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week.",
    "title_ar": ""
-  },
-  "theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": {
-   "at": "2026-12-23T13:00:54.010061+00:00",
-   "title": "Meta is glasslighting me on smart glasses privacy",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-   "score": 1,
-   "sources": 1,
-   "summary": "Last month, I got a strange email from Meta.",
-   "title_ar": "ميتا تضللني بشأن خصوصية النظارات الذكية"
   },
   "theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration": {
    "at": "2026-12-23T22:15:38.924097+00:00",
@@ -6240,7 +6229,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-30T12:00:55.450181+00:00",
+  "AI": "2026-12-30T13:00:54.164778+00:00",
   "Anime": "2026-12-30T10:00:56.759893+00:00",
   "Games": "2026-12-30T12:31:01.562251+00:00",
   "Tech": "2026-12-30T12:45:41.355310+00:00"
