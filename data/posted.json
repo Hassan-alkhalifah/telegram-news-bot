@@ -2223,17 +2223,6 @@
    "summary": "The Assassin Hero's Astra Path manga launched on December 21",
    "title_ar": "انطلاق مانغا Shunji Etō الجديدة على منصة WEBTOON بـ 9 لغات"
   },
-  "arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition": {
-   "at": "2026-12-23T17:45:36.593737+00:00",
-   "title": "Roku's home screen is recommending Fox apps following acquisition",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Users can opt out of recommendations.",
-   "title_ar": "الشاشة الرئيسية لجهاز Roku تقترح تطبيقات Fox عقب عملية الاستحواذ"
-  },
   "crunchyroll.com/news/latest/2026/12/24/arcanadea-anime-unveils-main-trailer": {
    "at": "2026-12-24T12:45:37.555367+00:00",
    "title": "ARCANADEA Anime Unveils Main Trailer",
@@ -3333,6 +3322,17 @@
    "sources": 1,
    "summary": "Apple's first foldable, the iPhone Duo, became the first iPhone to feature an under-display selfie camera.",
    "title_ar": "تقرير: Apple تعمل على تطوير كاميرا محسّنة تحت الشاشة لهواتف iPhone المستقبلية"
+  },
+  "gsmarena.com/apples_titanium_iphone_20_pro_special_edition_could_shrink_a_bit-news-76121.php": {
+   "at": "2026-12-30T17:45:37.865389+00:00",
+   "title": "Apple's titanium iPhone 20 Pro special edition could shrink a bit",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/apples_titanium_iphone_20_pro_special_edition_could_shrink_a_bit-news-76121.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple dropped titanium from its Pro iPhones with the 17 Pro generation and stuck with aluminum for the iPhone 18 Pro and iPhone 18 Pro Max, but the material keeps coming up for next year's…",
+   "title_ar": ""
   },
   "gsmarena.com/galaxy_buds4_pro_and_buds3_pro_can_now_work_as_hearing_aids_in_the_us-news-76107.php": {
    "at": "2026-12-30T01:45:49.762730+00:00",
@@ -4907,16 +4907,16 @@
    "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX.",
    "title_ar": "حققت شركة SpaceX أرباحاً طائلة لمستثمري Future Ventures. وهم يريدون الآن المزيد."
   },
-  "technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border": {
-   "at": "2026-12-23T17:45:36.593737+00:00",
-   "title": "See the data behind our investigation of deaths at the border",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-   "score": 0,
+  "techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026": {
+   "at": "2026-12-30T17:45:37.865389+00:00",
+   "title": "The worst hacks, breaches, and cyberattacks of 2026",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+   "score": 1,
    "sources": 1,
-   "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data.",
-   "title_ar": ""
+   "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+   "title_ar": "أسوأ عمليات الاختراق والتسريبات الهجمات السيبرانية في عام 2026"
   },
   "the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest": {
    "at": "2026-12-29T10:30:47.069407+00:00",
@@ -5070,6 +5070,17 @@
    "score": 0,
    "sources": 1,
    "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training.",
+   "title_ar": ""
+  },
+  "the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers": {
+   "at": "2026-12-30T17:45:37.865389+00:00",
+   "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "score": 0,
+   "sources": 1,
+   "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times.",
    "title_ar": ""
   },
   "the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds": {
@@ -6100,7 +6111,7 @@
   "AI": "2026-12-30T15:00:56.630169+00:00",
   "Anime": "2026-12-30T17:15:35.450850+00:00",
   "Games": "2026-12-30T16:45:38.235975+00:00",
-  "Tech": "2026-12-30T17:30:46.372166+00:00"
+  "Tech": "2026-12-30T17:45:37.865389+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
