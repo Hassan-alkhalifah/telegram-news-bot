@@ -2960,17 +2960,6 @@
    "summary": "As annoying as it is when wireless Apple CarPlay suddenly disconnects, it isn't without explanation.",
    "title_ar": "إليك السبب الحقيقي وراء انقطاع نظام Apple CarPlay في بعض المناطق"
   },
-  "engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027": {
-   "at": "2026-12-23T15:00:59.070410+00:00",
-   "title": "Samsung Display teases bigger and brighter QD-OLED TVs for CES 2027",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2355057/samsung-display-bigger-and-brighter-qd-oled-ces-2027/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Samsung Display's latest QD-OLED panel can reach a peak brightness of 5,200 nits and will eventually arrive in four sizes, including 83 inches.",
-   "title_ar": "Samsung Display تشوق لشاشات QD-OLED أكبر وأكثر سطوعاً بمعرض CES 2027"
-  },
   "engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest": {
    "at": "2026-12-23T16:15:34.664024+00:00",
    "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
@@ -3234,6 +3223,17 @@
    "sources": 1,
    "summary": "After waiting for what feels like a bajillion years for one KOTOR remake to release, developer Saber Interactive has said the chances of another KOTOR remake are high - talking, of course, about…",
    "title_ar": ""
+  },
+  "eurogamer.net/steam-best-of-2026-most-played-top-sellers": {
+   "at": "2026-12-30T15:15:57.919058+00:00",
+   "title": "Valve's Best of 2026 list confirms Steam's most played games of 2026 were mostly old ones",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.eurogamer.net/steam-best-of-2026-most-played-top-sellers",
+   "score": 2,
+   "sources": 1,
+   "summary": "Valve's Best of 2026 list shows that Steam players spent much of 2026 going back to older games.",
+   "title_ar": "قائمة Valve لأفضل ألعاب عام 2026 تؤكد أن أكثر ألعاب Steam لعباً في عام 2026 كانت بمعظمها قديمة"
   },
   "gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc": {
    "at": "2026-12-27T16:45:36.662298+00:00",
@@ -5908,17 +5908,6 @@
    "summary": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and…",
    "title_ar": ""
   },
-  "tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom": {
-   "at": "2026-12-23T15:15:35.873809+00:00",
-   "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
-   "score": 0,
-   "sources": 1,
-   "summary": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward?",
-   "title_ar": ""
-  },
   "tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers": {
    "at": "2026-12-27T14:15:52.435720+00:00",
    "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
@@ -6198,7 +6187,7 @@
  "topic_last_posted": {
   "AI": "2026-12-30T15:00:56.630169+00:00",
   "Anime": "2026-12-30T13:15:41.081787+00:00",
-  "Games": "2026-12-30T14:15:36.412650+00:00",
+  "Games": "2026-12-30T15:15:57.919058+00:00",
   "Tech": "2026-12-30T14:30:49.965760+00:00"
  },
  "digest_day": "2026-12-29",
