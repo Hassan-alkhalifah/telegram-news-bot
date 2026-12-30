@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/22/pixel-now-playing-explore": {
-   "at": "2026-12-23T01:45:33.006149+00:00",
-   "title": "Pixel Now Playing app rolling out ‘Tap to explore this song’",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/22/pixel-now-playing-explore/",
-   "score": 1,
-   "sources": 1,
-   "summary": "After a major redesign in March , Google is giving Pixel Now Playing one last big update with “explore this song.” more…",
-   "title_ar": "تطبيق Pixel Now Playing يحصل على ميزة النقر لاستكشاف الأغنية"
-  },
   "9to5google.com/2026/12/23/lawnchair-16-launcher-update": {
    "at": "2026-12-23T19:30:57.294576+00:00",
    "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
@@ -2366,17 +2355,6 @@
    "summary": "The 10th anniversary film opens in Japan on January 22, 2027",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/23/aoharu-once-more-light-anime-teaser-trailer-2-ending-song": {
-   "at": "2026-12-23T01:45:33.006149+00:00",
-   "title": "Aoharu Once More Light Anime Releases New Trailer Featuring Ending Song",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/23/aoharu-once-more-light-anime-teaser-trailer-2-ending-song",
-   "score": 0,
-   "sources": 1,
-   "summary": "The boys' love series will premiere on January 7, 2027",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/23/from-far-away-anime-releases-cour-2-trailer": {
    "at": "2026-12-23T10:30:49.729461+00:00",
    "title": "From Far Away Anime Reveals New Theme Songs in Cour 2 Trailer",
@@ -2893,17 +2871,6 @@
    "sources": 1,
    "summary": "Test your anime knowledge with our latest puzzle collection!",
    "title_ar": "أخبار Crunchyroll: لغز الإصدار 87: كتابة الرسائل وإدخال النصوص"
-  },
-  "engadget.com/2342217/one-component-follow-you-from-one-pc-to-next": {
-   "at": "2026-12-23T01:30:49.185937+00:00",
-   "title": "This is one component that can follow you from one PC build to the next",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2342217/one-component-follow-you-from-one-pc-to-next/",
-   "score": 0,
-   "sources": 1,
-   "summary": "While many computer parts aren't backward compatible, there's one that will probably work with your next build, saving you money in the long run.",
-   "title_ar": ""
   },
   "engadget.com/2342221/briefcase-icon-on-android-phone-meaning": {
    "at": "2026-12-26T17:45:38.870850+00:00",
@@ -3685,6 +3652,17 @@
    "sources": 1,
    "summary": "Apple is expected to launch the iPhone Air 2 next spring alongside the standard iPhone 18, but the two phones are apparently being planned at very different scales.",
    "title_ar": "تشير التقارير إلى أن Apple لا تتوقع مبيعات قوية لهاتف iPhone Air 2"
+  },
+  "gsmarena.com/galaxy_buds4_pro_and_buds3_pro_can_now_work_as_hearing_aids_in_the_us-news-76107.php": {
+   "at": "2026-12-30T01:45:49.762730+00:00",
+   "title": "Galaxy Buds4 Pro and Buds3 Pro can now work as hearing aids in the US",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/galaxy_buds4_pro_and_buds3_pro_can_now_work_as_hearing_aids_in_the_us-news-76107.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Back in the summer, Samsung's Hearing Aid feature for the Galaxy Buds got cleared by the FDA in the US.",
+   "title_ar": ""
   },
   "gsmarena.com/galaxy_s27_is_nearly_matching_the_pro_in_geekbench-news-76028.php": {
    "at": "2026-12-23T04:15:39.267384+00:00",
@@ -5137,17 +5115,6 @@
    "sources": 1,
    "summary": "\"It's here, it's happening.",
    "title_ar": ""
-  },
-  "pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too": {
-   "at": "2026-12-23T01:30:49.185937+00:00",
-   "title": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
-   "score": 3,
-   "sources": 2,
-   "summary": "Just $5 to steal one of the Steam Machine's sweetest features.",
-   "title_ar": "مستخدم على Reddit يصنع لوحة إلكترونية بتكلفة 5 دولارات توقظ حاسوبه الشخصي والتلفاز باستخدام وحدة التحكم Steam Controller فقط، ويمكنك صنعها أنت أيضاً"
   },
   "pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns": {
    "at": "2026-12-24T17:45:37.243146+00:00",
