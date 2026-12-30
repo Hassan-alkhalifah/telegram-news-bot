@@ -12,17 +12,6 @@
    "summary": "Google’s Pixel Launcher is a clean experience, but whether you just want more from it or want to use it on another device, Lawnchair has been the go-to option in the Android community and, today…",
    "title_ar": "تطبيق Lawnchair، وهو Pixel Launcher للجميع، يحصل على تحديث رئيسي مع ميزة M3E، ودعم الأجهزة اللوحية والهواتف القابلة للطي، والمزيد"
   },
-  "9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak": {
-   "at": "2026-12-23T15:30:51.417339+00:00",
-   "title": "Nothing Phone (4c) ditches transparent design and sounds cheap in first leak",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Nothing is preparing more new smartphones going into 2027, with the Nothing Phone (4c) now leaking with a unique design that ditches the transparent look iconic to the company’s products. more…",
-   "title_ar": ""
-  },
   "9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report": {
    "at": "2026-12-23T17:15:46.718401+00:00",
    "title": "Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape",
@@ -342,6 +331,17 @@
    "summary": "According to a new leak, Motorola is effectively rebooting its Razr flip phone series with the new “Razr 27” set to launch as soon as next week with improved specs, design, and more. more…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests": {
+   "at": "2026-12-30T15:30:59.545882+00:00",
+   "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
+   "score": 2,
+   "sources": 1,
+   "summary": "The holiday season might be wrapping up, but that just means gadget season is only beginning.",
+   "title_ar": "تسريبات تشير إلى أن إطلاق هاتف Samsung من طراز Galaxy S27 قد يُحدد في منتصف شهر فبراير"
+  },
   "9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused": {
    "at": "2026-12-23T21:15:37.021152+00:00",
    "title": "Apple details age assurance requirements for California, Alabama rollout paused",
@@ -440,17 +440,6 @@
    "sources": 1,
    "summary": "Pluribus season 2 is currently in the works, and star Rhea Seehorn provided an update on a recent appearance on Jimmy Kimmel Live . more…",
    "title_ar": "الموسم الثاني من Pluribus يحصل على تحديث جديد مع الكشف عن عدد أكبر من الحلقات"
-  },
-  "9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2": {
-   "at": "2026-12-23T15:30:51.417339+00:00",
-   "title": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2/",
-   "score": 0,
-   "sources": 1,
-   "summary": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform .",
-   "title_ar": ""
   },
   "9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users": {
    "at": "2026-12-23T19:15:40.085428+00:00",
@@ -5380,17 +5369,6 @@
    "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run.",
    "title_ar": "العام الذي اخترق فيه الذكاء الاصطناعي كل شيء"
   },
-  "theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": {
-   "at": "2026-12-23T15:30:51.417339+00:00",
-   "title": "Claude is refusing to do a ton of math now",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-   "score": 1,
-   "sources": 1,
-   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
-   "title_ar": "Claude يرفض إجراء الكثير من العمليات الحسابية الآن"
-  },
   "theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
    "at": "2026-12-23T17:00:53.040851+00:00",
    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -6188,7 +6166,7 @@
   "AI": "2026-12-30T15:00:56.630169+00:00",
   "Anime": "2026-12-30T13:15:41.081787+00:00",
   "Games": "2026-12-30T15:15:57.919058+00:00",
-  "Tech": "2026-12-30T14:30:49.965760+00:00"
+  "Tech": "2026-12-30T15:30:59.545882+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
