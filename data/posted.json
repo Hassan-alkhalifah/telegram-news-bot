@@ -309,6 +309,17 @@
    "summary": "Samsung is aware of a bug that effectively breaks HRV readings on Galaxy Watches running One UI 9.",
    "title_ar": "ساعة Galaxy Watch تقرأ معدل تقلب نبضات القلب HRV بشكل غير صحيح لدى بعض المستخدمين بسبب خلل مؤكد، والتحديث قادم للإصلاح"
   },
+  "9to5google.com/2026/12/30/google-antigravity-million-downloads": {
+   "at": "2026-12-30T19:30:48.998370+00:00",
+   "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/30/google-antigravity-million-downloads/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Following last week’s launch , the Google Antigravity app now has over 1 million downloads on the Play Store. more…",
+   "title_ar": "تطبيق Google Antigravity لنظام Android يحقق مليون تحميل على متجر Play"
+  },
   "9to5google.com/2026/12/30/motorola-razr-27-series-reboot-leak": {
    "at": "2026-12-30T15:00:56.630169+00:00",
    "title": "Motorola ‘Razr 27’ is a series reboot launching next week, leak reveals [Gallery]",
@@ -5968,7 +5979,7 @@
   "AI": "2026-12-30T15:00:56.630169+00:00",
   "Anime": "2026-12-30T18:15:34.962702+00:00",
   "Games": "2026-12-30T16:45:38.235975+00:00",
-  "Tech": "2026-12-30T19:00:55.839874+00:00"
+  "Tech": "2026-12-30T19:30:48.998370+00:00"
  },
  "digest_day": "2026-12-30",
  "weekly_day": "2026-12-25"
