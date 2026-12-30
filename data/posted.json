@@ -5127,17 +5127,6 @@
    "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently.",
    "title_ar": "Anthropic تطلب من المتقدمين للحصول على منح Claude التنازل عن المطالبات المتعلقة بحوث مستقلة مماثلة"
   },
-  "the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not": {
-   "at": "2026-12-23T11:45:40.364882+00:00",
-   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs.",
-   "title_ar": ""
-  },
   "the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work": {
    "at": "2026-12-26T19:15:33.820102+00:00",
    "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
@@ -5445,6 +5434,17 @@
    "sources": 1,
    "summary": "Claude's version of Google Docs makes perfect sense.",
    "title_ar": "حزمة مكتب Claude هي خطوة منطقية نحو تحويل بيئة العمل إلى محتوى رديء توليدي"
+  },
+  "theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": {
+   "at": "2026-12-30T12:00:55.450181+00:00",
+   "title": "The year AI hacked it all",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "score": 1,
+   "sources": 1,
+   "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run.",
+   "title_ar": "العام الذي اخترق فيه الذكاء الاصطناعي كل شيء"
   },
   "theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": {
    "at": "2026-12-23T15:30:51.417339+00:00",
@@ -6260,17 +6260,6 @@
    "summary": "DOS95 operating system runs vintage DOS, Windows, and Mac applications natively on both old and modern PCs — custom kernel and operating system comes with built-in Wine and Executer 2000 needs only…",
    "title_ar": "نظام التشغيل DOS95 يشغل برمجيات DOS القديمة، وWindows 3.1، وتطبيقات Mac الكلاسيكية بشكل أصلي على أجهزة الكمبيوتر القديمة والحديثة — النظام المخصص ذو الـ 32 بت يبدل بين BIOS وUEFI بينما يحتاج فقط إلى معالج 486DX2 و32 ميجابايت من ذاكرة الوصول العشوائي"
   },
-  "tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic": {
-   "at": "2026-12-23T11:45:40.364882+00:00",
-   "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell' — dubious dev omits AI disclosure, ships 32 of 40 advertised levels, and bans critic",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/video-games/retro-gaming/rogue-dev-sells-unlicensed-ai-slop-remake-of-ps1-classic-game-thats-buggy-as-hell-dubious-dev-omits-ai-disclosure-ships-32-of-40-advertised-levels-and-bans-critic",
-   "score": 1,
-   "sources": 1,
-   "summary": "There’s a new scam trending in the world of Steam games where a dodgy dev will publish a remaster or reboot of a classic video game with no right to do so.",
-   "title_ar": "مطور مارق يبيع نسخة مجهزة بالذكاء الاصطناعي وغير مرخصة للعبة كلاسيكية على PS1 مليئة بالأخطاء البرمجية - المطور المشبوه يتخلى عن الإفصاح عن استخدام الذكاء الاصطناعي، ويطرح 32 مستوى من أصل 40 معلنة، ويحظري أحد النقاد"
-  },
   "videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold": {
    "at": "2026-12-23T12:45:34.898550+00:00",
    "title": "Platinum boss has ‘no regrets’ over major departures, confirms Project GG ‘on hold’",
@@ -6295,7 +6284,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-30T11:30:59.502245+00:00",
+  "AI": "2026-12-30T12:00:55.450181+00:00",
   "Anime": "2026-12-30T10:00:56.759893+00:00",
   "Games": "2026-12-30T02:30:47.603755+00:00",
   "Tech": "2026-12-30T11:30:59.502245+00:00"
