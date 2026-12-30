@@ -3004,6 +3004,17 @@
    "summary": "As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again.",
    "title_ar": "رئيس قطاع الهواتف الجديد في Samsung يقول إنه سيضع مستخدمي Galaxy الحاليين في المقام الأول"
   },
+  "engadget.com/2355997/will-face-id-ever-be-on-mac": {
+   "at": "2026-12-30T14:01:14.927365+00:00",
+   "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Ever wondered why most iPhones support logging in with Face ID, but the feature is missing on MacBooks with built-in webcams?",
+   "title_ar": ""
+  },
   "engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use": {
    "at": "2026-12-24T08:09:42.750454+00:00",
    "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
@@ -5754,17 +5765,6 @@
    "summary": "YouTuber details a difficult warranty process that turned around when the case blew up online.",
    "title_ar": "Seagate تستبدل وحدة تخزين SSD النادرة من نوع Cyberpunk 2077 البالغ قيمتها 1000 دولار بعد موجة غضب على YouTube"
   },
-  "tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo": {
-   "at": "2026-12-23T14:00:49.279775+00:00",
-   "title": "Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat — spends own money to challenge two DisplayLink patents at the UK IPO",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/peripherals/docking-stations-hubs/open-source-displaylink-driver-dev-challenges-synaptics-patents-after-usd25-000-week-legal-threat-spends-own-money-to-challenge-two-displaylink-patents-at-the-uk-ipo",
-   "score": 1,
-   "sources": 1,
-   "summary": "Open-source driver dev Mike Lothian ran afoul of Synaptics' legal team when he sought help troubleshooting bugs in his code.",
-   "title_ar": "مطور تعريف DisplayLink مفتوح المصدر يتحدى براءات اختراع شركة Synaptics بعد تهديد قانوني بقيمة 25,000 دولار أسبوعياً - ينفق أمواله الخاصة لتحدي براءتي اختراع لـ DisplayLink في مكتب الملكية الفكرية البريطاني"
-  },
   "tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added": {
    "at": "2026-12-25T12:00:51.186181+00:00",
    "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to 8% faster with no new code added",
@@ -6177,7 +6177,7 @@
   "AI": "2026-12-30T13:00:54.164778+00:00",
   "Anime": "2026-12-30T13:15:41.081787+00:00",
   "Games": "2026-12-30T12:31:01.562251+00:00",
-  "Tech": "2026-12-30T13:45:41.111049+00:00"
+  "Tech": "2026-12-30T14:01:14.927365+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
