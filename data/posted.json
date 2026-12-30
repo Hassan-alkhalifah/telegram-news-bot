@@ -397,17 +397,6 @@
    "summary": "iOS 27.4 is coming soon as the next major iPhone update, here’s when to expect the new software’s public release. more…",
    "title_ar": ""
   },
-  "9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year": {
-   "at": "2026-12-23T16:15:34.664024+00:00",
-   "title": "iPhone 20 Pro: Three new features coming next year",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Apple has a big iPhone update reportedly coming next year for the product’s 20th anniversary.",
-   "title_ar": ""
-  },
   "9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it": {
    "at": "2026-12-23T23:30:46.179979+00:00",
    "title": "iPhone Diary: Setting the Duo aside to see how much I miss it",
@@ -2201,6 +2190,28 @@
    "summary": "Manga launched in July 2023",
    "title_ar": ""
   },
+  "animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339": {
+   "at": "2026-12-30T16:15:36.778570+00:00",
+   "title": "K MANGA Reports Data Breach for 3rd-Party Service KARTE",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339",
+   "score": 1,
+   "sources": 1,
+   "summary": "Some users' reference ID numbers, birth year/month exposed, but no other data or login credentials accessed",
+   "title_ar": "منصة K MANGA تُبلغ عن خرق أمني لخدمة الطرف الثالث KARTE"
+  },
+  "animenewsnetwork.com/news/2026-12-30/mobile-suit-gundam-battle-operation-2-game-ends-service-gets-offline-version/.245348": {
+   "at": "2026-12-30T16:15:36.778570+00:00",
+   "title": "Mobile Suit Gundam Battle Operation 2 Game Ends Service, Gets Offline Version",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://www.animenewsnetwork.com/news/2026-12-30/mobile-suit-gundam-battle-operation-2-game-ends-service-gets-offline-version/.245348",
+   "score": 0,
+   "sources": 1,
+   "summary": "Game ends service in spring 2027",
+   "title_ar": ""
+  },
   "animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280": {
    "at": "2026-12-30T10:00:56.759893+00:00",
    "title": "Shunji Etō's New Manga Launches on WEBTOON in 9 Languages",
@@ -2949,17 +2960,6 @@
    "summary": "As annoying as it is when wireless Apple CarPlay suddenly disconnects, it isn't without explanation.",
    "title_ar": "إليك السبب الحقيقي وراء انقطاع نظام Apple CarPlay في بعض المناطق"
   },
-  "engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest": {
-   "at": "2026-12-23T16:15:34.664024+00:00",
-   "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Is a phone still a phone if it can't make calls?",
-   "title_ar": ""
-  },
   "engadget.com/2355523/little-arrow-icons-meaning-android-phone": {
    "at": "2026-12-29T18:15:47.360867+00:00",
    "title": "The meaning behind the little arrow icons on your Android phone",
@@ -3178,6 +3178,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Team Cherry has announced a second expansion coming to Hollow Knight: Silksong next year, just weeks after dropping the awesome and unsurprisingly beefy Sea of Sorrow DLC.",
+   "title_ar": ""
+  },
+  "eurogamer.net/playstation-privacy-policy-ai-training-personal-data": {
+   "at": "2026-12-30T16:15:36.778570+00:00",
+   "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
+   "score": 0,
+   "sources": 1,
+   "summary": "If you have a PlayStation account, Sony can now use your personal information to help develop and train AI, and there's no dedicated way to opt out.",
    "title_ar": ""
   },
   "eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy": {
@@ -3674,6 +3685,17 @@
    "sources": 1,
    "summary": "We have heard a lot about the Redmi Turbo 6 Max over the past few months, including its screen details, design, and over 10,000 mAh battery.",
    "title_ar": "تسريب مواصفات Redmi Turbo 6"
+  },
+  "gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php": {
+   "at": "2026-12-30T16:15:36.778570+00:00",
+   "title": "Report: Samsung will unveil the Galaxy S27 series on February 17",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Samsung has reportedly chosen the date for its next big (and arguably biggest of 2027) Unpacked event, and it's February 17.",
+   "title_ar": ""
   },
   "gsmarena.com/samsung_galaxy_a18_5g_certifications_point_to_satellite_support_in_more_markets-news-76086.php": {
    "at": "2026-12-29T06:31:02.268281+00:00",
@@ -5413,17 +5435,6 @@
    "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities…",
    "title_ar": "مدير الذكاء الاصطناعي في Meta يصف البشر \"بالأغبياء\" ويتوقع مجتمعاً ما بعد الذكاء الاصطناعي لا يعمل فيه البشر"
   },
-  "theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": {
-   "at": "2026-12-23T16:15:34.664024+00:00",
-   "title": "This $99 phone has a vibe-codable OS",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-   "score": 2,
-   "sources": 2,
-   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software.",
-   "title_ar": "هذا الهاتف الذي يبلغ سعره 99 دولاراً يمتلك نظام تشغيل قابلاً للبرمجة بالمشاعر"
-  },
   "theverge.com/gadgets/1062644/fcc-dji-white-label-ban": {
    "at": "2026-12-24T16:00:55.869399+00:00",
    "title": "The FCC is retroactively banning ‘DJI white-label’ products",
@@ -6142,7 +6153,7 @@
  },
  "topic_last_posted": {
   "AI": "2026-12-30T15:00:56.630169+00:00",
-  "Anime": "2026-12-30T13:15:41.081787+00:00",
+  "Anime": "2026-12-30T16:15:36.778570+00:00",
   "Games": "2026-12-30T15:15:57.919058+00:00",
   "Tech": "2026-12-30T16:00:55.142974+00:00"
  },
