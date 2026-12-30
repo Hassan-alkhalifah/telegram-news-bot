@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/23/pixel-11-pro-extended-look": {
-   "at": "2026-12-23T20:30:44.102777+00:00",
-   "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Time is always somewhat kinder to a Google phone than many other devices, but how has the Pixel 11 Pro been getting on?",
-   "title_ar": "نظرة مطولة على Pixel 11 Pro: الصبر يؤتي ثماره إلى حد ما إذا كنت تريد هواتف Pixel متشابهة [فيديو]"
-  },
   "9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset": {
    "at": "2026-12-25T00:31:01.727650+00:00",
    "title": "Google Antigravity resets Gemini quota as holiday surprise",
@@ -3048,6 +3037,17 @@
    "summary": "Anthropic has yet to publicly comment on the allegations.",
    "title_ar": ""
   },
+  "engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces": {
+   "at": "2026-12-30T20:30:53.277000+00:00",
+   "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
+   "score": 0,
+   "sources": 1,
+   "summary": "For ultrawide fans, the company also has a new 57-inch model.",
+   "title_ar": ""
+  },
   "eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns": {
    "at": "2026-12-24T11:30:46.534190+00:00",
    "title": "Some Fortnite players are waking up to V-Buck refunds as Epic faces consequences of old FTC legal battle",
@@ -4851,17 +4851,6 @@
    "sources": 1,
    "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters.",
    "title_ar": "نموذج Model 7 الداخلي من Anthropic يمكنه حل المشكلات المعقدة دون إظهار خطوات عمله"
-  },
-  "the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get": {
-   "at": "2026-12-23T20:30:44.102777+00:00",
-   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-   "score": 0,
-   "sources": 1,
-   "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight.",
-   "title_ar": ""
   },
   "the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds": {
    "at": "2026-12-30T15:00:56.630169+00:00",
