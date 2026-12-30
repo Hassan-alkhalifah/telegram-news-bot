@@ -5171,6 +5171,17 @@
    "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time.",
    "title_ar": "نماذج الذكاء الاصطناعي ترى أن GPT-6.2 Astra مضحك للغاية، بينما البشر لا يرون ذلك"
   },
+  "the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too": {
+   "at": "2026-12-30T10:15:37.414218+00:00",
+   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and…",
+   "title_ar": ""
+  },
   "the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it": {
    "at": "2026-12-29T14:15:40.491251+00:00",
    "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
