@@ -3235,17 +3235,6 @@
    "summary": "NorthStar Games, an independent studio based in Ho Chi Minh City, Vietnam, has announced dark …",
    "title_ar": ""
   },
-  "gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date": {
-   "at": "2026-12-23T13:30:50.774946+00:00",
-   "title": "Inazuma Eleven RE delayed to unannounced date",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date",
-   "score": 3,
-   "sources": 2,
-   "summary": "LEVEL-5 has delayed character collection and football simulation RPG remake Inazuma Eleven RE from its …",
-   "title_ar": "تأجيل لعبة Inazuma Eleven RE إلى موعد غير معلن"
-  },
   "gematsu.com/2026/12/raiden-i-ii-dx-collection-announced": {
    "at": "2026-12-24T13:30:46.373514+00:00",
    "title": "Raiden I•II•DX Collection announced",
@@ -4511,17 +4500,6 @@
    "summary": "Link's live-action debut.",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed": {
-   "at": "2026-12-23T13:30:50.774946+00:00",
-   "title": "Level-5's Inazuma Eleven Remake Has Been Delayed",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed",
-   "score": 0,
-   "sources": 1,
-   "summary": "Not making its 2026 window?",
-   "title_ar": ""
-  },
   "nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art": {
    "at": "2026-12-29T05:01:03.839080+00:00",
    "title": "Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art",
@@ -5666,6 +5644,17 @@
    "summary": "One Reddit user took apart a used AMD Radeon VII from eBay and found factory plastic film still on its thermal pads.",
    "title_ar": "بطاقة Radeon VII التي يبلغ عمرها 7 سنوات كان لا يزال عليها بلاستيك \"REMOVE\" الملتصق بوسائدها الحرارية من نوع VRM: مشتري على eBay يكتشف خطأً مصنعياً خلف ملصق ضمان AMD السليم"
   },
+  "tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks": {
+   "at": "2026-12-30T13:31:06.056500+00:00",
+   "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
+   "score": 2,
+   "sources": 1,
+   "summary": "Scorpion’s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards from a USB stick, with no BIOS flash required.",
+   "title_ar": "أداة مجانية تمنح بطاقات Nvidia من سلسلتي RTX 20 و16 دعم Resizable BAR الذي لم توفره Nvidia رسمياً - مالك بطاقة RTX 2070 يسجل ارتفاعاً بنسبة 17% في معدل الإطارات بلعبة Dead Space Remake بعد تعديل التعريفات"
+  },
   "tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers": {
    "at": "2026-12-24T21:30:50.897041+00:00",
    "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
@@ -6199,7 +6188,7 @@
   "AI": "2026-12-30T13:00:54.164778+00:00",
   "Anime": "2026-12-30T13:15:41.081787+00:00",
   "Games": "2026-12-30T12:31:01.562251+00:00",
-  "Tech": "2026-12-30T12:45:41.355310+00:00"
+  "Tech": "2026-12-30T13:31:06.056500+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
