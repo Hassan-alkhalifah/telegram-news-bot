@@ -320,6 +320,17 @@
    "summary": "Samsung is rolling out a new FDA-approved update to Galaxy Buds 4 Pro and Galaxy Buds 3 Pro users in the US designed around both improving your current ability to hear and protecting your hearing in…",
    "title_ar": ""
   },
+  "9to5google.com/2026/12/30/android-quantum-era-security-updates": {
+   "at": "2026-12-30T16:00:55.142974+00:00",
+   "title": "Google is updating devices as far back as Android 12 to improve security",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/",
+   "score": 1,
+   "sources": 1,
+   "summary": "As the AI era surfaces new security threats, Google says it is updating Android devices as far back as Android 12 with improvements in this new “quantum era” of security. more…",
+   "title_ar": "جوجل تحدث الأجهزة التي تعود إلى إصدار Android 12 لتحسين الأمان"
+  },
   "9to5google.com/2026/12/30/motorola-razr-27-series-reboot-leak": {
    "at": "2026-12-30T15:00:56.630169+00:00",
    "title": "Motorola ‘Razr 27’ is a series reboot launching next week, leak reveals [Gallery]",
@@ -407,17 +418,6 @@
    "sources": 1,
    "summary": "I’ve said before that the true test of a technology’s value is to live without it for a while.",
    "title_ar": "يوميات آيفون: وضع جهاز Duo جانباً لمعرفة مدى افتقادي له"
-  },
-  "9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes": {
-   "at": "2026-12-23T16:00:54.506112+00:00",
-   "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/",
-   "score": 2,
-   "sources": 1,
-   "summary": "As the year comes to a close, more details about next year’s flagship iPhones are starting to emerge.",
-   "title_ar": "تسريبات تكشف عن تغييرات جديدة في iPhone Duo 2 و iPhone 20 Pro"
   },
   "9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month": {
    "at": "2026-12-23T23:00:56.481506+00:00",
@@ -3961,17 +3961,6 @@
    "summary": "We’re getting an Elden Ring movie in 2028 and despite a secretive filming process and very little press from the creatives behind it, there’s actually plenty to deduce about the adaptation from…",
    "title_ar": "كل ما نعرفه عن فيلم Elden Ring للمخرج Alex Garland وأبرز تساؤلاتنا الملحة"
   },
-  "ign.com/articles/gears-of-war-creator-everyone-is-using-ai": {
-   "at": "2026-12-23T16:00:54.506112+00:00",
-   "title": "Cliff Bleszinski Compares Developers Using AI to Hollywood and Ozempic",
-   "topic": "Games",
-   "status": "posted",
-   "url": "https://www.ign.com/articles/gears-of-war-creator-everyone-is-using-ai",
-   "score": 2,
-   "sources": 2,
-   "summary": "Cliff Bleszinski, best known for working on the Gears of War series during his time with Epic Games, has commented on the use of generative AI in game development, insisting everyone's using it in…",
-   "title_ar": "Cliff Bleszinski يقارن المطورين الذين يستخدمون الذكاء الاصطناعي بهوليوود وOzempic"
-  },
   "ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness": {
    "at": "2026-12-30T01:15:38.176895+00:00",
    "title": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
@@ -4697,17 +4686,6 @@
    "sources": 2,
    "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
    "title_ar": "Spike Chunsoft تقول إنها ستتخذ \"إجراءات حازمة\" ضد تسريبات مقاطع Danganronya 2x2 و\"ستتخذ إجراءات قانونية إضافية\" في الحالات الأكثر خطورة"
-  },
-  "pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it": {
-   "at": "2026-12-23T16:00:54.506112+00:00",
-   "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
-   "score": 0,
-   "sources": 1,
-   "summary": "\"It's here, it's happening.",
-   "title_ar": ""
   },
   "pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns": {
    "at": "2026-12-24T17:45:37.243146+00:00",
@@ -6166,7 +6144,7 @@
   "AI": "2026-12-30T15:00:56.630169+00:00",
   "Anime": "2026-12-30T13:15:41.081787+00:00",
   "Games": "2026-12-30T15:15:57.919058+00:00",
-  "Tech": "2026-12-30T15:45:39.941620+00:00"
+  "Tech": "2026-12-30T16:00:55.142974+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
