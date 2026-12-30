@@ -3620,17 +3620,6 @@
    "summary": "Earlier this week, a leak suggested that Nothing was preparing to launch a new phone before the end of the year.",
    "title_ar": ""
   },
-  "gsmarena.com/nothing_teases_upcoming_launches_including_a_laptop_and_foldable-news-76033.php": {
-   "at": "2026-12-23T11:30:49.095649+00:00",
-   "title": "Nothing teases upcoming launches, including a laptop and foldable",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/nothing_teases_upcoming_launches_including_a_laptop_and_foldable-news-76033.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "Nothing recently unveiled its Ear (note) earbuds and is tipped to launch a new smartphone before the end of the year.",
-   "title_ar": "Nothing تشوق لإطلاق منتجات قادمة تشمل حاسوباً محمولاً وهاتفاً قابلاً للطي"
-  },
   "gsmarena.com/one_ui_95_to_get_suggest_framing_and_multiselect_for_text_in_photos-news-76092.php": {
    "at": "2026-12-29T16:00:53.755247+00:00",
    "title": "One UI 9.5 to get Suggest framing and Multi-select for text in photos",
@@ -5116,6 +5105,17 @@
    "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during…",
    "title_ar": "Anthropic تواجه انتقادات بسبب جمع البيانات المخفية في تطبيقات Claude"
   },
+  "the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6": {
+   "at": "2026-12-30T11:30:59.502245+00:00",
+   "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements.",
+   "title_ar": "Anthropic تحد من سياسة الاحتفاظ الصفروي بالبيانات للشركات التي تستخدم Claude Opus 5.6"
+  },
   "the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research": {
    "at": "2026-12-24T11:30:46.534190+00:00",
    "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
@@ -6117,6 +6117,17 @@
    "summary": "A new smuggling method has emerged, with Nvidia servers making their way to China.",
    "title_ar": "تقارير تفيد بظهور خوادم Nvidia التي قيل إنه تم \"تدميرها في حريق\" داخل الصين بحالة ممتازة"
   },
+  "tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception": {
+   "at": "2026-12-30T11:30:59.502245+00:00",
+   "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception",
+   "score": 1,
+   "sources": 1,
+   "summary": "A Vantage executive allegedly told Loudoun County’s board that the site was getting grid power but later asked the state for permission to run eight gas turbines, telling them of the plan after the…",
+   "title_ar": "سكان يقاضون شركة Vantage Data Centers بموجب قوانين الابتزاز الفيدرالية بسبب توربينات غاز صاخبة في الموقع - شكوى من 59 صفحة تزعم أن الشركة أخفت أكثر من 40 مولد ديزل و8 توربينات غاز"
+  },
   "tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines": {
    "at": "2026-12-24T12:15:41.902263+00:00",
    "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center — Entergy initially offered farmers less than $2,000 for power lines",
@@ -6271,17 +6282,6 @@
    "summary": "Platinum's CEO says the company has shifted gears from ‘making games we wanted to make’",
    "title_ar": ""
   },
-  "videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival": {
-   "at": "2026-12-23T11:15:35.691128+00:00",
-   "title": "Star Wars: KoTOR remake publisher Saber open to Mass Effect revival",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Saber says it has internally discussed the possibility of working on Mass Effect",
-   "title_ar": ""
-  },
   "wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use": {
    "at": "2026-12-26T11:00:52.852435+00:00",
    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
@@ -6295,10 +6295,10 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-30T00:15:36.598192+00:00",
+  "AI": "2026-12-30T11:30:59.502245+00:00",
   "Anime": "2026-12-30T10:00:56.759893+00:00",
   "Games": "2026-12-30T02:30:47.603755+00:00",
-  "Tech": "2026-12-30T08:00:56.278889+00:00"
+  "Tech": "2026-12-30T11:30:59.502245+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
