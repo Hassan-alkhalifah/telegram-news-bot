@@ -2234,17 +2234,6 @@
    "summary": "Season 2 concluded today with the broadcast of Episode 24",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/23/isshiki-san-wants-to-know-love-anime-ending-theme-song-trailer": {
-   "at": "2026-12-23T13:45:37.720356+00:00",
-   "title": "Isshiki-san Wants to Know Love Anime Previews Ending Theme Song in New Trailer",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/23/isshiki-san-wants-to-know-love-anime-ending-theme-song-trailer",
-   "score": 0,
-   "sources": 1,
-   "summary": "Crunchyroll will stream the police rom-com as it airs",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/23/reincarnated-as-a-sword-season-3-anime-announced": {
    "at": "2026-12-23T16:45:33.368711+00:00",
    "title": "Reincarnated as a Sword Season 3 Anime Announced",
@@ -3410,6 +3399,17 @@
    "sources": 1,
    "summary": "Honor's X6 series keeps growing, and the latest addition is the X6f, now on sale in Kazakhstan through the Honor Authorized Store on Kaspi.",
    "title_ar": ""
+  },
+  "gsmarena.com/honor_x90_pro_max_got_a_guinness_world_record-news-76113.php": {
+   "at": "2026-12-30T13:45:41.111049+00:00",
+   "title": "Honor X90 Pro Max got a Guinness World Record",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/honor_x90_pro_max_got_a_guinness_world_record-news-76113.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Honor has been teasing the X90 Pro Max ahead of its January 4 launch in China, and durability is the latest highlight.",
+   "title_ar": "هاتف Honor X90 Pro Max يحصل على رقم قياسي في غينيس"
   },
   "gsmarena.com/honor_x90_pro_max_with_7inch_display_and_13500mah_battery_launching_january_4-news-76081.php": {
    "at": "2026-12-28T16:15:48.832816+00:00",
@@ -5787,17 +5787,6 @@
    "summary": "Real application gains will be smaller, but performance boosts from software upgrades are always welcome, no matter what.",
    "title_ar": "اختبارات الأداء المبكرة لنظام Linux 7.5 تحقق مكاسب تصل إلى 35% على معالجات AMD Strix Halo، حيث تتصدر أحمال العمل النظامية الاصطناعية بينما تشهد الألعاب الخفيفة زيادة بنسبة 3%"
   },
-  "tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process": {
-   "at": "2026-12-23T13:45:37.720356+00:00",
-   "title": "Latest SteamOS preview makes Nvidia GPUs workable at last — near-stable support comes with the caveat of an awkward installation process",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
-   "score": 1,
-   "sources": 1,
-   "summary": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds.",
-   "title_ar": "أحدث معاينة لنظام SteamOS تجعل وحدات معالجة الرسوميات من Nvidia قابلة للاستخدام أخيرًا - دعم شبه مستقر يأتي مع تحذير بشأن عملية تثبيت معقدة"
-  },
   "tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries": {
    "at": "2026-12-29T11:45:38.923342+00:00",
    "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU — experimental gpucc hits 61x in SQLite, with major performance catches",
@@ -6188,7 +6177,7 @@
   "AI": "2026-12-30T13:00:54.164778+00:00",
   "Anime": "2026-12-30T13:15:41.081787+00:00",
   "Games": "2026-12-30T12:31:01.562251+00:00",
-  "Tech": "2026-12-30T13:31:06.056500+00:00"
+  "Tech": "2026-12-30T13:45:41.111049+00:00"
  },
  "digest_day": "2026-12-29",
  "weekly_day": "2026-12-25"
