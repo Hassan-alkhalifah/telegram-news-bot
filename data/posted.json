@@ -4676,17 +4676,6 @@
    "summary": "Gotta sell fast.",
    "title_ar": ""
   },
-  "nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g": {
-   "at": "2026-12-23T10:45:53.617456+00:00",
-   "title": "Unsurprisingly, PlatinumGames Halts Development On Project G.G.",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.nintendolife.com/news/2026/12/unsurprisingly-platinumgames-halts-development-on-project-g-g",
-   "score": 0,
-   "sources": 1,
-   "summary": "Project G.G.",
-   "title_ar": ""
-  },
   "pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good": {
    "at": "2026-12-23T17:30:45.600938+00:00",
    "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
@@ -5589,6 +5578,17 @@
    "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country.",
    "title_ar": ""
   },
+  "theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": {
+   "at": "2026-12-30T11:00:59.133480+00:00",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "score": 0,
+   "sources": 1,
+   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
+   "title_ar": ""
+  },
   "tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver": {
    "at": "2026-12-24T15:31:04.151122+00:00",
    "title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers — bars military purchases of popular Chinese brands with no expiration date, no general waiver",
@@ -6039,6 +6039,17 @@
    "sources": 1,
    "summary": "Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.",
    "title_ar": "الصين تخطط لحظر إنتاج وبيع وتخزين معدات تعدين Bitcoin - أكبر 3 مُصنّعين لمعدات التعدين في العالم قد يضطرون إلى نقل المزيد من الإنتاج إلى الخارج"
+  },
+  "tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen": {
+   "at": "2026-12-30T11:00:59.133480+00:00",
+   "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+   "score": 0,
+   "sources": 1,
+   "summary": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of…",
+   "title_ar": ""
   },
   "tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous": {
    "at": "2026-12-27T17:15:36.498689+00:00",
