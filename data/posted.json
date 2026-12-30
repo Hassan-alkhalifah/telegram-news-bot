@@ -375,17 +375,6 @@
    "summary": "OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month.",
    "title_ar": "OpenAI تتخلى عن دعم حواسيب Mac المعتمدة على معالجات Intel لتطبيقي ChatGPT وCodex الشهر القادم"
   },
-  "9to5mac.com/2026/12/23/pluribus-season-2-gets-new-update-as-higher-episode-count-revealed": {
-   "at": "2026-12-23T21:45:37.202003+00:00",
-   "title": "Pluribus season 2 gets new update as higher episode count revealed",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/23/pluribus-season-2-gets-new-update-as-higher-episode-count-revealed/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Pluribus season 2 is currently in the works, and star Rhea Seehorn provided an update on a recent appearance on Jimmy Kimmel Live . more…",
-   "title_ar": "الموسم الثاني من Pluribus يحصل على تحديث جديد مع الكشف عن عدد أكبر من الحلقات"
-  },
   "9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot": {
    "at": "2026-12-24T19:30:48.310641+00:00",
    "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
@@ -3675,6 +3664,17 @@
    "summary": "Oura filed a patent infringement complaint against Samsung over the Galaxy Ring in November 2025, and the first ruling in that case was due on December 22.",
    "title_ar": "معركة براءات الاختراع الخاصة بالخاتم الذكي بين Samsung و Oura تأجلت إلى العام المقبل"
   },
+  "gsmarena.com/snapchats_350_million_settlement_brings_teen_time_limits_and_nighttime_restrictions-news-76124.php": {
+   "at": "2026-12-30T21:45:56.516474+00:00",
+   "title": "Snapchat's $350 million settlement brings teen time limits and nighttime restrictions",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.gsmarena.com/snapchats_350_million_settlement_brings_teen_time_limits_and_nighttime_restrictions-news-76124.php",
+   "score": 0,
+   "sources": 1,
+   "summary": "Today, Snap has announced a settlement with 38 US attorneys general, the District of Columbia, and Nevada over claims that Snapchat's design harmed children and teenagers.",
+   "title_ar": ""
+  },
   "gsmarena.com/the_dive_computer_features_on_the_galaxy_watch_ultra2_are_still_coming_soon-news-76095.php": {
    "at": "2026-12-29T12:30:45.351368+00:00",
    "title": "The dive computer features on the Galaxy Watch Ultra2 are still coming soon",
@@ -5226,6 +5226,17 @@
    "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
    "title_ar": ""
   },
+  "theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement": {
+   "at": "2026-12-30T21:45:56.516474+00:00",
+   "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+   "score": 2,
+   "sources": 2,
+   "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with…",
+   "title_ar": "سناب شات ستضيف حدًا زمنيًا مدته 90 دقيقة للمراهقين كجزء من تسوية تتعلق بتسليط سلامة الأطفال"
+  },
   "tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver": {
    "at": "2026-12-24T15:31:04.151122+00:00",
    "title": "Pentagon bans US military from buying Bambu Lab, Creality, and Elegoo 3D printers — bars military purchases of popular Chinese brands with no expiration date, no general waiver",
@@ -5346,17 +5357,6 @@
    "sources": 1,
    "summary": "The U.S.",
    "title_ar": "الولايات المتحدة ترفع الحظر عن شركة تصنيع رقاقات الذاكرة الرائدة في الصين للسماح بتدفق المزيد من ذاكرة DRAM إلى المتعاقدين الفيدراليين — إزالة شركة CXMT من قائمة الشركات العسكرية الصينية المحظورة"
-  },
-  "tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks": {
-   "at": "2026-12-23T21:31:58.499498+00:00",
-   "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
-   "score": 1,
-   "sources": 1,
-   "summary": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
-   "title_ar": "تقارير تفيد بأن تطبيق Nvidia App يعيد كتابة ملف واحد بحجم 5.3 ميجابايت حوالي 30 ألف مرة بعد التقاط لقطة شاشة واحدة - ويندوز سجل ما يقرب من 7 تيرابايت من عمليات كتابة الطبقة التداخلية في سبعة أسابيع."
   },
   "tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project": {
    "at": "2026-12-26T12:45:49.937808+00:00",
@@ -5891,7 +5891,7 @@
   "AI": "2026-12-30T15:00:56.630169+00:00",
   "Anime": "2026-12-30T18:15:34.962702+00:00",
   "Games": "2026-12-30T16:45:38.235975+00:00",
-  "Tech": "2026-12-30T20:45:38.454218+00:00"
+  "Tech": "2026-12-30T21:45:56.516474+00:00"
  },
  "digest_day": "2026-12-30",
  "weekly_day": "2026-12-25"
