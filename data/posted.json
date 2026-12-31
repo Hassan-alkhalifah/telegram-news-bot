@@ -837,6 +837,28 @@
    "summary": "Apple’s 2026 was wildly busy, with the launch of the MacBook Neo, iPhone Duo, HomeView, iPhone 18 Pro, and much more.",
    "title_ar": "منتج العام من 9to5Mac: iPhone Duo"
   },
+  "9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know": {
+   "at": "2026-12-31T17:15:36.608364+00:00",
+   "title": "Apple Card is moving to Chase soon, here’s what we know",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know/",
+   "score": 1,
+   "sources": 1,
+   "summary": "In January, Apple officially announced that Chase is set to become the new issuer of Apple Card.",
+   "title_ar": "بطاقة Apple Card تنتقل إلى Chase قريباً، إليكم ما نعرفه"
+  },
+  "9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming": {
+   "at": "2026-12-31T17:15:36.608364+00:00",
+   "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple has already announced several new iOS 27 features that haven’t yet launched publicly, but will soon.",
+   "title_ar": ""
+  },
   "9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change": {
    "at": "2026-12-31T15:30:46.998224+00:00",
    "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
@@ -5418,7 +5440,7 @@
   "AI": "2026-12-31T13:45:35.588699+00:00",
   "Anime": "2026-12-31T16:30:58.658282+00:00",
   "Games": "2026-12-31T15:30:46.998224+00:00",
-  "Tech": "2026-12-31T17:01:16.836137+00:00"
+  "Tech": "2026-12-31T17:15:36.608364+00:00"
  },
  "digest_day": "2026-12-30",
  "weekly_day": "2026-12-25"
