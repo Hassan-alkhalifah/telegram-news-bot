@@ -364,17 +364,6 @@
    "summary": "Honor’s first wide foldable is expected to be called the Magic V7, replacing the taller form factor the series has been known for. more…",
    "title_ar": "Honor تؤكد أن هاتفها القابل للطي العريض سيظهر لأول مرة في مؤتمر MWC 2027"
   },
-  "9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately": {
-   "at": "2026-12-24T21:15:41.894504+00:00",
-   "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Ever take a photo on your iPhone and reach for your iPad or Mac to edit it, only to discover that it hasn’t synced to iCloud yet? iOS 27 introduces a solution that’s especially useful around the…",
-   "title_ar": "تحديث iOS 27 يضيف ميزة مفيدة في iCloud Photos وهي مثالية لفترة العطلات"
-  },
   "9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak": {
    "at": "2026-12-25T01:45:36.580348+00:00",
    "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
@@ -3136,6 +3125,17 @@
    "summary": "The 3x digital zoom shots taken from the upcoming Samsung Galaxy S27 Ultra are reportedly worse than those captured by the Galaxy S26 Ultra's dedicated 3x telephoto camera.",
    "title_ar": ""
   },
+  "gsmarena.com/galaxy_z_fold9_s_pen_return_gets_backed_by_a_second_report-news-76131.php": {
+   "at": "2026-12-31T21:15:49.262962+00:00",
+   "title": "Galaxy Z Fold9 S Pen return gets backed by a second report",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/galaxy_z_fold9_s_pen_return_gets_backed_by_a_second_report-news-76131.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Samsung's book-style foldables supported the S Pen from the Galaxy Z Fold3 through the Galaxy Z Fold6, before the company dropped it with the Galaxy Z Fold7 in the name of a thinner and lighter…",
+   "title_ar": "تقرير ثانٍ يؤكد عودة قلم S Pen إلى هاتف Galaxy Z Fold9"
+  },
   "gsmarena.com/gemini_live_may_soon_tap_through_android_apps_for_you-news-76123.php": {
    "at": "2026-12-31T02:15:41.418520+00:00",
    "title": "Gemini Live may soon tap through Android apps for you",
@@ -5528,7 +5528,7 @@
   "AI": "2026-12-31T13:45:35.588699+00:00",
   "Anime": "2026-12-31T18:15:31.661055+00:00",
   "Games": "2026-12-31T15:30:46.998224+00:00",
-  "Tech": "2026-12-31T21:00:53.317499+00:00"
+  "Tech": "2026-12-31T21:15:49.262962+00:00"
  },
  "digest_day": "2026-12-31",
  "weekly_day": "2026-12-25"
