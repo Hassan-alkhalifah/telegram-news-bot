@@ -4995,17 +4995,6 @@
    "summary": "Upgrade your display with Samsung’s 32-inch Odyssey OLED G7 that's over $400 (45%) off.",
    "title_ar": "شاشة الألعاب السريعة Odyssey G7 بحجم 32 بوصة من Samsung تتوفر بخصم مذهل يبلغ 400 دولار لتصل إلى أدنى سعر لها على الإطلاق – قم بالترقية إلى شاشة OLED بنمط مزدوج 165/330 هرتز، مقابل 599 دولاراً فقط."
   },
-  "tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders": {
-   "at": "2026-12-24T16:45:32.271716+00:00",
-   "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for SLC drives to Windows Insiders",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-   "score": 1,
-   "sources": 1,
-   "summary": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11.",
-   "title_ar": "مايكروسوفت توفر برنامج تشغيل NVMe مدمجاً في نظام Windows 11، مما يحسن أداء وحدات SSD بشكل كبير ويقلل استهلاك المعالج - برنامج التشغيل الجديد يتم إطلاقه بالتزامن مع تحسينات لوحدات SLC لمختبري برنامج Windows Insiders"
-  },
   "tomshardware.com/pc-components/ssds/seagate-replaces-customers-limited-edition-cyberpunk-2077-ssd-after-online-backlash-but-the-original-usd1-000-drive-was-destroyed-along-with-all-data": {
    "at": "2026-12-28T23:00:58.158748+00:00",
    "title": "Seagate replaces rare $1,000 Cyberpunk 2077 SSD after YouTube backlash",
@@ -5303,6 +5292,17 @@
    "summary": "The intersection of chip smuggling and legitimate businesses highlight the complexity that U.S. export controls face.",
    "title_ar": "مهرب رقائق صيني يبني نشاطاً تجارياً شرعياً لمركز بيانات بينما يبيع رقائق B200 المحظورة بقيمة 400 مليون دولار - مخطط شائع متزايد يمنح الشركات الوهمية التمويل والدعم السياسي لشراء كمية كبيرة من رقائق الذكاء الاصطناعي"
   },
+  "tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years": {
+   "at": "2026-12-31T16:45:33.416698+00:00",
+   "title": "Whistleblower claims Supermicro CEO knew about bribes in AI GPU smuggling scheme — Nvidia inspector allegedly paid off while middlemen offered colleagues up to $100,000 to look the other way as illicit sales continued ‘for years’",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years",
+   "score": 1,
+   "sources": 1,
+   "summary": "These accusations put Supermicro and its CEO in the midst of the AI chip smuggling scandal.",
+   "title_ar": "مُبلغ عن المخالفات يدعي أن الرئيس التنفيذي لشركة Supermicro كان على علم بالرذايا في مخطط تهريب وحدات معالجة الرسوميات الخاصة بالذكاء الاصطناعي - محقق من Nvidia يُزعَم أنه تلقى أموالاً بينما عرض الوسطاء على الزملاء ما يصل إلى 100,000 دولار لتغاضي الطرف بينما استمرت المبيعات غير القانونية لسنوات"
+  },
   "tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas": {
    "at": "2026-12-27T12:45:38.654955+00:00",
    "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
@@ -5418,7 +5418,7 @@
   "AI": "2026-12-31T13:45:35.588699+00:00",
   "Anime": "2026-12-31T16:30:58.658282+00:00",
   "Games": "2026-12-31T15:30:46.998224+00:00",
-  "Tech": "2026-12-31T16:15:35.265670+00:00"
+  "Tech": "2026-12-31T16:45:33.416698+00:00"
  },
  "digest_day": "2026-12-30",
  "weekly_day": "2026-12-25"
