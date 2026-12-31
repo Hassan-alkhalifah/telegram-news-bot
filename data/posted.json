@@ -1365,17 +1365,6 @@
    "summary": "Find Winter 2027 anime premiere dates by streaming service in the US, including Crunchyroll, Netflix, HIDIVE, Hulu and Disney+.",
    "title_ar": ""
   },
-  "animecorner.me/you-and-i-are-polar-opposites-and-the-ramparts-of-ice-reveal-joint-finale-illustration": {
-   "at": "2026-12-24T17:00:51.084764+00:00",
-   "title": "You and I Are Polar Opposites and The Ramparts of Ice Reveal Joint Finale Illustration",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://animecorner.me/you-and-i-are-polar-opposites-and-the-ramparts-of-ice-reveal-joint-finale-illustration/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Miyu Suzuki and Koyuki Hikawa thank fans in a new illustration marking the end of the 2026 “Kocha Agasawa Anime Year.”",
-   "title_ar": "You and I Are Polar Opposites و The Ramparts of Ice يكشفان عن رسمة ختامية مشتركة"
-  },
   "animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230": {
    "at": "2026-12-25T17:15:38.348691+00:00",
    "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
@@ -5402,6 +5391,17 @@
    "summary": "DOS95 operating system runs vintage DOS, Windows, and Mac applications natively on both old and modern PCs — custom kernel and operating system comes with built-in Wine and Executer 2000 needs only…",
    "title_ar": "نظام التشغيل DOS95 يشغل برمجيات DOS القديمة، وWindows 3.1، وتطبيقات Mac الكلاسيكية بشكل أصلي على أجهزة الكمبيوتر القديمة والحديثة — النظام المخصص ذو الـ 32 بت يبدل بين BIOS وUEFI بينما يحتاج فقط إلى معالج 486DX2 و32 ميجابايت من ذاكرة الوصول العشوائي"
   },
+  "tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu": {
+   "at": "2026-12-31T17:01:16.836137+00:00",
+   "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware — shareware titles like 'DOOM' work after rebuilding their source code for MIPS EmotionEngine CPU",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
+   "score": 1,
+   "sources": 1,
+   "summary": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStation 2, emulating the instructions the console's MIPS R5900 CPU lacks and faking the R4000 hardware…",
+   "title_ar": "نظام Windows NT 4.0 يعمل بشكل أصلي على جهاز PlayStation 2 باستخدام البرامج الثابتة مفتوحة المصدر ps2nt — عناوين البرامج التجريبية مثل DOOM تعمل بعد إعادة بناء شفرتها المصدرية لوحدة معالجة المركز MIPS EmotionEngine"
+  },
   "wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use": {
    "at": "2026-12-26T11:00:52.852435+00:00",
    "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
@@ -5418,7 +5418,7 @@
   "AI": "2026-12-31T13:45:35.588699+00:00",
   "Anime": "2026-12-31T16:30:58.658282+00:00",
   "Games": "2026-12-31T15:30:46.998224+00:00",
-  "Tech": "2026-12-31T16:45:33.416698+00:00"
+  "Tech": "2026-12-31T17:01:16.836137+00:00"
  },
  "digest_day": "2026-12-30",
  "weekly_day": "2026-12-25"
