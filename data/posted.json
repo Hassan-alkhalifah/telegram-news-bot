@@ -793,6 +793,17 @@
    "summary": "Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got more useful in the biggest US states.",
    "title_ar": "ميزة الهوية الرقمية في Apple Wallet تصبح أكثر فائدة في هذه الولايات الأمريكية"
   },
+  "9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts": {
+   "at": "2026-12-31T01:15:39.063901+00:00",
+   "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+   "score": 1,
+   "sources": 1,
+   "summary": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code.",
+   "title_ar": "الشركة المطورة لـ Basecamp و HEY تكشف عن خرق بيانات يؤثر على 76000 حساب"
+  },
   "9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models": {
    "at": "2026-12-30T15:45:39.941620+00:00",
    "title": "iOS 27.4 hints at button change on future iPhone models",
@@ -5770,7 +5781,7 @@
   "AI": "2026-12-30T15:00:56.630169+00:00",
   "Anime": "2026-12-30T18:15:34.962702+00:00",
   "Games": "2026-12-31T01:01:09.254131+00:00",
-  "Tech": "2026-12-30T23:30:42.505525+00:00"
+  "Tech": "2026-12-31T01:15:39.063901+00:00"
  },
  "digest_day": "2026-12-30",
  "weekly_day": "2026-12-25"
