@@ -2102,17 +2102,6 @@
    "summary": "Yasutomo Okamoto serves as the director at MAPPA",
    "title_ar": "أنمي Fall in Love, You False Angels يؤكد عرضه الأول في أبريل 2027"
   },
-  "crunchyroll.com/news/latest/2026/12/24/latair-the-earth-short-anime-season-2-march-2027": {
-   "at": "2026-12-24T01:00:50.390095+00:00",
-   "title": "Latair the Earth Short Anime Season 2 Slated for March 2027",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/24/latair-the-earth-short-anime-season-2-march-2027",
-   "score": 0,
-   "sources": 1,
-   "summary": "Yukari Tamura and Reo Tanie will reprise their roles",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/24/nia-liston-the-merciless-maiden-anime-collab-song-music-video-tsunomaki-watame": {
    "at": "2026-12-24T01:30:44.029136+00:00",
    "title": "Tsunomaki Watame Releases Nia Liston: The Merciless Maiden Anime Collab Song Music Video",
@@ -3773,6 +3762,17 @@
    "sources": 1,
    "summary": "Cailee Spaeny (Beef Season 2) recently spoke about her long-running working relationship with Alex Garland, the director behind the upcoming Elden Ring movie.",
    "title_ar": "Cailee Spaeny تصف فيلم Elden Ring بأنه \"لينشيني\" وتشبه اللعبة برسمة لـ Hieronymous Bosch"
+  },
+  "ign.com/articles/doctor-doom-actor-from-unreleased-fantastic-four-movie-calls-for-its-release-following-avengers-doomsday": {
+   "at": "2026-12-31T01:01:09.254131+00:00",
+   "title": "Doctor Doom Actor From Unreleased Fantastic Four Movie Calls for Its Release Following Avengers: Doomsday",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.ign.com/articles/doctor-doom-actor-from-unreleased-fantastic-four-movie-calls-for-its-release-following-avengers-doomsday",
+   "score": 2,
+   "sources": 1,
+   "summary": "Joseph Culp, the first actor to bring Doctor Doom to life on the big screen, has called on Marvel to officially release the shelved Fantastic Four movie from Roger Corman now that Avengers: Doomsday…",
+   "title_ar": "ممثل شخصية Doctor Doom في فيلم Fantastic Four غير الصادر يطالب بإطلاقه عقب فيلم Avengers: Doomsday"
   },
   "ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic": {
    "at": "2026-12-27T23:01:17.215996+00:00",
@@ -5769,7 +5769,7 @@
  "topic_last_posted": {
   "AI": "2026-12-30T15:00:56.630169+00:00",
   "Anime": "2026-12-30T18:15:34.962702+00:00",
-  "Games": "2026-12-30T16:45:38.235975+00:00",
+  "Games": "2026-12-31T01:01:09.254131+00:00",
   "Tech": "2026-12-30T23:30:42.505525+00:00"
  },
  "digest_day": "2026-12-30",
