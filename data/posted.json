@@ -5292,6 +5292,17 @@
    "summary": "A Vantage executive allegedly told Loudoun County’s board that the site was getting grid power but later asked the state for permission to run eight gas turbines, telling them of the plan after the…",
    "title_ar": "سكان يقاضون شركة Vantage Data Centers بموجب قوانين الابتزاز الفيدرالية بسبب توربينات غاز صاخبة في الموقع - شكوى من 59 صفحة تزعم أن الشركة أخفت أكثر من 40 مولد ديزل و8 توربينات غاز"
   },
+  "tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail": {
+   "at": "2026-12-31T13:00:50.496946+00:00",
+   "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+   "score": 1,
+   "sources": 1,
+   "summary": "How far would smugglers go now that the U.S.",
+   "title_ar": "عملية تهريب تحرق مركز بيانات ضمن حيلة لنقل شرائح الذكاء الاصطناعي من Nvidia إلى الصين - يُزعم أن الشرائح بيعت بزيادة سعرية قدرها 50%، والحريق يمحو الأثر الورقي"
+  },
   "tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design": {
    "at": "2026-12-30T17:30:46.372166+00:00",
    "title": "Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter — acclaimed drone pilot teamed up with Bambu Lab to secure the printers and funding needed to realize his winning design",
@@ -5391,6 +5402,17 @@
    "summary": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
    "title_ar": "أجهزة أندرويد محمولة جديدة كلياً تُشحن مع تآكل في مساحة التخزين بنسبة تصل إلى 60%، مما يشير إلى استخدام شرائح ذاكرة فلاش معاد تدويرها في أجهزة جديدة — أداة FlashScope ترصد شرائح Samsung UFS تعود لعامي 2021 و2022"
   },
+  "tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock": {
+   "at": "2026-12-31T13:00:50.496946+00:00",
+   "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon — 1,907-byte patch turns Baseus USB-C hub into a 4K 60Hz HDR dock",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
+   "score": 0,
+   "sources": 1,
+   "summary": "A software engineer used AI tools to patch a Baseus USB-C hub’s firmware so it works as a Nintendo Switch 2 dock with 4K HDR.",
+   "title_ar": ""
+  },
   "tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly": {
    "at": "2026-12-28T16:30:48.963819+00:00",
    "title": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console — Ounce86 runs Linux with Windows and x86 translation layers to play various 3D titles smoothly",
@@ -5440,7 +5462,7 @@
   "AI": "2026-12-31T11:15:36.001039+00:00",
   "Anime": "2026-12-30T18:15:34.962702+00:00",
   "Games": "2026-12-31T11:45:40.081959+00:00",
-  "Tech": "2026-12-31T12:00:55.928195+00:00"
+  "Tech": "2026-12-31T13:00:50.496946+00:00"
  },
  "digest_day": "2026-12-30",
  "weekly_day": "2026-12-25"
