@@ -4214,17 +4214,6 @@
    "summary": "Gotta sell fast.",
    "title_ar": ""
   },
-  "pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government": {
-   "at": "2026-12-24T19:45:50.768311+00:00",
-   "title": "Fortnite players get another $48 million in refunds from the US government",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\"",
-   "title_ar": ""
-  },
   "pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage": {
    "at": "2026-12-27T18:15:32.399825+00:00",
    "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
@@ -5281,6 +5270,17 @@
    "summary": "Luxury yachts are increasingly targeted by cyber attackers, say reports.",
    "title_ar": "اليخوت الفاخرة تواجه طفرة في الهجمات السيبرانية، بما في ذلك كاميرات المراقبة المخترقة المستخدمة ابتزازاً - اختراق أنظمة الملاحة والأنظمة على متن السفن قد يكون خطيراً"
   },
+  "tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027": {
+   "at": "2026-12-31T20:01:00.499037+00:00",
+   "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+   "score": 1,
+   "sources": 1,
+   "summary": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and…",
+   "title_ar": "وكالة الأمن القومي الأمريكية، ووكالة الأمن السيبراني والبنية التحتية، والمعهد الوطني للمعايير والتقنية تؤكد أن الذكاء الاصطناعي اكتشف نقاط ضعف في التشفير بالمفتاح العام — والحكومة الأمريكية تحث على التخفيف الفوري للتأثيرات بينما تستعد Chrome وFirefox لإسقاط شهادات P-256 بحلول مارس 2027"
+  },
   "tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it": {
    "at": "2026-12-27T16:30:48.620481+00:00",
    "title": "Popular torrent site EZTV hijacked with Windows malware — 498 of 500 tested listings affected, some antivirus tools fail to flag it",
@@ -5446,17 +5446,6 @@
    "summary": "These satellites will support lunar missions and, eventually, the lunar surface, too.",
    "title_ar": "شركة SpaceX المملوكة لإيلون ماسك تكشف عن شبكة أقمار صناعية تحت اسم Lunarlink تضم 605 أقمار لتوفير إنترنت عالي السرعة على القمر — ستتصل شبكة الأقمار الصناعية القمرية بـ Starlink باستخدام وصلات ضوئية"
   },
-  "tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices": {
-   "at": "2026-12-24T20:00:52.926477+00:00",
-   "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
-   "score": 1,
-   "sources": 1,
-   "summary": "It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.",
-   "title_ar": "أجهزة أندرويد محمولة جديدة كلياً تُشحن مع تآكل في مساحة التخزين بنسبة تصل إلى 60%، مما يشير إلى استخدام شرائح ذاكرة فلاش معاد تدويرها في أجهزة جديدة — أداة FlashScope ترصد شرائح Samsung UFS تعود لعامي 2021 و2022"
-  },
   "tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock": {
    "at": "2026-12-31T13:00:50.496946+00:00",
    "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon — 1,907-byte patch turns Baseus USB-C hub into a 4K 60Hz HDR dock",
@@ -5528,7 +5517,7 @@
   "AI": "2026-12-31T13:45:35.588699+00:00",
   "Anime": "2026-12-31T18:15:31.661055+00:00",
   "Games": "2026-12-31T15:30:46.998224+00:00",
-  "Tech": "2026-12-31T19:30:43.927812+00:00"
+  "Tech": "2026-12-31T20:01:00.499037+00:00"
  },
  "digest_day": "2026-12-31",
  "weekly_day": "2026-12-25"
