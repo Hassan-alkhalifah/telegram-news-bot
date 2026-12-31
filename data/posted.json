@@ -2762,6 +2762,17 @@
    "summary": "TV makers are doubling down on Micro RGB ahead of CES 2027.",
    "title_ar": "أجهزة التلفزيون من معرض CES 2027 التي تم الإعلان عنها حتى الآن"
   },
+  "engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids": {
+   "at": "2026-12-31T12:00:55.928195+00:00",
+   "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+   "score": 1,
+   "sources": 1,
+   "summary": "A judge has denied the companies' request to block the California law, which prohibits them from offering kids features that could lead to compulsive use.",
+   "title_ar": "Google و Meta و TikTok تفشل في منع قانون وسائل التواصل الاجتماعي في كاليفورنيا المخصص لحماية الأطفال"
+  },
   "eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness": {
    "at": "2026-12-29T15:15:36.179492+00:00",
    "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
@@ -4511,17 +4522,6 @@
    "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training.",
    "title_ar": "FlashCUA هو بديل سريع ومفتوح المصدر لأداة Skydive من OpenAI لاستخدام الحواسيب"
   },
-  "the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense": {
-   "at": "2026-12-24T12:00:55.227427+00:00",
-   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel.",
-   "title_ar": "Gemini Helium for cyber هو أحدث نموذج ذكاء اصطناعي من جوجل للدفاع السيبراني"
-  },
   "the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption": {
    "at": "2026-12-27T19:00:53.668702+00:00",
    "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
@@ -5473,7 +5473,7 @@
   "AI": "2026-12-31T11:15:36.001039+00:00",
   "Anime": "2026-12-30T18:15:34.962702+00:00",
   "Games": "2026-12-31T11:45:40.081959+00:00",
-  "Tech": "2026-12-31T11:15:36.001039+00:00"
+  "Tech": "2026-12-31T12:00:55.928195+00:00"
  },
  "digest_day": "2026-12-30",
  "weekly_day": "2026-12-25"
