@@ -2619,17 +2619,6 @@
    "summary": "Ever wondered why most iPhones support logging in with Face ID, but the feature is missing on MacBooks with built-in webcams?",
    "title_ar": "هل ستتوفر خاصية Face ID على أجهزة Mac يوماً ما؟ (ولماذا ليست متوفرة حتى الآن)"
   },
-  "engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton": {
-   "at": "2026-12-24T11:45:38.062244+00:00",
-   "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.",
-   "title_ar": "Roblox ستدفع 75 مليون دولار لتسوية دعوى قضائية رفعها المدعي العام لولاية Texas، Ken Paxton"
-  },
   "engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns": {
    "at": "2026-12-24T13:00:54.421633+00:00",
    "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
@@ -3982,6 +3971,17 @@
    "sources": 1,
    "summary": "\"Please look forward to it!\".",
    "title_ar": "فريق Final Fantasy Tactics: Ivalice Chronicles يكشف عن محتوى جديد في عام 2027"
+  },
+  "nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy": {
+   "at": "2026-12-31T11:45:40.081959+00:00",
+   "title": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
+   "score": 2,
+   "sources": 1,
+   "summary": "\"At that time I was the only person working on its scenario\".",
+   "title_ar": "لعبة Final Fantasy VII كادت تحصل على نسخة محسنة قبل سنوات من الثلاثية"
   },
   "nintendolife.com/news/2026/12/here-are-japans-best-selling-physical-games-of-2026": {
    "at": "2026-12-31T00:15:37.012767+00:00",
@@ -5472,7 +5472,7 @@
  "topic_last_posted": {
   "AI": "2026-12-31T11:15:36.001039+00:00",
   "Anime": "2026-12-30T18:15:34.962702+00:00",
-  "Games": "2026-12-31T01:01:09.254131+00:00",
+  "Games": "2026-12-31T11:45:40.081959+00:00",
   "Tech": "2026-12-31T11:15:36.001039+00:00"
  },
  "digest_day": "2026-12-30",
