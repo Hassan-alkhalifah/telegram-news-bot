@@ -5138,6 +5138,17 @@
    "summary": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and…",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27": {
+   "at": "2026-12-31T17:45:36.723841+00:00",
+   "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+   "score": 1,
+   "sources": 1,
+   "summary": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly…",
+   "title_ar": "مستخدمو Claude يقاضون شركة Anthropic بسبب برمجية الفحص الخفية «Umber Finch» التي عملت برمجية تجسس - الدعاوى الجماعية المقترحة تشمل حسابات Free وPro وMax وUltra التي تم فحصها بين 15 و27 ديسمبر"
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers": {
    "at": "2026-12-27T14:15:52.435720+00:00",
    "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades — Jensen Huang eyes massive recurring revenue while rivaling top customers",
@@ -5451,7 +5462,7 @@
   "AI": "2026-12-31T13:45:35.588699+00:00",
   "Anime": "2026-12-31T16:30:58.658282+00:00",
   "Games": "2026-12-31T15:30:46.998224+00:00",
-  "Tech": "2026-12-31T17:30:44.306269+00:00"
+  "Tech": "2026-12-31T17:45:36.723841+00:00"
  },
  "digest_day": "2026-12-30",
  "weekly_day": "2026-12-25"
