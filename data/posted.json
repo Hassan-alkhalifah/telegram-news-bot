@@ -2300,6 +2300,17 @@
    "summary": "The game is scheduled for release on January 28, 2027",
    "title_ar": ""
   },
+  "crunchyroll.com/news/latest/2026/12/31/jack-of-all-trades-party-of-none-season-2-anime-july-2027-premiere": {
+   "at": "2026-12-31T16:15:35.265670+00:00",
+   "title": "Jack-of-All-Trades, Party of None Season 2 Anime Premieres in July 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2026/12/31/jack-of-all-trades-party-of-none-season-2-anime-july-2027-premiere",
+   "score": 0,
+   "sources": 1,
+   "summary": "Teaser art revealed for the new season was also released",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/latest/2026/12/31/monogatari-series-off-monster-season-anime-special-episode-yoimonogatari": {
    "at": "2026-12-31T13:30:49.269408+00:00",
    "title": "MONOGATARI Series OFF & MONSTER Season Anime Announces Yoimonogatari: Mayoi Snail Special Episode",
@@ -2629,17 +2640,6 @@
    "sources": 1,
    "summary": "Understanding the up and down arrows on your Android phone, or an arrow with a phone symbol in the status bar, is easy with a few simple tips",
    "title_ar": "معنى أيقونات الأسهم الصغيرة على هاتف Android الخاص بك"
-  },
-  "engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first": {
-   "at": "2026-12-24T16:00:55.869399+00:00",
-   "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
-   "score": 1,
-   "sources": 1,
-   "summary": "As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again.",
-   "title_ar": "رئيس قطاع الهواتف الجديد في Samsung يقول إنه سيضع مستخدمي Galaxy الحاليين في المقام الأول"
   },
   "engadget.com/2355997/will-face-id-ever-be-on-mac": {
    "at": "2026-12-30T14:01:14.927365+00:00",
@@ -3025,6 +3025,17 @@
    "sources": 1,
    "summary": "Back in the summer, Samsung's Hearing Aid feature for the Galaxy Buds got cleared by the FDA in the US.",
    "title_ar": ""
+  },
+  "gsmarena.com/galaxy_buds_active_galaxy_studio_and_galaxy_watch_ultra2_golf_edition_leak_from_all_angles-news-76134.php": {
+   "at": "2026-12-31T16:15:35.265670+00:00",
+   "title": "Galaxy Buds Active, Galaxy Studio, and Galaxy Watch Ultra2 Golf Edition leak from all angles",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/galaxy_buds_active_galaxy_studio_and_galaxy_watch_ultra2_golf_edition_leak_from_all_angles-news-76134.php",
+   "score": 2,
+   "sources": 1,
+   "summary": "Earlier this week, Samsung's Galaxy Buds Active earbuds and Galaxy Studio over-ear headphones leaked in clear images.",
+   "title_ar": "تسريب صور Galaxy Buds Active وGalaxy Studio وGalaxy Watch Ultra2 Golf Edition من جميع الزوايا"
   },
   "gsmarena.com/galaxy_s27_ultra_trade_records_point_to_sony_for_its_5x_zoom_camera-news-76101.php": {
    "at": "2026-12-29T17:45:39.788590+00:00",
@@ -4753,17 +4764,6 @@
    "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities…",
    "title_ar": "مدير الذكاء الاصطناعي في Meta يصف البشر \"بالأغبياء\" ويتوقع مجتمعاً ما بعد الذكاء الاصطناعي لا يعمل فيه البشر"
   },
-  "theverge.com/gadgets/1062644/fcc-dji-white-label-ban": {
-   "at": "2026-12-24T16:00:55.869399+00:00",
-   "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-   "topic": "Tech",
-   "status": "duplicate",
-   "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-   "score": 0,
-   "sources": 1,
-   "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and…",
-   "title_ar": ""
-  },
   "theverge.com/games/1063188/sony-playstation-policy-update-ai-training": {
    "at": "2026-12-29T14:00:57.528046+00:00",
    "title": "PlayStation has been training AI on your personal data for months",
@@ -5418,7 +5418,7 @@
   "AI": "2026-12-31T13:45:35.588699+00:00",
   "Anime": "2026-12-31T15:15:56.265617+00:00",
   "Games": "2026-12-31T15:30:46.998224+00:00",
-  "Tech": "2026-12-31T14:30:49.986805+00:00"
+  "Tech": "2026-12-31T16:15:35.265670+00:00"
  },
  "digest_day": "2026-12-30",
  "weekly_day": "2026-12-25"
