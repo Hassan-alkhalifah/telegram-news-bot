@@ -4423,6 +4423,17 @@
    "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound.",
    "title_ar": "شركة Bytedance تطلق SeedWorld، وهو \"نموذج عالمي قابل للبرمجة\" لإنشاء عوالم رباعية الأبعاد تفاعلية"
   },
+  "the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say": {
+   "at": "2026-12-31T13:45:35.588699+00:00",
+   "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program.",
+   "title_ar": "النقاد يقولون إن Claude جعل مشكلة في علم الأحياء أكثر تعقيداً مما ينبغي"
+  },
   "the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data": {
    "at": "2026-12-26T09:45:37.045105+00:00",
    "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
@@ -5415,7 +5426,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-31T11:15:36.001039+00:00",
+  "AI": "2026-12-31T13:45:35.588699+00:00",
   "Anime": "2026-12-31T13:15:39.273040+00:00",
   "Games": "2026-12-31T11:45:40.081959+00:00",
   "Tech": "2026-12-31T13:30:49.269408+00:00"
