@@ -1387,17 +1387,6 @@
    "summary": "The YouTube channel for the franchise based on Kazuma Kamachi's A Certain Magical Index light novel series presented a new teaser promotional video on...",
    "title_ar": ""
   },
-  "animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202": {
-   "at": "2026-12-24T11:15:35.367406+00:00",
-   "title": "Arcanadea TV Anime's Main Promotional Video Previews Theme Songs",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
-   "score": 0,
-   "sources": 1,
-   "summary": "Sou performs \"Dear You\" opening song, SILENT SIREN perform \"Aimuchi\" ending song",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210": {
    "at": "2026-12-25T02:15:53.993973+00:00",
    "title": "Otaku Vampire's Love Bite Anime Casts Kana Ichinose",
@@ -4423,6 +4412,17 @@
    "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during…",
    "title_ar": "Anthropic تواجه انتقادات بسبب جمع البيانات المخفية في تطبيقات Claude"
   },
+  "the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority": {
+   "at": "2026-12-31T11:15:36.001039+00:00",
+   "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+   "score": 2,
+   "sources": 1,
+   "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role.",
+   "title_ar": "شركة Anthropic تصصد قراصنة الإنترنت بينما يتعهد الرئيس التنفيذي Dario Amodei بأن تكون الأمان \"أولويتها القصوى\""
+  },
   "the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6": {
    "at": "2026-12-30T11:30:59.502245+00:00",
    "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
@@ -5325,17 +5325,6 @@
    "summary": "Inzai City residents are suing the private company that approved the project, arguing that these are factories and shouldn't be placed near homes.",
    "title_ar": "سكان يابانيون يقاضون مشروع مركز بيانات يبلغ ارتفاعه 170 قدماً في حيّهم ويطالبون بتصنيفه كمصنع - السكان يشكون من الدخان الأسود والحرارة، لكن الحكومة تترك قرار التقييم للمطورين وغيرهم"
   },
-  "tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls": {
-   "at": "2026-12-24T11:15:35.367406+00:00",
-   "title": "Nvidia servers that were 'destroyed in a fire' reportedly turn up in China in great condition",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
-   "score": 1,
-   "sources": 1,
-   "summary": "A new smuggling method has emerged, with Nvidia servers making their way to China.",
-   "title_ar": "تقارير تفيد بظهور خوادم Nvidia التي قيل إنه تم \"تدميرها في حريق\" داخل الصين بحالة ممتازة"
-  },
   "tomshardware.com/tech-industry/data-centers/residents-of-virginia-suburb-sue-vantage-data-centers-for-noisy-gas-turbines-plaintiffs-invoke-federal-rico-laws-claim-pattern-of-deception": {
    "at": "2026-12-30T11:30:59.502245+00:00",
    "title": "Residents sue Vantage Data Centers under federal racketeering laws over noisy onsite gas turbines — 59-page complaint alleges firm hid 40+ diesel generators and eight gas turbines",
@@ -5435,6 +5424,17 @@
    "summary": "Trump believes that export restrictions on advanced processors not only stimulates China to gain semiconductor independence, but could spark World War III.",
    "title_ar": ""
   },
+  "tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links": {
+   "at": "2026-12-31T11:15:36.001039+00:00",
+   "title": "Elon Musk's SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon — lunar satellite constellation would connect to Starlink using optical links",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/space/elon-musks-spacex-reveals-605-satellite-lunarlink-constellation-to-bring-high-speed-internet-to-the-moon-lunar-satellite-constellation-would-connect-to-starlink-using-optical-links",
+   "score": 2,
+   "sources": 1,
+   "summary": "These satellites will support lunar missions and, eventually, the lunar surface, too.",
+   "title_ar": "شركة SpaceX المملوكة لإيلون ماسك تكشف عن شبكة أقمار صناعية تحت اسم Lunarlink تضم 605 أقمار لتوفير إنترنت عالي السرعة على القمر — ستتصل شبكة الأقمار الصناعية القمرية بـ Starlink باستخدام وصلات ضوئية"
+  },
   "tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices": {
    "at": "2026-12-24T20:00:52.926477+00:00",
    "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
@@ -5492,10 +5492,10 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-30T15:00:56.630169+00:00",
+  "AI": "2026-12-31T11:15:36.001039+00:00",
   "Anime": "2026-12-30T18:15:34.962702+00:00",
   "Games": "2026-12-31T01:01:09.254131+00:00",
-  "Tech": "2026-12-31T07:45:50.249072+00:00"
+  "Tech": "2026-12-31T11:15:36.001039+00:00"
  },
  "digest_day": "2026-12-30",
  "weekly_day": "2026-12-25"
