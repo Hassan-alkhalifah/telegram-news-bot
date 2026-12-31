@@ -4225,17 +4225,6 @@
    "summary": "\"We will not tolerate actions that compromise the expectations of those eagerly anticipating this title.\"",
    "title_ar": "Spike Chunsoft تقول إنها ستتخذ \"إجراءات حازمة\" ضد تسريبات مقاطع Danganronya 2x2 و\"ستتخذ إجراءات قانونية إضافية\" في الحالات الأكثر خطورة"
   },
-  "pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns": {
-   "at": "2026-12-24T17:45:37.243146+00:00",
-   "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
-   "topic": "Games",
-   "status": "duplicate",
-   "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The ruling also forbids Meta from using recordings of citizens in the country to train AI.",
-   "title_ar": ""
-  },
   "pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out": {
    "at": "2026-12-29T19:00:54.254883+00:00",
    "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
@@ -5464,6 +5453,6 @@
   "Games": "2026-12-31T15:30:46.998224+00:00",
   "Tech": "2026-12-31T17:45:36.723841+00:00"
  },
- "digest_day": "2026-12-30",
+ "digest_day": "2026-12-31",
  "weekly_day": "2026-12-25"
 }
