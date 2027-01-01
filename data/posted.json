@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/25/android-auto-youtube-app-workaround": {
-   "at": "2026-12-25T16:30:45.508543+00:00",
-   "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
-   "score": 1,
-   "sources": 1,
-   "summary": "The YouTube app is now on Android Auto, giving drivers a chance to catch up on videos through their car’s display and speakers when the vehicle is parked.",
-   "title_ar": "حل مؤقت في Android Auto يجلب تطبيق YouTube إلى المزيد من السيارات [معرض الصور]"
-  },
   "9to5google.com/2026/12/26/google-store-pixel-11-holiday": {
    "at": "2026-12-26T23:01:12.215493+00:00",
    "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
@@ -1121,6 +1110,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Even the Student Council Has Its Holes! is getting a console game from Entergram, announced right after the anime's 12th and final episode.",
+   "title_ar": ""
+  },
+  "animecorner.me/everyones-darling-has-a-secret-reveals-new-visual-second-ending-theme-song": {
+   "at": "2027-01-01T16:45:34.000787+00:00",
+   "title": "Everyone’s Darling Has a Secret Reveals New Visual, Second Ending Theme Song",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/everyones-darling-has-a-secret-reveals-new-visual-second-ending-theme-song/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Everyone’s Darling Has a Secret anime revealed a new visual featuring Indigo Impulse and a 90-second preview of the ending theme song “promise.”",
    "title_ar": ""
   },
   "animecorner.me/gundam-con-2027-english-livestream-schedule": {
@@ -2332,6 +2332,28 @@
    "sources": 1,
    "summary": "Crunchyroll streams new season beginning on January 13",
    "title_ar": "الموسم الثاني من أنمي The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat يستعرض Lugh و Maha في إعلان شخصيات جديد"
+  },
+  "crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song": {
+   "at": "2027-01-01T16:45:34.000787+00:00",
+   "title": "Everyone's Darling Has a Secret Anime Shares Idol-Filled Key Visual, Second Ending Theme Song",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://crunchyroll.com/news/latest/2027/1/1/everyones-darling-has-a-secret-anime-key-visual-ending-theme-song",
+   "score": 3,
+   "sources": 2,
+   "summary": "The rom-com adaptation premieres in April 2027",
+   "title_ar": "أنمي Everyone's Darling Has a Secret يكشف عن ملصق بصري مليء بالأصنام الفنية وأغنية النهاية الثانية"
+  },
+  "crunchyroll.com/news/latest/2027/1/1/laid-back-camp-season-4-anime-april-1-2027-premiere-japan": {
+   "at": "2027-01-01T16:45:34.000787+00:00",
+   "title": "Laid-Back Camp Season 4 Anime Premieres on April 1, 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2027/1/1/laid-back-camp-season-4-anime-april-1-2027-premiere-japan",
+   "score": 0,
+   "sources": 1,
+   "summary": "Shin Tosaka will continue to direct the anime at FuRyu Pictures",
+   "title_ar": ""
   },
   "crunchyroll.com/news/latest/2027/1/1/mushoku-tensei-jobless-reincarnation-season-3-cour-2-anime-july-2027-visual": {
    "at": "2027-01-01T13:45:31.654598+00:00",
@@ -5471,7 +5493,7 @@
  },
  "topic_last_posted": {
   "AI": "2027-01-01T09:15:31.671998+00:00",
-  "Anime": "2027-01-01T14:15:54.194092+00:00",
+  "Anime": "2027-01-01T16:45:34.000787+00:00",
   "Games": "2027-01-01T16:30:41.772779+00:00",
   "Tech": "2027-01-01T15:45:33.876364+00:00"
  },
