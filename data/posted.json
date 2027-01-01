@@ -4445,6 +4445,17 @@
    "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected.",
    "title_ar": ""
   },
+  "the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift": {
+   "at": "2027-01-01T08:15:30.409139+00:00",
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+   "score": 2,
+   "sources": 1,
+   "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts.",
+   "title_ar": "شركة Anthropic تكشف عن تسريب بيانات ثانٍ لنظام Claude يرتُب على مورِّد كشف الاحتيال Sift"
+  },
   "the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps": {
    "at": "2026-12-28T15:45:37.844314+00:00",
    "title": "Anthropic faces criticism over hidden data collection in Claude apps",
@@ -5459,7 +5470,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2026-12-31T13:45:35.588699+00:00",
+  "AI": "2027-01-01T08:15:30.409139+00:00",
   "Anime": "2027-01-01T07:31:05.494371+00:00",
   "Games": "2026-12-31T22:00:52.951030+00:00",
   "Tech": "2026-12-31T22:45:36.431765+00:00"
