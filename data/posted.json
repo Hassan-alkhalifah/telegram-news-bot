@@ -881,6 +881,17 @@
    "summary": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform .",
    "title_ar": "بودكاست Security Bite: ملخص عام 2026، وأبرز قصص أمان وخصوصية Apple"
   },
+  "9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2": {
+   "at": "2027-01-01T14:30:42.386278+00:00",
+   "title": "Here’s everything new Apple TV has coming in January",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Apple TV kicks off the new year with three big series premieres in January, including the highly anticipated sci-fi epic Neuromancer.",
+   "title_ar": ""
+  },
   "animecorner.me/a-certain-scientific-railgun-season-4-reveals-f-title-and-teaser-trailer": {
    "at": "2026-12-25T16:45:46.808628+00:00",
    "title": "A Certain Scientific Railgun Season 4 Teaser Trailer and Title Revealed",
@@ -5083,6 +5094,17 @@
    "summary": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
    "title_ar": "بطاقة RTX 3090 تومض 1.46 مليون سطر من كود نواة Linux بسرعة أكبر بـ 49 مرة من معالج AMD EPYC - أداة gpucc التجريبية تصل إلى 61 مرة في SQLite، مع عيوب رئيسية في الأداء"
   },
+  "tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs": {
+   "at": "2027-01-01T14:30:42.386278+00:00",
+   "title": "LibreCodec adds free native Windows support for HEVC and AV1 along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/software/windows/librecodec-adds-free-native-windows-support-for-hevc-and-av1-along-with-hundreds-of-video-image-and-audio-formats-software-can-also-act-as-a-drop-in-replacement-for-community-codec-packs",
+   "score": 1,
+   "sources": 1,
+   "summary": "LibreCodec adds native Windows support for HEVC/HEIC along with hundreds of video, image, and audio formats — software can also act as a drop-in replacement for community codec packs",
+   "title_ar": "تطبيق LibreCodec يضيف دعماً مدمجاً ومجانياً في نظام Windows لصيغ HEVC و AV1 إلى جانب مئات صيغ الفيديو والصور والصوت - كما يمكن للبرنامج أن يعمل كبديل مباشر لحزم الترميز المجتمعية"
+  },
   "tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper": {
    "at": "2026-12-28T12:15:42.431114+00:00",
    "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage — 'If it’s not your thing, that’s perfectly fine,' says VP of design of recreated Bliss wallpaper",
@@ -5506,7 +5528,7 @@
   "AI": "2027-01-01T09:15:31.671998+00:00",
   "Anime": "2027-01-01T14:15:54.194092+00:00",
   "Games": "2026-12-31T22:00:52.951030+00:00",
-  "Tech": "2027-01-01T14:00:47.572107+00:00"
+  "Tech": "2027-01-01T14:30:42.386278+00:00"
  },
  "digest_day": "2026-12-31",
  "weekly_day": "2026-12-25"
