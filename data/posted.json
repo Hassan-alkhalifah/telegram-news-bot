@@ -320,6 +320,17 @@
    "summary": "Honor’s first wide foldable is expected to be called the Magic V7, replacing the taller form factor the series has been known for. more…",
    "title_ar": "Honor تؤكد أن هاتفها القابل للطي العريض سيظهر لأول مرة في مؤتمر MWC 2027"
   },
+  "9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027": {
+   "at": "2027-01-01T17:00:51.373078+00:00",
+   "title": "Google raises Pixel 11 prices to start 2027",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google has kicked off the new year with some new price hikes on the Pixel 11 series, with some variants...",
+   "title_ar": "غوغل ترفع أسعار هواتف Pixel 11 مع بداية عام 2027"
+  },
   "9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts": {
    "at": "2027-01-01T16:30:41.772779+00:00",
    "title": "Plaud says data breach compromised user recordings and AI transcripts",
@@ -902,17 +913,6 @@
    "sources": 1,
    "summary": "AI note-taking company Plaud is alerting users about a cybersecurity incident that affected a subset of its customer workspaces.",
    "title_ar": "شركة Plaud تعلن عن خرق أمان بيانات، وتقول إن التسجيلات والنصوص وملخصات الذكاء الاصطناعي تم الوصول إليها"
-  },
-  "animecorner.me/a-certain-scientific-railgun-season-4-reveals-f-title-and-teaser-trailer": {
-   "at": "2026-12-25T16:45:46.808628+00:00",
-   "title": "A Certain Scientific Railgun Season 4 Teaser Trailer and Title Revealed",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://animecorner.me/a-certain-scientific-railgun-season-4-reveals-f-title-and-teaser-trailer/",
-   "score": 1,
-   "sources": 1,
-   "summary": "A Certain Scientific Railgun F (Season 4) revealed a teaser trailer.",
-   "title_ar": "الكشف عن العرض التشويقي وعنوان الموسم الرابع من A Certain Scientific Railgun"
   },
   "animecorner.me/a-tale-of-the-secret-saint-season-2-announced": {
    "at": "2026-12-26T14:00:52.229428+00:00",
@@ -4786,6 +4786,17 @@
    "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities…",
    "title_ar": "مدير الذكاء الاصطناعي في Meta يصف البشر \"بالأغبياء\" ويتوقع مجتمعاً ما بعد الذكاء الاصطناعي لا يعمل فيه البشر"
   },
+  "theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": {
+   "at": "2027-01-01T17:00:51.373078+00:00",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "score": 0,
+   "sources": 1,
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+   "title_ar": ""
+  },
   "theverge.com/games/1063188/sony-playstation-policy-update-ai-training": {
    "at": "2026-12-29T14:00:57.528046+00:00",
    "title": "PlayStation has been training AI on your personal data for months",
@@ -5495,8 +5506,8 @@
   "AI": "2027-01-01T09:15:31.671998+00:00",
   "Anime": "2027-01-01T16:45:34.000787+00:00",
   "Games": "2027-01-01T16:30:41.772779+00:00",
-  "Tech": "2027-01-01T15:45:33.876364+00:00"
+  "Tech": "2027-01-01T17:00:51.373078+00:00"
  },
  "digest_day": "2026-12-31",
- "weekly_day": "2026-12-25"
+ "weekly_day": "2027-01-01"
 }
