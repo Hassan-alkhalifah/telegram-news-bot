@@ -1079,17 +1079,6 @@
    "summary": "Cosmic Princess Kaguya spin-off manga Cho Kaguya Meshi is getting an anime, with the film's production team returning to make it.",
    "title_ar": "مانغا فرعية لـ Cosmic Princess Kaguya تحظى بتقتبس أنمي من فريق إنتاج الفيلم"
   },
-  "animecorner.me/demon-slayer-celebrates-christmas-2026-with-new-illustration-by-ufotable": {
-   "at": "2026-12-25T14:30:48.056034+00:00",
-   "title": "Demon Slayer Celebrates Christmas 2026 With New Illustration by ufotable",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://animecorner.me/demon-slayer-celebrates-christmas-2026-with-new-illustration-by-ufotable/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Demon Slayer: Kimetsu no Yaiba released a Christmas poster featuring a new illustration by ufotable on December 25.",
-   "title_ar": "أنمي Demon Slayer يحتفل بعيد الميلاد لعام 2026 مع رسمة جديدة من استوديو ufotable"
-  },
   "animecorner.me/detective-conan-30th-movie-futari-no-sherlock-teaser-april-2027": {
    "at": "2026-12-26T07:45:53.060697+00:00",
    "title": "Detective Conan Movie 30 Teaser Features Late Ran Voice Actress Wakana Yamazaki",
@@ -4973,6 +4962,17 @@
    "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
    "title_ar": "مهندس في Nvidia يرفض برنامج تشغيل مجاني لمشاركة وحدة معالجة الرسومات GeForce لنواة Linux، ويصف بريد مطوره بأنه سلطة كلمات ناتجة عن نموذج لغوي كبير غير معقول - ومطور Open-IOV يدعي وجود تضارب مصالح ويُطلب منه التوقف عن مضايقة هذا المشروع."
   },
+  "tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads": {
+   "at": "2027-01-01T14:45:30.894101+00:00",
+   "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4 — Windfall Metal driver demoed pairing MacBook Air M4 with RTX PRO 6000 eGPU, rivaling M5 Ultra Mac Studio performance in some workloads",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+   "score": 1,
+   "sources": 1,
+   "summary": "A sleek Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio using a USB4 eGPU and Jeff Geerling’s Windfall driver.",
+   "title_ar": "مشغل مفتوح المصدر يدعم استخدام وحدة معالجة الرسوميات من Nvidia و AMD مع Apple M4 — استعراض مشغل Windfall Metal لربط MacBook Air M4 مع بطاقة رسوميات خارجية RTX PRO 6000 eGPU، لينافس أداء M5 Ultra Mac Studio في بعض مهام العمل"
+  },
   "tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks": {
    "at": "2026-12-30T13:31:06.056500+00:00",
    "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
@@ -5528,7 +5528,7 @@
   "AI": "2027-01-01T09:15:31.671998+00:00",
   "Anime": "2027-01-01T14:15:54.194092+00:00",
   "Games": "2026-12-31T22:00:52.951030+00:00",
-  "Tech": "2027-01-01T14:30:42.386278+00:00"
+  "Tech": "2027-01-01T14:45:30.894101+00:00"
  },
  "digest_day": "2026-12-31",
  "weekly_day": "2026-12-25"
