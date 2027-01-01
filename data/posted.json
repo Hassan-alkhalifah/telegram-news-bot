@@ -4698,6 +4698,17 @@
    "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud.",
    "title_ar": ""
   },
+  "the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs": {
+   "at": "2027-01-01T09:15:31.671998+00:00",
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics.",
+   "title_ar": "تطبيق سطح المكتب من OpenAI استمر في إرسال الكود المحلي إلى خوادمه على الرغم من إلغاء الاشتراك في خيارات الخصوصية"
+  },
   "the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less": {
    "at": "2026-12-26T10:00:54.973433+00:00",
    "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
@@ -5470,7 +5481,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2027-01-01T08:15:30.409139+00:00",
+  "AI": "2027-01-01T09:15:31.671998+00:00",
   "Anime": "2027-01-01T07:31:05.494371+00:00",
   "Games": "2026-12-31T22:00:52.951030+00:00",
   "Tech": "2026-12-31T22:45:36.431765+00:00"
