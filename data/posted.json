@@ -1,17 +1,6 @@
 {
  "version": 1,
  "posted": {
-  "9to5google.com/2026/12/25/android-apps-new-smartphone": {
-   "at": "2026-12-25T13:30:46.112271+00:00",
-   "title": "You install or try these apps on your new Android smartphone",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5google.com/2026/12/25/android-apps-new-smartphone/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Just got a new Android smartphone for the holidays?",
-   "title_ar": "قم بتثبيت أو تجربة هذه التطبيقات على هاتف Android الذكي الجديد الخاص بك"
-  },
   "9to5google.com/2026/12/25/android-auto-youtube-app-workaround": {
    "at": "2026-12-25T16:30:45.508543+00:00",
    "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
@@ -2344,6 +2333,17 @@
    "summary": "Crunchyroll streams new season beginning on January 13",
    "title_ar": "الموسم الثاني من أنمي The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat يستعرض Lugh و Maha في إعلان شخصيات جديد"
   },
+  "crunchyroll.com/news/latest/2027/1/1/mushoku-tensei-jobless-reincarnation-season-3-cour-2-anime-july-2027-visual": {
+   "at": "2027-01-01T13:45:31.654598+00:00",
+   "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Cour 2 Anime Premieres in July 2027",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://crunchyroll.com/news/latest/2027/1/1/mushoku-tensei-jobless-reincarnation-season-3-cour-2-anime-july-2027-visual",
+   "score": 0,
+   "sources": 1,
+   "summary": "New visual debuts ahead of this summer's premiere",
+   "title_ar": ""
+  },
   "crunchyroll.com/news/quizzes/2026/12/28/anime-crosswords-puzzles-vol-87": {
    "at": "2026-12-28T15:00:56.631332+00:00",
    "title": "Crunchyroll News Puzzles Vol. 87: Letter Writing and Input Text",
@@ -3333,6 +3333,17 @@
    "sources": 1,
    "summary": "Oppo has announced that it will be launching its Reno17 series in India on January 7.",
    "title_ar": "إطلاق سلسلة Oppo Reno17 في 7 يناير. إليكم بعض عينات الكاميرا."
+  },
+  "gsmarena.com/redmi_a8_pro_5g_gets_its_chipset_and_battery_confirmed_ahead_of_launch-news-76138.php": {
+   "at": "2027-01-01T13:45:31.654598+00:00",
+   "title": "Redmi A8 Pro 5G gets its chipset and battery confirmed ahead of launch",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.gsmarena.com/redmi_a8_pro_5g_gets_its_chipset_and_battery_confirmed_ahead_of_launch-news-76138.php",
+   "score": 1,
+   "sources": 1,
+   "summary": "Xiaomi is launching the Redmi A8 Pro 5G in India on January 11, and today the company has confirmed two of its headline specifications: the Snapdragon 4 Gen 5 chipset and a 7,900 mAh battery.",
+   "title_ar": "تأكيد المعالج والبطارية لهاتف Redmi A8 Pro 5G قبيل موعد الإطلاق"
   },
   "gsmarena.com/redmi_starts_teasing_the_a8_pro_5g_heres_when_it_will_launch-news-76082.php": {
    "at": "2026-12-28T20:31:06.834229+00:00",
@@ -5473,7 +5484,7 @@
   "AI": "2027-01-01T09:15:31.671998+00:00",
   "Anime": "2027-01-01T12:45:32.707902+00:00",
   "Games": "2026-12-31T22:00:52.951030+00:00",
-  "Tech": "2027-01-01T13:30:42.546320+00:00"
+  "Tech": "2027-01-01T13:45:31.654598+00:00"
  },
  "digest_day": "2026-12-31",
  "weekly_day": "2026-12-25"
