@@ -2058,17 +2058,6 @@
    "summary": "The new Monogatari series anime premiered on December 31 in Japan",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/25/a-certain-scientific-railgun-gun-f-season-4-anime-special-title-video": {
-   "at": "2026-12-25T17:45:39.539098+00:00",
-   "title": "A Certain Scientific Railgun Gun Season 4 Anime Reveals Official Title in Special Video",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/25/a-certain-scientific-railgun-gun-f-season-4-anime-special-title-video",
-   "score": 0,
-   "sources": 1,
-   "summary": "The manga series also reached 40 million copies in circulation",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/25/the-vermilion-mask-anime-collaboration-music-video": {
    "at": "2026-12-26T02:30:43.207542+00:00",
    "title": "The Vermilion Mask Anime Shares Collaboration Music Video",
@@ -4247,6 +4236,17 @@
    "summary": "Thick as Thieves will live on through the community.",
    "title_ar": ""
   },
+  "pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date": {
+   "at": "2027-01-01T18:00:56.469096+00:00",
+   "title": "It's happening! Skyblivion finally has a release date",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+   "score": 0,
+   "sources": 1,
+   "summary": "And since it's Skyblivion, there's also over 30 minutes of new footage to gawk at.",
+   "title_ar": ""
+  },
   "pcgamer.com/games/the-elder-scrolls/the-future-of-fallout-and-the-elder-scrolls-everything-bethesda-announced-in-2026": {
    "at": "2026-12-28T14:15:37.756675+00:00",
    "title": "The future of Fallout and The Elder Scrolls: Everything Bethesda announced in 2026",
@@ -5552,6 +5552,6 @@
   "Games": "2027-01-01T16:30:41.772779+00:00",
   "Tech": "2027-01-01T17:00:51.373078+00:00"
  },
- "digest_day": "2026-12-31",
+ "digest_day": "2027-01-01",
  "weekly_day": "2027-01-01"
 }
