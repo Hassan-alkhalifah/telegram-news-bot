@@ -3378,17 +3378,6 @@
    "summary": "Samsung's Galaxy A18 5G is still unannounced, but it keeps collecting certifications, and today a new round of listings has revealed more about its connectivity.",
    "title_ar": "شهادات Samsung Galaxy A18 5G تشير إلى دعم الأقمار الصناعية في المزيد من الأسواق"
   },
-  "gsmarena.com/samsung_galaxy_a38_8gb_ram_key_specs_geekbench-news-76061.php": {
-   "at": "2026-12-25T13:15:35.047904+00:00",
-   "title": "Samsung Galaxy A38 appears on Geekbench with more RAM than before",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.gsmarena.com/samsung_galaxy_a38_8gb_ram_key_specs_geekbench-news-76061.php",
-   "score": 1,
-   "sources": 1,
-   "summary": "The unannounced Samsung Galaxy A38 had popped up on Geekbench last month with 6GB RAM.",
-   "title_ar": "ظهور Samsung Galaxy A38 على منصة Geekbench بذاكرة وصول عشوائي أكبر من السابق"
-  },
   "gsmarena.com/samsung_galaxy_a58_miit_certification-news-76072.php": {
    "at": "2026-12-26T17:30:46.224785+00:00",
    "title": "Samsung Galaxy A58 bags one more certification",
@@ -4720,6 +4709,17 @@
    "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics.",
    "title_ar": "تطبيق سطح المكتب من OpenAI استمر في إرسال الكود المحلي إلى خوادمه على الرغم من إلغاء الاشتراك في خيارات الخصوصية"
   },
+  "the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic": {
+   "at": "2027-01-01T13:30:42.546320+00:00",
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "topic": "AI",
+   "status": "duplicate",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform.",
+   "title_ar": ""
+  },
   "the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less": {
    "at": "2026-12-26T10:00:54.973433+00:00",
    "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
@@ -5193,6 +5193,17 @@
    "summary": "Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.",
    "title_ar": "الصين تخطط لحظر إنتاج وبيع وتخزين معدات تعدين Bitcoin - أكبر 3 مُصنّعين لمعدات التعدين في العالم قد يضطرون إلى نقل المزيد من الإنتاج إلى الخارج"
   },
+  "tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp": {
+   "at": "2027-01-01T13:30:42.546320+00:00",
+   "title": "Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs' — claims pools could be drained in days, BN254 hashing 'cooked, even burnt to a crisp'",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp",
+   "score": 1,
+   "sources": 1,
+   "summary": "Ethereum developer advises users of Tornado Cash, Railgun, and Privacy Pools to withdraw their funds — BN254 hashing \"cooked, even burnt to a crisp.\"",
+   "title_ar": "باحث في مؤسسة Ethereum يحذر من أن تجمعات الخصوصية للعملات المشفرة التي تبلغ قيمتها نصف مليار دولار هي قنابل موقوتة، ويدعي أنه يمكن استنزافها في أيام، مشيراً إلى أن تقنية التجزئة BN254 انتهت تماماً"
+  },
   "tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen": {
    "at": "2026-12-30T11:00:59.133480+00:00",
    "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models — company files SEC Form 8K warning of a 'material cybersecurity incident'",
@@ -5462,7 +5473,7 @@
   "AI": "2027-01-01T09:15:31.671998+00:00",
   "Anime": "2027-01-01T12:45:32.707902+00:00",
   "Games": "2026-12-31T22:00:52.951030+00:00",
-  "Tech": "2027-01-01T12:45:32.707902+00:00"
+  "Tech": "2027-01-01T13:30:42.546320+00:00"
  },
  "digest_day": "2026-12-31",
  "weekly_day": "2026-12-25"
