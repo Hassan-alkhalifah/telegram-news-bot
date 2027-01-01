@@ -4577,17 +4577,6 @@
    "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try.",
    "title_ar": "دراسة تحذر من الضغط على ChatGPT وغيره من روبوتات المحادثة للحصول على نصائح طبية"
   },
-  "the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately": {
-   "at": "2026-12-25T14:45:55.087261+00:00",
-   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-   "topic": "AI",
-   "status": "duplicate",
-   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training.",
-   "title_ar": ""
-  },
   "the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers": {
    "at": "2026-12-30T17:45:37.865389+00:00",
    "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
@@ -4675,17 +4664,6 @@
    "sources": 1,
    "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender.",
    "title_ar": "وكيل nano-code2video مفتوح المصدر من Nvidia يحول الشفرة البرمجية إلى مشاهد ثلاثية الأبعاد قابلة للتعديل"
-  },
-  "the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web": {
-   "at": "2026-12-25T14:45:55.087261+00:00",
-   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-   "topic": "AI",
-   "status": "posted",
-   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-   "score": 1,
-   "sources": 1,
-   "summary": "ChatGPT can personalize your search results even if you've turned off Memory.",
-   "title_ar": "OpenAI تشرح كيف تشكل بياناتك الشخصية ما يكتشفه ChatGPT على الويب"
   },
   "the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo": {
    "at": "2026-12-29T11:16:01.174328+00:00",
@@ -4983,6 +4961,17 @@
    "sources": 1,
    "summary": "Scorpion’s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards from a USB stick, with no BIOS flash required.",
    "title_ar": "أداة مجانية تمنح بطاقات Nvidia من سلسلتي RTX 20 و16 دعم Resizable BAR الذي لم توفره Nvidia رسمياً - مالك بطاقة RTX 2070 يسجل ارتفاعاً بنسبة 17% في معدل الإطارات بلعبة Dead Space Remake بعد تعديل التعريفات"
+  },
+  "tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k": {
+   "at": "2027-01-01T15:00:45.522397+00:00",
+   "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apex Compute adds Super Resolution and Ray Reconstruction to its free DLSS alternative for Nvidia, AMD, and Intel GPUs.",
+   "title_ar": "منافس DLSS المجاني من شركة ناشئة يجلب ترقية الذكاء الاصطناعي وإعادة بناء الأشعة إلى وحدات معالجة الرسومات من Nvidia و AMD و Intel — ويدعي تفوقاً في السرعة بنسبة تصل إلى 30% على Nvidia، ولكن فقط بدقة 4K الأصلية"
   },
   "tomshardware.com/pc-components/motherboards/asrock-shows-off-new-intel-z990-motherboards-other-pc-components-ahead-of-ces-2027-next-gen-boards-520hz-triple-mode-gaming-monitor-3-000w-supply-and-more-teased-before-the-show-opens": {
    "at": "2026-12-28T17:00:50.299690+00:00",
@@ -5528,7 +5517,7 @@
   "AI": "2027-01-01T09:15:31.671998+00:00",
   "Anime": "2027-01-01T14:15:54.194092+00:00",
   "Games": "2026-12-31T22:00:52.951030+00:00",
-  "Tech": "2027-01-01T14:45:30.894101+00:00"
+  "Tech": "2027-01-01T15:00:45.522397+00:00"
  },
  "digest_day": "2026-12-31",
  "weekly_day": "2026-12-25"
