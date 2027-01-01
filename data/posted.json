@@ -5160,6 +5160,17 @@
    "summary": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly…",
    "title_ar": "مستخدمو Claude يقاضون شركة Anthropic بسبب برمجية الفحص الخفية «Umber Finch» التي عملت برمجية تجسس - الدعاوى الجماعية المقترحة تشمل حسابات Free وPro وMax وUltra التي تم فحصها بين 15 و27 ديسمبر"
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute": {
+   "at": "2027-01-01T15:15:30.444952+00:00",
+   "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims — the green team slid slightly but still provided over 62% of AI compute",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
+   "score": 1,
+   "sources": 1,
+   "summary": "According to Epoch AI's market share estimates, Google's TPUs commanded more than a quarter of AI compute capacity in the middle of 2026, emerging as a key rival to Nvidia's market dominance.",
+   "title_ar": "تقرير يزعم أن وحدات TPU من Google تبرز المنافس الرئيسي لشركة Nvidia في سباق الذكاء الاصطناعي مستحوذة على أكثر من 25% من قدرة الحوسبة في منتصف عام 2026، بينما تراجع الفريق الأخضر قليلاً لكنه ما زال يوفر أكثر من 62% من حوسبة الذكاء الاصطناعي"
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio": {
    "at": "2026-12-31T19:15:50.437438+00:00",
    "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
@@ -5313,17 +5324,6 @@
    "sources": 1,
    "summary": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting other forms of preferential…",
    "title_ar": "إيلون ماسك ينفي حصول SpaceXSI على خصومات من Nvidia على عتاد الذكاء الاصطناعي — الرئيس التنفيذي يقول: \"نحن ندفع نفس السعر مثل أي شخص آخر\"، لكنه لم يتطرق إلى امتيازات أخرى محتملة"
-  },
-  "tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others": {
-   "at": "2026-12-25T15:00:52.546110+00:00",
-   "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
-   "score": 1,
-   "sources": 1,
-   "summary": "Inzai City residents are suing the private company that approved the project, arguing that these are factories and shouldn't be placed near homes.",
-   "title_ar": "سكان يابانيون يقاضون مشروع مركز بيانات يبلغ ارتفاعه 170 قدماً في حيّهم ويطالبون بتصنيفه كمصنع - السكان يشكون من الدخان الأسود والحرارة، لكن الحكومة تترك قرار التقييم للمطورين وغيرهم"
   },
   "tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect": {
    "at": "2026-12-31T18:30:41.561244+00:00",
@@ -5517,7 +5517,7 @@
   "AI": "2027-01-01T09:15:31.671998+00:00",
   "Anime": "2027-01-01T14:15:54.194092+00:00",
   "Games": "2026-12-31T22:00:52.951030+00:00",
-  "Tech": "2027-01-01T15:00:45.522397+00:00"
+  "Tech": "2027-01-01T15:15:30.444952+00:00"
  },
  "digest_day": "2026-12-31",
  "weekly_day": "2026-12-25"
