@@ -5072,17 +5072,6 @@
    "summary": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
    "title_ar": "بطاقة RTX 3090 تومض 1.46 مليون سطر من كود نواة Linux بسرعة أكبر بـ 49 مرة من معالج AMD EPYC - أداة gpucc التجريبية تصل إلى 61 مرة في SQLite، مع عيوب رئيسية في الأداء"
   },
-  "tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free": {
-   "at": "2026-12-25T11:45:38.349707+00:00",
-   "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
-   "score": 1,
-   "sources": 1,
-   "summary": "Windows Notepad and Paint now demand a Microsoft 365 subscription in addition to being a signed-in user",
-   "title_ar": "微软 تفرض رسوماً على 7 أدوات ذكاء اصطناعي في Notepad ومُنشئ الصور في Paint — الخطط تبدأ من 9.99 دولاراً شهرياً بينما تظل ميزة Generative Erase مجانية"
-  },
   "tomshardware.com/software/windows/microsoft-says-no-ai-went-into-its-lifeless-windows-xp-bliss-homage-if-its-not-your-thing-thats-perfectly-fine-says-vp-of-design-of-recreated-bliss-wallpaper": {
    "at": "2026-12-28T12:15:42.431114+00:00",
    "title": "Microsoft says 'no AI' went into its 'lifeless' Windows XP Bliss homage — 'If it’s not your thing, that’s perfectly fine,' says VP of design of recreated Bliss wallpaper",
