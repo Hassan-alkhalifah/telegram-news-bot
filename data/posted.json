@@ -4346,6 +4346,17 @@
    "summary": "It's not sitting well.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2027/01/ps5s-arknights-endfield-doubles-down-on-management-sim-in-sequel-sized-update": {
+   "at": "2027-01-01T19:15:31.799213+00:00",
+   "title": "PS5's Arknights: Endfield Doubles Down on Management Sim in Sequel-Sized Update",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.pushsquare.com/news/2027/01/ps5s-arknights-endfield-doubles-down-on-management-sim-in-sequel-sized-update",
+   "score": 2,
+   "sources": 1,
+   "summary": "Plus, PSSR improvements for better visuals on PS5 Pro.",
+   "title_ar": "لعبة Arknights: Endfield على PS5 تركز بشكل أكبر على محاكي الإدارة في تحديث بحجم جزء ثانٍ"
+  },
   "pushsquare.com/news/2027/01/sony-sues-us-government-over-tariff-refunds-after-judge-ruled-it-doesnt-need-to-share-windfall-with-consumers": {
    "at": "2027-01-01T17:15:32.365186+00:00",
    "title": "Sony Sues US Government Over Tariff Refunds, After Judge Ruled It Doesn't Need to Share Windfall with Consumers",
@@ -5006,6 +5017,17 @@
    "summary": "A sleek Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio using a USB4 eGPU and Jeff Geerling’s Windfall driver.",
    "title_ar": "مشغل مفتوح المصدر يدعم استخدام وحدة معالجة الرسوميات من Nvidia و AMD مع Apple M4 — استعراض مشغل Windfall Metal لربط MacBook Air M4 مع بطاقة رسوميات خارجية RTX PRO 6000 eGPU، لينافس أداء M5 Ultra Mac Studio في بعض مهام العمل"
   },
+  "tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192": {
+   "at": "2027-01-01T19:15:31.799213+00:00",
+   "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+   "score": 1,
+   "sources": 1,
+   "summary": "AMD’s Adrenalin 26.12.1 driver reportedly allows 12 shader engines on RDNA 5, enough for a theoretical 192 compute units on next-generation GPUs.",
+   "title_ar": "بطاقات الرسوميات RDNA 5 من الجيل القادم من AMD قد تضم 3 أضعاف وحدات الحساب الخاصة بطاقة الفئة العليا RX 9070 XT، حيث تشير التقارير إلى أن أحدث تعريف Adrenalin يترك مجالاً لما يصل إلى 192 وحدة"
+  },
   "tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks": {
    "at": "2026-12-30T13:31:06.056500+00:00",
    "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
@@ -5571,8 +5593,8 @@
  "topic_last_posted": {
   "AI": "2027-01-01T17:15:32.365186+00:00",
   "Anime": "2027-01-01T17:30:42.240326+00:00",
-  "Games": "2027-01-01T16:30:41.772779+00:00",
-  "Tech": "2027-01-01T17:00:51.373078+00:00"
+  "Games": "2027-01-01T19:15:31.799213+00:00",
+  "Tech": "2027-01-01T19:15:31.799213+00:00"
  },
  "digest_day": "2027-01-01",
  "weekly_day": "2027-01-01"
