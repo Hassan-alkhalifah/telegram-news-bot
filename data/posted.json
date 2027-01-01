@@ -1409,6 +1409,17 @@
    "summary": "Voice actress Lynn announced that she has gotten married.",
    "title_ar": ""
   },
+  "animecorner.me/voice-actress-maki-kawase-announces-marriage": {
+   "at": "2027-01-01T17:15:32.365186+00:00",
+   "title": "Voice Actress Maki Kawase Announces Marriage",
+   "topic": "Anime",
+   "status": "duplicate",
+   "url": "https://animecorner.me/voice-actress-maki-kawase-announces-marriage/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Voice actress Maki Kawase, known for her roles in Zombie Land Saga and Kuma Kuma Kuma Bear, announced her marriage on January 1, 2027.",
+   "title_ar": ""
+  },
   "animecorner.me/winter-2027-anime-streaming-guide-premiere-dates": {
    "at": "2026-12-29T17:00:52.787269+00:00",
    "title": "Where to Watch Winter 2027 Anime: US Streaming Guide and Premiere Dates",
@@ -2816,6 +2827,17 @@
    "sources": 1,
    "summary": "A judge has denied the companies' request to block the California law, which prohibits them from offering kids features that could lead to compulsive use.",
    "title_ar": "Google و Meta و TikTok تفشل في منع قانون وسائل التواصل الاجتماعي في كاليفورنيا المخصص لحماية الأطفال"
+  },
+  "engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident": {
+   "at": "2027-01-01T17:15:32.365186+00:00",
+   "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+   "topic": "Tech",
+   "status": "duplicate",
+   "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+   "score": 0,
+   "sources": 1,
+   "summary": "The breach was discovered on December 15.",
+   "title_ar": ""
   },
   "eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness": {
    "at": "2026-12-29T15:15:36.179492+00:00",
@@ -4313,6 +4335,17 @@
    "summary": "It's not sitting well.",
    "title_ar": ""
   },
+  "pushsquare.com/news/2027/01/sony-sues-us-government-over-tariff-refunds-after-judge-ruled-it-doesnt-need-to-share-windfall-with-consumers": {
+   "at": "2027-01-01T17:15:32.365186+00:00",
+   "title": "Sony Sues US Government Over Tariff Refunds, After Judge Ruled It Doesn't Need to Share Windfall with Consumers",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.pushsquare.com/news/2027/01/sony-sues-us-government-over-tariff-refunds-after-judge-ruled-it-doesnt-need-to-share-windfall-with-consumers",
+   "score": 0,
+   "sources": 1,
+   "summary": "Ace attorney.",
+   "title_ar": ""
+  },
   "techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back": {
    "at": "2026-12-26T18:30:57.404755+00:00",
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -4609,6 +4642,17 @@
    "sources": 1,
    "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and…",
    "title_ar": ""
+  },
+  "the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate": {
+   "at": "2027-01-01T17:15:32.365186+00:00",
+   "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states.",
+   "title_ar": "قضى القراصنة عطلة مزدحمة حيث جعل الذكاء الاصطناعي الهجمات السيبرانية أرخص وأسهل في الأتمتة"
   },
   "the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment": {
    "at": "2026-12-30T09:45:37.627967+00:00",
@@ -5503,7 +5547,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2027-01-01T09:15:31.671998+00:00",
+  "AI": "2027-01-01T17:15:32.365186+00:00",
   "Anime": "2027-01-01T16:45:34.000787+00:00",
   "Games": "2027-01-01T16:30:41.772779+00:00",
   "Tech": "2027-01-01T17:00:51.373078+00:00"
