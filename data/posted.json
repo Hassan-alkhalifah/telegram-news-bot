@@ -4929,17 +4929,6 @@
    "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
    "title_ar": "مهندس في Nvidia يرفض برنامج تشغيل مجاني لمشاركة وحدة معالجة الرسومات GeForce لنواة Linux، ويصف بريد مطوره بأنه سلطة كلمات ناتجة عن نموذج لغوي كبير غير معقول - ومطور Open-IOV يدعي وجود تضارب مصالح ويُطلب منه التوقف عن مضايقة هذا المشروع."
   },
-  "tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker": {
-   "at": "2026-12-25T12:15:35.909764+00:00",
-   "title": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads — eBay buyer uncovers factory blunder behind intact AMD warranty sticker",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
-   "score": 1,
-   "sources": 1,
-   "summary": "One Reddit user took apart a used AMD Radeon VII from eBay and found factory plastic film still on its thermal pads.",
-   "title_ar": "بطاقة Radeon VII التي يبلغ عمرها 7 سنوات كان لا يزال عليها بلاستيك \"REMOVE\" الملتصق بوسائدها الحرارية من نوع VRM: مشتري على eBay يكتشف خطأً مصنعياً خلف ملصق ضمان AMD السليم"
-  },
   "tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks": {
    "at": "2026-12-30T13:31:06.056500+00:00",
    "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
