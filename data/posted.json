@@ -4874,6 +4874,17 @@
    "summary": "The upcoming QD-OLED panel supports both 600Hz and 1,100Hz modes, while Samsung's expanded lineup also includes a 5K display and new anti-reflection technology for office monitors.",
    "title_ar": ""
   },
+  "tomshardware.com/pc-components/cpus/amd-isnt-done-with-the-am4-socket-yet-chipmaker-plans-to-extend-support-in-2027-and-expand-low-end-lineup-as-ddr5-prices-bite": {
+   "at": "2027-01-02T16:45:32.783127+00:00",
+   "title": "AMD isn't done with the AM4 socket yet — chipmaker plans to extend support in 2027 and expand low-end lineup as DDR5 prices bite",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/pc-components/cpus/amd-isnt-done-with-the-am4-socket-yet-chipmaker-plans-to-extend-support-in-2027-and-expand-low-end-lineup-as-ddr5-prices-bite",
+   "score": 1,
+   "sources": 1,
+   "summary": "AMD Japan says it plans to extend Socket AM4 support in 2027, as cheaper DDR4 memory and rising PC costs could keep the aging Ryzen platform relevant.",
+   "title_ar": "شركة AMD لم تنتهِ من مقبس AM4 بعد - صانعة الرقاقات تخطط لتمديد الدعم في عام 2027 وتوسيع تشكيلة الفئة الاقتصادية مع ارتفاع أسعار ذواكر DDR5"
+  },
   "tomshardware.com/pc-components/cpus/early-uk-listings-peg-intels-144mb-cache-nova-lake-bfc-cpus-at-usd500-to-usd713-core-ultra-9-4970k-and-core-ultra-7-4870k-hint-at-higher-prices": {
    "at": "2026-12-28T14:30:50.319031+00:00",
    "title": "Early UK listings peg Intel's 144MB cache Nova Lake BFC CPUs at $500 to $713 — Core Ultra 9 4970K and Core Ultra 7 4870K hint at higher prices",
@@ -5539,7 +5550,7 @@
   "AI": "2027-01-02T14:15:29.005260+00:00",
   "Anime": "2027-01-02T14:30:41.000360+00:00",
   "Games": "2027-01-02T15:30:46.500861+00:00",
-  "Tech": "2027-01-02T16:15:30.648308+00:00"
+  "Tech": "2027-01-02T16:45:32.783127+00:00"
  },
  "digest_day": "2027-01-01",
  "weekly_day": "2027-01-01"
