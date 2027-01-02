@@ -1101,17 +1101,6 @@
    "summary": "Everyone’s Darling Has a Secret anime revealed a new visual featuring Indigo Impulse and a 90-second preview of the ending theme song “promise.”",
    "title_ar": ""
   },
-  "animecorner.me/gundam-rg-xarx-zero-second-trailer-new-cast": {
-   "at": "2026-12-26T13:15:41.705306+00:00",
-   "title": "Mobile Suit Gundam RG XARX-ZERO Reveals Second Trailer, New Cast and Mobile Suits Ahead of April 2027 Premiere",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/gundam-rg-xarx-zero-second-trailer-new-cast/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Mobile Suit Gundam RG XARX-ZERO's second trailer adds Yuichi Nakamura, Ayane Sakura and Yui Ishikawa ahead of the anime's April 2027 premiere.",
-   "title_ar": ""
-  },
   "animecorner.me/hidive-to-stream-uncensored-version-of-murcielago-anime-in-january": {
    "at": "2026-12-29T21:00:57.415398+00:00",
    "title": "HIDIVE to Stream Uncensored Version of Murciélago Anime in January",
@@ -1330,17 +1319,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The Quintessential Quintuplets: Quintet Memorial new game is coming to PC, iOS, and Android in 2027 with an original romantic comedy story.",
-   "title_ar": ""
-  },
-  "animecorner.me/the-vermilion-mask-first-cour-finale-illustration-april-2027-return": {
-   "at": "2026-12-26T13:15:41.705306+00:00",
-   "title": "The Vermilion Mask Celebrates First Cour Finale With New Illustration and Creator Comments Ahead of April Return",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/the-vermilion-mask-first-cour-finale-illustration-april-2027-return/",
-   "score": 0,
-   "sources": 1,
-   "summary": "The Vermilion Mask marks the end of its first cour with a new illustration and creator comments.",
    "title_ar": ""
   },
   "animecorner.me/under-ninja-manga-to-enter-final-arc-in-march-after-3-month-hiatus": {
@@ -2113,17 +2091,6 @@
    "summary": "The series directed by Kenji Kamiyama premieres in April 2027",
    "title_ar": ""
   },
-  "crunchyroll.com/news/latest/2026/12/26/murcielago-anime-hinako-tozakura-character-trailer": {
-   "at": "2026-12-26T13:15:41.705306+00:00",
-   "title": "MURCIÉLAGO Anime Introduces Hinako Tozakura in New Character Trailer",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://crunchyroll.com/news/latest/2026/12/26/murcielago-anime-hinako-tozakura-character-trailer",
-   "score": 1,
-   "sources": 1,
-   "summary": "Adaptation based on Yoshimurakana's manga broadcasts beginning January 9",
-   "title_ar": "أنمي MURCIÉLAGO يعرض الشخصية Hinako Tozakura في إعلان تشويقي جديد"
-  },
   "crunchyroll.com/news/latest/2026/12/27/blue-box-season-3-anime-announced": {
    "at": "2026-12-27T08:30:47.551582+00:00",
    "title": "Blue Box Season 3 Anime Announced",
@@ -2332,6 +2299,17 @@
    "sources": 1,
    "summary": "New visual debuts ahead of this summer's premiere",
    "title_ar": ""
+  },
+  "crunchyroll.com/news/latest/2027/1/2/the-cat-and-the-dragon-season-2-anime-creditless-opening-ending": {
+   "at": "2027-01-02T13:30:42.720952+00:00",
+   "title": "The Cat and the Dragon Season 2 Anime Shares Creditless Opening and Ending Videos",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://crunchyroll.com/news/latest/2027/1/2/the-cat-and-the-dragon-season-2-anime-creditless-opening-ending",
+   "score": 1,
+   "sources": 1,
+   "summary": "Crunchyroll streams adaptation based on fantasy light novel series",
+   "title_ar": "أنمي The Cat and the Dragon بموسمه الثاني يشارك مقطعي البداية والنهاية بدون شارات"
   },
   "crunchyroll.com/news/quizzes/2026/12/28/anime-crosswords-puzzles-vol-87": {
    "at": "2026-12-28T15:00:56.631332+00:00",
@@ -4643,6 +4621,17 @@
    "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program.",
    "title_ar": "النقاد يقولون إن Claude جعل مشكلة في علم الأحياء أكثر تعقيداً مما ينبغي"
   },
+  "the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks": {
+   "at": "2027-01-02T13:30:42.720952+00:00",
+   "title": "Developers keep rubber-stamping requests from AI agents, so Google Deepmind is automating the checks",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Google Deepmind's new Security Oversight Agent combines fixed rules with a language model to review potentially risky actions before AI agents take them.",
+   "title_ar": "المطورون يواصلون الموافقة الآلية على طلبات وكلاء الذكاء الاصطناعي، لذا تقوم Google Deepmind بأتمتة عمليات التحقق"
+  },
   "the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns": {
    "at": "2026-12-26T13:45:34.630444+00:00",
    "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
@@ -5635,8 +5624,8 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2027-01-02T10:00:51.229043+00:00",
-  "Anime": "2027-01-02T12:15:35.105517+00:00",
+  "AI": "2027-01-02T13:30:42.720952+00:00",
+  "Anime": "2027-01-02T13:30:42.720952+00:00",
   "Games": "2027-01-02T12:15:35.105517+00:00",
   "Tech": "2027-01-02T13:15:34.036548+00:00"
  },
