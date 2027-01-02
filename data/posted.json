@@ -1387,17 +1387,6 @@
    "summary": "The official website for the television anime of Afro's Laid-Back Camp manga updated the main visual for the anime's fourth season on Friday.",
    "title_ar": "الكشف عن موعد العرض الأول في 1 أبريل من خلال الملصق الترويجي المحدث للموسم الرابع من Laid-Back Camp"
   },
-  "animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238": {
-   "at": "2026-12-26T14:30:42.450950+00:00",
-   "title": "A Tale of the Secret Saint Anime Gets 2nd Season",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
-   "score": 0,
-   "sources": 1,
-   "summary": "Event also announced for July 11",
-   "title_ar": ""
-  },
   "animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241": {
    "at": "2026-12-26T16:00:51.947481+00:00",
    "title": "Black Clover Anime Gets 'Final Season'",
@@ -2300,6 +2289,17 @@
    "summary": "Don't trash your old Samsung Galaxy phone.",
    "title_ar": "الميزات التي ستجعلك ترغب في الاحتفاظ بهواتف Samsung Galaxy القديمة"
   },
+  "engadget.com/2348063/boost-youtube-tv-audio-quality-settings": {
+   "at": "2027-01-02T14:45:30.638686+00:00",
+   "title": "You can boost YouTube TV's audio quality with just a few setting changes",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.engadget.com/2348063/boost-youtube-tv-audio-quality-settings/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Muffled dialogue, out-of-sync voices and silent channels can ruin a whole night of YouTube TV.",
+   "title_ar": "يمكنك تحسين جودة صوت YouTube TV من خلال بضع تغييرات في الإعدادات"
+  },
   "engadget.com/2352550/most-helpful-updates-windows-11-december-patch": {
    "at": "2026-12-26T15:30:45.770088+00:00",
    "title": "The most helpful updates in Windows 11's December patch",
@@ -2783,6 +2783,17 @@
    "sources": 1,
    "summary": "Game Freak has revealed development on Pokémon Winds and Waves is \"still going strong\" but did not firm up either game's existing 2027 window.",
    "title_ar": "Game Freak تقول إن تطوير Pokémon Winds and Waves \"يسير بخطى ثابتة\" وسط تسريبات لأسلوب اللعب خلال عيد الميلاد"
+  },
+  "eurogamer.net/sony-sues-us-government-tariff-refund-playstation": {
+   "at": "2027-01-02T14:45:30.638686+00:00",
+   "title": "Sony sues US government for \"prompt\" tariff refund, after arguing PS5 buyers aren't owed a share",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/sony-sues-us-government-tariff-refund-playstation",
+   "score": 0,
+   "sources": 1,
+   "summary": "Sony is suing the US government to get back all of the tariffs it paid while President Trump's 2025 import taxes were in effect.",
+   "title_ar": ""
   },
   "eurogamer.net/steam-best-of-2026-most-played-top-sellers": {
    "at": "2026-12-30T15:15:57.919058+00:00",
@@ -5127,17 +5138,6 @@
    "summary": "WinPOPBit 1.1 patches Windows 11 to boot on AMD’s Athlon 64 and Intel’s Core 2 Duo by emulating CPU instructions they lack.",
    "title_ar": "معدلو الألعاب يكسرون متطلبات المعالج \"غير القابلة للاختراق\" في نظام Windows 11 — والنظام الآن يعمل على معالجات Core 2 Duo و Athlon 64 و Pentium 4 ذات 64 بت"
   },
-  "tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops": {
-   "at": "2026-12-26T14:30:42.450950+00:00",
-   "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-   "score": 1,
-   "sources": 1,
-   "summary": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
-   "title_ar": "شركة ناشئة في مجال الذكاء الاصطناعي تضغط نموذج استدلال بحجم 26.4 مليار معامل في ملف بحجم 4.8 جيجابايت لأجهزة MacBook Air بدون مروحة ومعالجات Nvidia الرسومية بسعة 8 جيجابايت - Neutrino-2 يبلغ 102 رمز في الثانية، لكن المختبرين الأوائل يبلغون عن حلقات لا نهائية"
-  },
   "tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse": {
    "at": "2026-12-28T16:00:56.270093+00:00",
    "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations — 'Umber Finch' component could tally keypresses, check open ports, and scan hardware to detect misuse",
@@ -5550,7 +5550,7 @@
   "AI": "2027-01-02T14:15:29.005260+00:00",
   "Anime": "2027-01-02T14:30:41.000360+00:00",
   "Games": "2027-01-02T12:15:35.105517+00:00",
-  "Tech": "2027-01-02T14:30:41.000360+00:00"
+  "Tech": "2027-01-02T14:45:30.638686+00:00"
  },
  "digest_day": "2027-01-01",
  "weekly_day": "2027-01-01"
