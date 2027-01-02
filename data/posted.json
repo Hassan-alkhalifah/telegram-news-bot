@@ -2003,17 +2003,6 @@
    "summary": "Brandon Allan Majella leads the cast as Villager",
    "title_ar": "بدء عرض الدبلجة الإنجليزية لأنمي The Fledgling Demon Lord's Starter Shop على Crunchyroll"
   },
-  "crunchyroll.com/news/latest/2026/12/26/black-clover-final-season-production-announced": {
-   "at": "2026-12-26T15:15:37.723606+00:00",
-   "title": "Black Clover Final Season Anime Production Announced",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/26/black-clover-final-season-production-announced",
-   "score": 0,
-   "sources": 1,
-   "summary": "The announcement followed the broadcast of Black Clover Season 2 Episode 13",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/27/blue-box-season-3-anime-announced": {
    "at": "2026-12-27T08:30:47.551582+00:00",
    "title": "Blue Box Season 3 Anime Announced",
@@ -2277,17 +2266,6 @@
    "sources": 1,
    "summary": "Muffled dialogue, out-of-sync voices and silent channels can ruin a whole night of YouTube TV.",
    "title_ar": "يمكنك تحسين جودة صوت YouTube TV من خلال بضع تغييرات في الإعدادات"
-  },
-  "engadget.com/2352550/most-helpful-updates-windows-11-december-patch": {
-   "at": "2026-12-26T15:30:45.770088+00:00",
-   "title": "The most helpful updates in Windows 11's December patch",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Skipping the slow parts of your PC is the goal this time.",
-   "title_ar": "أبرز التحديثات المفيدة في تصحيح ديسمبر لنظام Windows 11"
   },
   "engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working": {
    "at": "2026-12-26T18:00:51.928489+00:00",
@@ -2804,6 +2782,17 @@
    "score": 0,
    "sources": 1,
    "summary": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks.",
+   "title_ar": ""
+  },
+  "eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027": {
+   "at": "2027-01-02T15:30:46.500861+00:00",
+   "title": "Xbox CEO Asha Sharma believes gaming's \"bigger story\" in 2027 will be how it helps \"advance superintelligence\"",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.eurogamer.net/xbox-asha-sharma-ai-superintelligence-new-year-2027",
+   "score": 0,
+   "sources": 1,
+   "summary": "Xbox CEO Asha Sharma has used her New Year message to suggest that the \"bigger story\" for gaming in 2027 will be how it \"continues to advance superintelligence\".",
    "title_ar": ""
   },
   "gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027": {
@@ -3828,6 +3817,17 @@
    "sources": 2,
    "summary": "That's a bummer",
    "title_ar": "لعبة تقمص الأدوار Warhammer 40K Dark Heresy تؤجل لمدة شهر والمعجبون يشعرون بالارتياح"
+  },
+  "kotaku.com/xbox-ceo-says-ai-will-make-gaming-much-bigger-but-change-will-be-hard-2001015846": {
+   "at": "2027-01-02T15:30:46.500861+00:00",
+   "title": "Xbox CEO Says AI Will Make Gaming ‘Much Bigger’ But ‘Change Will Be Hard’",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://kotaku.com/xbox-ceo-says-ai-will-make-gaming-much-bigger-but-change-will-be-hard-2001015846",
+   "score": 5,
+   "sources": 3,
+   "summary": "Asha Sharma believes gaming will continue to 'advance superintelligence'",
+   "title_ar": "رئيس Xbox يقول إن الذكاء الاصطناعي سيجعل الألعاب \"أكبر بكثير\" لكن \"التغيير سيكون صعباً\""
   },
   "kotaku.com/youtuber-any-austin-responds-to-criticism-for-vibe-coding-app-used-in-gta-6-video-2001014458": {
    "at": "2026-12-30T02:15:50.510645+00:00",
@@ -5533,12 +5533,23 @@
    "sources": 1,
    "summary": "Four more PS Plus games will be available to claim starting January 5",
    "title_ar": ""
+  },
+  "videogameschronicle.com/news/xbox-ceo-warns-game-discovery-is-breaking-due-to-explosion-in-ai-games": {
+   "at": "2027-01-02T15:30:46.500861+00:00",
+   "title": "Xbox CEO warns game discovery is ‘breaking’ due to explosion in AI games",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/xbox-ceo-warns-game-discovery-is-breaking-due-to-explosion-in-ai-games/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Asha Sharma believes gaming will improve due to the use of AI, but “this change will be hard”",
+   "title_ar": ""
   }
  },
  "topic_last_posted": {
   "AI": "2027-01-02T14:15:29.005260+00:00",
   "Anime": "2027-01-02T14:30:41.000360+00:00",
-  "Games": "2027-01-02T12:15:35.105517+00:00",
+  "Games": "2027-01-02T15:30:46.500861+00:00",
   "Tech": "2027-01-02T15:15:33.288370+00:00"
  },
  "digest_day": "2027-01-01",
