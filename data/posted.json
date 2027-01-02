@@ -386,17 +386,6 @@
    "summary": "Android-based laptops have arrived courtesy of Googlebook, but it seems that won’t be alone as Samsung is working on its own Android-based laptop which has now leaked with One UI instead of Google’s…",
    "title_ar": "تسريبات سامسونج تكشف عن حابت محمول يعمل بنظام Android مع واجهة One UI بدلاً من Googlebook، وميزة DeX جديدة [معرض الصور]"
   },
-  "9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch": {
-   "at": "2026-12-26T16:00:51.947481+00:00",
-   "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
-   "score": 1,
-   "sources": 1,
-   "summary": "This fall, Apple released its first ever touchscreen MacBook Pro .",
-   "title_ar": "أبل تُصنع أخيراً جهاز MacBook بشاشة تعمل باللمس: إليكم متى قد يتبعها باقي الأجهزة"
-  },
   "9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box": {
    "at": "2026-12-27T05:01:01.371538+00:00",
    "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
@@ -969,6 +958,17 @@
    "summary": "In just a few months, Apple will take the stage to unveil the second-generation iPhone Air to the world, after taking a bit more time to go back to the drawing board and incorporate a second camera…",
    "title_ar": "إطلاق iPhone Air 2 هذا الربيع، وإليك الأسباب التي تجعله أمام اختبار أصعب من أي وقت مضى"
   },
+  "9to5mac.com/2027/01/02/temporary-apple-store-closures-january": {
+   "at": "2027-01-02T16:15:30.648308+00:00",
+   "title": "Apple temporarily closing three retail stores this month",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2027/01/02/temporary-apple-store-closures-january/",
+   "score": 1,
+   "sources": 1,
+   "summary": "Apple is temporarily closing three retail stores for refurbishment this month.",
+   "title_ar": "أبل تغلق مؤقتاً ثلاثة متاجر تجزئة هذا الشهر"
+  },
   "animecorner.me/ace-of-the-diamond-act-ii-season-2-finale": {
    "at": "2026-12-29T11:30:49.785260+00:00",
    "title": "Ace of the Diamond Act II Season 2 Ends, Brings Anime to 203 Episodes",
@@ -1044,17 +1044,6 @@
    "score": 0,
    "sources": 1,
    "summary": "Finished Black Clover Season 2?",
-   "title_ar": ""
-  },
-  "animecorner.me/black-clover-season-2-finale-answer-kaf-thank-you-video": {
-   "at": "2026-12-26T16:00:51.947481+00:00",
-   "title": "Black Clover Season 2 Releases Finale Scene of Asta Proposing to Sister Lily, Thank-You Video From Cast",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/black-clover-season-2-finale-answer-kaf-thank-you-video/",
-   "score": 0,
-   "sources": 1,
-   "summary": "Black Clover Season 2 released the finale scene of Asta proposing to Sister Lily, set to \"Answer\" by KAF, and a thank-you video from nine cast members.",
    "title_ar": ""
   },
   "animecorner.me/blue-box-season-3-announced": {
@@ -1397,17 +1386,6 @@
    "sources": 1,
    "summary": "The official website for the television anime of Afro's Laid-Back Camp manga updated the main visual for the anime's fourth season on Friday.",
    "title_ar": "الكشف عن موعد العرض الأول في 1 أبريل من خلال الملصق الترويجي المحدث للموسم الرابع من Laid-Back Camp"
-  },
-  "animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241": {
-   "at": "2026-12-26T16:00:51.947481+00:00",
-   "title": "Black Clover Anime Gets 'Final Season'",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
-   "score": 0,
-   "sources": 1,
-   "summary": "Announced after season 2's finale",
-   "title_ar": ""
   },
   "animenewsnetwork.com/news/2026-12-26/horror-manga-creator-hideshi-hino-dies-at-80/.245246": {
    "at": "2026-12-26T19:45:37.741525+00:00",
@@ -5561,7 +5539,7 @@
   "AI": "2027-01-02T14:15:29.005260+00:00",
   "Anime": "2027-01-02T14:30:41.000360+00:00",
   "Games": "2027-01-02T15:30:46.500861+00:00",
-  "Tech": "2027-01-02T16:00:47.085334+00:00"
+  "Tech": "2027-01-02T16:15:30.648308+00:00"
  },
  "digest_day": "2027-01-01",
  "weekly_day": "2027-01-01"
