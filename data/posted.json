@@ -1981,6 +1981,17 @@
    "summary": "Vocalist/guitarist Kosuke Saito, bass guitarist Tomoya Tabuchi perform without drummer Takao Suzuki",
    "title_ar": "فرقة الرॉक Unison Square Garden تعود من فترة التوقف بحفلات في مارس"
   },
+  "animenewsnetwork.com/news/2027-01-01/mangagamer-launches-rose-guns-days-visual-novel-season-3/.245376": {
+   "at": "2027-01-02T12:15:35.105517+00:00",
+   "title": "MangaGamer Launches Rose Guns Days Visual Novel's Season 3",
+   "topic": "Anime",
+   "status": "posted",
+   "url": "https://www.animenewsnetwork.com/news/2027-01-01/mangagamer-launches-rose-guns-days-visual-novel-season-3/.245376",
+   "score": 1,
+   "sources": 1,
+   "summary": "1st season of visual novel series launched on MangaGamer, Steam on April 9; 2nd season on July 30",
+   "title_ar": "شركة MangaGamer تطلق الموسم الثالث من رواية Rose Guns Days المرئية"
+  },
   "animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375": {
    "at": "2027-01-01T12:45:32.707902+00:00",
    "title": "Mushoku Tensei: Jobless Reincarnation Season 3 Anime's Part 2 Airs in July 2027",
@@ -2816,6 +2827,17 @@
    "sources": 1,
    "summary": "An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor.",
    "title_ar": ""
+  },
+  "eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals": {
+   "at": "2027-01-02T12:15:35.105517+00:00",
+   "title": "PlayStation Plus January 2027 games include Ghost of Yōtei Legends and Kena: Bridge of Spirits",
+   "topic": "Games",
+   "status": "posted",
+   "url": "https://www.eurogamer.net/playstation-plus-january-2027-ghost-of-yotei-legends-kena-party-animals",
+   "score": 3,
+   "sources": 2,
+   "summary": "PlayStation has revealed its first PlayStation Plus Monthly Games of 2027, including Kena: Bridge of Spirits and Ghost of Y&omacrtei Legends.",
+   "title_ar": "ألعاب بلايستيشن بلس لشهر يناير 2027 تتضمن Ghost of Yōtei Legends و Kena: Bridge of Spirits"
   },
   "eurogamer.net/playstation-privacy-policy-ai-training-personal-data": {
    "at": "2026-12-30T16:15:36.778570+00:00",
@@ -5215,17 +5237,6 @@
    "summary": "WinPOPBit 1.1 patches Windows 11 to boot on AMD’s Athlon 64 and Intel’s Core 2 Duo by emulating CPU instructions they lack.",
    "title_ar": "معدلو الألعاب يكسرون متطلبات المعالج \"غير القابلة للاختراق\" في نظام Windows 11 — والنظام الآن يعمل على معالجات Core 2 Duo و Athlon 64 و Pentium 4 ذات 64 بت"
   },
-  "tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows": {
-   "at": "2026-12-26T12:00:59.497646+00:00",
-   "title": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
-   "score": 1,
-   "sources": 1,
-   "summary": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
-   "title_ar": "نظام Windows 11 يحصل على سجل تشغيل وإيقاف مفصل مستوحى من Linux عبر تعديل جديد من NTDEV — الأداة تستبدل شعار البدء بتشخيصات فورية أعمق من تلك الموجودة في Windows الأساسي"
-  },
   "tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops": {
    "at": "2026-12-26T14:30:42.450950+00:00",
    "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
@@ -5610,12 +5621,23 @@
    "sources": 1,
    "summary": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStation 2, emulating the instructions the console's MIPS R5900 CPU lacks and faking the R4000 hardware…",
    "title_ar": "نظام Windows NT 4.0 يعمل بشكل أصلي على جهاز PlayStation 2 باستخدام البرامج الثابتة مفتوحة المصدر ps2nt — عناوين البرامج التجريبية مثل DOOM تعمل بعد إعادة بناء شفرتها المصدرية لوحدة معالجة المركز MIPS EmotionEngine"
+  },
+  "videogameschronicle.com/news/playstation-pluss-monthly-games-for-january-2027": {
+   "at": "2027-01-02T12:15:35.105517+00:00",
+   "title": "PlayStation Plus’s Monthly Games for January 2027 include Ghost of Yotei Legends",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/playstation-pluss-monthly-games-for-january-2027/",
+   "score": 0,
+   "sources": 1,
+   "summary": "Four more PS Plus games will be available to claim starting January 5",
+   "title_ar": ""
   }
  },
  "topic_last_posted": {
   "AI": "2027-01-02T10:00:51.229043+00:00",
-  "Anime": "2027-01-02T10:31:08.027144+00:00",
-  "Games": "2027-01-02T00:15:33.595086+00:00",
+  "Anime": "2027-01-02T12:15:35.105517+00:00",
+  "Games": "2027-01-02T12:15:35.105517+00:00",
   "Tech": "2027-01-02T11:45:33.905604+00:00"
  },
  "digest_day": "2027-01-01",
