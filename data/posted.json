@@ -5292,6 +5292,17 @@
    "summary": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
    "title_ar": "تخطط Nvidia لتصبح شركة نماذج رائدة، وستقوم بتأجير عتاد الذكاء الاصطناعي ومراقبة الرقاقات لعقود - جنسن هوانغ يتطلع إلى إيرادات متكررة ضخمة بينما ينافس كبار العملاء"
   },
+  "tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times": {
+   "at": "2027-01-02T11:45:33.905604+00:00",
+   "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+   "score": 2,
+   "sources": 1,
+   "summary": "PewDiePie has released Ajax, a free ‘uncensored’ AI model for home PCs that he trained at home from Alibaba’s Qwen3.5-9B.",
+   "title_ar": "PewDiePie يطلق نموذج ذكاء اصطناعي \"غير خاضع للرقابة\" قام بتدريبه في منزله، ومتاح مجاناً للتشغيل على حاسوبك الشخصي — اليوتيوبر يقول إن OpenAI حظرتهم على الأقل اثنتي عشرة مرة أخرى"
+  },
   "tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief": {
    "at": "2027-01-01T12:45:32.707902+00:00",
    "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin — bot said no three times before leaking its login key and later thanked the thief",
@@ -5605,7 +5616,7 @@
   "AI": "2027-01-02T10:00:51.229043+00:00",
   "Anime": "2027-01-02T10:31:08.027144+00:00",
   "Games": "2027-01-02T00:15:33.595086+00:00",
-  "Tech": "2027-01-02T06:15:32.104701+00:00"
+  "Tech": "2027-01-02T11:45:33.905604+00:00"
  },
  "digest_day": "2027-01-01",
  "weekly_day": "2027-01-01"
