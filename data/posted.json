@@ -1035,17 +1035,6 @@
    "summary": "Black Clover Season 2 released the finale scene of Asta proposing to Sister Lily, set to \"Answer\" by KAF, and a thank-you video from nine cast members.",
    "title_ar": ""
   },
-  "animecorner.me/black-clover-season-3-final-season": {
-   "at": "2026-12-26T15:01:01.670520+00:00",
-   "title": "Black Clover Final Season Announced With Teaser Visual, Lucius Zogratis Voice Actor and Design",
-   "topic": "Anime",
-   "status": "posted",
-   "url": "https://animecorner.me/black-clover-season-3-final-season/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Black Clover Season 3 will be its Final Season.",
-   "title_ar": "الإعلان عن الموسم الأخير من Black Clover مع ملصق تشويقي، ومؤدي صوت وشخصية Lucius Zogratis"
-  },
   "animecorner.me/blue-box-season-3-announced": {
    "at": "2026-12-27T08:15:40.730959+00:00",
    "title": "Blue Box Season 3 Announced With Trailer, Visual and New Cast",
@@ -2023,17 +2012,6 @@
    "score": 0,
    "sources": 1,
    "summary": "The announcement followed the broadcast of Black Clover Season 2 Episode 13",
-   "title_ar": ""
-  },
-  "crunchyroll.com/news/latest/2026/12/26/cosmic-princess-kaguya-spinoff-anime-adaptation-live-concert-and-more": {
-   "at": "2026-12-26T15:01:01.670520+00:00",
-   "title": "Cosmic Princess Kaguya! Anime Film Announces Spinoff Anime Adaptation, Live Concert and More",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/26/cosmic-princess-kaguya-spinoff-anime-adaptation-live-concert-and-more",
-   "score": 0,
-   "sources": 1,
-   "summary": "Five major announcements landed at today's live online event",
    "title_ar": ""
   },
   "crunchyroll.com/news/latest/2026/12/27/blue-box-season-3-anime-announced": {
@@ -5446,6 +5424,17 @@
    "summary": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.",
    "title_ar": "نموذج الذكاء الاصطناعي الصيني MiniMax يصمم معالج تسريع ذكاء اصطناعي بدقة 55 نانومتر باستخدام برمجيات رقاقات صينية الصنع - ويدعي أنه يحقق كفاءة في استهلاك الطاقة تصل إلى 7.86 أضعاف كفاءة بطاقة Nvidia RTX PRO 6000، رغم أنه لم يُختبر إلا على وحدات FPGA"
   },
+  "tomshardware.com/tech-industry/semiconductors/groq-says-its-usd20-billion-nvidia-deal-wasnt-a-sale-asks-court-to-toss-former-engineers-lawsuit-case-could-help-decide-whether-acquihires-need-shareholder-approval": {
+   "at": "2027-01-02T15:15:33.288370+00:00",
+   "title": "Groq says its $20 billion Nvidia deal wasn’t a sale, asks court to toss former engineers’ lawsuit — case could help decide whether ‘acquihires’ need shareholder approval",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/groq-says-its-usd20-billion-nvidia-deal-wasnt-a-sale-asks-court-to-toss-former-engineers-lawsuit-case-could-help-decide-whether-acquihires-need-shareholder-approval",
+   "score": 2,
+   "sources": 1,
+   "summary": "Groq moves to dismiss two former engineers’ lawsuit over its $20 billion Nvidia licensing deal, arguing it wasn’t a sale.",
+   "title_ar": "Groq تقول إن صفقتها مع Nvidia بقيمة 20 مليار دولار لم تكن عملية بيع، وتطلب من المحكمة إسقاط دعوى مهندسين سابقين - القضية قد تساعد في تحديد ما إذا كانت صفقات الاستحواذ بغرض ضم المواهب تحتاج إلى موافقة المساهمين"
+  },
   "tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell": {
    "at": "2026-12-28T14:00:53.860411+00:00",
    "title": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
@@ -5550,7 +5539,7 @@
   "AI": "2027-01-02T14:15:29.005260+00:00",
   "Anime": "2027-01-02T14:30:41.000360+00:00",
   "Games": "2027-01-02T12:15:35.105517+00:00",
-  "Tech": "2027-01-02T14:45:30.638686+00:00"
+  "Tech": "2027-01-02T15:15:33.288370+00:00"
  },
  "digest_day": "2027-01-01",
  "weekly_day": "2027-01-01"
