@@ -936,17 +936,6 @@
    "summary": "AI note-taking company Plaud is alerting users about a cybersecurity incident that affected a subset of its customer workspaces.",
    "title_ar": "شركة Plaud تعلن عن خرق أمان بيانات، وتقول إن التسجيلات والنصوص وملخصات الذكاء الاصطناعي تم الوصول إليها"
   },
-  "animecorner.me/a-tale-of-the-secret-saint-season-2-announced": {
-   "at": "2026-12-26T14:00:52.229428+00:00",
-   "title": "A Tale of the Secret Saint Season 2 Announced, Special Cast Event Set for July 2027",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://animecorner.me/a-tale-of-the-secret-saint-season-2-announced/",
-   "score": 0,
-   "sources": 1,
-   "summary": "A Tale of the Secret Saint Season 2 is in production.",
-   "title_ar": ""
-  },
   "animecorner.me/ace-of-the-diamond-act-ii-season-2-finale": {
    "at": "2026-12-29T11:30:49.785260+00:00",
    "title": "Ace of the Diamond Act II Season 2 Ends, Brings Anime to 203 Episodes",
@@ -2047,17 +2036,6 @@
    "summary": "Brandon Allan Majella leads the cast as Villager",
    "title_ar": "بدء عرض الدبلجة الإنجليزية لأنمي The Fledgling Demon Lord's Starter Shop على Crunchyroll"
   },
-  "crunchyroll.com/news/latest/2026/12/26/a-tale-of-the-secret-saint-season-2-anime-announced": {
-   "at": "2026-12-26T14:00:52.229428+00:00",
-   "title": "A Tale of the Secret Saint Season 2 Anime Announced",
-   "topic": "Anime",
-   "status": "duplicate",
-   "url": "https://crunchyroll.com/news/latest/2026/12/26/a-tale-of-the-secret-saint-season-2-anime-announced",
-   "score": 0,
-   "sources": 1,
-   "summary": "Crunchyroll streams first season of adaptation based on fantasy light novel series",
-   "title_ar": ""
-  },
   "crunchyroll.com/news/latest/2026/12/26/black-clover-final-season-production-announced": {
    "at": "2026-12-26T15:15:37.723606+00:00",
    "title": "Black Clover Final Season Anime Production Announced",
@@ -2332,17 +2310,6 @@
    "sources": 1,
    "summary": "Don't trash your old Samsung Galaxy phone.",
    "title_ar": "الميزات التي ستجعلك ترغب في الاحتفاظ بهواتف Samsung Galaxy القديمة"
-  },
-  "engadget.com/2352505/android-phones-upcoming-changes-2027": {
-   "at": "2026-12-26T14:00:52.229428+00:00",
-   "title": "6 changes coming to Android phones in 2027",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/",
-   "score": 1,
-   "sources": 1,
-   "summary": "Android and the phone manufacturers that use it are doing big things in the coming year.",
-   "title_ar": "6 تغيرات قادمة إلى هواتف Android في عام 2027"
   },
   "engadget.com/2352550/most-helpful-updates-windows-11-december-patch": {
    "at": "2026-12-26T15:30:45.770088+00:00",
@@ -4698,6 +4665,17 @@
    "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times.",
    "title_ar": "OpenAI تعطي الأولوية للإيرادات والكفاءة على حساب نمو المستخدمين استعداداً لطرحها العام الأولي المخطط له"
   },
+  "the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals": {
+   "at": "2027-01-02T14:15:29.005260+00:00",
+   "title": "OpenAI reportedly lets AI agents research math and computer science without fixed goals",
+   "topic": "AI",
+   "status": "posted",
+   "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+   "score": 1,
+   "sources": 1,
+   "summary": "OpenAI is letting its AI agents decide which problems to tackle in math and computer science, according to The New York Times.",
+   "title_ar": "OpenAI تتيح لوكلاء الذكاء الاصطناعي إجراء أبحاث في الرياضيات وعلوم الكمبيوتر دون أهداف ثابتة حسب التقارير"
+  },
   "the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem": {
    "at": "2026-12-27T11:00:56.311653+00:00",
    "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
@@ -5602,7 +5580,7 @@
   }
  },
  "topic_last_posted": {
-  "AI": "2027-01-02T13:30:42.720952+00:00",
+  "AI": "2027-01-02T14:15:29.005260+00:00",
   "Anime": "2027-01-02T13:30:42.720952+00:00",
   "Games": "2027-01-02T12:15:35.105517+00:00",
   "Tech": "2027-01-02T13:15:34.036548+00:00"
