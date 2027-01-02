@@ -5039,17 +5039,6 @@
    "summary": "The U.S.",
    "title_ar": "الولايات المتحدة ترفع الحظر عن شركة تصنيع رقاقات الذاكرة الرائدة في الصين للسماح بتدفق المزيد من ذاكرة DRAM إلى المتعاقدين الفيدراليين — إزالة شركة CXMT من قائمة الشركات العسكرية الصينية المحظورة"
   },
-  "tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project": {
-   "at": "2026-12-26T12:45:49.937808+00:00",
-   "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
-   "topic": "Tech",
-   "status": "posted",
-   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
-   "score": 1,
-   "sources": 1,
-   "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
-   "title_ar": "مهندس في Nvidia يرفض برنامج تشغيل مجاني لمشاركة وحدة معالجة الرسومات GeForce لنواة Linux، ويصف بريد مطوره بأنه سلطة كلمات ناتجة عن نموذج لغوي كبير غير معقول - ومطور Open-IOV يدعي وجود تضارب مصالح ويُطلب منه التوقف عن مضايقة هذا المشروع."
-  },
   "tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads": {
    "at": "2027-01-01T14:45:30.894101+00:00",
    "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4 — Windfall Metal driver demoed pairing MacBook Air M4 with RTX PRO 6000 eGPU, rivaling M5 Ultra Mac Studio performance in some workloads",
