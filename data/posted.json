@@ -947,6 +947,17 @@
    "summary": "AI note-taking company Plaud is alerting users about a cybersecurity incident that affected a subset of its customer workspaces.",
    "title_ar": "شركة Plaud تعلن عن خرق أمان بيانات، وتقول إن التسجيلات والنصوص وملخصات الذكاء الاصطناعي تم الوصول إليها"
   },
+  "9to5mac.com/2027/01/02/iphone-air-2-has-a-lot-to-prove-heres-why": {
+   "at": "2027-01-02T15:45:31.231475+00:00",
+   "title": "iPhone Air 2 is launching this spring, here’s why it has more to prove than ever",
+   "topic": "Tech",
+   "status": "posted",
+   "url": "https://9to5mac.com/2027/01/02/iphone-air-2-has-a-lot-to-prove-heres-why/",
+   "score": 2,
+   "sources": 1,
+   "summary": "In just a few months, Apple will take the stage to unveil the second-generation iPhone Air to the world, after taking a bit more time to go back to the drawing board and incorporate a second camera…",
+   "title_ar": "إطلاق iPhone Air 2 هذا الربيع، وإليك الأسباب التي تجعله أمام اختبار أصعب من أي وقت مضى"
+  },
   "animecorner.me/ace-of-the-diamond-act-ii-season-2-finale": {
    "at": "2026-12-29T11:30:49.785260+00:00",
    "title": "Ace of the Diamond Act II Season 2 Ends, Brings Anime to 203 Episodes",
@@ -5534,6 +5545,17 @@
    "summary": "Four more PS Plus games will be available to claim starting January 5",
    "title_ar": ""
   },
+  "videogameschronicle.com/news/upcoming-game-release-dates": {
+   "at": "2027-01-02T15:45:31.231475+00:00",
+   "title": "Video Game Release Dates 2027: All new games coming this year",
+   "topic": "Games",
+   "status": "duplicate",
+   "url": "https://www.videogameschronicle.com/news/upcoming-game-release-dates/",
+   "score": 0,
+   "sources": 1,
+   "summary": "A new year means a new release slate: Here are all the big games coming in 2027",
+   "title_ar": ""
+  },
   "videogameschronicle.com/news/xbox-ceo-warns-game-discovery-is-breaking-due-to-explosion-in-ai-games": {
    "at": "2027-01-02T15:30:46.500861+00:00",
    "title": "Xbox CEO warns game discovery is ‘breaking’ due to explosion in AI games",
@@ -5550,7 +5572,7 @@
   "AI": "2027-01-02T14:15:29.005260+00:00",
   "Anime": "2027-01-02T14:30:41.000360+00:00",
   "Games": "2027-01-02T15:30:46.500861+00:00",
-  "Tech": "2027-01-02T15:15:33.288370+00:00"
+  "Tech": "2027-01-02T15:45:31.231475+00:00"
  },
  "digest_day": "2027-01-01",
  "weekly_day": "2027-01-01"
